@@ -907,8 +907,12 @@ def audit_design(plan, entry, job, names, groups, native_paths, size, scale, fix
     if palette.get('asset_case',{}).get('format')=='reference_psd':
         selected=library['asset_selection']
         require(palette['asset_case']==selected,'Different original PSD in the planting and drawing')
-        catalog=Path(selected['catalog_file'])
-        require(digest(catalog)==selected['catalog_sha256'],'Original tree inventory changed')
+        bundle = library.get("bundled_assets")
+        if bundle:
+            require(digest(bundle["file"]) == bundle["sha256"], "Bundled preset inventory changed")
+        else:
+            catalog=Path(selected['catalog_file'])
+            require(digest(catalog)==selected['catalog_sha256'],'Original tree inventory changed')
         certified=set(selected['allowed'])
         swatches={}
         for role,(key,x,y) in selected['ground_samples'].items():
@@ -929,7 +933,7 @@ def audit_design(plan, entry, job, names, groups, native_paths, size, scale, fix
         if 'ground_sources' in palette:
             swatches,sources=ground_palette(selected,profile['render_preset'],separate=settings.get('ground_pattern') is not None)
             require(sources==palette['ground_sources'],'Groundcover source roles or sample positions changed')
-            if sources:
+            if sources and not library.get("bundled_assets"):
                 original=SKILL.parent/selected['source']
                 require(digest(original)==selected['source_sha256'],'Groundcover source sheet changed')
                 sheet=PSDImage.open(original).topil().convert('RGB')
@@ -1415,11 +1419,18 @@ def main():
                 require(list(group).index(case_group)<list(group).index(light), 'Case lighting is under the source materials')
         report['asset_case']=dict(id=selected['id'],style=selected['profile'],source=selected.get('source'),
                                   tree_motifs=sorted(ids),crown_coverage=crown_coverage,surfaces=used_roles)
+        bundle = style.get("bundled_assets")
+        if bundle:
+            require(digest(bundle["file"]) == bundle["sha256"], "Bundled preset inventory changed")
+            require(all(digest(row["path"]) == row["sha256"] for row in style["materials"].values()),
+                    "Bundled preset texture changed")
+            report["asset_case"]["asset_source"] = "bundled"
         if selected.get('format')=='reference_psd':
-            ref_file=next(iter(style['crowns'].values()))['source']
-            require(digest(ref_file)==selected['source_sha256'] and digest(selected['catalog_file'])==selected['catalog_sha256'],
-                    'Tree source or registered original inventory changed')
-            if a.verify_level == 'strict':
+            ref_file = selected["source"] if bundle else next(iter(style['crowns'].values()))['source']
+            if not bundle:
+                require(digest(ref_file)==selected['source_sha256'] and digest(selected['catalog_file'])==selected['catalog_sha256'],
+                        'Tree source or registered original inventory changed')
+            if a.verify_level == 'strict' and not bundle:
                 original=PSDImage.open(ref_file)
                 catalog=json.loads(Path(selected['catalog_file']).read_text('utf8'))
                 for key,material in catalog['materials'].items():

@@ -14,19 +14,19 @@ from board_style import color_geometry
 from cad_tree_composition import bind_species_symbols
 from style_asset_cases import BUNDLE, INDEX, RULES, apply_case, ground_palette, load, select_case, source_case_palette
 from style_taxonomy import verify_taxonomy
-from trained_plan_assets import bind_crowns, displayed_crown
+from trained_plan_assets import PRESET_ASSET_CATALOG, bind_crowns, displayed_crown, resolve_library
 from verify_style_cases import verify_sources
 from verify_print_board import audit_crown_coverage
 
 
 class StyleAssetCases(unittest.TestCase):
     def crown_library(self,selection):
-        local=BUNDLE.parents[2]/"分析成果/植物素材"
-        catalog={row["id"]:dict(file=str(BUNDLE/row["file"])) for row in load(BUNDLE/"catalog.json")["trees"]}
-        catalog.update({row["id"]:dict(file=str(local/row["file"])) for row in load(local/"assets.json")["assets"]})
-        return {"crowns":{key:catalog[key] for key in selection["allowed"]}}
+        training = dict(profile=selection["profile"], asset_selection=selection, surfaces=[],
+                        small_crowns=selection["small_crowns"], large_crowns=selection["large_crowns"])
+        return resolve_library(Path("project/brief.json"), {"training": training}, selection["allowed"])
 
-    @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
+    @unittest.skipUnless((SKILL.parent / "PSD/小清新彩色平面树/SCALE 100-200.psd").is_file(),
+                         "Requires the original layered PSD")
     def test_original_layers_and_pixels(self):
         report=verify_sources()
         self.assertEqual(report["counts"],dict(sheets=4,cases=11,legend_rows=79,single_crowns=38,surface_samples=37))
@@ -41,7 +41,6 @@ class StyleAssetCases(unittest.TestCase):
             swatch=Image.new("RGBA",(1,1),(23,45,67,211))
             self.assertEqual(displayed_crown(swatch,min(alphas)).getpixel((0,0)),(23,45,67,(211*min(alphas)+127)//255))
 
-    @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
     def test_all_style_scale_pairs(self):
         rules=load(RULES)
         catalog={t["id"]:t for t in load(BUNDLE/"catalog.json")["trees"]}
@@ -77,7 +76,6 @@ class StyleAssetCases(unittest.TestCase):
                         original=profiles[style]["plant_roles"]
                         self.assertTrue(ids<=set(original["small_crowns"]+original["large_crowns"]+original["accent_crowns"]))
 
-    @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
     def test_independent_park_source_and_all_seventeen_samples(self):
         selected=select_case('cloudwater-park',1000)
         manifest=load(RULES.with_name(selected['catalog']))
@@ -85,10 +83,9 @@ class StyleAssetCases(unittest.TestCase):
         self.assertEqual(len(manifest['materials']),11)
         self.assertEqual(set(manifest['plants']),set(selected['allowed'])|{'PARK-BRANCH'})
         for row in [*manifest['plants'].values(),*manifest['materials'].values()]:
-            path=SKILL.parent/manifest['directory']/row['file']
+            path=BUNDLE/"modern-park"/row['file']
             self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),row.get('png_sha256') or row['sha256'])
 
-    @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
     def test_small_cad_board_keeps_geometry_and_reports_missing_bright_green(self):
         case=select_case("warm-canopy-court",1000)
         roles=(("香樟","deep"),("桂花","middle"),("朴树","light"),("银杏","gold"))
@@ -148,7 +145,8 @@ class StyleAssetCases(unittest.TestCase):
         self.assertEqual(updated["training"]["asset_selection"]["id"],"native/night")
         self.assertTrue(updated["paint"]["dark"])
 
-    @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
+    @unittest.skipUnless((SKILL.parent / "PSD/小清新彩色平面树/SCALE 100-200.JPG").is_file(),
+                         "Requires the original full preview sheet")
     def test_source_palette_anchors_trace_to_original_case_pixels(self):
         selection=select_case("woodland-pond",150)
         colors,sources=source_case_palette(selection)
@@ -171,7 +169,8 @@ class StyleAssetCases(unittest.TestCase):
             self.assertEqual(colors[role],actual)
             self.assertEqual(tile["category"],source["role"])
 
-    @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
+    @unittest.skipUnless((SKILL / "references/style-asset-guide.html").is_file(),
+                         "Requires the original full preview guide")
     def test_style_taxonomy_is_built_from_source_cases(self):
         report=verify_taxonomy()
         self.assertEqual(report["styles"],13)
@@ -182,6 +181,22 @@ class StyleAssetCases(unittest.TestCase):
         self.assertEqual(len(references["source_sheets"]),4)
         guide=(SKILL/"references/style-asset-guide.html").read_text("utf8")
         self.assertIn("原板预设",guide)
+
+    def test_bundled_files_match_their_manifest(self):
+        inventory = load(PRESET_ASSET_CATALOG)
+        self.assertEqual(set(inventory["presets"]), set(load(RULES)["profiles"]))
+        for table in ("crowns", "materials", "symbols"):
+            for key, entry in inventory[table].items():
+                with self.subTest(asset=key):
+                    path = BUNDLE / entry["file"]
+                    self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
+                                     entry.get("png_sha256") or entry["sha256"])
+        for key, preset in inventory["presets"].items():
+            selection = select_case(key, 500)
+            self.assertEqual(preset["crowns"], selection["allowed"])
+            self.assertTrue(set(preset["materials"]) <= inventory["materials"].keys())
+            with Image.open(SKILL / preset["preview"]["file"]) as image:
+                self.assertEqual(image.size, (648, 388))
 
     def test_boundaries_and_explicit_case(self):
         style="warm-canopy-court"

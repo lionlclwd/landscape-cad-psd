@@ -44,6 +44,7 @@ description: 从景观 CAD 制作可编辑 Adobe Photoshop 彩平，输出分层
 ## 风格预设与素材来源
 
 - 让用户挑选风格时展示 [13 套选样图册](references/style-gallery.md)。CLI `styles` 和 MCP `landscape_list_styles` 返回正式 ID 及配图的仓库相对路径。用选中的 ID 调用 `select-style` 或出图的 `--style`。
+- 公开版按 [预设素材清单](assets/plan-library/preset-assets.json) 加载相应树冠、地表和水面切片。项目简报可设置 `training.asset_source: bundled`。使用已登记的项目源素材时按 [素材说明](assets/README.md) 配置路径。
 - 用户要求创建或复用自己的预设时，在项目目录保存一份 [预设模板](templates/custom-style-preset.json) 的 JSON 副本，按 [自定义预设](references/custom-style-presets.md) 登记基础预设、色板、树冠投影和线宽。用 `validate-preset` 或 `landscape_validate_preset` 核验文件，出图时将同一文件交给 `--style-recipe` 或 MCP `style_recipe`。用户仅要求保存预设时交付文件与校验结果。正式出图回读应用的自定义 ID 和源预设。
 
 - **指北针跟随同套预设，不猜北向。** 在[风格素材索引](assets/README.md)选风格和输出比例，输入图面角度后可下载 SVG。正式出图先核对目标图框、块变换及北向来源；不能把样册朝上当成工程北向。标准 A3 用 `north_arrow` 登记依据和方向，未核实保留 CAD 坐标轴。[13 款对应表与用法](references/north-arrows.md)

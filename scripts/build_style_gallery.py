@@ -235,6 +235,7 @@ def legend_panel(profile, plan, colors):
 
 def main():
     profiles = json.loads((ROOT / "references/style-profiles.json").read_text("utf-8"))["profiles"]
+    presets = json.loads((ROOT / "assets/plan-library/preset-assets.json").read_text("utf-8"))["presets"]
     output = ROOT / "assets/style-previews"
     output.mkdir(parents=True, exist_ok=True)
     groups = {}
@@ -247,12 +248,14 @@ def main():
         group = f"图 {board}" if board else "独立预设"
         column = profile.get("source_column")
         case = ("CASE ONE", "CASE TWO", "CASE THREE")[int(column)-1] if column else ""
-        reference = f"![{name}的分类图例与景观总平](../assets/style-previews/{ident}.webp)"
+        preview = presets[ident]["preview"]["file"]
+        reference = (f"![{name}彩平小样](../{preview})"
+                     f"<br>[分类图例](../assets/style-previews/{ident}.webp)")
         title = f"**{name}** · `{ident}`"
         groups.setdefault(group, []).append((f"{case}<br>{title}" if case else title, reference))
     gallery = [
         "# 景观彩平选样图册", "",
-        "每列上方为预设名称和 ID，中段为对应类别的图例样本，底部为同场地彩平。配图均由公开色值和表现规则绘制。按名称或 ID 选择，例如 `python scripts/landscape_cli.py select-style woodland-pond --json`。",
+        "每列显示预设名称、ID 和 648 × 388 像素的彩平小样。按名称或 ID 选择，例如 `python scripts/landscape_cli.py select-style woodland-pond --json`。",
     ]
     for group, cards in groups.items():
         titles, references = zip(*cards)
@@ -260,7 +263,7 @@ def main():
             titles, references = (*titles, ""), (*references, "")
         gallery.extend(["", f"## {group}", "", "| " + " | ".join(titles) + " |",
                         "| --- | --- | --- |", "| " + " | ".join(references) + " |"])
-    gallery += ["", "配图采用仓库的 MIT 许可。正式出图的素材要求见 [素材说明](../assets/README.md)。",
+    gallery += ["", "下载树冠、地表与水纹切片时，可按预设 ID 查询 [素材清单](../assets/plan-library/preset-assets.json)。",
                 "", "用户可以保存自己的色板、投影和线宽参数。[自定义预设](custom-style-presets.md)", ""]
     (ROOT / "references/style-gallery.md").write_text("\n".join(gallery), "utf-8")
 

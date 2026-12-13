@@ -1,0 +1,3374 @@
+{
+  "schema_version": 1,
+  "license": "MIT",
+  "presets": {
+    "watercolor-depth": {
+      "name": "水彩虚实",
+      "case": "1000-2000/one",
+      "crowns": [
+        "TREE-1000-2000-13",
+        "TREE-1000-2000-15",
+        "TREE-1000-2000-2",
+        "TREE-1000-2000-5"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-1000-2000-one-pave-feature",
+        "CASE-1000-2000-one-pave-general",
+        "CASE-1000-2000-one-shrub",
+        "CASE-1000-2000-one-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/watercolor-depth.png",
+        "sha256": "efab0e4c09a50003fbb4c2779f8414089d569ef5c1f7e2bc52e3d4988ff1aa3d",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "soft-canopy": {
+      "name": "柔冠灰铺",
+      "case": "1000-2000/two",
+      "crowns": [
+        "TREE-1000-2000-11"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-1000-2000-two-lawn",
+        "CASE-1000-2000-two-pave-feature",
+        "CASE-1000-2000-two-pave-general",
+        "CASE-1000-2000-two-shrub",
+        "CASE-1000-2000-two-turf-deep_shade",
+        "CASE-1000-2000-two-turf-lawn",
+        "CASE-1000-2000-two-turf-shade",
+        "CASE-1000-2000-two-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/soft-canopy.png",
+        "sha256": "6b7f58b7377525a000bbc7b653d567e1cc6cbbfc1cd9e999659f00eda59d2d38",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "muted-green-ivory": {
+      "name": "灰绿米白",
+      "case": "1000-2000/three",
+      "crowns": [
+        "TREE-1000-2000-3",
+        "TREE-1000-2000-4"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-1000-2000-three-pave-feature",
+        "CASE-1000-2000-three-pave-general",
+        "CASE-1000-2000-three-shrub",
+        "CASE-1000-2000-three-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/muted-green-ivory.png",
+        "sha256": "6175c73c0a639d13c4354c0069177d5c78dbf368cff876034966966ea885d399",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "olive-courtyard": {
+      "name": "橄榄庭园",
+      "case": "100-200/one",
+      "crowns": [
+        "TREE-100-200-20",
+        "TREE-100-200-19",
+        "TREE-100-200-22",
+        "TREE-100-200-21a",
+        "TREE-100-200-21b",
+        "TREE-100-200-21c",
+        "TREE-100-200-21d"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-100-200-one-lawn",
+        "CASE-100-200-one-shrub",
+        "CASE-100-200-one-turf-deep_shade",
+        "CASE-100-200-one-turf-lawn",
+        "CASE-100-200-one-turf-shade",
+        "CASE-100-200-one-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/olive-courtyard.png",
+        "sha256": "901ce8279b8b63382520e838ec497fa66338c94f711b9c9b992c52a955ab3156",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "woodland-pond": {
+      "name": "林下青潭",
+      "case": "100-200/two",
+      "crowns": [
+        "TREE-100-200-4",
+        "TREE-100-200-5",
+        "TREE-100-200-6",
+        "TREE-100-200-8"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-100-200-two-shrub",
+        "CASE-100-200-two-tree-background",
+        "CASE-100-200-two-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/woodland-pond.png",
+        "sha256": "f317e7b9a743adf9d96bc88b6527ec5054d06e63f5691fdf71e2c3fc8e6dce3b",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "light-leaf-border": {
+      "name": "浅叶花境",
+      "case": "300-600/one",
+      "crowns": [
+        "TREE-300-600-15",
+        "TREE-300-600-14",
+        "TREE-300-600-12"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-300-600-one-lawn",
+        "CASE-300-600-one-shrub",
+        "CASE-300-600-one-turf-deep_shade",
+        "CASE-300-600-one-turf-lawn",
+        "CASE-300-600-one-turf-shade",
+        "CASE-300-600-one-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/light-leaf-border.png",
+        "sha256": "bf11dd979c04bfbd39dcf4c6aeea0ff60f89baf03b36644c2652143ade593893",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "round-canopy-garden": {
+      "name": "圆冠碧园",
+      "case": "300-600/two",
+      "crowns": [
+        "TREE-300-600-27",
+        "TREE-300-600-28",
+        "TREE-300-600-29",
+        "TREE-300-600-30",
+        "TREE-300-600-31"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-300-600-two-lawn",
+        "CASE-300-600-two-shrub",
+        "CASE-300-600-two-turf-deep_shade",
+        "CASE-300-600-two-turf-lawn",
+        "CASE-300-600-two-turf-shade",
+        "CASE-300-600-two-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/round-canopy-garden.png",
+        "sha256": "e978d65a97f8fb9136ea63bd78e906a465a04201d6c034f63c9fae4e18004efd",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "fine-leaf-lawn": {
+      "name": "细叶条坪",
+      "case": "300-600/three",
+      "crowns": [
+        "TREE-300-600-2",
+        "TREE-300-600-3"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-300-600-three-lawn",
+        "CASE-300-600-three-shrub",
+        "CASE-300-600-three-turf-deep_shade",
+        "CASE-300-600-three-turf-lawn",
+        "CASE-300-600-three-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/fine-leaf-lawn.png",
+        "sha256": "a794bbefb0361dd83310c2fca5fefb31d23026e50e9fea50c167d894e77f791a",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "warm-canopy-court": {
+      "name": "团冠暖庭",
+      "case": "600-1000/one",
+      "crowns": [
+        "TREE-600-1000-18",
+        "TREE-600-1000-1",
+        "TREE-600-1000-15",
+        "TREE-600-1000-16"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-600-1000-one-lawn",
+        "CASE-600-1000-one-shrub",
+        "CASE-600-1000-one-turf-deep_shade",
+        "CASE-600-1000-one-turf-lawn",
+        "CASE-600-1000-one-turf-shade",
+        "CASE-600-1000-one-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/warm-canopy-court.png",
+        "sha256": "b338ac21325994b9c9936d692388076b9e274b41d92f46b529c2e6ecb724f54d",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "blue-lake-ripples": {
+      "name": "湖蓝涟漪",
+      "case": "600-1000/two",
+      "crowns": [
+        "TREE-600-1000-6",
+        "TREE-600-1000-11",
+        "TREE-600-1000-7"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-600-1000-two-lawn",
+        "CASE-600-1000-two-shrub",
+        "CASE-600-1000-two-turf-deep_shade",
+        "CASE-600-1000-two-turf-lawn",
+        "CASE-600-1000-two-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/blue-lake-ripples.png",
+        "sha256": "766cb76881d562b517b9ccf7b23b8fc5f43ae9cd4669cfc858f29dcdbf66d9df",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "round-canopy-minimal": {
+      "name": "圆冠留白",
+      "case": "600-1000/three",
+      "crowns": [
+        "TREE-600-1000-34-2",
+        "TREE-600-1000-34-1",
+        "TREE-600-1000-34-5"
+      ],
+      "branches": [],
+      "materials": [
+        "CASE-600-1000-three-lawn",
+        "CASE-600-1000-three-shrub",
+        "CASE-600-1000-three-turf-deep_shade",
+        "CASE-600-1000-three-turf-lawn",
+        "CASE-600-1000-three-turf-shade",
+        "CASE-600-1000-three-water",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/round-canopy-minimal.png",
+        "sha256": "08420e5bcd0fb930b786506c9fe70b62d9ce29d781f07bebf205c7c10bb9f04e",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "luminous-nightscape": {
+      "name": "暗底夜景",
+      "case": "native/night",
+      "crowns": [
+        "PLANT-1117e858d81d2be9",
+        "PLANT-9c5d174eb5b4ce31",
+        "PLANT-c82d63f79f2543c3",
+        "PLANT-10c0757bc1ced5ca",
+        "PLANT-af314a2c48a88a25",
+        "PLANT-3bf4fc5030296a1d"
+      ],
+      "branches": [],
+      "materials": [
+        "MAT-0097",
+        "MAT-0098",
+        "MAT-0270",
+        "MAT-0271",
+        "MAT-0273",
+        "MAT-0289",
+        "MAT-0347",
+        "MAT-0351",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/luminous-nightscape.png",
+        "sha256": "c53464eda7fe6e787914b89284b7fafe178b0080b40ce7a8f8ad36e08e296e27",
+        "size": [
+          648,
+          388
+        ]
+      }
+    },
+    "cloudwater-park": {
+      "name": "云水白枝",
+      "case": "psd/1174578184",
+      "crowns": [
+        "PARK-GREEN",
+        "PARK-LIGHT",
+        "PARK-GREY",
+        "PARK-FOCAL",
+        "PARK-NEEDLE"
+      ],
+      "branches": [
+        "PARK-BRANCH"
+      ],
+      "materials": [
+        "PARK-DEEP",
+        "PARK-ENTRY",
+        "PARK-GLINT",
+        "PARK-GROUND-1",
+        "PARK-GROUND-2",
+        "PARK-GROUND-3",
+        "PARK-MAX",
+        "PARK-PATH",
+        "PARK-PLAZA",
+        "PARK-WALK",
+        "PARK-WATER",
+        "STONE-ashlar-strip",
+        "STONE-dark-coping",
+        "STONE-light-coping",
+        "STONE-mineral-square",
+        "STONE-random-flagstone",
+        "STONE-small-stone-facing"
+      ],
+      "preview": {
+        "file": "assets/style-previews/cloudwater-park.png",
+        "sha256": "1033e1da2f00fabc035dc7c15acb4118f36a57d2b019c1dacc46474ad3692f1f",
+        "size": [
+          648,
+          388
+        ]
+      }
+    }
+  },
+  "crowns": {
+    "PARK-BRANCH": {
+      "layer_path": [
+        16,
+        4
+      ],
+      "layer_id": 42,
+      "bbox_px": [
+        3851,
+        600,
+        4526,
+        1275
+      ],
+      "layer_opacity": 128,
+      "single_tree_usable": false,
+      "visual_style": "original_layer",
+      "role": "branch",
+      "id": "PARK-BRANCH",
+      "file": "modern-park/PARK-BRANCH.png",
+      "png_sha256": "40d09b1b904f723ed225240055e470450bcffe8afd3b4c36ff092d277ed7f79a",
+      "size_px": [
+        675,
+        675
+      ],
+      "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+      "source_layer_opacity": 128
+    },
+    "PARK-FOCAL": {
+      "layer_path": [
+        16,
+        3
+      ],
+      "layer_id": 41,
+      "bbox_px": [
+        3851,
+        600,
+        4526,
+        1275
+      ],
+      "branch_id": "PARK-BRANCH",
+      "layer_opacity": 161,
+      "source_shadow": {
+        "angle": 37,
+        "distance": 137.0,
+        "opacity": 100.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      },
+      "single_tree_usable": true,
+      "visual_style": "original_layer",
+      "role": "crown",
+      "id": "PARK-FOCAL",
+      "file": "modern-park/PARK-FOCAL.png",
+      "png_sha256": "f5b3821cdd341a425adcb4c9dfaa24b83e29577e2935d5327daf1bc683b74522",
+      "size_px": [
+        675,
+        675
+      ],
+      "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+      "source_layer_opacity": 161
+    },
+    "PARK-GREEN": {
+      "layer_path": [
+        16,
+        1
+      ],
+      "layer_id": 44,
+      "bbox_px": [
+        3928,
+        1916,
+        4480,
+        2452
+      ],
+      "layer_opacity": 168,
+      "source_shadow": {
+        "angle": 37,
+        "distance": 124.0,
+        "opacity": 83.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      },
+      "single_tree_usable": true,
+      "visual_style": "original_layer",
+      "role": "crown",
+      "id": "PARK-GREEN",
+      "file": "modern-park/PARK-GREEN.png",
+      "png_sha256": "68301113a217e460907206dff351adaf88aeecc5376ddcfc5031137a376fa3da",
+      "size_px": [
+        552,
+        536
+      ],
+      "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+      "source_layer_opacity": 168
+    },
+    "PARK-GREY": {
+      "layer_path": [
+        16,
+        2
+      ],
+      "layer_id": 51,
+      "bbox_px": [
+        2312,
+        1683,
+        2876,
+        2247
+      ],
+      "layer_opacity": 179,
+      "source_shadow": {
+        "angle": 37,
+        "distance": 137.0,
+        "opacity": 100.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      },
+      "single_tree_usable": true,
+      "visual_style": "original_layer",
+      "role": "crown",
+      "id": "PARK-GREY",
+      "file": "modern-park/PARK-GREY.png",
+      "png_sha256": "ac7781fe9a9f0a5eccf088466dfd2893bbcdd238ceb42dc7f4fef05ff404a8ef",
+      "size_px": [
+        564,
+        564
+      ],
+      "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+      "source_layer_opacity": 179
+    },
+    "PARK-LIGHT": {
+      "layer_path": [
+        16,
+        3
+      ],
+      "layer_id": 41,
+      "bbox_px": [
+        6079,
+        2476,
+        6714,
+        3111
+      ],
+      "layer_opacity": 161,
+      "source_shadow": {
+        "angle": 37,
+        "distance": 137.0,
+        "opacity": 100.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      },
+      "single_tree_usable": true,
+      "visual_style": "original_layer",
+      "role": "crown",
+      "id": "PARK-LIGHT",
+      "file": "modern-park/PARK-LIGHT.png",
+      "png_sha256": "254752c016d2911ae1c893dac7c019d969cbb0b46d3eb947d4c33bf9432bed74",
+      "size_px": [
+        635,
+        635
+      ],
+      "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+      "source_layer_opacity": 161
+    },
+    "PARK-NEEDLE": {
+      "layer_path": [
+        16,
+        0
+      ],
+      "layer_id": 45,
+      "bbox_px": [
+        4423,
+        1956,
+        4685,
+        2227
+      ],
+      "layer_opacity": 184,
+      "source_shadow": {
+        "angle": 37,
+        "distance": 46.0,
+        "opacity": 59.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      },
+      "single_tree_usable": true,
+      "visual_style": "original_layer",
+      "role": "crown",
+      "id": "PARK-NEEDLE",
+      "file": "modern-park/PARK-NEEDLE.png",
+      "png_sha256": "d697248823fec762bdd55bdb9b0c76d1e392edb7daf1915c91c942cc07d85c78",
+      "size_px": [
+        262,
+        271
+      ],
+      "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+      "source_layer_opacity": 184
+    },
+    "PLANT-10c0757bc1ced5ca": {
+      "layer_index": 0,
+      "bbox_px": [
+        118,
+        62,
+        457,
+        410
+      ],
+      "single_tree_usable": true,
+      "visual_style": "realistic_single_crown",
+      "is_stylized_line_overlay": false,
+      "id": "PLANT-10c0757bc1ced5ca",
+      "file": "native/PLANT-10c0757bc1ced5ca.png",
+      "png_sha256": "5123252582406c65ea79a558f9b1e301ae7272b236b7420ae2ebfad9646bd68e",
+      "size_px": [
+        339,
+        348
+      ],
+      "source_sha256": "841963b1a18cab1798b29c72e086e69104156479b20bb2246978536431c27c85",
+      "source_layer_opacity": 255
+    },
+    "PLANT-1117e858d81d2be9": {
+      "layer_index": 0,
+      "bbox_px": [
+        2968,
+        1370,
+        3753,
+        2163
+      ],
+      "single_tree_usable": true,
+      "visual_style": "realistic_single_crown",
+      "is_stylized_line_overlay": false,
+      "id": "PLANT-1117e858d81d2be9",
+      "file": "native/PLANT-1117e858d81d2be9.png",
+      "png_sha256": "394a4d4bd2e5c55c7015ffd3fe5c82738c7bbbde8f9f32abf04d7df612540003",
+      "size_px": [
+        785,
+        793
+      ],
+      "source_sha256": "10ec8c2a63041a65862f25bd06c817b13ded8235fc9e007db9a301aa8eda73bf",
+      "source_layer_opacity": 255
+    },
+    "PLANT-3bf4fc5030296a1d": {
+      "layer_index": 0,
+      "bbox_px": [
+        114,
+        1329,
+        987,
+        2186
+      ],
+      "single_tree_usable": true,
+      "visual_style": "realistic_single_crown",
+      "is_stylized_line_overlay": false,
+      "id": "PLANT-3bf4fc5030296a1d",
+      "file": "native/PLANT-3bf4fc5030296a1d.png",
+      "png_sha256": "57b91e13a4d15a97db4af8804490f6c662c4f852d7b051e157c1522c1e895349",
+      "size_px": [
+        873,
+        857
+      ],
+      "source_sha256": "10ec8c2a63041a65862f25bd06c817b13ded8235fc9e007db9a301aa8eda73bf",
+      "source_layer_opacity": 255
+    },
+    "PLANT-9c5d174eb5b4ce31": {
+      "layer_index": 0,
+      "bbox_px": [
+        2047,
+        137,
+        2798,
+        896
+      ],
+      "single_tree_usable": true,
+      "visual_style": "realistic_single_crown",
+      "is_stylized_line_overlay": false,
+      "id": "PLANT-9c5d174eb5b4ce31",
+      "file": "native/PLANT-9c5d174eb5b4ce31.png",
+      "png_sha256": "907a3fa07efba7c39abed1e5274d7a5c5b96547eaa776ff881dcef70844e3046",
+      "size_px": [
+        751,
+        759
+      ],
+      "source_sha256": "10ec8c2a63041a65862f25bd06c817b13ded8235fc9e007db9a301aa8eda73bf",
+      "source_layer_opacity": 255
+    },
+    "PLANT-af314a2c48a88a25": {
+      "layer_index": 0,
+      "bbox_px": [
+        1329,
+        62,
+        1672,
+        416
+      ],
+      "single_tree_usable": true,
+      "visual_style": "realistic_single_crown",
+      "is_stylized_line_overlay": false,
+      "id": "PLANT-af314a2c48a88a25",
+      "file": "native/PLANT-af314a2c48a88a25.png",
+      "png_sha256": "1b731b01b519fbb26c247a96872fbb4e74132f39de62b907140874d7ce3627fe",
+      "size_px": [
+        343,
+        354
+      ],
+      "source_sha256": "841963b1a18cab1798b29c72e086e69104156479b20bb2246978536431c27c85",
+      "source_layer_opacity": 255
+    },
+    "PLANT-c82d63f79f2543c3": {
+      "layer_index": 0,
+      "bbox_px": [
+        1132,
+        118,
+        1900,
+        917
+      ],
+      "single_tree_usable": true,
+      "visual_style": "realistic_single_crown",
+      "is_stylized_line_overlay": false,
+      "id": "PLANT-c82d63f79f2543c3",
+      "file": "native/PLANT-c82d63f79f2543c3.png",
+      "png_sha256": "02e57716f11eabc6c122097e2f361e2f2fff578e2b9036d1573e6c43652b1798",
+      "size_px": [
+        768,
+        799
+      ],
+      "source_sha256": "10ec8c2a63041a65862f25bd06c817b13ded8235fc9e007db9a301aa8eda73bf",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-19": {
+      "layer_path": [
+        19
+      ],
+      "bbox_px": [
+        648,
+        475,
+        797,
+        621
+      ],
+      "single_tree_usable": true,
+      "visual_style": "brush_olive",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-19",
+      "file": "trees/100-200-19.png",
+      "png_sha256": "61607fb6d0f2c2737f6fe486ffb14770a9633c0e87841cd5de7ac6a5c431f0b4",
+      "size_px": [
+        149,
+        146
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-20": {
+      "layer_path": [
+        20
+      ],
+      "bbox_px": [
+        386,
+        405,
+        628,
+        642
+      ],
+      "single_tree_usable": true,
+      "visual_style": "深浅橄榄绿庭园",
+      "defringe_mode": "none",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-20",
+      "file": "trees/100-200-20.png",
+      "png_sha256": "030c4b05a8402ffb493f474154a2bea45cf3128aa9a07a9b879746867c387d8d",
+      "size_px": [
+        242,
+        237
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-21a": {
+      "layer_path": [
+        21
+      ],
+      "bbox_px": [
+        919,
+        506,
+        1023,
+        605
+      ],
+      "single_tree_usable": true,
+      "visual_style": "深浅橄榄绿庭园",
+      "defringe_mode": "none",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-21a",
+      "file": "trees/100-200-21a.png",
+      "png_sha256": "79ccca80e23168176388ba9c2627e7e84149f8ce59d56d045e4f19e1c2adaa57",
+      "size_px": [
+        104,
+        99
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-21b": {
+      "layer_path": [
+        21
+      ],
+      "bbox_px": [
+        1031,
+        517,
+        1110,
+        593
+      ],
+      "single_tree_usable": true,
+      "visual_style": "深浅橄榄绿庭园",
+      "defringe_mode": "none",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-21b",
+      "file": "trees/100-200-21b.png",
+      "png_sha256": "e2b50d32ae08523d1e5f6c8d9f93a910e943e5e54900c3a6d757f849ffd75d3a",
+      "size_px": [
+        79,
+        76
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-21c": {
+      "layer_path": [
+        21
+      ],
+      "bbox_px": [
+        1119,
+        520,
+        1198,
+        598
+      ],
+      "single_tree_usable": true,
+      "visual_style": "深浅橄榄绿庭园",
+      "defringe_mode": "none",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-21c",
+      "file": "trees/100-200-21c.png",
+      "png_sha256": "188c40d9f45d25b13650ef723cf6ce05af2fb6f5a2105516abdffaffb75adaaf",
+      "size_px": [
+        79,
+        78
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-21d": {
+      "layer_path": [
+        21
+      ],
+      "bbox_px": [
+        1207,
+        531,
+        1264,
+        586
+      ],
+      "single_tree_usable": true,
+      "visual_style": "深浅橄榄绿庭园",
+      "defringe_mode": "none",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-21d",
+      "file": "trees/100-200-21d.png",
+      "png_sha256": "3f9a22cffb86862d33ced543827e61bc130968d0e9ed1c057869f26ae189f3e4",
+      "size_px": [
+        57,
+        55
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-22": {
+      "layer_path": [
+        22
+      ],
+      "bbox_px": [
+        794,
+        491,
+        921,
+        614
+      ],
+      "single_tree_usable": true,
+      "visual_style": "dense_leaf",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-22",
+      "file": "trees/100-200-22.png",
+      "png_sha256": "69c99c6c9678067c73806a04550c77a463556723a35ee65edd3705fbce34fbac",
+      "size_px": [
+        127,
+        123
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-4": {
+      "layer_path": [
+        4
+      ],
+      "bbox_px": [
+        2223,
+        453,
+        2385,
+        613
+      ],
+      "single_tree_usable": true,
+      "visual_style": "柔边树冠与林下拼贴",
+      "defringe_mode": "none",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-4",
+      "file": "trees/100-200-4.png",
+      "png_sha256": "dce42963f22c7660a1d05ee278eb4a9270b5a002a9bdeee85770731e63e387d2",
+      "size_px": [
+        162,
+        160
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 255
+    },
+    "TREE-100-200-5": {
+      "layer_path": [
+        5
+      ],
+      "bbox_px": [
+        2327,
+        430,
+        2459,
+        559
+      ],
+      "single_tree_usable": true,
+      "visual_style": "柔边树冠与林下拼贴",
+      "defringe_mode": "none",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-5",
+      "file": "trees/100-200-5.png",
+      "png_sha256": "3d5e8f0f0cdc71f3c5f78763c3b64defc92085282b7fc7cc28ce6e03c7a79bb7",
+      "size_px": [
+        132,
+        129
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 204
+    },
+    "TREE-100-200-6": {
+      "layer_path": [
+        6
+      ],
+      "bbox_px": [
+        2297,
+        350,
+        2426,
+        476
+      ],
+      "single_tree_usable": true,
+      "visual_style": "柔边树冠与林下拼贴",
+      "defringe_mode": "none",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-6",
+      "file": "trees/100-200-6.png",
+      "png_sha256": "130d9be99c9f0c90db13f62f8c461f39cc946881d390d5b5fecd5fc2f59f7818",
+      "size_px": [
+        129,
+        126
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 232
+    },
+    "TREE-100-200-8": {
+      "layer_path": [
+        8
+      ],
+      "bbox_px": [
+        2849,
+        523,
+        2920,
+        591
+      ],
+      "single_tree_usable": true,
+      "visual_style": "cut_paper_leaf",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        100,
+        200
+      ],
+      "id": "TREE-100-200-8",
+      "file": "trees/100-200-8.png",
+      "png_sha256": "387716ee6dd650e8cc8b0ea8148ed40d3fb0d56024e3d5fda810211a455a0b5b",
+      "size_px": [
+        71,
+        68
+      ],
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "source_layer_opacity": 179
+    },
+    "TREE-1000-2000-11": {
+      "layer_path": [
+        11
+      ],
+      "bbox_px": [
+        2136,
+        449,
+        2312,
+        622
+      ],
+      "single_tree_usable": true,
+      "visual_style": "graphic_crown",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "id": "TREE-1000-2000-11",
+      "file": "trees/1000-2000-11.png",
+      "png_sha256": "f7e06b734f31d10f47635d9c4cf5415e6faabfeda7fab8960ec857dfb276609a",
+      "size_px": [
+        176,
+        173
+      ],
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "source_layer_opacity": 232
+    },
+    "TREE-1000-2000-13": {
+      "layer_path": [
+        13
+      ],
+      "bbox_px": [
+        451,
+        448,
+        597,
+        594
+      ],
+      "single_tree_usable": true,
+      "visual_style": "fine_watercolor",
+      "defringe_mode": "edge_only",
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "id": "TREE-1000-2000-13",
+      "file": "trees/1000-2000-13.png",
+      "png_sha256": "14ea4ad6899f342f9f919fcc376da6cccb062b043cb5088e271a6f4e51bcc5e0",
+      "size_px": [
+        146,
+        146
+      ],
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "source_layer_opacity": 255
+    },
+    "TREE-1000-2000-15": {
+      "layer_path": [
+        15
+      ],
+      "bbox_px": [
+        614,
+        454,
+        760,
+        600
+      ],
+      "single_tree_usable": true,
+      "visual_style": "同源水彩清晰与虚化冠",
+      "defringe_mode": "none",
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "id": "TREE-1000-2000-15",
+      "file": "trees/1000-2000-15.png",
+      "png_sha256": "34175910673ee8c140bdbbb61424a7de9bb4da4435f159b5d802e6855d583bb8",
+      "size_px": [
+        146,
+        146
+      ],
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "source_layer_opacity": 255
+    },
+    "TREE-1000-2000-2": {
+      "layer_path": [
+        2
+      ],
+      "bbox_px": [
+        445,
+        697,
+        597,
+        850
+      ],
+      "single_tree_usable": true,
+      "visual_style": "soft_watercolor",
+      "defringe_mode": "edge_only",
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "id": "TREE-1000-2000-2",
+      "file": "trees/1000-2000-2.png",
+      "png_sha256": "271f05922373dd3d13f91815ffcf6e51672bb8ace09b60e07324099d394ebb8c",
+      "size_px": [
+        152,
+        153
+      ],
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "source_layer_opacity": 186
+    },
+    "TREE-1000-2000-3": {
+      "layer_path": [
+        3
+      ],
+      "bbox_px": [
+        3760,
+        422,
+        4000,
+        659
+      ],
+      "single_tree_usable": true,
+      "visual_style": "graphic_crown",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "id": "TREE-1000-2000-3",
+      "file": "trees/1000-2000-3.png",
+      "png_sha256": "de294ece1dc2783fc0493439c5bd7eaddf78b1d5505bf91931cf12d5258ff436",
+      "size_px": [
+        240,
+        237
+      ],
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "source_layer_opacity": 232
+    },
+    "TREE-1000-2000-4": {
+      "layer_path": [
+        4
+      ],
+      "bbox_px": [
+        3820,
+        728,
+        3942,
+        848
+      ],
+      "single_tree_usable": true,
+      "visual_style": "灰绿分级圆冠与米白硬地",
+      "defringe_mode": "none",
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "id": "TREE-1000-2000-4",
+      "file": "trees/1000-2000-4.png",
+      "png_sha256": "e9f5bec785b54d58dfdd22c447b07688bc4f0dafedae27be69745967253ee9ca",
+      "size_px": [
+        122,
+        120
+      ],
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "source_layer_opacity": 232
+    },
+    "TREE-1000-2000-5": {
+      "layer_path": [
+        5
+      ],
+      "bbox_px": [
+        617,
+        699,
+        769,
+        853
+      ],
+      "single_tree_usable": true,
+      "visual_style": "同源水彩清晰与虚化冠",
+      "defringe_mode": "none",
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "id": "TREE-1000-2000-5",
+      "file": "trees/1000-2000-5.png",
+      "png_sha256": "5a1818e420209271872a341b4acbd5b34349bc3f86ac6303cdd982212939dcd1",
+      "size_px": [
+        152,
+        154
+      ],
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "source_layer_opacity": 184
+    },
+    "TREE-300-600-12": {
+      "layer_path": [
+        12
+      ],
+      "bbox_px": [
+        1098,
+        455,
+        1223,
+        575
+      ],
+      "single_tree_usable": true,
+      "visual_style": "浅叶自然花境",
+      "defringe_mode": "none",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-12",
+      "file": "trees/300-600-12.png",
+      "png_sha256": "dc03e9e486c5952269cdd57dc6dcc4fd0b444c5e3f3648827e91c66dd26dcff3",
+      "size_px": [
+        125,
+        120
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 191
+    },
+    "TREE-300-600-14": {
+      "layer_path": [
+        14
+      ],
+      "bbox_px": [
+        862,
+        424,
+        1030,
+        589
+      ],
+      "single_tree_usable": true,
+      "visual_style": "浅叶自然花境",
+      "defringe_mode": "none",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-14",
+      "file": "trees/300-600-14.png",
+      "png_sha256": "b9d90e0a583656d11017582bc8ef15544e4468d5c21cb8ed80fbe1ab9f499a58",
+      "size_px": [
+        168,
+        165
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 191
+    },
+    "TREE-300-600-15": {
+      "layer_path": [
+        15
+      ],
+      "bbox_px": [
+        592,
+        386,
+        809,
+        616
+      ],
+      "single_tree_usable": true,
+      "visual_style": "soft_leaf",
+      "defringe_mode": "edge_only",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-15",
+      "file": "trees/300-600-15.png",
+      "png_sha256": "e38889decc4f82f06944e986d68e90b5fa532a24f076de688ca486732761fe29",
+      "size_px": [
+        217,
+        230
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 191
+    },
+    "TREE-300-600-2": {
+      "layer_path": [
+        2
+      ],
+      "bbox_px": [
+        3630,
+        445,
+        3796,
+        608
+      ],
+      "single_tree_usable": true,
+      "visual_style": "fine_leaf",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-2",
+      "file": "trees/300-600-2.png",
+      "png_sha256": "89e36c37dab9b6e051ef52b4255e1ec68414302997aa0cb1e78b97de6cba3286",
+      "size_px": [
+        166,
+        163
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 255
+    },
+    "TREE-300-600-27": {
+      "layer_path": [
+        27
+      ],
+      "bbox_px": [
+        1977,
+        399,
+        2202,
+        618
+      ],
+      "single_tree_usable": true,
+      "visual_style": "圆冠拼贴公园",
+      "defringe_mode": "none",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-27",
+      "file": "trees/300-600-27.png",
+      "png_sha256": "f6d390883d901e69ecaf07be239384968bdfc0069fc38103c5f2d5c1937575a0",
+      "size_px": [
+        225,
+        219
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 128
+    },
+    "TREE-300-600-28": {
+      "layer_path": [
+        28
+      ],
+      "bbox_px": [
+        2222,
+        417,
+        2421,
+        611
+      ],
+      "single_tree_usable": true,
+      "visual_style": "cut_paper_leaf",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-28",
+      "file": "trees/300-600-28.png",
+      "png_sha256": "eeb5a677181d79234e180c48bb1a4b134146eb86e578f009d634bb68cc2e6b2f",
+      "size_px": [
+        199,
+        194
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 204
+    },
+    "TREE-300-600-29": {
+      "layer_path": [
+        29
+      ],
+      "bbox_px": [
+        2441,
+        421,
+        2640,
+        615
+      ],
+      "single_tree_usable": true,
+      "visual_style": "圆冠拼贴公园",
+      "defringe_mode": "none",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-29",
+      "file": "trees/300-600-29.png",
+      "png_sha256": "47fe1eb8f95cb59f83d8d00c65264c659dca0e5e3b4a560d987a2fb112202ab0",
+      "size_px": [
+        199,
+        194
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 230
+    },
+    "TREE-300-600-3": {
+      "layer_path": [
+        3
+      ],
+      "bbox_px": [
+        3847,
+        433,
+        4044,
+        629
+      ],
+      "single_tree_usable": true,
+      "visual_style": "fine_leaf_autumn",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-3",
+      "file": "trees/300-600-3.png",
+      "png_sha256": "5d09cdfcbb279afc09ad83b64285fe8b7ea6e1a377fa58aae76412605f6f68fd",
+      "size_px": [
+        197,
+        196
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 255
+    },
+    "TREE-300-600-30": {
+      "layer_path": [
+        30
+      ],
+      "bbox_px": [
+        2662,
+        419,
+        2857,
+        614
+      ],
+      "single_tree_usable": true,
+      "visual_style": "圆冠拼贴公园",
+      "defringe_mode": "none",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-30",
+      "file": "trees/300-600-30.png",
+      "png_sha256": "71b027c25b8e0f7842a77360bf5d2cf3535fe5147e34e4069a1f7611c9557237",
+      "size_px": [
+        195,
+        195
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 179
+    },
+    "TREE-300-600-31": {
+      "layer_path": [
+        31
+      ],
+      "bbox_px": [
+        2867,
+        424,
+        3057,
+        613
+      ],
+      "single_tree_usable": true,
+      "visual_style": "圆冠拼贴公园",
+      "defringe_mode": "none",
+      "scale_range": [
+        300,
+        600
+      ],
+      "id": "TREE-300-600-31",
+      "file": "trees/300-600-31.png",
+      "png_sha256": "2870d64b78535e01aa561fd8a2188b7968dd269c16cea11331e257b9b8130884",
+      "size_px": [
+        190,
+        189
+      ],
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "source_layer_opacity": 171
+    },
+    "TREE-600-1000-1": {
+      "layer_path": [
+        1
+      ],
+      "bbox_px": [
+        1066,
+        355,
+        1271,
+        555
+      ],
+      "single_tree_usable": true,
+      "visual_style": "浓绿团冠与暖色点景",
+      "defringe_mode": "none",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-1",
+      "file": "trees/600-1000-1.png",
+      "png_sha256": "5840dbdc78909ff325593e80f68f4c364c816f9f2ce1c20d148bd7852663a163",
+      "size_px": [
+        205,
+        200
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 255
+    },
+    "TREE-600-1000-11": {
+      "layer_path": [
+        11
+      ],
+      "bbox_px": [
+        2346,
+        376,
+        2600,
+        638
+      ],
+      "single_tree_usable": true,
+      "visual_style": "open_leaf",
+      "defringe_mode": "edge_only",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-11",
+      "file": "trees/600-1000-11.png",
+      "png_sha256": "dce87ae90c37f7074b7617f40b84af67879facdc884dd833ec64e48f92f60dfc",
+      "size_px": [
+        254,
+        262
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 255
+    },
+    "TREE-600-1000-15": {
+      "layer_path": [
+        15
+      ],
+      "bbox_px": [
+        1217,
+        449,
+        1436,
+        651
+      ],
+      "single_tree_usable": true,
+      "visual_style": "浓绿团冠与暖色点景",
+      "defringe_mode": "none",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-15",
+      "file": "trees/600-1000-15.png",
+      "png_sha256": "fad03ac028febc36d91010000c6b5b4ec07437374eed02d8022f690d4dff8d50",
+      "size_px": [
+        219,
+        202
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 255
+    },
+    "TREE-600-1000-16": {
+      "layer_path": [
+        16
+      ],
+      "bbox_px": [
+        951,
+        415,
+        1156,
+        616
+      ],
+      "single_tree_usable": true,
+      "visual_style": "浓绿团冠与暖色点景",
+      "defringe_mode": "none",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-16",
+      "file": "trees/600-1000-16.png",
+      "png_sha256": "749e6744d18728205b25b40ed75581c376d05f1dc614e0a61fe20e8130c56428",
+      "size_px": [
+        205,
+        201
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 255
+    },
+    "TREE-600-1000-18": {
+      "layer_path": [
+        18
+      ],
+      "bbox_px": [
+        576,
+        388,
+        805,
+        609
+      ],
+      "single_tree_usable": true,
+      "visual_style": "dense_leaf",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-18",
+      "file": "trees/600-1000-18.png",
+      "png_sha256": "bb4785972c4c40ffb26aab883704764cdc492ae66a222f76b74eff19d9df398e",
+      "size_px": [
+        229,
+        221
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 255
+    },
+    "TREE-600-1000-34-1": {
+      "layer_path": [
+        34,
+        1
+      ],
+      "bbox_px": [
+        3905,
+        429,
+        4083,
+        605
+      ],
+      "single_tree_usable": true,
+      "visual_style": "图解圆冠与建筑留白",
+      "defringe_mode": "none",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-34-1",
+      "file": "trees/600-1000-34-1.png",
+      "png_sha256": "6f15bf1f4b5934c7308838fb15f90d5696142bbc134d658c3bc3b93bde15b94f",
+      "size_px": [
+        178,
+        176
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 184
+    },
+    "TREE-600-1000-34-2": {
+      "layer_path": [
+        34,
+        2
+      ],
+      "bbox_px": [
+        3681,
+        429,
+        3859,
+        605
+      ],
+      "single_tree_usable": true,
+      "visual_style": "graphic_crown",
+      "defringe_mode": "white_matte",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-34-2",
+      "file": "trees/600-1000-34-2.png",
+      "png_sha256": "d92b1bf3569185cb864fb570fc1eca82a5d3764c0cf7e4b8948c611180079867",
+      "size_px": [
+        178,
+        176
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 232
+    },
+    "TREE-600-1000-34-5": {
+      "layer_path": [
+        34,
+        5
+      ],
+      "bbox_px": [
+        4115,
+        436,
+        4290,
+        605
+      ],
+      "single_tree_usable": true,
+      "visual_style": "图解圆冠与建筑留白",
+      "defringe_mode": "none",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-34-5",
+      "file": "trees/600-1000-34-5.png",
+      "png_sha256": "663602d1fe00cec3abc36b9f8f2bde81fb4856cb934b298e7bf11ff22df4fa1e",
+      "size_px": [
+        175,
+        169
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 255
+    },
+    "TREE-600-1000-6": {
+      "layer_path": [
+        6
+      ],
+      "bbox_px": [
+        2099,
+        401,
+        2309,
+        619
+      ],
+      "single_tree_usable": true,
+      "visual_style": "通透写实滨水树冠",
+      "defringe_mode": "none",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-6",
+      "file": "trees/600-1000-6.png",
+      "png_sha256": "1e9bd2c951b2e64c8d64adcac243b22b2ce75aa24af7dea017c4add0a1388bb8",
+      "size_px": [
+        210,
+        218
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 255
+    },
+    "TREE-600-1000-7": {
+      "layer_path": [
+        7
+      ],
+      "bbox_px": [
+        2620,
+        426,
+        2808,
+        622
+      ],
+      "single_tree_usable": true,
+      "visual_style": "通透写实滨水树冠",
+      "defringe_mode": "none",
+      "scale_range": [
+        600,
+        1000
+      ],
+      "id": "TREE-600-1000-7",
+      "file": "trees/600-1000-7.png",
+      "png_sha256": "0246ae2f84676158482cd9a36d6b6b06292f28ddfcd0004e8f728c01a99a3e07",
+      "size_px": [
+        188,
+        196
+      ],
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "source_layer_opacity": 255
+    }
+  },
+  "materials": {
+    "CASE-100-200-one-lawn": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        431,
+        1031,
+        495,
+        1095
+      ],
+      "uniform_swatch": false,
+      "category": "LAWN",
+      "id": "CASE-100-200-one-lawn",
+      "file": "cases/CASE-100-200-one-lawn.png",
+      "sha256": "8ae927511506da988ed9f2ac6f2daac057970eb1424be297f6ba152e836aeb0f",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-100-200-one-shrub": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        436,
+        763,
+        500,
+        827
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-100-200-one-shrub",
+      "file": "cases/CASE-100-200-one-shrub.png",
+      "sha256": "b63fd5295fbfb7182b96925e3badd39904800145e78cda77e3cd0e00f9ae0583",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-100-200-one-turf-deep_shade": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        23
+      ],
+      "bbox_px": [
+        418,
+        750,
+        616,
+        834
+      ],
+      "category": "SHRUB",
+      "id": "CASE-100-200-one-turf-deep_shade",
+      "file": "cases/CASE-100-200-one-turf-deep_shade.png",
+      "sha256": "6641a994c637ec3ebe2c1da36e2d191fcbe4f5a91979fd23ac768f4ed6007fdd",
+      "size_px": [
+        198,
+        84
+      ]
+    },
+    "CASE-100-200-one-turf-lawn": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        25
+      ],
+      "bbox_px": [
+        419,
+        1027,
+        595,
+        1113
+      ],
+      "category": "LAWN",
+      "id": "CASE-100-200-one-turf-lawn",
+      "file": "cases/CASE-100-200-one-turf-lawn.png",
+      "sha256": "56ede393904c3df23cd49856e60c5962a927b794f370bf46660c531e0d66ba77",
+      "size_px": [
+        176,
+        86
+      ]
+    },
+    "CASE-100-200-one-turf-shade": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        24
+      ],
+      "bbox_px": [
+        552,
+        804,
+        748,
+        874
+      ],
+      "category": "SHRUB",
+      "id": "CASE-100-200-one-turf-shade",
+      "file": "cases/CASE-100-200-one-turf-shade.png",
+      "sha256": "22158d5c7d79e88feb28a53748992770c474f25d45885d4d1a1e27eca3ac6a20",
+      "size_px": [
+        196,
+        70
+      ]
+    },
+    "CASE-100-200-one-water": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        418,
+        1546,
+        617,
+        1631
+      ],
+      "uniform_swatch": false,
+      "category": "WATER",
+      "id": "CASE-100-200-one-water",
+      "file": "cases/CASE-100-200-one-water.png",
+      "sha256": "3327b31259648717ea3c493aaa4efa01126a42c8a0b50252857d25dc01da5d7b",
+      "size_px": [
+        199,
+        85
+      ]
+    },
+    "CASE-100-200-two-shrub": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        2321,
+        1280,
+        2385,
+        1344
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-100-200-two-shrub",
+      "file": "cases/CASE-100-200-two-shrub.png",
+      "sha256": "fad39417547857916695102155c04780b19503bf966c7fce39d34faa89247660",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-100-200-two-tree-background": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        2333,
+        706,
+        2397,
+        770
+      ],
+      "uniform_swatch": false,
+      "category": "TREE (Background)",
+      "id": "CASE-100-200-two-tree-background",
+      "file": "cases/CASE-100-200-two-tree-background.png",
+      "sha256": "18d8f482761010915763407b180dbbeb38a05ab92a1fe7e189d1b32821fdb0f3",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-100-200-two-water": {
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        2311,
+        1780,
+        2512,
+        1891
+      ],
+      "uniform_swatch": false,
+      "category": "WATER",
+      "id": "CASE-100-200-two-water",
+      "file": "cases/CASE-100-200-two-water.png",
+      "sha256": "ba635c9fa95531d104bdb39e52012e0ba3f9154f664664510ff586f37666864b",
+      "size_px": [
+        201,
+        111
+      ]
+    },
+    "CASE-1000-2000-one-pave-feature": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        516,
+        1553,
+        580,
+        1617
+      ],
+      "uniform_swatch": false,
+      "category": "PAVE-feature",
+      "id": "CASE-1000-2000-one-pave-feature",
+      "file": "cases/CASE-1000-2000-one-pave-feature.png",
+      "sha256": "fc8d5163157f0d7d3f191c2a864337a301a0f494beff159163bf17d4024d16cd",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-one-pave-general": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        516,
+        1256,
+        580,
+        1320
+      ],
+      "uniform_swatch": true,
+      "category": "PAVE-general",
+      "id": "CASE-1000-2000-one-pave-general",
+      "file": "cases/CASE-1000-2000-one-pave-general.png",
+      "sha256": "f9968cb62e3183f24544d5466f9d77cbfa0350ede81763ea2312db33b299b33b",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-one-shrub": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        482,
+        1015,
+        546,
+        1079
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-1000-2000-one-shrub",
+      "file": "cases/CASE-1000-2000-one-shrub.png",
+      "sha256": "c68ed2b09f2db769be4e86d192c5e8443cc5a4a40dd4572e2bbcec0d007888ca",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-one-water": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        505,
+        2040,
+        569,
+        2104
+      ],
+      "uniform_swatch": true,
+      "category": "WATER",
+      "id": "CASE-1000-2000-one-water",
+      "file": "cases/CASE-1000-2000-one-water.png",
+      "sha256": "121d1914a5b884ab4d340bd5b4ac2dc2720ad4255eec88bbe8f7c69d623f2b8e",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-three-pave-feature": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        3834,
+        1555,
+        3898,
+        1619
+      ],
+      "uniform_swatch": true,
+      "category": "PAVE-feature",
+      "id": "CASE-1000-2000-three-pave-feature",
+      "file": "cases/CASE-1000-2000-three-pave-feature.png",
+      "sha256": "a93fff03a495450454ff14353a8292deb04a5639d57a1141aa83c40e4a433f3e",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-three-pave-general": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        3829,
+        1284,
+        3893,
+        1348
+      ],
+      "uniform_swatch": true,
+      "category": "PAVE-general",
+      "id": "CASE-1000-2000-three-pave-general",
+      "file": "cases/CASE-1000-2000-three-pave-general.png",
+      "sha256": "af74b4022df062e315d17fa13f7ffb4255e46753404ebf2425b936c1d3284c3c",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-three-shrub": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        3828,
+        1005,
+        3892,
+        1069
+      ],
+      "uniform_swatch": true,
+      "category": "SHRUB",
+      "id": "CASE-1000-2000-three-shrub",
+      "file": "cases/CASE-1000-2000-three-shrub.png",
+      "sha256": "0f05f249102022ace6256b6df59015324550499e280d888a7fe145b98c3bf18e",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-three-water": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        3773,
+        2064,
+        3837,
+        2128
+      ],
+      "uniform_swatch": true,
+      "category": "WATER",
+      "id": "CASE-1000-2000-three-water",
+      "file": "cases/CASE-1000-2000-three-water.png",
+      "sha256": "b391884af5e9b0a0c51cf773531728c8a32704484cc8bcc26e92fdfb486a66ac",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-two-lawn": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2170,
+        985,
+        2234,
+        1049
+      ],
+      "uniform_swatch": false,
+      "category": "LAWN",
+      "id": "CASE-1000-2000-two-lawn",
+      "file": "cases/CASE-1000-2000-two-lawn.png",
+      "sha256": "3128a2e74bf8f0bb6cbef59440e3e8bea95bcab8096bb6e05d97d774f7e31ca5",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-two-pave-feature": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2173,
+        1554,
+        2237,
+        1618
+      ],
+      "uniform_swatch": false,
+      "category": "PAVE-feature",
+      "id": "CASE-1000-2000-two-pave-feature",
+      "file": "cases/CASE-1000-2000-two-pave-feature.png",
+      "sha256": "ed649f04c40807fd20946649dda8152d0a02334c22aef2071a279c361f82fa28",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-two-pave-general": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2170,
+        1268,
+        2234,
+        1332
+      ],
+      "uniform_swatch": true,
+      "category": "PAVE-general",
+      "id": "CASE-1000-2000-two-pave-general",
+      "file": "cases/CASE-1000-2000-two-pave-general.png",
+      "sha256": "d9902d2777e89b9ce0c1ac2f7b82a5c5f285813fed16a6ec33ca674313243fb8",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-two-shrub": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2170,
+        716,
+        2234,
+        780
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-1000-2000-two-shrub",
+      "file": "cases/CASE-1000-2000-two-shrub.png",
+      "sha256": "499059a3df30e786020954cab7991d9ea0378ff8610bb6d0e7cfdb42e42d2c9c",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-1000-2000-two-turf-deep_shade": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        28
+      ],
+      "bbox_px": [
+        2141,
+        687,
+        2341,
+        887
+      ],
+      "category": "SHRUB",
+      "id": "CASE-1000-2000-two-turf-deep_shade",
+      "file": "cases/CASE-1000-2000-two-turf-deep_shade.png",
+      "sha256": "d463421bbd601d84e4fe31c03e189939f77eb1d4fb2b9298c13dd2c77ee56d73",
+      "size_px": [
+        200,
+        200
+      ]
+    },
+    "CASE-1000-2000-two-turf-lawn": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        27
+      ],
+      "bbox_px": [
+        2141,
+        956,
+        2341,
+        1156
+      ],
+      "category": "LAWN",
+      "id": "CASE-1000-2000-two-turf-lawn",
+      "file": "cases/CASE-1000-2000-two-turf-lawn.png",
+      "sha256": "6bce558aac34a5a192c3e441c19de2196333e02e4525d40631ddb4e190665a8b",
+      "size_px": [
+        200,
+        200
+      ]
+    },
+    "CASE-1000-2000-two-turf-shade": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        28
+      ],
+      "bbox_px": [
+        2141,
+        687,
+        2341,
+        887
+      ],
+      "category": "SHRUB",
+      "id": "CASE-1000-2000-two-turf-shade",
+      "file": "cases/CASE-1000-2000-two-turf-shade.png",
+      "sha256": "d463421bbd601d84e4fe31c03e189939f77eb1d4fb2b9298c13dd2c77ee56d73",
+      "size_px": [
+        200,
+        200
+      ]
+    },
+    "CASE-1000-2000-two-water": {
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2114,
+        2064,
+        2178,
+        2128
+      ],
+      "uniform_swatch": true,
+      "category": "WATER",
+      "id": "CASE-1000-2000-two-water",
+      "file": "cases/CASE-1000-2000-two-water.png",
+      "sha256": "ecc346309d0c985d33a62a192c6a6bdf03746c7d6cd59b12e723fe347c06336c",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-one-lawn": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        652,
+        1031,
+        716,
+        1095
+      ],
+      "uniform_swatch": false,
+      "category": "LAWN",
+      "id": "CASE-300-600-one-lawn",
+      "file": "cases/CASE-300-600-one-lawn.png",
+      "sha256": "c0ec925af29578dbfed454399fe80e480a6838e6bcca2838cda9f07f4de9bb81",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-one-shrub": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        649,
+        755,
+        713,
+        819
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-300-600-one-shrub",
+      "file": "cases/CASE-300-600-one-shrub.png",
+      "sha256": "4e106a5bd2241adaf87a4240b2195634bace67f52fec0b40568050c91f4d1bd4",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-one-turf-deep_shade": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        74
+      ],
+      "bbox_px": [
+        628,
+        742,
+        847,
+        843
+      ],
+      "category": "SHRUB",
+      "id": "CASE-300-600-one-turf-deep_shade",
+      "file": "cases/CASE-300-600-one-turf-deep_shade.png",
+      "sha256": "2719c57e3be17b112d0e518e4bcc6b7db0c1165236e42476341ca0502a15d98f",
+      "size_px": [
+        219,
+        101
+      ]
+    },
+    "CASE-300-600-one-turf-lawn": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        18
+      ],
+      "bbox_px": [
+        630,
+        1015,
+        894,
+        1125
+      ],
+      "category": "LAWN",
+      "id": "CASE-300-600-one-turf-lawn",
+      "file": "cases/CASE-300-600-one-turf-lawn.png",
+      "sha256": "7070267157475ff8c77d9825f4823fba726f822ef755f2e9e128602319b6fd10",
+      "size_px": [
+        264,
+        110
+      ]
+    },
+    "CASE-300-600-one-turf-shade": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        71
+      ],
+      "bbox_px": [
+        778,
+        696,
+        1005,
+        780
+      ],
+      "category": "SHRUB",
+      "id": "CASE-300-600-one-turf-shade",
+      "file": "cases/CASE-300-600-one-turf-shade.png",
+      "sha256": "ada325b1d4f6fc39b7ea11c59cd59b1a291962d2870d1b2aeb495828aae60b19",
+      "size_px": [
+        227,
+        84
+      ]
+    },
+    "CASE-300-600-one-water": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        644,
+        1774,
+        708,
+        1838
+      ],
+      "uniform_swatch": true,
+      "category": "WATER",
+      "id": "CASE-300-600-one-water",
+      "file": "cases/CASE-300-600-one-water.png",
+      "sha256": "f1ef6f05bda2561545d1e43d0dcda40b99c33b80459a0e3aa9979b316c5a1e8a",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-three-lawn": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        3690,
+        955,
+        3754,
+        1019
+      ],
+      "uniform_swatch": false,
+      "category": "LAWN",
+      "id": "CASE-300-600-three-lawn",
+      "file": "cases/CASE-300-600-three-lawn.png",
+      "sha256": "1768c761047c9c2337f9cb62c722a843d31a28c55700e228a1e21f9ece2331e8",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-three-shrub": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        3683,
+        710,
+        3747,
+        774
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-300-600-three-shrub",
+      "file": "cases/CASE-300-600-three-shrub.png",
+      "sha256": "600d31d6e67fd0877d5159ccf8fe918015e63f1dd5e85ff107274449d66f6b18",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-three-turf-deep_shade": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        8
+      ],
+      "bbox_px": [
+        3662,
+        697,
+        3910,
+        825
+      ],
+      "category": "SHRUB",
+      "id": "CASE-300-600-three-turf-deep_shade",
+      "file": "cases/CASE-300-600-three-turf-deep_shade.png",
+      "sha256": "9b04201db0f4e6c42b9a8edab403b338c10e7cd78e25df71174bf3db33fd9a20",
+      "size_px": [
+        248,
+        128
+      ]
+    },
+    "CASE-300-600-three-turf-lawn": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        9
+      ],
+      "bbox_px": [
+        3663,
+        937,
+        3909,
+        1065
+      ],
+      "category": "LAWN",
+      "id": "CASE-300-600-three-turf-lawn",
+      "file": "cases/CASE-300-600-three-turf-lawn.png",
+      "sha256": "1ce6695625e431cabb003d0f393ac030cbde89837796d21615414e84e536efff",
+      "size_px": [
+        246,
+        128
+      ]
+    },
+    "CASE-300-600-three-water": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        3702,
+        1337,
+        3766,
+        1401
+      ],
+      "uniform_swatch": true,
+      "category": "WATER",
+      "id": "CASE-300-600-three-water",
+      "file": "cases/CASE-300-600-three-water.png",
+      "sha256": "485f5e75ead71ee985c4af43d76da579c22e2c65b95eb20d5fe0f42186e2604d",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-two-lawn": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        2163,
+        1033,
+        2227,
+        1097
+      ],
+      "uniform_swatch": false,
+      "category": "LAWN",
+      "id": "CASE-300-600-two-lawn",
+      "file": "cases/CASE-300-600-two-lawn.png",
+      "sha256": "b62a915fd0f91ad5dd2116e844d14d320ccb2ba410688d20cc8540b03183d891",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-two-shrub": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        2333,
+        681,
+        2397,
+        745
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-300-600-two-shrub",
+      "file": "cases/CASE-300-600-two-shrub.png",
+      "sha256": "1876e3046c344e9fba3befc272b3a1e3f5d9bd243143b9675ddb4fb20e781911",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-300-600-two-turf-deep_shade": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        19
+      ],
+      "bbox_px": [
+        2431,
+        757,
+        2691,
+        878
+      ],
+      "category": "SHRUB",
+      "id": "CASE-300-600-two-turf-deep_shade",
+      "file": "cases/CASE-300-600-two-turf-deep_shade.png",
+      "sha256": "5248946d922c621be37bb753a016f5982eed132b08218d754944dbed65b40698",
+      "size_px": [
+        260,
+        121
+      ]
+    },
+    "CASE-300-600-two-turf-lawn": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        17
+      ],
+      "bbox_px": [
+        2132,
+        1019,
+        2379,
+        1140
+      ],
+      "category": "LAWN",
+      "id": "CASE-300-600-two-turf-lawn",
+      "file": "cases/CASE-300-600-two-turf-lawn.png",
+      "sha256": "fc41d7b75024c88bbb70ac83431bc6f9f6bbad12c3fc357886ca6fb59def815e",
+      "size_px": [
+        247,
+        121
+      ]
+    },
+    "CASE-300-600-two-turf-shade": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        21
+      ],
+      "bbox_px": [
+        2233,
+        787,
+        2463,
+        921
+      ],
+      "category": "SHRUB",
+      "id": "CASE-300-600-two-turf-shade",
+      "file": "cases/CASE-300-600-two-turf-shade.png",
+      "sha256": "68aa322538facd8e15881f8de84a9d97008cc0252417a9405bff57f47499886e",
+      "size_px": [
+        230,
+        134
+      ]
+    },
+    "CASE-300-600-two-water": {
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        2149,
+        1758,
+        2366,
+        1871
+      ],
+      "uniform_swatch": false,
+      "category": "WATER",
+      "id": "CASE-300-600-two-water",
+      "file": "cases/CASE-300-600-two-water.png",
+      "sha256": "786e1bf916014cc86a45de23cd9658be5e68baafee5fb264396b50a9708dd34b",
+      "size_px": [
+        217,
+        113
+      ]
+    },
+    "CASE-600-1000-one-lawn": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        634,
+        1035,
+        698,
+        1099
+      ],
+      "uniform_swatch": false,
+      "category": "LAWN",
+      "id": "CASE-600-1000-one-lawn",
+      "file": "cases/CASE-600-1000-one-lawn.png",
+      "sha256": "b678043a36fdeb9a42278e94239e7c0ebd0b7aa250336ef2c9c554434111b94d",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-600-1000-one-shrub": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        636,
+        733,
+        700,
+        797
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-600-1000-one-shrub",
+      "file": "cases/CASE-600-1000-one-shrub.png",
+      "sha256": "b10925f8ee3abc96c7d99d0468329d6f0e0c60717e789651340dbcc8158f04c9",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-600-1000-one-turf-deep_shade": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        43
+      ],
+      "bbox_px": [
+        613,
+        718,
+        874,
+        850
+      ],
+      "category": "SHRUB",
+      "id": "CASE-600-1000-one-turf-deep_shade",
+      "file": "cases/CASE-600-1000-one-turf-deep_shade.png",
+      "sha256": "a0e84c04a1946d3825c1c6d8dd7e2417e3214ccab10bf1a8230d8bbb7daad330",
+      "size_px": [
+        261,
+        132
+      ]
+    },
+    "CASE-600-1000-one-turf-lawn": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        44
+      ],
+      "bbox_px": [
+        617,
+        1012,
+        879,
+        1148
+      ],
+      "category": "LAWN",
+      "id": "CASE-600-1000-one-turf-lawn",
+      "file": "cases/CASE-600-1000-one-turf-lawn.png",
+      "sha256": "ab7546425d47a038e974d0be4a77b042ac17c96e9c1a94df0b343f767594ef06",
+      "size_px": [
+        262,
+        136
+      ]
+    },
+    "CASE-600-1000-one-turf-shade": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        3
+      ],
+      "bbox_px": [
+        749,
+        788,
+        1019,
+        918
+      ],
+      "category": "SHRUB",
+      "id": "CASE-600-1000-one-turf-shade",
+      "file": "cases/CASE-600-1000-one-turf-shade.png",
+      "sha256": "a8770cdb9ca1dd5ed56db2099833a67f3775414e9ae40b8d10f233f615c92598",
+      "size_px": [
+        270,
+        130
+      ]
+    },
+    "CASE-600-1000-one-water": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        649,
+        1868,
+        713,
+        1932
+      ],
+      "uniform_swatch": true,
+      "category": "WATER",
+      "id": "CASE-600-1000-one-water",
+      "file": "cases/CASE-600-1000-one-water.png",
+      "sha256": "5db84d27531714dd59129b40ed8870bcdc470bfeb45f03909ed2c365a0ad9cd6",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-600-1000-three-lawn": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        3776,
+        1031,
+        3840,
+        1095
+      ],
+      "uniform_swatch": false,
+      "category": "LAWN",
+      "id": "CASE-600-1000-three-lawn",
+      "file": "cases/CASE-600-1000-three-lawn.png",
+      "sha256": "5045ebfb4ba3f836ec8671aef869a4df9e8d2b2b54d43f47ca4232a20d4adee2",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-600-1000-three-shrub": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        3753,
+        735,
+        3817,
+        799
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-600-1000-three-shrub",
+      "file": "cases/CASE-600-1000-three-shrub.png",
+      "sha256": "ddd15da5d6ff144e0dd673a4b0d50478e4a90719380d5c2668d3e51d43c2a08d",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-600-1000-three-turf-deep_shade": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        8
+      ],
+      "bbox_px": [
+        3737,
+        716,
+        3995,
+        855
+      ],
+      "category": "SHRUB",
+      "id": "CASE-600-1000-three-turf-deep_shade",
+      "file": "cases/CASE-600-1000-three-turf-deep_shade.png",
+      "sha256": "1825054eb246de102f758c59fdb6213c99636e9e04695a9112c5c2619fb2c913",
+      "size_px": [
+        258,
+        139
+      ]
+    },
+    "CASE-600-1000-three-turf-lawn": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        7
+      ],
+      "bbox_px": [
+        3745,
+        1011,
+        4015,
+        1141
+      ],
+      "category": "LAWN",
+      "id": "CASE-600-1000-three-turf-lawn",
+      "file": "cases/CASE-600-1000-three-turf-lawn.png",
+      "sha256": "a6ff3f056b84e4d5add016f9d132b5b23c3f00fa44968d30ffed8009ed33be51",
+      "size_px": [
+        270,
+        130
+      ]
+    },
+    "CASE-600-1000-three-turf-shade": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        6
+      ],
+      "bbox_px": [
+        3857,
+        648,
+        4085,
+        744
+      ],
+      "category": "SHRUB",
+      "id": "CASE-600-1000-three-turf-shade",
+      "file": "cases/CASE-600-1000-three-turf-shade.png",
+      "sha256": "702fc41c1bdcf398d339b9ee5ff734a8a20c6eebf87ae108d24e280fd22ea600",
+      "size_px": [
+        228,
+        96
+      ]
+    },
+    "CASE-600-1000-three-water": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        3761,
+        1850,
+        3825,
+        1914
+      ],
+      "uniform_swatch": true,
+      "category": "WATER",
+      "id": "CASE-600-1000-three-water",
+      "file": "cases/CASE-600-1000-three-water.png",
+      "sha256": "546fbcc6ad783ded89fb4ccd24826cd8baa679f66b415915c31c674c793b936e",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-600-1000-two-lawn": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        2144,
+        1036,
+        2208,
+        1100
+      ],
+      "uniform_swatch": false,
+      "category": "LAWN",
+      "id": "CASE-600-1000-two-lawn",
+      "file": "cases/CASE-600-1000-two-lawn.png",
+      "sha256": "907daaf7c06ea48562567b393b74af32c45f692c7059d7a6c243bf0991436865",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-600-1000-two-shrub": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        2130,
+        779,
+        2194,
+        843
+      ],
+      "uniform_swatch": false,
+      "category": "SHRUB",
+      "id": "CASE-600-1000-two-shrub",
+      "file": "cases/CASE-600-1000-two-shrub.png",
+      "sha256": "a085b04c056ee156ec0876a6d4dfbe5adac6040cc7c8ffeb8dbc2cfa868e76fb",
+      "size_px": [
+        64,
+        64
+      ]
+    },
+    "CASE-600-1000-two-turf-deep_shade": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        5
+      ],
+      "bbox_px": [
+        2118,
+        773,
+        2381,
+        844
+      ],
+      "category": "SHRUB",
+      "id": "CASE-600-1000-two-turf-deep_shade",
+      "file": "cases/CASE-600-1000-two-turf-deep_shade.png",
+      "sha256": "f80b82078067a52d6ccb5de5266b06dc8ca0692722265278e5228d8bb750c93c",
+      "size_px": [
+        263,
+        71
+      ]
+    },
+    "CASE-600-1000-two-turf-lawn": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        8
+      ],
+      "bbox_px": [
+        2117,
+        1019,
+        2381,
+        1161
+      ],
+      "category": "LAWN",
+      "id": "CASE-600-1000-two-turf-lawn",
+      "file": "cases/CASE-600-1000-two-turf-lawn.png",
+      "sha256": "5e8eab8caea54dc6bfcc78387721d14f609df2d3933cca78a85b5107f0efc896",
+      "size_px": [
+        264,
+        142
+      ]
+    },
+    "CASE-600-1000-two-water": {
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        2115,
+        1836,
+        2384,
+        1992
+      ],
+      "uniform_swatch": false,
+      "category": "WATER",
+      "id": "CASE-600-1000-two-water",
+      "file": "cases/CASE-600-1000-two-water.png",
+      "sha256": "9adc9afc1acc8e8a2aa9f4b6e6f38cc09b38d85149cba580c29a7e2847837078",
+      "size_px": [
+        269,
+        156
+      ]
+    },
+    "MAT-0097": {
+      "avoid_for_large_fill": false,
+      "seam_grade": "low_edge_diff_candidate",
+      "world_repeat_mm": null,
+      "category": "拼贴石材或混凝土",
+      "id": "MAT-0097",
+      "file": "native/MAT-0097.jpg",
+      "sha256": "5e60fb3748ea9d7f275e2837ebeb4d24294082db7c7b28ec0c05e47b104bfc56",
+      "size_px": [
+        564,
+        564
+      ]
+    },
+    "MAT-0098": {
+      "avoid_for_large_fill": false,
+      "seam_grade": "low_edge_diff_candidate",
+      "world_repeat_mm": null,
+      "category": "拼贴石材或混凝土",
+      "id": "MAT-0098",
+      "file": "native/MAT-0098.jpg",
+      "sha256": "e2b7ced0063785def4af609b3f3d99d5e8e51a4119ce842d82c4d662841c358c",
+      "size_px": [
+        550,
+        550
+      ]
+    },
+    "MAT-0270": {
+      "avoid_for_large_fill": false,
+      "seam_grade": "seamless",
+      "world_repeat_mm": null,
+      "category": "环境 景观",
+      "id": "MAT-0270",
+      "file": "native/MAT-0270.jpg",
+      "sha256": "e1754ccaf6082e5804534ce6a084e37aaec29bf0e78f18a8daf7f8f185c41a6d",
+      "size_px": [
+        600,
+        600
+      ]
+    },
+    "MAT-0271": {
+      "avoid_for_large_fill": false,
+      "seam_grade": "uniform_foliage_tile",
+      "world_repeat_mm": null,
+      "category": "环境 景观",
+      "id": "MAT-0271",
+      "file": "native/MAT-0271.jpg",
+      "sha256": "f036c1a55b6f11bb87674b64f31092389a0bf7b089b08389c77e7a29e83c069d",
+      "size_px": [
+        256,
+        256
+      ]
+    },
+    "MAT-0273": {
+      "avoid_for_large_fill": false,
+      "seam_grade": "seamless",
+      "world_repeat_mm": null,
+      "category": "环境 景观",
+      "id": "MAT-0273",
+      "file": "native/MAT-0273.jpg",
+      "sha256": "297c56d4b8988ae3f63e67bdf136215d1e3a53e90f46f2a0af145276759ed533",
+      "size_px": [
+        256,
+        256
+      ]
+    },
+    "MAT-0289": {
+      "avoid_for_large_fill": false,
+      "seam_grade": "uniform_foliage_tile",
+      "world_repeat_mm": null,
+      "category": "环境 景观",
+      "id": "MAT-0289",
+      "file": "native/MAT-0289.jpg",
+      "sha256": "035ee3a9f69f263b99e6ebdfec793e7dc8b26c546ce3dfce49d72231333c26dd",
+      "size_px": [
+        420,
+        755
+      ]
+    },
+    "MAT-0347": {
+      "avoid_for_large_fill": false,
+      "seam_grade": "seamless",
+      "world_repeat_mm": null,
+      "category": "石材或混凝土",
+      "id": "MAT-0347",
+      "file": "native/MAT-0347.jpg",
+      "sha256": "dbfba20b0b7dbe38836a73bd6cc779df34881a7a5b9676e574b3e282433c11aa",
+      "size_px": [
+        936,
+        610
+      ]
+    },
+    "MAT-0351": {
+      "avoid_for_large_fill": false,
+      "seam_grade": "seamless",
+      "world_repeat_mm": null,
+      "category": "石材或混凝土",
+      "id": "MAT-0351",
+      "file": "native/MAT-0351.jpg",
+      "sha256": "866d7708789b93694ad9d5c7261db7ea72699b1a5cf1e467809abda5a85fa6a4",
+      "size_px": [
+        424,
+        322
+      ]
+    },
+    "PARK-DEEP": {
+      "layer_path": [
+        10,
+        1
+      ],
+      "layer_id": 8,
+      "bbox_px": [
+        2404,
+        951,
+        2654,
+        1201
+      ],
+      "category": "PARK-DEEP",
+      "id": "PARK-DEEP",
+      "file": "modern-park/PARK-DEEP.png",
+      "sha256": "1b37fa8631be17e24ca0965fcbdd5d7f4b43744986623eb027d233f55bd6614d",
+      "size_px": [
+        250,
+        250
+      ]
+    },
+    "PARK-ENTRY": {
+      "layer_path": [
+        3
+      ],
+      "layer_id": 20,
+      "bbox_px": [
+        6024,
+        1470,
+        6340,
+        1786
+      ],
+      "category": "PARK-ENTRY",
+      "id": "PARK-ENTRY",
+      "file": "modern-park/PARK-ENTRY.png",
+      "sha256": "c77855abf80d516feddcaa21e78315009fb8ed3234ddf61cf3d2097a183c430f",
+      "size_px": [
+        316,
+        316
+      ]
+    },
+    "PARK-GLINT": {
+      "layer_path": [
+        10,
+        3
+      ],
+      "layer_id": 53,
+      "bbox_px": [
+        5240,
+        1980,
+        5760,
+        2216
+      ],
+      "category": "PARK-GLINT",
+      "id": "PARK-GLINT",
+      "file": "modern-park/PARK-GLINT.png",
+      "sha256": "83ffcd3526e146e5e665e56b846fd4edd41c3b8ddd650f70f491e9ad36a97223",
+      "size_px": [
+        520,
+        236
+      ]
+    },
+    "PARK-GROUND-1": {
+      "layer_path": [
+        11,
+        0
+      ],
+      "layer_id": 5,
+      "bbox_px": [
+        6239,
+        2759,
+        6399,
+        2919
+      ],
+      "category": "PARK-GROUND-1",
+      "id": "PARK-GROUND-1",
+      "file": "modern-park/PARK-TURF-1.png",
+      "sha256": "de96cc7176a9ac281c37334629446d0369d9b391defe7a06d17552729d585b29",
+      "size_px": [
+        160,
+        160
+      ]
+    },
+    "PARK-GROUND-2": {
+      "layer_path": [
+        11,
+        2
+      ],
+      "layer_id": 11,
+      "bbox_px": [
+        4668,
+        2417,
+        4828,
+        2577
+      ],
+      "category": "PARK-GROUND-2",
+      "id": "PARK-GROUND-2",
+      "file": "modern-park/PARK-GROUND-2.png",
+      "sha256": "fd84962b8ec5c0ff79c11f0c38e3b26f93a6c60ad305a58c6ed6e39d2be63f27",
+      "size_px": [
+        160,
+        160
+      ]
+    },
+    "PARK-GROUND-3": {
+      "layer_path": [
+        11,
+        3
+      ],
+      "layer_id": 9,
+      "bbox_px": [
+        4702,
+        1908,
+        4918,
+        2124
+      ],
+      "category": "PARK-GROUND-3",
+      "id": "PARK-GROUND-3",
+      "file": "modern-park/PARK-TURF-3.png",
+      "sha256": "56f06c4a75464581e5f4ee962939cf1b0b1b40e83312dd55bb023898f97bcedc",
+      "size_px": [
+        216,
+        216
+      ]
+    },
+    "PARK-MAX": {
+      "layer_path": [
+        10,
+        2
+      ],
+      "layer_id": 14,
+      "bbox_px": [
+        2508,
+        814,
+        2536,
+        842
+      ],
+      "category": "PARK-MAX",
+      "id": "PARK-MAX",
+      "file": "modern-park/PARK-MAX.png",
+      "sha256": "33a9be223fb38095062c87f1be92fa823193734ce4b0048766e7fc25e3890847",
+      "size_px": [
+        28,
+        28
+      ]
+    },
+    "PARK-PATH": {
+      "layer_path": [
+        4
+      ],
+      "layer_id": 16,
+      "bbox_px": [
+        5704,
+        2236,
+        5776,
+        2308
+      ],
+      "category": "PARK-PATH",
+      "id": "PARK-PATH",
+      "file": "modern-park/PARK-PATH.png",
+      "sha256": "0f31829f578317818aea92ebb908f6c74ac28836f7c8c31d2a40cadad8463d26",
+      "size_px": [
+        72,
+        72
+      ]
+    },
+    "PARK-PLAZA": {
+      "layer_path": [
+        5
+      ],
+      "layer_id": 13,
+      "bbox_px": [
+        2750,
+        676,
+        3190,
+        1090
+      ],
+      "category": "PARK-PLAZA",
+      "id": "PARK-PLAZA",
+      "file": "modern-park/PARK-PLAZA.png",
+      "sha256": "0dd9a784518f56822a2e3128e820f2b6d8255a533fb1b57b60ef8d16390f1e4a",
+      "size_px": [
+        440,
+        414
+      ]
+    },
+    "PARK-WALK": {
+      "layer_path": [
+        9
+      ],
+      "layer_id": 10,
+      "bbox_px": [
+        4470,
+        3070,
+        4626,
+        3226
+      ],
+      "category": "PARK-WALK",
+      "id": "PARK-WALK",
+      "file": "modern-park/PARK-WALK.png",
+      "sha256": "71068a2f734dc36a0afb9f4fdc12fc9669500caef2cc804ffab1bec7cff6d38f",
+      "size_px": [
+        156,
+        156
+      ]
+    },
+    "PARK-WATER": {
+      "layer_path": [
+        10,
+        0
+      ],
+      "layer_id": 7,
+      "bbox_px": [
+        5480,
+        1660,
+        5864,
+        2044
+      ],
+      "category": "PARK-WATER",
+      "id": "PARK-WATER",
+      "file": "modern-park/PARK-WATER.png",
+      "sha256": "a55bda8b43ebac81222ae422b78b359b3d1f69eaa157353cc7be1c8fce52719d",
+      "size_px": [
+        384,
+        384
+      ]
+    },
+    "STONE-ashlar-strip": {
+      "world_repeat_mm": null,
+      "roles": [
+        "stone_paving"
+      ],
+      "id": "STONE-ashlar-strip",
+      "file": "textures/ashlar-strip.jpg",
+      "sha256": "c7d42c2fb13ba6d4cbeb2411a0aa06c68b19dd879a9b50ec154086fdf1bd4d7d",
+      "size_px": [
+        564,
+        564
+      ]
+    },
+    "STONE-dark-coping": {
+      "world_repeat_mm": null,
+      "roles": [
+        "wall_top",
+        "planter_rim"
+      ],
+      "id": "STONE-dark-coping",
+      "file": "textures/dark-coping.jpg",
+      "sha256": "a9b6c06dea7dc63e4a8e71ff005c63c22cae98a605ff54e8752a16394ebcaf11",
+      "size_px": [
+        354,
+        560
+      ]
+    },
+    "STONE-light-coping": {
+      "world_repeat_mm": null,
+      "roles": [
+        "wall_top",
+        "planter_rim"
+      ],
+      "id": "STONE-light-coping",
+      "file": "textures/light-coping.jpg",
+      "sha256": "49d7f753c9652970654ff1e09744c296ca55b75362b9e590a8d3c51b8cefee35",
+      "size_px": [
+        1180,
+        993
+      ]
+    },
+    "STONE-mineral-square": {
+      "world_repeat_mm": null,
+      "roles": [
+        "stone_paving"
+      ],
+      "id": "STONE-mineral-square",
+      "file": "textures/mineral-square.jpg",
+      "sha256": "7a5366cab1f01306b1074d80f9c14f4de4685c51c253a0012e35a3966b60ce33",
+      "size_px": [
+        300,
+        300
+      ]
+    },
+    "STONE-random-flagstone": {
+      "world_repeat_mm": null,
+      "roles": [
+        "stone_paving"
+      ],
+      "id": "STONE-random-flagstone",
+      "file": "textures/random-flagstone.jpg",
+      "sha256": "40437e3eaf3d18e2e2d7944443362f01c504ebe38565d1e13ccbfc6eefaae609",
+      "size_px": [
+        564,
+        564
+      ]
+    },
+    "STONE-small-stone-facing": {
+      "world_repeat_mm": null,
+      "roles": [
+        "wall_face"
+      ],
+      "id": "STONE-small-stone-facing",
+      "file": "textures/small-stone-facing.jpg",
+      "sha256": "aee3f3e94ec1c9c8ccf60dbae9371cd2e5c673057d42893e9664e5e6e97d66b1",
+      "size_px": [
+        350,
+        350
+      ]
+    }
+  },
+  "symbols": {
+    "SYMBOL-300-600-24": {
+      "id": "SYMBOL-300-600-24",
+      "file": "symbols/300-600-24.png",
+      "sha256": "e45fdc4e7f4edfbec34ce79225ee7d5450cb83fe882b2790ad1586d023c4ec3d"
+    },
+    "SYMBOL-300-600-70": {
+      "id": "SYMBOL-300-600-70",
+      "file": "symbols/300-600-70.png",
+      "sha256": "8f91b2c9b0a086974c92b5877e52dffa393efb74514201e3f931133246932418"
+    }
+  }
+}

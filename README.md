@@ -6,7 +6,9 @@ An open Agent Skill for landscape CAD and Photoshop workflows. Use the same repo
 
 ## 选择彩平风格 / Choose a preset
 
-查看 13 套内置预设的配图和统一 ID，选好后可用名称或 ID 调用。[选样图册](references/style-gallery.md)
+查看 13 套内置预设的彩平小样和 ID，选好后可用名称或 ID 调用。[选样图册](references/style-gallery.md)
+
+仓库自带预设树冠、地表、水面与铺装素材，可按 ID 浏览或下载。[素材清单](assets/plan-library/preset-assets.json)
 
 可将自己的色板、投影和线宽保存成项目 JSON，在其他项目复用。[自定义预设](references/custom-style-presets.md)
 
@@ -59,8 +61,8 @@ python scripts/landscape_cli.py prepare-cad --dxf demo-output/site.dxf --mapping
 ./scripts/invoke_photoshop.ps1 -ScriptPath ./scripts/render_cad_plan.jsx -JobPath ./demo-output/registered/plan-job.json -ReceiptPath ./demo-output/photoshop-receipt.json
 ```
 
-正式 A3 汇报板使用 `render` 或 `render-batch`，输入已登记的 CAD 与项目简报。可选的原板、树冠、石材和施工图资源按索引接入，具体要求见 [素材说明](assets/README.md) 和 [双向制作流程](references/cad-psd-workflow.md)。
+正式 A3 汇报板使用 `render` 或 `render-batch`，输入已登记的 CAD 与项目简报。可用 `training.asset_source: bundled` 加载仓库内置素材，项目自带的外部纹理和施工图资源按项目索引接入。[素材说明](assets/README.md) · [双向制作流程](references/cad-psd-workflow.md)
 
 运行 `python -m unittest discover -s tests` 和 `npm test` 验证公开版本。依赖特定项目源文件的用例在素材缺失时标记为跳过。
 
-仓库原创源码和文档采用 MIT 许可证。第三方原板、项目底图及有权利限制的素材由使用者提供。[许可证](LICENSE)
+仓库源码、文档和随附的 13 套预设切片采用 MIT 许可证。[许可证](LICENSE)

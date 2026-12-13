@@ -13,6 +13,7 @@ from crown_sources import read_source_layers
 from style_asset_cases import INDEX, select_case
 
 PLAN_LIBRARY = Path(__file__).resolve().parents[1] / 'assets' / 'plan-library'
+PRESET_ASSET_CATALOG = PLAN_LIBRARY / "preset-assets.json"
 TEXTURE_GROUPS = {'stone_paving': {'paving', 'landscape', 'extra', 'fields', 'hardscape_paving'},
                   'wall_top': {'wall_tops'}, 'planter_rim': {'planter_rims'}}
 
@@ -38,7 +39,77 @@ def read(path):
     return json.loads(Path(path).read_text('utf-8-sig'))
 
 
+def uses_bundled_assets(training):
+    source = training.get("asset_source", "project" if training.get("library_root") else "bundled")
+    if source not in ("bundled", "project") or (source == "project" and not training.get("library_root")):
+        raise ValueError("Use bundled assets or specify training.library_root for project assets")
+    return source == "bundled"
+
+
+def resolve_bundled_library(spec, style_ids):
+    catalog = read(PRESET_ASSET_CATALOG)
+    catalog_digest = file_hash(PRESET_ASSET_CATALOG)
+    selection = spec.get("asset_selection") or select_case(spec["profile"], None)
+    profile = selection["profile"]
+    preset = catalog["presets"][profile]
+    if preset["case"] != selection["id"]:
+        raise ValueError("Project reference assets require training.library_root and asset_source=project")
+    tree_ids = set(spec["small_crowns"] + spec["large_crowns"] + (spec.get("focal_crowns") or [])) | set(style_ids)
+    missing = tree_ids - set(preset["crowns"])
+    if missing:
+        raise ValueError("Crowns outside the bundled preset: " + ", ".join(sorted(missing)))
+
+    def cutout(key):
+        record = catalog["crowns"][key]
+        return dict(record, file=str(PLAN_LIBRARY / record["file"]), source_kind="bundled_cutout")
+
+    crowns = {key: cutout(key) for key in sorted(tree_ids)}
+    if any(not crown["single_tree_usable"] for crown in crowns.values()):
+        raise ValueError("Bundled crown inventory contains a non-tree motif")
+    branches = {key: cutout(key) for key in preset["branches"]}
+    read_source_layers([*crowns.values(), *branches.values()])
+    materials = {
+        key: dict(catalog["materials"][key], path=str(PLAN_LIBRARY / catalog["materials"][key]["file"]))
+        for key in preset["materials"]
+    }
+    surfaces = [rule for rule in spec["surfaces"] if not rule.get("case_flat_fill")]
+    selected = verified_materials(materials, surfaces, extra=preset["materials"] if profile == "cloudwater-park" else ())
+    if selection.get("format") == "reference_psd":
+        selection["catalog_file"] = str(PLAN_LIBRARY.parents[1] / "references" / selection["catalog"])
+
+    return dict(profile=profile, profile_name=preset["name"], references=[], crowns=crowns, materials=selected,
+                understory={}, branch_art=branches, asset_selection=selection, render_recipe=spec["surfaces"],
+                bundled_assets={"file": str(PRESET_ASSET_CATALOG), "sha256": catalog_digest},
+                guardrail_checks=dict(single_tree_crowns_verified=True, checked_crown_count=len(crowns),
+                                     checked_material_count=len(selected), large_fill_seam_guard_verified=True),
+                rights=catalog["license"])
+
+
+def verified_materials(materials, surfaces, extra=()):
+    for rule in surfaces:
+        if "material_path" in rule:
+            identifier = rule["asset"]
+            digest = rule["asset_key"].removeprefix("sha256:")
+            materials[identifier] = dict(id=identifier, path=rule["material_path"], sha256=digest)
+    required = {rule["asset"] for rule in surfaces} | set(extra)
+    missing = required - materials.keys()
+    if missing:
+        raise ValueError("No registered textures for: " + ", ".join(sorted(missing)))
+    selected = {key: materials[key] for key in sorted(required)}
+    for material in selected.values():
+        if file_hash(material["path"]) != material["sha256"]:
+            raise ValueError("Material source changed: " + material["id"])
+    for rule in surfaces:
+        material = selected[rule["asset"]]
+        validate_texture_use(rule, material)
+        if material.get("avoid_for_large_fill") and not rule.get("allow_flagged_material", False):
+            raise ValueError(f"Material {material['id']} flagged avoid_for_large_fill: {rule['name']}")
+    return selected
+
+
 def resolve_library(brief_file, cfg, style_ids=()):
+    if uses_bundled_assets(cfg["training"]):
+        return resolve_bundled_library(cfg["training"], style_ids)
     spec=cfg['training'];root=(brief_file.parent/spec['library_root']).resolve()
     quality={r['key']:r for r in read(root/spec['quality_index'])['items']}
     profiles={p['id']:p for p in read(brief_file.parent/'style-profiles.json')['profiles']}
@@ -171,22 +242,7 @@ def resolve_library(brief_file, cfg, style_ids=()):
     for key, value in read_source_layers([trees[key] for key in tree_ids]).items():
         trees[key]['source_layer_opacity']=value
     surfaces=[r for r in spec['surfaces'] if not r.get('case_flat_fill')]
-    for rule in surfaces:
-        if 'material_path' not in rule:
-            continue
-        identifier = rule['asset']
-        digest = rule['asset_key'].removeprefix('sha256:')
-        materials[identifier] = dict(id=identifier, path=rule['material_path'], sha256=digest)
-    selected={key:materials[key] for key in {r['asset'] for r in surfaces}}
-    if family.get('format')=='reference_psd':
-        selected.update({key:materials[key] for key in manifest['materials']})
-    for m in selected.values():
-        if file_hash(m['path'])!=m['sha256']:raise ValueError('Material source changed: '+m['id'])
-    for rule in surfaces:
-        mat=selected[rule['asset']]
-        validate_texture_use(rule, mat)
-        if mat.get('avoid_for_large_fill') is True and not rule.get('allow_flagged_material', False):
-            raise ValueError(f"Material {mat['id']} flagged avoid_for_large_fill ({mat.get('seam_grade','defect')}): {rule['name']}")
+    selected = verified_materials(materials, surfaces, extra=manifest["materials"] if family.get("format") == "reference_psd" else ())
     guardrail_checks=dict(
         single_tree_crowns_verified=True,
         allow_stylized_crowns=bool(spec.get('allow_stylized_crowns', False)),

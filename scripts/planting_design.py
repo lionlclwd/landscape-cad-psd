@@ -173,8 +173,14 @@ def project_settings(options, cfg, brief, recipe):
     options={"asset_case":cfg["training"].get("asset_case"),**options}
     source_reference=options.pop("use_project_tree_reference",False)
     retained_mix=options.pop("retained_mix",None)
-    settings=resolve_settings(options,cfg["training"]["profile"],recipe,profiles_path=folder/"style-profiles.json",
-                              inventory_path=folder/cfg["training"]["library_root"]/"分析成果/植物素材/assets.json",
+    training = cfg["training"]
+    profiles_path = folder / "style-profiles.json"
+    library_root = training.get("library_root")
+    project_inventory = (folder / library_root / "分析成果/植物素材/assets.json"
+                         if library_root and training.get("asset_source") != "bundled" else None)
+    settings=resolve_settings(options,training["profile"],recipe,
+                              profiles_path=profiles_path if profiles_path.is_file() else PRESETS.with_name("style-profiles.json"),
+                              inventory_path=project_inventory,
                               scale=cfg["scale"])
     settings["large_cad_radius_px"]=cfg["training"]["large_at_px"]/2
     settings["use_project_tree_reference"]=source_reference

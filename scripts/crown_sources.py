@@ -22,6 +22,17 @@ def read_source_layers(records, check_pixels=False):
     by_board=defaultdict(list)
     result={}
     for row in records:
+        if row.get("source_kind") == "bundled_cutout":
+            path = Path(row["file"])
+            with path.open("rb") as stream:
+                fingerprint = hashlib.file_digest(stream, "sha256").hexdigest()
+            if fingerprint != row["png_sha256"]:
+                raise ValueError("Bundled crown fingerprint changed: " + row["id"])
+            with Image.open(path) as image:
+                if image.format != "PNG" or list(image.size) != row["size_px"] or "A" not in image.getbands():
+                    raise ValueError("Bundled cutout differs from the registered PNG: " + row["id"])
+            result[row["id"]] = row["source_layer_opacity"]
+            continue
         if row.get('source_kind')=='transparent_png':
             path=Path(row['source'])
             with path.open('rb') as stream:
