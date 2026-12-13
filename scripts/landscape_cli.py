@@ -1263,20 +1263,6 @@ def get_canonical_tools() -> list[dict[str, Any]]:
             },
         },
         {
-            "name": "landscape_reverse_plan",
-            "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
-            "parameters": {
-                "type": "object",
-                "required": ["project", "output"],
-                "properties": {
-                    "project": {"type": "string", "description": "Path to the reviewed registration JSON."},
-                    "output": {"type": "string", "description": "Path to a new directory for the DXF, overlay, and report."},
-                    "native_verify": {"type": "boolean", "description": "Also audit the DXF in AutoCAD Core Console when installed."},
-                },
-                "additionalProperties": False,
-            },
-        },
-        {
             "name": "landscape_chamfer_plan",
             "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
             "parameters": {
@@ -1523,13 +1509,6 @@ def _dispatch_tool_call(tool_name: str, arguments: dict[str, Any]) -> dict[str, 
             )
         )
     arguments = validate_tool_arguments(tool_name, arguments)
-    if tool_name == "landscape_reverse_plan":
-        from reverse_colored_plan import build_reverse_dxf
-
-        return build_reverse_dxf(
-            Path(arguments["project"]), Path(arguments["output"]),
-            native_verify=arguments.get("native_verify", False),
-        )
     if tool_name == "landscape_doctor":
         return cmd_doctor(argparse.Namespace(warm_ps=bool(arguments.get("warm_ps", False)), no_ps=bool(arguments.get("no_ps", False))))
     if tool_name == "landscape_list_styles":

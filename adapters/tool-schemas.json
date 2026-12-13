@@ -662,32 +662,6 @@
       }
     },
     {
-      "name": "landscape_reverse_plan",
-      "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
-      "inputSchema": {
-        "type": "object",
-        "required": [
-          "project",
-          "output"
-        ],
-        "properties": {
-          "project": {
-            "type": "string",
-            "description": "Path to the reviewed registration JSON."
-          },
-          "output": {
-            "type": "string",
-            "description": "Path to a new directory for the DXF, overlay, and report."
-          },
-          "native_verify": {
-            "type": "boolean",
-            "description": "Also audit the DXF in AutoCAD Core Console when installed."
-          }
-        },
-        "additionalProperties": false
-      }
-    },
-    {
       "name": "landscape_chamfer_plan",
       "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
       "inputSchema": {
@@ -1411,35 +1385,6 @@
     {
       "type": "function",
       "function": {
-        "name": "landscape_reverse_plan",
-        "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
-        "parameters": {
-          "type": "object",
-          "required": [
-            "project",
-            "output"
-          ],
-          "properties": {
-            "project": {
-              "type": "string",
-              "description": "Path to the reviewed registration JSON."
-            },
-            "output": {
-              "type": "string",
-              "description": "Path to a new directory for the DXF, overlay, and report."
-            },
-            "native_verify": {
-              "type": "boolean",
-              "description": "Also audit the DXF in AutoCAD Core Console when installed."
-            }
-          },
-          "additionalProperties": false
-        }
-      }
-    },
-    {
-      "type": "function",
-      "function": {
         "name": "landscape_chamfer_plan",
         "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
         "parameters": {
@@ -2134,33 +2079,6 @@
               "type": "string"
             },
             "description": "Legacy raw CLI arguments passed directly to scripts/board_patch.py."
-          }
-        },
-        "additionalProperties": false
-      }
-    },
-    {
-      "type": "function",
-      "name": "landscape_reverse_plan",
-      "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
-      "parameters": {
-        "type": "object",
-        "required": [
-          "project",
-          "output"
-        ],
-        "properties": {
-          "project": {
-            "type": "string",
-            "description": "Path to the reviewed registration JSON."
-          },
-          "output": {
-            "type": "string",
-            "description": "Path to a new directory for the DXF, overlay, and report."
-          },
-          "native_verify": {
-            "type": "boolean",
-            "description": "Also audit the DXF in AutoCAD Core Console when installed."
           }
         },
         "additionalProperties": false
@@ -3206,38 +3124,6 @@
     },
     {
       "type": "function",
-      "name": "landscape_reverse_plan",
-      "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
-      "strict": true,
-      "parameters": {
-        "type": "object",
-        "properties": {
-          "project": {
-            "type": "string",
-            "description": "Path to the reviewed registration JSON."
-          },
-          "output": {
-            "type": "string",
-            "description": "Path to a new directory for the DXF, overlay, and report."
-          },
-          "native_verify": {
-            "type": [
-              "boolean",
-              "null"
-            ],
-            "description": "Also audit the DXF in AutoCAD Core Console when installed."
-          }
-        },
-        "required": [
-          "project",
-          "output",
-          "native_verify"
-        ],
-        "additionalProperties": false
-      }
-    },
-    {
-      "type": "function",
       "name": "landscape_chamfer_plan",
       "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
       "strict": true,
@@ -3927,32 +3813,6 @@
       }
     },
     {
-      "name": "landscape_reverse_plan",
-      "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
-      "input_schema": {
-        "type": "object",
-        "required": [
-          "project",
-          "output"
-        ],
-        "properties": {
-          "project": {
-            "type": "string",
-            "description": "Path to the reviewed registration JSON."
-          },
-          "output": {
-            "type": "string",
-            "description": "Path to a new directory for the DXF, overlay, and report."
-          },
-          "native_verify": {
-            "type": "boolean",
-            "description": "Also audit the DXF in AutoCAD Core Console when installed."
-          }
-        },
-        "additionalProperties": false
-      }
-    },
-    {
       "name": "landscape_chamfer_plan",
       "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
       "input_schema": {
@@ -4601,31 +4461,6 @@
                   "type": "string"
                 },
                 "description": "Legacy raw CLI arguments passed directly to scripts/board_patch.py."
-              }
-            }
-          }
-        },
-        {
-          "name": "landscape_reverse_plan",
-          "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
-          "parameters": {
-            "type": "object",
-            "required": [
-              "project",
-              "output"
-            ],
-            "properties": {
-              "project": {
-                "type": "string",
-                "description": "Path to the reviewed registration JSON."
-              },
-              "output": {
-                "type": "string",
-                "description": "Path to a new directory for the DXF, overlay, and report."
-              },
-              "native_verify": {
-                "type": "boolean",
-                "description": "Also audit the DXF in AutoCAD Core Console when installed."
               }
             }
           }

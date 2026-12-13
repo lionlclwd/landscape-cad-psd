@@ -92,7 +92,7 @@ assert.ok(rules('不要两个波浪，要有张力').includes('破除双波'));
 assert.ok(search('不要灌木球要直线').constraints.includes('灌木球组'));
 assert.deepEqual(search('不种桂花，阔叶山麦冬').intent.plants,['阔叶山麦冬']);
 assert.equal(search('参考CAD换场地').learned.length,1);
-assert.ok(search('效果图转CAD').learned.some(row => row.source.includes('L146')));
+assert.ok(search('参考效果图做方案').learned.some(row => row.source.includes('L146')));
 for (const phrase of ['直线结合倒角','现代折线','现代流线','现代弧直结合','折线案例','曲线怎么画有美感','长短弧和多条折线的衔接','长弧、反弯、错峰、相切','科技感线条铺装']) {
   assert.deepEqual(rules(phrase),[],phrase);
   assert.deepEqual(search(phrase).learned,[],phrase);

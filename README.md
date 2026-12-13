@@ -1,8 +1,8 @@
 # 景观 CAD 与 PSD 彩平 · Landscape CAD to PSD
 
-一套面向景观设计的开放 Agent Skill。它能预检总平 DXF，按经过核图的对象映射生成可编辑 Photoshop 彩平，将景观意向图重建为分层 DXF，并提供风格检索、植物配置、场地迁移和交付校核。
+一套面向景观设计的开放 Agent Skill。它能预检总平 DXF，按经过核图的对象映射生成可编辑 Photoshop 彩平，并提供风格检索、植物配置、场地迁移和交付校核。
 
-An open Agent Skill for landscape CAD and Photoshop workflows. Use the same repository through Agent Skills, local MCP, a JSON CLI, or Python. Raster-to-CAD conversion uses a reviewed object registration and produces an editable DXF, overlay and audit report.
+An open Agent Skill for landscape CAD and Photoshop workflows. Use the same repository through Agent Skills, local MCP, a JSON CLI, or Python.
 
 ## 选择彩平风格 / Choose a preset
 
@@ -46,11 +46,10 @@ CLI 标准输入支持下面的调用体。
 
 ## 跑通样例 / Run the demo
 
-以下步骤使用原创合成公园，输出到新目录。第一条制图命令输出可编辑 DXF、叠图和报告。后两条用于从 DXF 出 PSD。
+以下步骤生成原创合成公园的 DXF 和项目映射，再登记 CAD 对象供 Photoshop 出图。
 
 ```bash
 python examples/create_demo.py demo-output
-python scripts/reverse_colored_plan.py demo-output/raster-job.json --output demo-output/reverse
 python scripts/landscape_cli.py prepare-cad --dxf demo-output/site.dxf --mapping demo-output/mapping.json --output demo-output/registered --json
 ```
 

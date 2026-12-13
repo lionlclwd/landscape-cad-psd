@@ -119,7 +119,6 @@
     "landscape_render_batch",
     "landscape_verify_board",
     "landscape_patch_board",
-    "landscape_reverse_plan",
     "landscape_chamfer_plan"
   ],
   "speed_profiles": {
