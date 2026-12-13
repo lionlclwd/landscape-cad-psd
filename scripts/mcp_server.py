@@ -91,7 +91,7 @@ PROMPTS = [
         "name": "render_colored_plan",
         "description": "Render an editable A3 300ppi landscape colored plan PSD in Photoshop with automatic environment discovery.",
         "arguments": [
-            {"name": "style", "description": "Style ID or description (e.g. modern_park, dark_nightscape)", "required": False},
+            {"name": "style", "description": "Style ID or description (e.g. cloudwater-park, luminous-nightscape)", "required": False},
             {"name": "profile", "description": "Speed profile: fast, balanced, or strict", "required": False},
         ],
     },
@@ -250,7 +250,7 @@ def handle_request(message: dict[str, Any]) -> dict[str, Any] | None:
             pname = params.get("name")
             pargs = params.get("arguments") or {}
             if pname == "render_colored_plan":
-                style = pargs.get("style") or "modern_park"
+                style = pargs.get("style") or "cloudwater-park"
                 profile = pargs.get("profile") or "balanced"
                 text = (
                     f"Call landscape_doctor first, then call landscape_render_board with style='{style}' "
@@ -258,7 +258,7 @@ def handle_request(message: dict[str, Any]) -> dict[str, Any] | None:
                     "max_boundary_px, aesthetic_score and output paths."
                 )
             elif pname == "batch_compare_styles":
-                styles = pargs.get("styles") or "p1_1,modern_park,dark_nightscape"
+                styles = pargs.get("styles") or "watercolor-depth,cloudwater-park,luminous-nightscape"
                 profile = pargs.get("profile") or "fast"
                 text = (
                     f"Call landscape_render_batch with styles='{styles}' and profile='{profile}'. "

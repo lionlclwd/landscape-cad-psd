@@ -57,7 +57,7 @@ class StyleAssetCases(unittest.TestCase):
                     ids=set(selection["allowed"])
                     self.assertTrue(ids)
                     self.assertEqual(set(selection["large_crowns"]+selection["small_crowns"]+selection["accent_crowns"]),ids)
-                    if style=='modern_park':
+                    if style=='cloudwater-park':
                         self.assertEqual(selection['case'],'reference')
                         self.assertEqual(ids,{'PARK-GREY','PARK-GREEN','PARK-LIGHT','PARK-FOCAL','PARK-NEEDLE'})
                         continue
@@ -72,14 +72,14 @@ class StyleAssetCases(unittest.TestCase):
                     if selection['sheet']:
                         self.assertEqual({catalog[k]["case"] for k in ids},{selection["id"]})
                     else:
-                        self.assertEqual(style,'dark_nightscape')
+                        self.assertEqual(style,'luminous-nightscape')
                         self.assertEqual(selection["case"],"native")
                         original=profiles[style]["plant_roles"]
                         self.assertTrue(ids<=set(original["small_crowns"]+original["large_crowns"]+original["accent_crowns"]))
 
     @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
     def test_independent_park_source_and_all_seventeen_samples(self):
-        selected=select_case('modern_park',1000)
+        selected=select_case('cloudwater-park',1000)
         manifest=load(RULES.with_name(selected['catalog']))
         self.assertEqual(selected['id'],'psd/1174578184')
         self.assertEqual(len(manifest['materials']),11)
@@ -90,7 +90,7 @@ class StyleAssetCases(unittest.TestCase):
 
     @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
     def test_small_cad_board_keeps_geometry_and_reports_missing_bright_green(self):
-        case=select_case("p4_1",1000)
+        case=select_case("warm-canopy-court",1000)
         roles=(("香樟","deep"),("桂花","middle"),("朴树","light"),("银杏","gold"))
         original=[dict(handle=f"{index*12:X}",center=[index*5,0],r=20,species=name,foliage_role=tone)
                   for index,(name,tone) in enumerate(roles)]
@@ -120,7 +120,7 @@ class StyleAssetCases(unittest.TestCase):
     def test_named_style_recipe_binds_the_original_scale_case(self):
         brief=load(SKILL/"references/xincheng-print.json")
         brief["scale"]=150
-        recipe=named_recipe(SKILL/"references/xincheng-print.json","p2_2")
+        recipe=named_recipe(SKILL/"references/xincheng-print.json","woodland-pond")
         updated,summary=apply_style_recipe(brief,recipe)
         bind_board_case(updated,None,recipe)
         selection=updated["training"]["asset_selection"]
@@ -141,7 +141,7 @@ class StyleAssetCases(unittest.TestCase):
 
     def test_style_without_a_case_uses_its_native_library(self):
         brief=load(SKILL/"references/xincheng-print.json")
-        recipe=named_recipe(SKILL/"references/xincheng-print.json","暗底夜景灯光")
+        recipe=named_recipe(SKILL/"references/xincheng-print.json","暗底夜景")
         updated, summary = apply_style_recipe(brief,recipe)
         bind_board_case(updated,None,summary)
         self.assertEqual(summary["asset_case"],"native")
@@ -150,7 +150,7 @@ class StyleAssetCases(unittest.TestCase):
 
     @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
     def test_source_palette_anchors_trace_to_original_case_pixels(self):
-        selection=select_case("p2_2",150)
+        selection=select_case("woodland-pond",150)
         colors,sources=source_case_palette(selection)
         self.assertEqual(set(colors),set(sources))
         index=load(INDEX)
@@ -184,7 +184,7 @@ class StyleAssetCases(unittest.TestCase):
         self.assertIn("原板预设",guide)
 
     def test_boundaries_and_explicit_case(self):
-        style="p4_1"
+        style="warm-canopy-court"
         for scale in (None,50,100,200,250,300,600,600.1,1000,1000.1,2000,2001):
             self.assertEqual(select_case(style,scale,"one")["id"],"600-1000/one")
             self.assertEqual(select_case(style,scale)["case"],"one")
@@ -198,8 +198,8 @@ class StyleAssetCases(unittest.TestCase):
 
     @unittest.skipUnless((BUNDLE / 'trees/100-200-19.png').is_file(), "Requires the optional project reference assets")
     def test_soil_roles_ground_colors_and_seasonal_override(self):
-        style="p2_2"
-        first=select_case('p2_1',150,"one")
+        style="woodland-pond"
+        first=select_case('olive-courtyard',150,"one")
         second=select_case(style,150,"two")
         def training():
             return dict(surfaces=[dict(palette_role=r,asset="MAT-0000",tone="FFFF00") for r in ("lawn","planting","water")])
@@ -222,7 +222,7 @@ class StyleAssetCases(unittest.TestCase):
                 self.assertEqual(cfg['surfaces'][0]['asset'],cfg['surfaces'][1]['asset'])
                 self.assertEqual(sources["site_base_hex"]["role"],"SHRUB")
         ordinary=training()
-        night=select_case('dark_nightscape',250)
+        night=select_case('luminous-nightscape',250)
         apply_case(ordinary,night)
         self.assertEqual([r["native_material_role"] for r in ordinary["surfaces"]],["vegetation_night","vegetation_night","water"])
         apply_case(ordinary,dict(night,profile_materials={}))
@@ -230,7 +230,7 @@ class StyleAssetCases(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"registered planting"):
             resolve_settings({"asset_case":"two","seasonal_bindings":{"autumn":{"银杏":first["allowed"][0]}}},style,scale=150)
         terrain=dict(surfaces=[dict(source_role="PAVE-feature",asset="ignored")])
-        apply_case(terrain,select_case('p1_3',1500,"three"))
+        apply_case(terrain,select_case('muted-green-ivory',1500,"three"))
         self.assertEqual(terrain["surfaces"][0]["asset"],"CASE-1000-2000-three-pave-feature")
         apply_case(terrain,second)
         self.assertIn(terrain["surfaces"][0]["asset"],second["profile_materials"]["primary_paving"])
@@ -308,10 +308,10 @@ class StyleAssetCases(unittest.TestCase):
     def test_native_rows_for_size_and_sharpness(self):
         rows=[dict(tier="high",r=12,species="银杏",focal=True),dict(tier="mid",r=50,species="桂花",focal=True)]
         plan=dict(trees=rows,ground=[],large_cad_radius_px=42)
-        plan["settings"]=resolve_settings({"asset_case":"three"},"p1_3",scale=1500)
+        plan["settings"]=resolve_settings({"asset_case":"three"},"muted-green-ivory",scale=1500)
         set_season(plan,"summer")
         self.assertEqual([r["style_asset_id"] for r in rows],["TREE-1000-2000-4","TREE-1000-2000-3"])
-        plan["settings"]=resolve_settings({"asset_case":"one"},"p1_1",scale=1500)
+        plan["settings"]=resolve_settings({"asset_case":"one"},"watercolor-depth",scale=1500)
         for season,expected in (("summer",["13","2"]),("autumn",["15","5"])):
             set_season(plan,season)
             self.assertEqual([r["style_asset_id"] for r in rows],["TREE-1000-2000-"+v for v in expected])

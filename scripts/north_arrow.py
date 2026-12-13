@@ -3,19 +3,19 @@ import math
 
 
 PRESETS = {
-    'p1_1': '水彩笔锋',
-    'p1_2': '矩尺折角',
-    'p1_3': '纤线开环',
-    'p2_1': '月洞庭印',
-    'p2_2': '山脊等高',
-    'p3_1': '花叶叠纸',
-    'p3_2': '圆章路标',
-    'p3_3': '细叶分度',
-    'p4_1': '林叶双瓣',
-    'p4_2': '潮汐航标',
-    'p4_3': '庭院双环',
-    'dark_nightscape': '星芒夜航',
-    'modern_park': '白枝水环',
+    'watercolor-depth': '水彩笔锋',
+    'soft-canopy': '矩尺折角',
+    'muted-green-ivory': '纤线开环',
+    'olive-courtyard': '月洞庭印',
+    'woodland-pond': '山脊等高',
+    'light-leaf-border': '花叶叠纸',
+    'round-canopy-garden': '圆章路标',
+    'fine-leaf-lawn': '细叶分度',
+    'warm-canopy-court': '林叶双瓣',
+    'blue-lake-ripples': '潮汐航标',
+    'round-canopy-minimal': '庭院双环',
+    'luminous-nightscape': '星芒夜航',
+    'cloudwater-park': '白枝水环',
 }
 
 
@@ -127,31 +127,31 @@ def _motif(profile):
     def ticks(degrees, start, stop, half):
         return [[_turn(point, angle) for point in [(-half, -stop), (half, -stop), (half, -start), (-half, -start)]] for angle in degrees]
 
-    if profile == 'p1_3':
+    if profile == 'muted-green-ivory':
         add('开环', 'muted', _band(63, 2.6, 21, 339))
         add('水平刻度', 'ink', *ticks([90, 270], 51, 76, 1.6))
         add('针尖', 'ink', [(0, -78), (12, 23), (0, 8), (-12, 23)])
         add('尾点', 'accent', _arc(5, center=(0, 39)))
-    elif profile == 'p4_3':
+    elif profile == 'round-canopy-minimal':
         add('外环', 'muted', _arc(73), _arc(70))
         add('内环', 'soft', *[_band(61, 2.6, bearing+6, bearing+84) for bearing in range(0, 360, 90)])
         add('分度', 'muted', *ticks([90, 180, 270], 52, 67, 1.5))
         add('针尖', 'ink', [(0, -65), (0, 42), (-19, 9)])
         add('灰绿针翼', 'leaf', [(0, -65), (19, 9), (0, 42)])
         add('轴心', 'paper', _arc(6, center=(0, 9)))
-    elif profile == 'p4_1':
+    elif profile == 'warm-canopy-court':
         add('林缘', 'muted', _band(67, 2.8, 34, 165), _band(67, 2.8, 195, 326))
         add('针尖', 'ink', _curve((0, -78), (-8, -48), (-71, 8), (-4, 46)) + [(-8, 9)])
         add('叶翼', 'leaf', _curve((4, -65), (16, -28), (66, -1), (3, 39)))
         add('叶脉', 'ink', [(-2, 6), (2, 5), (2, 59), (-2, 59)])
         add('种点', 'accent', _arc(5.5, center=(0, 69)))
-    elif profile == 'p1_2':
+    elif profile == 'soft-canopy':
         corner = [(-63, -63), (-32, -63), (-32, -58), (-58, -58), (-58, -32), (-63, -32)]
         add('矩尺', 'muted', *[[_turn(point, angle) for point in corner] for angle in range(0, 360, 90)])
         add('轴线', 'muted', *ticks([90, 270], 40, 68, 1.6))
         add('针尖', 'ink', [(0, -71), (33, 29), (0, 10), (-33, 29)])
         add('竖标', 'accent', [(-4, 25), (4, 25), (4, 64), (-4, 64)])
-    elif profile == 'p4_2':
+    elif profile == 'blue-lake-ripples':
         add('港湾', 'muted', _band(70, 3, 26, 108), _band(70, 3, 252, 334))
         add('针尖', 'ink', [(0, -74), (-3, 13), (-38, 22)])
         add('帆影', 'water', [(4, -56), (35, 16), (4, 12)])
@@ -159,19 +159,19 @@ def _motif(profile):
             level = 35 + 17*index
             wave = _curve((-width, level), (-width*.25, level-18), (width*.25, level+18), (width, level))
             add('水纹 '+str(index+1), 'water', wave + [(point[0], point[1]+4.5) for point in wave[::-1]])
-    elif profile == 'p2_2':
+    elif profile == 'woodland-pond':
         add('等高弧', 'muted', *[_band(radius, 2.6, 125, 235, (0, -7)) for radius in (54, 67, 80)])
         add('针尖', 'ink', [(0, -75), (51, 24), (0, -15), (-51, 24)])
         add('次峰', 'accent', [(0, -5), (28, 18), (0, 10), (-28, 18)])
         add('基点', 'ink', _arc(4.5, center=(0, 29)))
-    elif profile == 'p2_1':
+    elif profile == 'olive-courtyard':
         add('月洞', 'ink', _arc(73), _arc(70))
         add('回纹', 'muted', *[_band(64, 2.4, bearing+8, bearing+82) for bearing in range(0, 360, 90)])
         add('东西刻线', 'muted', *ticks([90, 270], 42, 66, 1.5))
         add('针尖', 'ink', [(0, -65), (11, -7), (36, 1), (10, 6), (0, 31), (-10, 6), (-36, 1), (-11, -7)])
         add('朱印', 'accent', [(-9, 40), (9, 40), (9, 58), (-9, 58)])
         add('印心', 'paper', [(-4, 44), (-1, 44), (-1, 51), (4, 51), (4, 54), (-4, 54)])
-    elif profile == 'p1_1':
+    elif profile == 'watercolor-depth':
         add('淡洗', 'soft', _arc(56, center=(-7, 5)))
         for index, (start, end) in enumerate(((38, 206), (217, 314))):
             outer = _arc(70, start, end)
@@ -181,28 +181,28 @@ def _motif(profile):
         add('针尖', 'ink', [(0, -78), (-4, 12), (-30, 36), (-25, 19), (-17, -5)])
         add('笔锋', 'leaf', [(3, -62), (13, -19), (29, 32), (1, 11)])
         add('点彩', 'accent', _arc(6, center=(56, -47)), _arc(3, center=(67, -56)))
-    elif profile == 'p3_1':
+    elif profile == 'light-leaf-border':
         add('衬纸', 'soft', [(-67, -21), (35, -49), (62, 42), (-35, 64)])
         add('色纸', 'accent', [(11, -64), (61, 46), (9, 27), (-30, 60)])
         add('针尖', 'ink', [(0, -78), (28, 24), (-3, 9), (-51, 45)])
         add('折面', 'paper', [(0, -59), (-3, 4), (-28, 22)])
-    elif profile == 'p3_2':
+    elif profile == 'round-canopy-garden':
         add('圆章', 'ink', _arc(71))
         add('针尖', 'paper', [(0, -53), (36, 31), (0, 14), (-36, 31)])
         add('定位点', 'accent', _arc(8, center=(0, 39)))
-    elif profile == 'p3_3':
+    elif profile == 'fine-leaf-lawn':
         add('半环', 'muted', _band(70, 2.4, 31, 145), _band(70, 2.4, 215, 329))
         add('刻度', 'muted', *ticks(range(45,360,45), 57, 67, 1.4))
         add('针尖', 'ink', [(0,-79),(0,48),(-16,12)])
         add('红叶', 'accent', [(3,-54),(18,12),(3,44)])
-    elif profile == 'modern_park':
+    elif profile == 'cloudwater-park':
         add('池岸', 'water', _band(74, 4, 24, 336))
         add('绿岛', 'leaf', _arc(56, center=(0,4)))
         add('针尖', 'ink', [(0,-78),(17,2),(0,-9),(-17,2)])
         add('白枝', 'paper', [(-2,-23),(2,-23),(2,51),(-2,51)],
             *[[(side*2,level),(side*span,level-24),(side*span,level-20),(side*2,level+5)]
               for level,span in ((12,28),(29,44),(45,30)) for side in (-1,1)])
-    elif profile == 'dark_nightscape':
+    elif profile == 'luminous-nightscape':
         add('星轨', 'muted', _band(63, 2.4, 18, 342))
         add('星位', 'accent', *[_arc(3.2, center=_turn((0, -74), bearing)) for bearing in range(30, 360, 30)])
         add('星芒', 'ink', [(0, -22), (11, -6), (54, 0), (10, 7), (0, 49), (-10, 7), (-54, 0), (-11, -6)])

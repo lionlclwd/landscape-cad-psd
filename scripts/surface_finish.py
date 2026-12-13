@@ -142,22 +142,22 @@ def relief(profile, domain, box, ppm, dpi, edge):
 
     if domain=='water' and not FINISHES[profile]['water_rms']:
         return -.60*edge**5
-    if profile=='p1_3' and domain=='lawn':
+    if profile=='muted-green-ivory' and domain=='lawn':
         return -.11*edge**3
     cloud = pattern(3.8, 3.2, 7)
     if domain == 'lawn':
         paper = _noise(box, (grain, grain), 19)
-        if profile == 'dark_nightscape':
+        if profile == 'luminous-nightscape':
             return .039*pattern(.16,.24,17) + .04*cloud + .014*paper + .056*edge
-        if profile=='modern_park':
+        if profile=='cloudwater-park':
             return .067*cloud + .047*pattern(.24,.31,17) + .026*paper - .19*edge
-        if profile=='p3_3':
+        if profile=='fine-leaf-lawn':
             return .048*pattern(.26,4,81) + .012*paper - .084*edge
-        if profile=='p3_2':
+        if profile=='round-canopy-garden':
             return .035*cloud + .065*pattern(.21,.26,17) + .044*paper - .10*edge
         return .021*cloud + .014*paper - .096*edge
     if domain == 'water':
-        if profile!='dark_nightscape':
+        if profile!='luminous-nightscape':
             return .024*cloud - .36*edge**3
         ripple = pattern(1.15, .105, 62)
         streak = pattern(3.4, .38, 88)

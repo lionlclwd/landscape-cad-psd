@@ -111,6 +111,7 @@
     "landscape_doctor",
     "landscape_list_styles",
     "landscape_select_style",
+    "landscape_validate_preset",
     "landscape_classify_cad",
     "landscape_prepare_cad",
     "landscape_inspect_psd",

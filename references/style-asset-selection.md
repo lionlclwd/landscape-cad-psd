@@ -8,12 +8,12 @@
 
 | 原图 | 原板标示 | 第一列 | 第二列 | 第三列 |
 | --- | --- | --- | --- | --- |
-| 图 1 | 1000–2000 | `p1_1` 水彩虚实 | `p1_2` 柔冠灰铺 | `p1_3` 灰绿米白 |
-| 图 2 | 100–200 | `p2_1` 橄榄庭园 | `p2_2` 林下青潭 | 无 |
-| 图 3 | 300–600 | `p3_1` 浅叶花境 | `p3_2` 圆冠碧园 | `p3_3` 细叶条坪 |
-| 图 4 | 600–1000 | `p4_1` 团冠暖庭 | `p4_2` 湖蓝涟漪 | `p4_3` 圆冠留白 |
+| 图 1 | 1000–2000 | `watercolor-depth` 水彩虚实 | `soft-canopy` 柔冠灰铺 | `muted-green-ivory` 灰绿米白 |
+| 图 2 | 100–200 | `olive-courtyard` 橄榄庭园 | `woodland-pond` 林下青潭 | 无 |
+| 图 3 | 300–600 | `light-leaf-border` 浅叶花境 | `round-canopy-garden` 圆冠碧园 | `fine-leaf-lawn` 细叶条坪 |
+| 图 4 | 600–1000 | `warm-canopy-court` 团冠暖庭 | `blue-lake-ripples` 湖蓝涟漪 | `round-canopy-minimal` 圆冠留白 |
 
-仅保留原 `dark_nightscape` 夜景。另加 `modern_park` 现代公园 · 云水白枝，来源为用户的 1174578184 分层 PSD，包含 5 个树冠、1 份白枝、3 级绿地、4 份水面和 4 份铺装；按图面功能调用，不要求每个项目用尽全部样本。[独立素材表](modern-park-preset.json)
+仅保留原 `luminous-nightscape` 夜景。另加 `cloudwater-park` 云水白枝，来源为用户的 1174578184 分层 PSD，包含 5 个树冠、1 份白枝、3 级绿地、4 份水面和 4 份铺装；按图面功能调用，不要求每个项目用尽全部样本。[独立素材表](modern-park-preset.json)
 
 图 1 第一、三列和图 2 第二列缺 LAWN，用同列 SHRUB。图 1 三列、图 3 第一及第三列、图 4 第一及第三列为静水，保留平涂和岸线层次，不额外加整面波纹。底纹校样和主次渲染分开核对。[整图焦点](visual-hierarchy.md#整图焦点与红线外)
 
@@ -33,7 +33,7 @@
 | 1000–2000 | TWO | 柔边单冠 | 灌木、草坪、普通铺装、特色铺装、墙、水体 |
 | 1000–2000 | THREE | 大树冠、小树冠分别成行 | 灌木、普通铺装、特色铺装、墙、水体 |
 
-例如，`p2_1` 用 CASE ONE 的乔木图层 19、22；`p2_2` 用 CASE TWO 的乔木图层 4、6。后者的图层 3 是 `TREE (Background)`，图层 10 是 `BAMBOO`。两者按树群面或竹丛定位，单株统计只使用 `TREE` 行内已核读的独立素材。图层编号采用 PSD 自底向上的零基索引，分组内用路径标出。[用户给的 100–200 原板](<../../PSD/小清新彩色平面树/SCALE 100-200.JPG>)
+例如，`olive-courtyard` 用 CASE ONE 的乔木图层 19、22；`woodland-pond` 用 CASE TWO 的乔木图层 4、6。后者的图层 3 是 `TREE (Background)`，图层 10 是 `BAMBOO`。两者按树群面或竹丛定位，单株统计只使用 `TREE` 行内已核读的独立素材。图层编号采用 PSD 自底向上的零基索引，分组内用路径标出。[用户给的 100–200 原板](<../../PSD/小清新彩色平面树/SCALE 100-200.JPG>)
 
 ## 出图时怎样调用
 
@@ -50,7 +50,7 @@
 
 ```powershell
 $py = '..\.venv\Scripts\python.exe'
-& $py scripts\select_landscape_style.py p2_2 --scale 150 --recipe-out "$env:TEMP\彩平150-原板右列.json"
+& $py scripts\select_landscape_style.py woodland-pond --scale 150 --recipe-out "$env:TEMP\彩平150-原板右列.json"
 & $py scripts\verify_style_cases.py
 ```
 

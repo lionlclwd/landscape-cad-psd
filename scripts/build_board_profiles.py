@@ -10,17 +10,17 @@ from style_asset_cases import BUNDLE, INDEX, RULES, SKILL, load
 
 
 BOARD_ART = {
-    'p1_1': ('水彩虚实', '浅灰城市底、清晰与虚化两档树冠，透白黄绿笔触和静青水面。', '水彩 淡彩 留白 低饱和 浅底 虚化冠 竞赛', 'watercolor_soft_wash', 'EEEEEE', 'AC793C', .26, 3.2),
-    'p1_2': ('柔冠灰铺', '柔边单冠、黄橄榄细粒草地、暖灰硬地和炭灰特色铺装。', '柔冠 暖灰 灰铺 街道 硬景 城市广场', 'modular_stone_textured', 'CBC4BA', '817C35', .55, 2.2),
-    'p1_3': ('灰绿米白', '大小分级的灰绿圆冠，米白与浅米黄铺装，整块灰蓝静水。', '米白 灰绿 圆冠 建筑 浅底 简约 扁平', 'flat_vector_clean', 'F7F4EC', '718454', .44, 1.8),
-    'p2_1': ('橄榄庭园', '橄榄深浅单株与草毡分层，黄绿短草与亮蓝池水。', '庭园 庭院 橄榄 花园 细部 小尺度 写实', 'photorealistic_textured', 'EDE9E2', 'B58D37', .58, 2.7),
-    'p2_2': ('林下青潭', '柔边透叠树冠，青绿林底与蓝绿水光，竹丛只用于有依据的种植面。', '林下 青潭 山林 竹林 山地 拼贴 山水', 'watercolor_soft_wash', 'DCDBD5', '4A765C', .34, 5.5),
-    'p3_1': ('浅叶花境', '浅叶与暖叶穿插，黄绿花境草毡，深蓝静池与灰石材对比。', '浅叶 花境 暖叶 花带 黄绿 花坛', 'photorealistic_textured', 'C4C1B9', 'AA4759', .41, 2.6),
-    'p3_2': ('圆冠碧园', '叠色圆冠和多级绿色草坪，浅米石路衬托亮蓝碎波。', '圆冠 拼贴 碧园 公园 园林 喷泉 鲜绿', 'collage_graphic', 'DFD3B5', '927744', .36, 2.4),
-    'p3_3': ('细叶条坪', '红褐暖冠和通透细叶并置，纵向修剪纹、灰铺与靛蓝镜水。', '细叶 红叶 条纹 条坪 入口 建筑 广场', 'minimalist_matte_paper', 'D4D3CF', '8A5346', .32, 1.7),
-    'p4_1': ('团冠暖庭', '亮绿、深绿、灰绿与金黄团冠，细粒绿地、暖米路面和灰蓝静水。', '住宅 浓绿 团冠 暖庭 小区 灰绿 实景 公园', 'photorealistic_textured', 'E1D6B3', '997338', .43, 2.0),
-    'p4_2': ('湖蓝涟漪', '疏透深冠和橙红点景，明亮短草、深色灌丛与钴蓝环波。', '滨水 生态 湖蓝 涟漪 湖景 写实 水岸 湖畔', 'photorealistic_textured', 'D4CAC4', 'BE542A', .57, 2.5),
-    'p4_3': ('圆冠留白', '图解圆冠、柔黄绿草坪，白色曲线园路衬托暗青水面。', '图解 留白 小清新 矢量 扁平 曲线 建筑', 'flat_vector_clean', 'E5E2D6', 'C66E36', .48, 1.6),
+    'watercolor-depth': ('水彩虚实', '浅灰城市底、清晰与虚化两档树冠，透白黄绿笔触和静青水面。', '水彩 淡彩 留白 低饱和 浅底 虚化冠 竞赛', 'watercolor_soft_wash', 'EEEEEE', 'AC793C', .26, 3.2),
+    'soft-canopy': ('柔冠灰铺', '柔边单冠、黄橄榄细粒草地、暖灰硬地和炭灰特色铺装。', '柔冠 暖灰 灰铺 街道 硬景 城市广场', 'modular_stone_textured', 'CBC4BA', '817C35', .55, 2.2),
+    'muted-green-ivory': ('灰绿米白', '大小分级的灰绿圆冠，米白与浅米黄铺装，整块灰蓝静水。', '米白 灰绿 圆冠 建筑 浅底 简约 扁平', 'flat_vector_clean', 'F7F4EC', '718454', .44, 1.8),
+    'olive-courtyard': ('橄榄庭园', '橄榄深浅单株与草毡分层，黄绿短草与亮蓝池水。', '庭园 庭院 橄榄 花园 细部 小尺度 写实', 'photorealistic_textured', 'EDE9E2', 'B58D37', .58, 2.7),
+    'woodland-pond': ('林下青潭', '柔边透叠树冠，青绿林底与蓝绿水光，竹丛只用于有依据的种植面。', '林下 青潭 山林 竹林 山地 拼贴 山水', 'watercolor_soft_wash', 'DCDBD5', '4A765C', .34, 5.5),
+    'light-leaf-border': ('浅叶花境', '浅叶与暖叶穿插，黄绿花境草毡，深蓝静池与灰石材对比。', '浅叶 花境 暖叶 花带 黄绿 花坛', 'photorealistic_textured', 'C4C1B9', 'AA4759', .41, 2.6),
+    'round-canopy-garden': ('圆冠碧园', '叠色圆冠和多级绿色草坪，浅米石路衬托亮蓝碎波。', '圆冠 拼贴 碧园 公园 园林 喷泉 鲜绿', 'collage_graphic', 'DFD3B5', '927744', .36, 2.4),
+    'fine-leaf-lawn': ('细叶条坪', '红褐暖冠和通透细叶并置，纵向修剪纹、灰铺与靛蓝镜水。', '细叶 红叶 条纹 条坪 入口 建筑 广场', 'minimalist_matte_paper', 'D4D3CF', '8A5346', .32, 1.7),
+    'warm-canopy-court': ('团冠暖庭', '亮绿、深绿、灰绿与金黄团冠，细粒绿地、暖米路面和灰蓝静水。', '住宅 浓绿 团冠 暖庭 小区 灰绿 实景 公园', 'photorealistic_textured', 'E1D6B3', '997338', .43, 2.0),
+    'blue-lake-ripples': ('湖蓝涟漪', '疏透深冠和橙红点景，明亮短草、深色灌丛与钴蓝环波。', '滨水 生态 湖蓝 涟漪 湖景 写实 水岸 湖畔', 'photorealistic_textured', 'D4CAC4', 'BE542A', .57, 2.5),
+    'round-canopy-minimal': ('圆冠留白', '图解圆冠、柔黄绿草坪，白色曲线园路衬托暗青水面。', '图解 留白 小清新 矢量 扁平 曲线 建筑', 'flat_vector_clean', 'E5E2D6', 'C66E36', .48, 1.6),
 }
 
 PARK_TILES = {
@@ -93,7 +93,7 @@ def park_catalog():
         item['median'] = median(directory/item['file'])
         item['case'] = 'psd/1174578184'
         item['category'] = key
-    manifest['name'] = '现代公园 · 云水白枝'
+    manifest['name'] = '云水白枝'
     manifest['ground_samples'] = {}
     for role, key in [('planting_hex','PARK-GROUND-2'), ('site_base_hex','PARK-GROUND-3')]:
         record=manifest['materials'][key]
@@ -114,7 +114,7 @@ def park_catalog():
 def compile_profiles():
     path = RULES.with_name('style-profiles.json')
     data = json.loads(path.read_text('utf8'))
-    night, = [row for row in data['profiles'] if row['id']=='dark_nightscape']
+    night, = [row for row in data['profiles'] if row['id']=='luminous-nightscape']
     rules = load(RULES)
     index = load(INDEX)
     profiles = []
@@ -159,7 +159,7 @@ def compile_profiles():
               ('planting_hex','PARK-GROUND-2'),('water_hex','PARK-WATER'),('paving_hex','PARK-PLAZA'),('warm_paving_hex','PARK-PATH')]}
     regular = ['PARK-GREEN','PARK-LIGHT','PARK-GREY']
     description = '现代公园原图。三阶草坪、蓝灰云纹池水与白色枝脉，灰色错缝广场和碎石园路。'
-    profiles.append(dict(id='modern_park',name=park['name'],aliases=['现代公园','云水白枝','1174578184','现代公园原板','公园PSD','modern_park'],
+    profiles.append(dict(id='cloudwater-park',name=park['name'],aliases=['现代公园','云水白枝','1174578184','现代公园原板','公园PSD','cloudwater-park'],
                          axis='render_medium',match_phrases=['现代公园','白枝','白色枝脉','云纹池水','现代彩平图'],
                          visual_direction=description,prompt=description,prompt_cues=[description],source_id='psd/1174578184',
                          catalog='modern-park-preset.json',catalog_sha256=fingerprint,image_signature=descriptor,

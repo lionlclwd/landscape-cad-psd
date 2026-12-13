@@ -230,7 +230,7 @@ class AestheticSystemTests(unittest.TestCase):
             cmd_paving = [
                 sys.executable,
                 str(SKILL / "scripts" / "select_landscape_style.py"),
-                "p1_3",
+                "muted-green-ivory",
                 "--brand-color",
                 "paving=#334455",
                 "--forbid-color",
@@ -269,7 +269,7 @@ class AestheticSystemTests(unittest.TestCase):
             forbidden_colors=forbidden,
         )
         recipe = {
-            "base_profile_id": "p1_3",
+            "base_profile_id": "muted-green-ivory",
             "axis_composition": {"texture_mode": "minimalist_matte_paper"},
             "target_palette": {
                 "paper_bg_hex": {"active_hex": "F7F7F3"},
@@ -320,7 +320,7 @@ class AestheticSystemTests(unittest.TestCase):
             forbidden_colors=parse_forbidden_colors(["#E1DCCB", "#DBC3A0", "#C8CD8C"]),
         )
         paving_recipe = {
-            "base_profile_id": "p1_3",
+            "base_profile_id": "muted-green-ivory",
             "axis_composition": {"texture_mode": "minimalist_matte_paper"},
             "target_palette": {
                 "paper_bg_hex": {"active_hex": "F7F7F3"},
@@ -469,10 +469,10 @@ class AestheticSystemTests(unittest.TestCase):
         brief = json.loads(brief_path.read_text(encoding="utf-8"))
         profiles = json.loads((SKILL / "references" / "style-profiles.json").read_text(encoding="utf-8"))["profiles"]
         pale_accent_profiles = {
-            "p4_3",
-            "p1_1",
-            "p1_3",
-            "p4_2",
+            "round-canopy-minimal",
+            "watercolor-depth",
+            "muted-green-ivory",
+            "blue-lake-ripples",
         }
         seen = set()
         for profile in profiles:
@@ -627,10 +627,10 @@ class AestheticSystemTests(unittest.TestCase):
 
     def test_real_boards_pass_when_present(self):
         batches = [
-            (SKILL.parent / "验证结果" / "草坪叠加终校", ("意向参考版", "暗底夜景灯光")),
+            (SKILL.parent / "验证结果" / "草坪叠加终校", ("意向参考版", "暗底夜景")),
             (
                 SKILL.parent / "验证结果" / "美学融合终校",
-                ("意向参考版", "扁平小清新矢量", "暗底夜景灯光", "自定义品牌约束"),
+                ("意向参考版", "扁平小清新矢量", "暗底夜景", "自定义品牌约束"),
             ),
         ]
         for root, style_names in batches:

@@ -13,8 +13,8 @@
   "plant_catalog": "../../分析成果/植物素材/assets.json",
   "profiles": [
     {
-      "id": "p1_1",
-      "name": "图1-1 · 水彩虚实",
+      "id": "watercolor-depth",
+      "name": "水彩虚实",
       "aliases": [
         "图1第1列",
         "图1 CASE ONE",
@@ -23,7 +23,7 @@
         "图一第一列",
         "1000-2000/one",
         "同源水彩清晰与虚化冠",
-        "p1_1"
+        "watercolor-depth"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -108,8 +108,8 @@
       }
     },
     {
-      "id": "p1_2",
-      "name": "图1-2 · 柔冠灰铺",
+      "id": "soft-canopy",
+      "name": "柔冠灰铺",
       "aliases": [
         "图1第2列",
         "图1 CASE TWO",
@@ -118,7 +118,7 @@
         "图一第二列",
         "1000-2000/two",
         "柔边单冠与灰调铺装",
-        "p1_2"
+        "soft-canopy"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -199,8 +199,8 @@
       }
     },
     {
-      "id": "p1_3",
-      "name": "图1-3 · 灰绿米白",
+      "id": "muted-green-ivory",
+      "name": "灰绿米白",
       "aliases": [
         "图1第3列",
         "图1 CASE THREE",
@@ -209,7 +209,7 @@
         "图一第三列",
         "1000-2000/three",
         "灰绿分级圆冠与米白硬地",
-        "p1_3"
+        "muted-green-ivory"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -291,8 +291,8 @@
       }
     },
     {
-      "id": "p2_1",
-      "name": "图2-1 · 橄榄庭园",
+      "id": "olive-courtyard",
+      "name": "橄榄庭园",
       "aliases": [
         "图2第1列",
         "图2 CASE ONE",
@@ -301,7 +301,7 @@
         "图二第一列",
         "100-200/one",
         "深浅橄榄绿庭园",
-        "p2_1"
+        "olive-courtyard"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -395,8 +395,8 @@
       }
     },
     {
-      "id": "p2_2",
-      "name": "图2-2 · 林下青潭",
+      "id": "woodland-pond",
+      "name": "林下青潭",
       "aliases": [
         "图2第2列",
         "图2 CASE TWO",
@@ -405,7 +405,7 @@
         "图二第二列",
         "100-200/two",
         "柔边树冠与林下拼贴",
-        "p2_2"
+        "woodland-pond"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -493,8 +493,8 @@
       }
     },
     {
-      "id": "p3_1",
-      "name": "图3-1 · 浅叶花境",
+      "id": "light-leaf-border",
+      "name": "浅叶花境",
       "aliases": [
         "图3第1列",
         "图3 CASE ONE",
@@ -503,7 +503,7 @@
         "图三第一列",
         "300-600/one",
         "浅叶自然花境",
-        "p3_1"
+        "light-leaf-border"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -588,8 +588,8 @@
       }
     },
     {
-      "id": "p3_2",
-      "name": "图3-2 · 圆冠碧园",
+      "id": "round-canopy-garden",
+      "name": "圆冠碧园",
       "aliases": [
         "图3第2列",
         "图3 CASE TWO",
@@ -598,7 +598,7 @@
         "图三第二列",
         "300-600/two",
         "圆冠拼贴公园",
-        "p3_2"
+        "round-canopy-garden"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -688,8 +688,8 @@
       }
     },
     {
-      "id": "p3_3",
-      "name": "图3-3 · 细叶条坪",
+      "id": "fine-leaf-lawn",
+      "name": "细叶条坪",
       "aliases": [
         "图3第3列",
         "图3 CASE THREE",
@@ -698,7 +698,7 @@
         "图三第三列",
         "300-600/three",
         "细叶写实与斑驳暖冠",
-        "p3_3"
+        "fine-leaf-lawn"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -782,8 +782,8 @@
       }
     },
     {
-      "id": "p4_1",
-      "name": "图4-1 · 团冠暖庭",
+      "id": "warm-canopy-court",
+      "name": "团冠暖庭",
       "aliases": [
         "图4第1列",
         "图4 CASE ONE",
@@ -792,7 +792,7 @@
         "图四第一列",
         "600-1000/one",
         "浓绿团冠与暖色点景",
-        "p4_1"
+        "warm-canopy-court"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -881,8 +881,8 @@
       }
     },
     {
-      "id": "p4_2",
-      "name": "图4-2 · 湖蓝涟漪",
+      "id": "blue-lake-ripples",
+      "name": "湖蓝涟漪",
       "aliases": [
         "图4第2列",
         "图4 CASE TWO",
@@ -891,7 +891,7 @@
         "图四第二列",
         "600-1000/two",
         "通透写实滨水树冠",
-        "p4_2"
+        "blue-lake-ripples"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -978,8 +978,8 @@
       }
     },
     {
-      "id": "p4_3",
-      "name": "图4-3 · 圆冠留白",
+      "id": "round-canopy-minimal",
+      "name": "圆冠留白",
       "aliases": [
         "图4第3列",
         "图4 CASE THREE",
@@ -988,7 +988,7 @@
         "图四第三列",
         "600-1000/three",
         "图解圆冠与建筑留白",
-        "p4_3"
+        "round-canopy-minimal"
       ],
       "axis": "render_medium",
       "match_phrases": [
@@ -1074,8 +1074,8 @@
       }
     },
     {
-      "id": "dark_nightscape",
-      "name": "暗底夜景灯光",
+      "id": "luminous-nightscape",
+      "name": "暗底夜景",
       "axis": "render_medium",
       "evidence_status": "industry_template_pending_live_case",
       "aliases": [
@@ -1200,19 +1200,19 @@
         ],
         "warm_paving_hex": "3F484F"
       },
-      "prompt": "生成暗底夜景灯光风格景观彩平。采用深炭灰/深藏青基底，沿 CAD 道路、广场、水岸与节点构筑物施加清晰的暖黄与青蓝发光层次，压暗周边现状并反白图例标注，确保夜景主题醒目且全部 CAD 几何严格一致。",
+      "prompt": "生成暗底夜景风格景观彩平。采用深炭灰/深藏青基底，沿 CAD 道路、广场、水岸与节点构筑物施加清晰的暖黄与青蓝发光层次，压暗周边现状并反白图例标注，确保夜景主题醒目且全部 CAD 几何严格一致。",
       "source_id": "native/night"
     },
     {
-      "id": "modern_park",
-      "name": "现代公园 · 云水白枝",
+      "id": "cloudwater-park",
+      "name": "云水白枝",
       "aliases": [
         "现代公园",
         "云水白枝",
         "1174578184",
         "现代公园原板",
         "公园PSD",
-        "modern_park"
+        "cloudwater-park"
       ],
       "axis": "render_medium",
       "match_phrases": [

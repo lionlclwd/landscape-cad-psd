@@ -290,19 +290,19 @@
     }
   },
   "profile_default_strategy": {
-    "p1_1": "analogous_driven",
-    "p1_2": "accent_driven",
-    "p1_3": "accent_driven",
-    "p2_1": "analogous_driven",
-    "p2_2": "theme_driven",
-    "p3_1": "accent_driven",
-    "p3_2": "theme_driven",
-    "p3_3": "accent_driven",
-    "p4_1": "theme_driven",
-    "p4_2": "complementary_driven",
-    "p4_3": "analogous_driven",
-    "modern_park": "theme_driven",
-    "dark_nightscape": "complementary_driven"
+    "watercolor-depth": "analogous_driven",
+    "soft-canopy": "accent_driven",
+    "muted-green-ivory": "accent_driven",
+    "olive-courtyard": "analogous_driven",
+    "woodland-pond": "theme_driven",
+    "light-leaf-border": "accent_driven",
+    "round-canopy-garden": "theme_driven",
+    "fine-leaf-lawn": "accent_driven",
+    "warm-canopy-court": "theme_driven",
+    "blue-lake-ripples": "complementary_driven",
+    "round-canopy-minimal": "analogous_driven",
+    "cloudwater-park": "theme_driven",
+    "luminous-nightscape": "complementary_driven"
   },
   "reference_roles": {
     "palette": {

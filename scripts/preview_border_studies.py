@@ -91,7 +91,7 @@ def main():
         recipe=Path(tmp)/"studies.json"
         save_json(recipe,cfg)
         run(parser().parse_args([str(a.boundary),str(cad),"--options",str(recipe),"--workers","4"]))
-    case=select_case("p2_2",200)
+    case=select_case("woodland-pond",200)
     tile=Image.open(BUNDLE/read_json(INDEX)["tiles"][case["roles"]["SHRUB"]["tile"]]["file"]).convert("RGB")
     tones=["#"+v for v in case_strata(tile)]
     sheet=Image.new("RGB",(2100,1575),"#FBFAF6")

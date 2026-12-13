@@ -597,7 +597,7 @@ def match_image_styles(features, data):
             cues.append("architectural_paving_linework")
         evaluations["urban_hardscape"] = (score, cues)
 
-    # New v4 render_medium styles: dark_nightscape, editorial_collage, flat_fresh_vector, watercolor_handdrawn
+    # New v4 render_medium styles: luminous-nightscape, editorial_collage, flat_fresh_vector, watercolor_handdrawn
     if dark_ratio >= 0.26 and brightness <= 0.46 and total_green < 0.08 and 0.01 <= glow_ratio <= 0.26:
         score = 0.0
         cues = []
@@ -613,7 +613,7 @@ def match_image_styles(features, data):
         if edge_density >= 0.14:
             score += 0.8
             cues.append("crisp_white_night_plan_linework")
-        evaluations["dark_nightscape"] = (score, cues)
+        evaluations["luminous-nightscape"] = (score, cues)
 
     if brightness >= 0.80 and saturation <= 0.07 and neutral >= 0.84 and (pastel_families >= 3 or (flat_fill >= 0.42 and soft_pastel_warm >= 0.03)):
         score = 0.0
@@ -1021,8 +1021,8 @@ def build_replication_recipe(
         "contact_alpha": contact_alpha,
         "cast_blur_px": shadow_blur_px,
         "contact_blur_px": round(shadow_blur_px * 1.25, 2),
-        "cast_color_hex": "1B2228" if render_owner["id"] == "dark_nightscape" else "2B3A1E",
-        "contact_color_hex": "242D35" if render_owner["id"] == "dark_nightscape" else "26361A",
+        "cast_color_hex": "1B2228" if render_owner["id"] == "luminous-nightscape" else "2B3A1E",
+        "contact_color_hex": "242D35" if render_owner["id"] == "luminous-nightscape" else "26361A",
         "blend_mode": "multiply",
     }
     surface_palette_overrides = {

@@ -4,6 +4,12 @@
 
 An open Agent Skill for landscape CAD and Photoshop workflows. Use the same repository through Agent Skills, local MCP, a JSON CLI, or Python. Raster-to-CAD conversion uses a reviewed object registration and produces an editable DXF, overlay and audit report.
 
+## 选择彩平风格 / Choose a preset
+
+查看 13 套内置预设的配图和统一 ID，选好后可用名称或 ID 调用。[选样图册](references/style-gallery.md)
+
+可将自己的色板、投影和线宽保存成项目 JSON，在其他项目复用。[自定义预设](references/custom-style-presets.md)
+
 ## 安装 / Install
 
 ```bash

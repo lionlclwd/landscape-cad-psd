@@ -1,0 +1,20 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "campus-sage",
+  "name": "校园灰绿",
+  "base_style": "muted-green-ivory",
+  "palette": {
+    "paper_bg": "#FAF8F1",
+    "site_base": "#ACBA91",
+    "planting": "#667C53",
+    "paving": "#DDD0BF",
+    "water": "#7298A1",
+    "accent": "#8F543C"
+  },
+  "shadow": {
+    "opacity": 0.32,
+    "blur_px": 2.4
+  },
+  "linework_scale": 0.9
+}

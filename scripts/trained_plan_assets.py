@@ -670,8 +670,12 @@ def material_pixels(source,rule,objects,cutouts,px_per_m):
         uniform=original_case and all(low==high for low,high in tile.getextrema())
         width=max(4,round(px_per_m*rule['display_repeat_m']))
         tile=tile.resize((width,max(4,round(width*tile.height/tile.width))),Image.Resampling.LANCZOS)
-    if rule.get('tone') and not original_case:
-        rgb=np.asarray(tile,dtype=np.float32);target=bytes.fromhex(rule['tone']);rgb=(rgb-rgb.mean(axis=(0,1)))*rule.get('contrast',1)+np.asarray(list(target));tile=Image.fromarray(np.clip(rgb,0,255).astype('uint8'))
+    tone = rule.get("custom_tone") or (rule.get("tone") if not original_case else None)
+    if tone:
+        rgb = np.asarray(tile, dtype=np.float32)
+        target = np.asarray(list(bytes.fromhex(tone)))
+        rgb = (rgb - rgb.mean(axis=(0, 1))) * rule.get("contrast", 1) + target
+        tile = Image.fromarray(np.clip(rgb, 0, 255).astype("uint8"))
     tw,th=tile.size
     anchor_x,anchor_y=rule.get('texture_anchor_px',(0,0))
     registered=(x-anchor_x,y-anchor_y,r-anchor_x,b-anchor_y)
@@ -745,6 +749,9 @@ def material_worker(task):
 
 def material_tasks(cfg, geom, library, out, *, domains=None):
     tasks={};scale=cfg['dpi']/25.4*1000/cfg['scale']
+    custom_palette = cfg["training"].get("custom_surface_palette", {})
+    custom_roles = {"lawn": "site_base", "site": "site_base", "shade": "planting",
+                    "planting": "planting", "water": "water", "stone": "paving", "sand": "warm_paving"}
     for ix,rule in enumerate(cfg['training']['surfaces']):
         if rule.get('finish_opacity')==0 or rule.get('case_flat_fill') or (not rule.get('case_role') and cfg.get('presentation') and rule.get('palette_role') in ('lawn','shade','water')):
             continue
@@ -771,6 +778,9 @@ def material_tasks(cfg, geom, library, out, *, domains=None):
             exclusions = list({item['name']:item for item in [*exclusions, *barriers]}.values())
         if rule.get('original_turf_tile'):
             rule.setdefault('texture_anchor_px',list(map(round, cfg.get('map_offset', (0, 0)))))
+        tone = custom_palette.get(custom_roles.get(rule.get("palette_role")))
+        if tone and not rule.get("role"):
+            rule = dict(rule, custom_tone=tone)
         tasks[rule['name']]=(library['materials'][rule['asset']]['path'],rule,selected,exclusions,scale,out/f'material-{ix:02d}.png')
     return tasks
 

@@ -975,8 +975,8 @@
         "collage_stipple_strength": 0.0
       }
     },
-    "dark_nightscape": {
-      "name": "暗底夜景灯光",
+    "luminous-nightscape": {
+      "name": "暗底夜景",
       "reference_case_id": "MOO-5b758d4974ac",
       "reference_title": "山溪树屋 · 阿那亚崇礼户外儿童空间 / 喜随设计",
       "intention_benchmarks": [

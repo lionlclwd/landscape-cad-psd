@@ -109,12 +109,12 @@ class PlantingTests(unittest.TestCase):
 
     @unittest.skipUnless((SKILL.parent / '分析成果/植物素材/assets.json').is_file(), "Requires the optional project reference assets")
     def test_recipe_axes_and_individual_original_pixels(self):
-        recipe={"axis_composition":{"site_domain":"lush_realistic_park","render_medium":"p1_1"},
+        recipe={"axis_composition":{"site_domain":"lush_realistic_park","render_medium":"watercolor-depth"},
                 "palette_overrides":{"sites":"000000","planting":"FFFFFF"}}
         s=project_settings(dict(beds=["A"],tree_count=7),self.cfg,self.brief,recipe)
-        self.assertEqual((s["style"],s["style_palette"]["profile"]),("lush_realistic_park","p1_1"))
+        self.assertEqual((s["style"],s["style_palette"]["profile"]),("lush_realistic_park","watercolor-depth"))
         profiles=json.loads((SKILL/"references/style-profiles.json").read_text("utf8"))["profiles"]
-        medium=next(p for p in profiles if p["id"]=="p1_1")["render_preset"]
+        medium=next(p for p in profiles if p["id"]=="watercolor-depth")["render_preset"]
         self.assertEqual(s["style_palette"]["swatches"],ground_palette(s["style_palette"]["asset_case"],medium,separate=True)[0])
         self.assertNotEqual(s['style_palette']['swatches']['planting_hex'],s['style_palette']['swatches']['site_base_hex'])
         with self.assertRaisesRegex(ValueError,"conflicts"):

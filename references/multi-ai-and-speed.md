@@ -55,13 +55,13 @@
   --dxf "<source.dxf>" `
   --brief "<brief.json>" `
   --work "<fresh-work-dir>" --delivery "<fresh-delivery-dir>" `
-  --style p4_3 --profile balanced
+  --style round-canopy-minimal --profile balanced
 
 # 3. 多风格流水线批量出图
 ./scripts/run_skill.ps1 render-batch `
   --source-job "<plan-job.json>" --dxf "<source.dxf>" --brief "<brief.json>" `
   --work-root "<work-root>" --delivery-root "<delivery-root>" `
-  --styles "modern_park,p4_3,dark_nightscape" --profile fast
+  --styles "cloudwater-park,round-canopy-minimal,luminous-nightscape" --profile fast
 
 # 4. 检查并挂载全部已检测到的本地 AI 架构目录
 python scripts/install_adapters.py --check

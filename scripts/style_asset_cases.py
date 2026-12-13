@@ -13,11 +13,11 @@ BUNDLE=SKILL/"assets/plan-library"
 INDEX=BUNDLE/"cases/index.json"
 
 SITE_DEFAULTS={
-    'p1_1':'watercolor_handdrawn','p1_2':'urban_hardscape','p1_3':'pale_editorial',
-    'p2_1':'traditional_garden','p2_2':'terrain_narrative',
-    'p3_1':'editorial_collage','p3_2':'lush_realistic_park','p3_3':'urban_hardscape',
-    'p4_1':'residential_gray_green','p4_2':'waterfront_ecological','p4_3':'flat_fresh_vector',
-    'dark_nightscape':'dark_nightscape','modern_park':'lush_realistic_park',
+    'watercolor-depth':'watercolor_handdrawn','soft-canopy':'urban_hardscape','muted-green-ivory':'pale_editorial',
+    'olive-courtyard':'traditional_garden','woodland-pond':'terrain_narrative',
+    'light-leaf-border':'editorial_collage','round-canopy-garden':'lush_realistic_park','fine-leaf-lawn':'urban_hardscape',
+    'warm-canopy-court':'residential_gray_green','blue-lake-ripples':'waterfront_ecological','round-canopy-minimal':'flat_fresh_vector',
+    'luminous-nightscape':'luminous-nightscape','cloudwater-park':'lush_realistic_park',
 }
 
 
@@ -136,7 +136,7 @@ def ground_palette(selection, preset, separate=False):
     if selection.get('format')=='reference_psd':
         manifest=load(RULES.with_name(selection['catalog']))
         sample_root = SKILL.parent / manifest['directory']
-        if not sample_root.is_dir() and selection["profile"] == "modern_park":
+        if not sample_root.is_dir() and selection["profile"] == "cloudwater-park":
             return {"planting_hex": "9EB659", "site_base_hex": "B4C781"}, sources
         for role,(key,left,top) in selection['ground_samples'].items():
             with Image.open(sample_root / manifest['materials'][key]['file']) as patch:
@@ -289,7 +289,7 @@ def apply_case(training,selection):
         training[key]=selection[key]
     training["focal_crowns"]=[]  # The season resolver selects a warm member of this same case.
     training["asset_selection"]=selection
-    if selection['profile']=='modern_park':
+    if selection['profile']=='cloudwater-park':
         training.update(source_crown_appearance=True,defringe_crowns=False,original_case_turf=False,
                         focal_crowns=['PARK-FOCAL'],focal_tree_handles=training.get('focal_tree_handles',[]))
         bindings={'lawn':('PARK-GROUND-3',6),'shade':('PARK-GROUND-2',6),'planting':('PARK-GROUND-1',5),

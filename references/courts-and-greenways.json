@@ -92,10 +92,10 @@
           },
           "zoning_note": "三分线内外主赛区为草绿/翠绿，场外缓冲区、三秒区与中圈为铁红/砖红，全套纯白标线。",
           "recommended_styles": [
-            "p2_1",
-            "p3_2",
-            "p4_1",
-            "modern_park"
+            "olive-courtyard",
+            "round-canopy-garden",
+            "warm-canopy-court",
+            "cloudwater-park"
           ]
         },
         "dual_blue_gold_key": {
@@ -114,10 +114,10 @@
           },
           "zoning_note": "主赛区深宝蓝、缓冲区天蓝，三秒区及中圈用明黄或暖橙提亮，适合活力运动公园与滨水公园。",
           "recommended_styles": [
-            "p1_2",
-            "p3_3",
-            "p4_2",
-            "p4_3"
+            "soft-canopy",
+            "fine-leaf-lawn",
+            "blue-lake-ripples",
+            "round-canopy-minimal"
           ]
         },
         "slate_blue_terracotta": {
@@ -136,9 +136,9 @@
           },
           "zoning_note": "克制冷蓝灰底搭配砖红三秒区或外围，与浅底叙事和灰绿住区彩平极度协调。",
           "recommended_styles": [
-            "p1_3",
-            "p3_1",
-            "p4_1"
+            "muted-green-ivory",
+            "light-leaf-border",
+            "warm-canopy-court"
           ]
         }
       },
@@ -198,12 +198,12 @@
           },
           "zoning_note": "景观彩平辨识度最高的网球场固定配色，宝蓝有效赛区搭配森林绿外围缓冲区与纯白单双打线。",
           "recommended_styles": [
-            "p1_2",
-            "p3_2",
-            "p3_3",
-            "p4_1",
-            "p4_2",
-            "modern_park"
+            "soft-canopy",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "warm-canopy-court",
+            "blue-lake-ripples",
+            "cloudwater-park"
           ]
         },
         "aus_open_dual_blue": {
@@ -222,10 +222,10 @@
           },
           "zoning_note": "深蓝有效区配亮天蓝缓冲外场，清新现代，常见于大型体育公园与滨水场地。",
           "recommended_styles": [
-            "p1_2",
-            "p3_3",
-            "p4_2",
-            "p4_3"
+            "soft-canopy",
+            "fine-leaf-lawn",
+            "blue-lake-ripples",
+            "round-canopy-minimal"
           ]
         },
         "classic_double_green": {
@@ -244,10 +244,10 @@
           },
           "zoning_note": "双层绿调自然融入公园林地与高端住区，色彩克制柔和。",
           "recommended_styles": [
-            "p1_1",
-            "p1_3",
-            "p2_1",
-            "p4_1"
+            "watercolor-depth",
+            "muted-green-ivory",
+            "olive-courtyard",
+            "warm-canopy-court"
           ]
         },
         "roland_garros_clay": {
@@ -266,11 +266,11 @@
           },
           "zoning_note": "暖赤陶红土内场配略浅红土缓冲区，在浓绿树阵中形成经典度假公园焦点。",
           "recommended_styles": [
-            "p1_1",
-            "p2_2",
-            "p3_1",
-            "p3_2",
-            "modern_park"
+            "watercolor-depth",
+            "woodland-pond",
+            "light-leaf-border",
+            "round-canopy-garden",
+            "cloudwater-park"
           ]
         }
       },
@@ -325,10 +325,10 @@
           },
           "zoning_note": "翡翠蓝绿比赛面配深绿外围与纯白单双打线，与现有新城样图 548A78 完全衔接。",
           "recommended_styles": [
-            "p1_3",
-            "p3_2",
-            "p4_1",
-            "modern_park"
+            "muted-green-ivory",
+            "round-canopy-garden",
+            "warm-canopy-court",
+            "cloudwater-park"
           ]
         },
         "green_terracotta_apron": {
@@ -347,11 +347,11 @@
           },
           "zoning_note": "翡翠绿赛区外包砖红缓冲走道，在绿地中更容易与周边草坪区分边界。",
           "recommended_styles": [
-            "p1_2",
-            "p3_2",
-            "p3_3",
-            "p4_3",
-            "modern_park"
+            "soft-canopy",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "round-canopy-minimal",
+            "cloudwater-park"
           ]
         },
         "modern_ice_blue": {
@@ -370,10 +370,10 @@
           },
           "zoning_note": "蓝调塑胶羽毛球场与绿地色相差大，林荫树群下依然清晰易读。",
           "recommended_styles": [
-            "p1_2",
-            "p3_1",
-            "p3_3",
-            "p4_2"
+            "soft-canopy",
+            "light-leaf-border",
+            "fine-leaf-lawn",
+            "blue-lake-ripples"
           ]
         }
       },
@@ -422,11 +422,11 @@
           },
           "zoning_note": "排球场标志性高辨识固定配色，暖橙内场配海蓝无障区，3米进攻区可用微深或微浅橙区分。",
           "recommended_styles": [
-            "p1_2",
-            "p3_2",
-            "p3_3",
-            "p4_3",
-            "modern_park"
+            "soft-canopy",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "round-canopy-minimal",
+            "cloudwater-park"
           ]
         },
         "dual_blue_slate": {
@@ -445,9 +445,9 @@
           },
           "zoning_note": "深海蓝外围、灰蓝后场与中蓝进攻区，呈现低饱和现代运动风。",
           "recommended_styles": [
-            "p1_3",
-            "p4_1",
-            "p4_2"
+            "muted-green-ivory",
+            "warm-canopy-court",
+            "blue-lake-ripples"
           ]
         },
         "terracotta_sage_pu": {
@@ -466,8 +466,8 @@
           },
           "zoning_note": "沉稳低饱和砖红配灰绿，适合校园与社区公园。",
           "recommended_styles": [
-            "p1_1",
-            "p4_1"
+            "watercolor-depth",
+            "warm-canopy-court"
           ]
         }
       },
@@ -516,11 +516,11 @@
           },
           "zoning_note": "匹克球最核心的视觉特征是网前两侧 2.13m 非截击区（厨房区 Kitchen）单独分色，一眼区别于羽毛球场。",
           "recommended_styles": [
-            "p1_2",
-            "p3_2",
-            "p3_3",
-            "p4_3",
-            "modern_park"
+            "soft-canopy",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "round-canopy-minimal",
+            "cloudwater-park"
           ]
         },
         "blue_terracotta_kitchen": {
@@ -539,9 +539,9 @@
           },
           "zoning_note": "蓝灰主区配暖赤陶厨房区，适合精品社区与潮流城市更新公园。",
           "recommended_styles": [
-            "p1_3",
-            "p3_1",
-            "p4_1"
+            "muted-green-ivory",
+            "light-leaf-border",
+            "warm-canopy-court"
           ]
         }
       },
@@ -599,11 +599,11 @@
           },
           "zoning_note": "深绿与浅绿按 4 至 6m 等宽横向交替形成剪草条纹，配合纯白标线和砖红外围缓冲跑道。",
           "recommended_styles": [
-            "p1_2",
-            "p3_2",
-            "p3_3",
-            "p4_3",
-            "modern_park"
+            "soft-canopy",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "round-canopy-minimal",
+            "cloudwater-park"
           ]
         },
         "striped_turf_slate_apron": {
@@ -622,9 +622,9 @@
           },
           "zoning_note": "柔和草绿条纹配灰蓝或浅灰外框，适合滨水与生态主题公园。",
           "recommended_styles": [
-            "p1_3",
-            "p4_1",
-            "p4_2"
+            "muted-green-ivory",
+            "warm-canopy-court",
+            "blue-lake-ripples"
           ]
         }
       },
@@ -676,11 +676,11 @@
           },
           "zoning_note": "地坪采用铁红或砖红塑胶，俯视球台以标准深蓝矩形台面加纯白边线和中线绘制，并叠加轻微实体投影。",
           "recommended_styles": [
-            "p1_2",
-            "p3_2",
-            "p3_3",
-            "p4_3",
-            "modern_park"
+            "soft-canopy",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "round-canopy-minimal",
+            "cloudwater-park"
           ]
         },
         "gray_stone_blue_tables": {
@@ -699,9 +699,9 @@
           },
           "zoning_note": "素雅灰调地坪衬托深蓝或墨绿乒乓球台，适合老龄友好与克制住区彩平。",
           "recommended_styles": [
-            "p1_3",
-            "p2_1",
-            "p4_1"
+            "muted-green-ivory",
+            "olive-courtyard",
+            "warm-canopy-court"
           ]
         }
       },
@@ -751,10 +751,10 @@
           },
           "zoning_note": "规范门球场固定涂装为均匀翠绿人造草赛区、清晰纯白限制线及 1m 宽砖红外围缓冲带。",
           "recommended_styles": [
-            "p2_1",
-            "p3_2",
-            "p4_1",
-            "modern_park"
+            "olive-courtyard",
+            "round-canopy-garden",
+            "warm-canopy-court",
+            "cloudwater-park"
           ]
         },
         "turf_green_stone_border": {
@@ -773,9 +773,9 @@
           },
           "zoning_note": "保留草绿人造草场与纯白边线，外围缓冲采用浅灰透水石材，适合浅底低饱和方案。",
           "recommended_styles": [
-            "p1_1",
-            "p1_3",
-            "p4_2"
+            "watercolor-depth",
+            "muted-green-ivory",
+            "blue-lake-ripples"
           ]
         }
       },
@@ -838,10 +838,10 @@
           "plan_harmonized_hex": "5A8FB3",
           "material_basis": "蓝色透水沥青 / EPDM塑胶 / 蓝色艺术混凝土",
           "recommended_styles": [
-            "p3_2",
-            "p4_2",
-            "p4_3",
-            "modern_park"
+            "round-canopy-garden",
+            "blue-lake-ripples",
+            "round-canopy-minimal",
+            "cloudwater-park"
           ]
         },
         "deep_sea_blue": {
@@ -850,11 +850,11 @@
           "plan_harmonized_hex": "4D7296",
           "material_basis": "深海蓝彩色透水沥青",
           "recommended_styles": [
-            "p1_2",
-            "p3_2",
-            "p3_3",
-            "dark_nightscape",
-            "modern_park"
+            "soft-canopy",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "luminous-nightscape",
+            "cloudwater-park"
           ]
         },
         "haze_slate_blue": {
@@ -863,9 +863,9 @@
           "plan_harmonized_hex": "7491A8",
           "material_basis": "低饱和灰蓝细颗粒塑胶或彩色沥青",
           "recommended_styles": [
-            "p1_1",
-            "p1_3",
-            "p4_1"
+            "watercolor-depth",
+            "muted-green-ivory",
+            "warm-canopy-court"
           ]
         }
       },
@@ -930,12 +930,12 @@
           "plan_harmonized_hex": "8B7FA8",
           "material_basis": "薰衣草紫预制塑胶 / EPDM慢跑面层",
           "recommended_styles": [
-            "p1_2",
-            "p3_1",
-            "p3_2",
-            "p3_3",
-            "p4_3",
-            "modern_park"
+            "soft-canopy",
+            "light-leaf-border",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "round-canopy-minimal",
+            "cloudwater-park"
           ]
         },
         "plum_violet_greenway": {
@@ -944,10 +944,10 @@
           "plan_harmonized_hex": "785B78",
           "material_basis": "深紫色彩色沥青 / 透水混凝土",
           "recommended_styles": [
-            "p2_2",
-            "p3_2",
-            "dark_nightscape",
-            "modern_park"
+            "woodland-pond",
+            "round-canopy-garden",
+            "luminous-nightscape",
+            "cloudwater-park"
           ]
         },
         "morandi_gray_purple": {
@@ -956,9 +956,9 @@
           "plan_harmonized_hex": "8A8094",
           "material_basis": "灰紫彩色沥青（参考广州紫泥堂环岛绿道）",
           "recommended_styles": [
-            "p1_1",
-            "p1_3",
-            "p4_1"
+            "watercolor-depth",
+            "muted-green-ivory",
+            "warm-canopy-court"
           ]
         }
       },
@@ -1022,10 +1022,10 @@
           "plan_harmonized_hex": "B06A5E",
           "material_basis": "铁红塑胶EPDM / 红色彩色沥青",
           "recommended_styles": [
-            "p2_1",
-            "p3_2",
-            "p4_1",
-            "modern_park"
+            "olive-courtyard",
+            "round-canopy-garden",
+            "warm-canopy-court",
+            "cloudwater-park"
           ]
         },
         "coral_vibrant_red": {
@@ -1034,10 +1034,10 @@
           "plan_harmonized_hex": "C26B5C",
           "material_basis": "高明度暖红塑胶跑道",
           "recommended_styles": [
-            "p1_2",
-            "p3_1",
-            "p3_3",
-            "p4_3"
+            "soft-canopy",
+            "light-leaf-border",
+            "fine-leaf-lawn",
+            "round-canopy-minimal"
           ]
         },
         "ochre_terracotta_red": {
@@ -1046,9 +1046,9 @@
           "plan_harmonized_hex": "B58470",
           "material_basis": "暖陶土色透水沥青（衔接现有新城环路色带）",
           "recommended_styles": [
-            "p1_1",
-            "p1_3",
-            "p2_2"
+            "watercolor-depth",
+            "muted-green-ivory",
+            "woodland-pond"
           ]
         }
       },
@@ -1115,11 +1115,11 @@
           "plan_harmonized_hex": "63686B",
           "material_basis": "细粒深炭灰沥青混凝土配双侧高亮白实线收边",
           "recommended_styles": [
-            "p1_2",
-            "p3_2",
-            "p3_3",
-            "p4_2",
-            "modern_park"
+            "soft-canopy",
+            "round-canopy-garden",
+            "fine-leaf-lawn",
+            "blue-lake-ripples",
+            "cloudwater-park"
           ]
         },
         "mid_gray_permeable": {
@@ -1128,9 +1128,9 @@
           "plan_harmonized_hex": "7E8385",
           "material_basis": "中灰透水沥青配白色双边实线与白色里程标",
           "recommended_styles": [
-            "p1_3",
-            "p4_1",
-            "p4_2"
+            "muted-green-ivory",
+            "warm-canopy-court",
+            "blue-lake-ripples"
           ]
         },
         "warm_light_gray": {
@@ -1139,9 +1139,9 @@
           "plan_harmonized_hex": "A1A29D",
           "material_basis": "浅灰细骨料沥青或透水砼配加粗纯白双侧收边与路缘石",
           "recommended_styles": [
-            "p1_1",
-            "p1_3",
-            "p2_1"
+            "watercolor-depth",
+            "muted-green-ivory",
+            "olive-courtyard"
           ]
         }
       },
@@ -1207,9 +1207,9 @@
           "secondary_plan_harmonized_hex": "757A7D",
           "material_basis": "蓝色彩色沥青并行灰沥青，外边与中缝均设纯白实线收边",
           "recommended_styles": [
-            "p1_2",
-            "p3_3",
-            "p4_2"
+            "soft-canopy",
+            "fine-leaf-lawn",
+            "blue-lake-ripples"
           ]
         },
         "red_blue_split": {
@@ -1220,9 +1220,9 @@
           "secondary_plan_harmonized_hex": "5A8BB0",
           "material_basis": "红蓝双色塑胶或透水沥青并行，外侧与中缝全线白线收边",
           "recommended_styles": [
-            "p3_2",
-            "p4_3",
-            "modern_park"
+            "round-canopy-garden",
+            "round-canopy-minimal",
+            "cloudwater-park"
           ]
         }
       },

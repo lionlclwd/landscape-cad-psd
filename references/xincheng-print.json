@@ -638,7 +638,7 @@
   "training": {
     "library_root": "../..",
     "quality_index": "验证结果/彩平训练集质量排查/quality-audit.json",
-    "profile": "p4_1",
+    "profile": "warm-canopy-court",
     "references": [
       {
         "role": "总平",

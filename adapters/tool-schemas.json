@@ -24,7 +24,7 @@
     },
     {
       "name": "landscape_list_styles",
-      "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+      "description": "List 13 built-in landscape presets with preview image paths and the selection gallery. Preview paths are relative to the skill root.",
       "inputSchema": {
         "type": "object",
         "properties": {},
@@ -129,6 +129,23 @@
             "type": "boolean",
             "default": true,
             "description": "Return a concise summary instead of the full recipe payload."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_validate_preset",
+      "description": "Validate a saved custom landscape style preset before passing the same file to landscape_render_board as style_recipe.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "properties": {
+          "file": {
+            "type": "string",
+            "description": "Path to the project-owned custom preset JSON."
           }
         },
         "additionalProperties": false
@@ -260,11 +277,11 @@
           },
           "style": {
             "type": "string",
-            "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+            "description": "Optional style ID or name (e.g. watercolor-depth, cloudwater-park, luminous-nightscape)."
           },
           "style_recipe": {
             "type": "string",
-            "description": "Optional recipe JSON from landscape_select_style."
+            "description": "A generated style recipe or custom preset JSON. Supply either style or style_recipe."
           },
           "planting_design": {
             "type": "string",
@@ -378,7 +395,7 @@
           },
           "styles": {
             "type": "string",
-            "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+            "description": "Comma-separated style IDs (e.g. watercolor-depth,luminous-nightscape,cloudwater-park)."
           },
           "planting_design": {
             "type": "string",
@@ -726,7 +743,7 @@
       "type": "function",
       "function": {
         "name": "landscape_list_styles",
-        "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+        "description": "List 13 built-in landscape presets with preview image paths and the selection gallery. Preview paths are relative to the skill root.",
         "parameters": {
           "type": "object",
           "properties": {},
@@ -834,6 +851,26 @@
               "type": "boolean",
               "default": true,
               "description": "Return a concise summary instead of the full recipe payload."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_validate_preset",
+        "description": "Validate a saved custom landscape style preset before passing the same file to landscape_render_board as style_recipe.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "file"
+          ],
+          "properties": {
+            "file": {
+              "type": "string",
+              "description": "Path to the project-owned custom preset JSON."
             }
           },
           "additionalProperties": false
@@ -977,11 +1014,11 @@
             },
             "style": {
               "type": "string",
-              "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+              "description": "Optional style ID or name (e.g. watercolor-depth, cloudwater-park, luminous-nightscape)."
             },
             "style_recipe": {
               "type": "string",
-              "description": "Optional recipe JSON from landscape_select_style."
+              "description": "A generated style recipe or custom preset JSON. Supply either style or style_recipe."
             },
             "planting_design": {
               "type": "string",
@@ -1098,7 +1135,7 @@
             },
             "styles": {
               "type": "string",
-              "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+              "description": "Comma-separated style IDs (e.g. watercolor-depth,luminous-nightscape,cloudwater-park)."
             },
             "planting_design": {
               "type": "string",
@@ -1456,7 +1493,7 @@
     {
       "type": "function",
       "name": "landscape_list_styles",
-      "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+      "description": "List 13 built-in landscape presets with preview image paths and the selection gallery. Preview paths are relative to the skill root.",
       "parameters": {
         "type": "object",
         "properties": {},
@@ -1562,6 +1599,24 @@
             "type": "boolean",
             "default": true,
             "description": "Return a concise summary instead of the full recipe payload."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_validate_preset",
+      "description": "Validate a saved custom landscape style preset before passing the same file to landscape_render_board as style_recipe.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "properties": {
+          "file": {
+            "type": "string",
+            "description": "Path to the project-owned custom preset JSON."
           }
         },
         "additionalProperties": false
@@ -1697,11 +1752,11 @@
           },
           "style": {
             "type": "string",
-            "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+            "description": "Optional style ID or name (e.g. watercolor-depth, cloudwater-park, luminous-nightscape)."
           },
           "style_recipe": {
             "type": "string",
-            "description": "Optional recipe JSON from landscape_select_style."
+            "description": "A generated style recipe or custom preset JSON. Supply either style or style_recipe."
           },
           "planting_design": {
             "type": "string",
@@ -1816,7 +1871,7 @@
           },
           "styles": {
             "type": "string",
-            "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+            "description": "Comma-separated style IDs (e.g. watercolor-depth,luminous-nightscape,cloudwater-park)."
           },
           "planting_design": {
             "type": "string",
@@ -2174,7 +2229,7 @@
     {
       "type": "function",
       "name": "landscape_list_styles",
-      "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+      "description": "List 13 built-in landscape presets with preview image paths and the selection gallery. Preview paths are relative to the skill root.",
       "strict": true,
       "parameters": {
         "type": "object",
@@ -2355,6 +2410,25 @@
     },
     {
       "type": "function",
+      "name": "landscape_validate_preset",
+      "description": "Validate a saved custom landscape style preset before passing the same file to landscape_render_board as style_recipe.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "file": {
+            "type": "string",
+            "description": "Path to the project-owned custom preset JSON."
+          }
+        },
+        "required": [
+          "file"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
       "name": "landscape_classify_cad",
       "description": "Classify landscape CAD/DXF annotations, layers and block cues to support intake preflight before registration.",
       "strict": true,
@@ -2498,14 +2572,14 @@
               "string",
               "null"
             ],
-            "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+            "description": "Optional style ID or name (e.g. watercolor-depth, cloudwater-park, luminous-nightscape)."
           },
           "style_recipe": {
             "type": [
               "string",
               "null"
             ],
-            "description": "Optional recipe JSON from landscape_select_style."
+            "description": "A generated style recipe or custom preset JSON. Supply either style or style_recipe."
           },
           "planting_design": {
             "type": [
@@ -2667,7 +2741,7 @@
           },
           "styles": {
             "type": "string",
-            "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+            "description": "Comma-separated style IDs (e.g. watercolor-depth,luminous-nightscape,cloudwater-park)."
           },
           "planting_design": {
             "type": [
@@ -3215,7 +3289,7 @@
     },
     {
       "name": "landscape_list_styles",
-      "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+      "description": "List 13 built-in landscape presets with preview image paths and the selection gallery. Preview paths are relative to the skill root.",
       "input_schema": {
         "type": "object",
         "properties": {},
@@ -3320,6 +3394,23 @@
             "type": "boolean",
             "default": true,
             "description": "Return a concise summary instead of the full recipe payload."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_validate_preset",
+      "description": "Validate a saved custom landscape style preset before passing the same file to landscape_render_board as style_recipe.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "properties": {
+          "file": {
+            "type": "string",
+            "description": "Path to the project-owned custom preset JSON."
           }
         },
         "additionalProperties": false
@@ -3451,11 +3542,11 @@
           },
           "style": {
             "type": "string",
-            "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+            "description": "Optional style ID or name (e.g. watercolor-depth, cloudwater-park, luminous-nightscape)."
           },
           "style_recipe": {
             "type": "string",
-            "description": "Optional recipe JSON from landscape_select_style."
+            "description": "A generated style recipe or custom preset JSON. Supply either style or style_recipe."
           },
           "planting_design": {
             "type": "string",
@@ -3569,7 +3660,7 @@
           },
           "styles": {
             "type": "string",
-            "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+            "description": "Comma-separated style IDs (e.g. watercolor-depth,luminous-nightscape,cloudwater-park)."
           },
           "planting_design": {
             "type": "string",
@@ -3911,7 +4002,7 @@
         },
         {
           "name": "landscape_list_styles",
-          "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces."
+          "description": "List 13 built-in landscape presets with preview image paths and the selection gallery. Preview paths are relative to the skill root."
         },
         {
           "name": "landscape_select_style",
@@ -4010,6 +4101,22 @@
               "compact": {
                 "type": "boolean",
                 "description": "Return a concise summary instead of the full recipe payload."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_validate_preset",
+          "description": "Validate a saved custom landscape style preset before passing the same file to landscape_render_board as style_recipe.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "file"
+            ],
+            "properties": {
+              "file": {
+                "type": "string",
+                "description": "Path to the project-owned custom preset JSON."
               }
             }
           }
@@ -4134,11 +4241,11 @@
               },
               "style": {
                 "type": "string",
-                "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+                "description": "Optional style ID or name (e.g. watercolor-depth, cloudwater-park, luminous-nightscape)."
               },
               "style_recipe": {
                 "type": "string",
-                "description": "Optional recipe JSON from landscape_select_style."
+                "description": "A generated style recipe or custom preset JSON. Supply either style or style_recipe."
               },
               "planting_design": {
                 "type": "string",
@@ -4244,7 +4351,7 @@
               },
               "styles": {
                 "type": "string",
-                "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+                "description": "Comma-separated style IDs (e.g. watercolor-depth,luminous-nightscape,cloudwater-park)."
               },
               "planting_design": {
                 "type": "string",

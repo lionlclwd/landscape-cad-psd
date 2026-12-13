@@ -22,7 +22,7 @@
       ],
       "visual_style": "brush_olive",
       "profiles": [
-        "p2_1"
+        "olive-courtyard"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -50,7 +50,7 @@
       ],
       "visual_style": "dense_leaf",
       "profiles": [
-        "p2_1"
+        "olive-courtyard"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -78,7 +78,7 @@
       ],
       "visual_style": "cut_paper_leaf",
       "profiles": [
-        "p2_2"
+        "woodland-pond"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -106,7 +106,7 @@
       ],
       "visual_style": "fine_leaf",
       "profiles": [
-        "p3_3"
+        "fine-leaf-lawn"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -134,7 +134,7 @@
       ],
       "visual_style": "fine_leaf_autumn",
       "profiles": [
-        "p3_3"
+        "fine-leaf-lawn"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -162,7 +162,7 @@
       ],
       "visual_style": "soft_leaf",
       "profiles": [
-        "p3_1"
+        "light-leaf-border"
       ],
       "single_tree_usable": true,
       "defringe_mode": "edge_only",
@@ -190,7 +190,7 @@
       ],
       "visual_style": "cut_paper_leaf",
       "profiles": [
-        "p3_2"
+        "round-canopy-garden"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -218,7 +218,7 @@
       ],
       "visual_style": "dense_leaf",
       "profiles": [
-        "p4_1"
+        "warm-canopy-court"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -246,7 +246,7 @@
       ],
       "visual_style": "open_leaf",
       "profiles": [
-        "p4_2"
+        "blue-lake-ripples"
       ],
       "single_tree_usable": true,
       "defringe_mode": "edge_only",
@@ -275,7 +275,7 @@
       ],
       "visual_style": "graphic_crown",
       "profiles": [
-        "p4_3"
+        "round-canopy-minimal"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -303,7 +303,7 @@
       ],
       "visual_style": "fine_watercolor",
       "profiles": [
-        "p1_1"
+        "watercolor-depth"
       ],
       "single_tree_usable": true,
       "defringe_mode": "edge_only",
@@ -331,7 +331,7 @@
       ],
       "visual_style": "soft_watercolor",
       "profiles": [
-        "p1_1"
+        "watercolor-depth"
       ],
       "single_tree_usable": true,
       "defringe_mode": "edge_only",
@@ -359,7 +359,7 @@
       ],
       "visual_style": "graphic_crown",
       "profiles": [
-        "p1_3"
+        "muted-green-ivory"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -387,7 +387,7 @@
       ],
       "visual_style": "graphic_crown",
       "profiles": [
-        "p1_2"
+        "soft-canopy"
       ],
       "single_tree_usable": true,
       "defringe_mode": "white_matte",
@@ -418,7 +418,7 @@
       "defringe_mode": "none",
       "case": "100-200/one",
       "profiles": [
-        "p2_1"
+        "olive-courtyard"
       ]
     },
     {
@@ -446,7 +446,7 @@
       "defringe_mode": "none",
       "case": "100-200/two",
       "profiles": [
-        "p2_2"
+        "woodland-pond"
       ]
     },
     {
@@ -474,7 +474,7 @@
       "defringe_mode": "none",
       "case": "100-200/two",
       "profiles": [
-        "p2_2"
+        "woodland-pond"
       ]
     },
     {
@@ -502,7 +502,7 @@
       "defringe_mode": "none",
       "case": "100-200/two",
       "profiles": [
-        "p2_2"
+        "woodland-pond"
       ]
     },
     {
@@ -530,7 +530,7 @@
       "defringe_mode": "none",
       "case": "300-600/one",
       "profiles": [
-        "p3_1"
+        "light-leaf-border"
       ]
     },
     {
@@ -558,7 +558,7 @@
       "defringe_mode": "none",
       "case": "300-600/one",
       "profiles": [
-        "p3_1"
+        "light-leaf-border"
       ]
     },
     {
@@ -586,7 +586,7 @@
       "defringe_mode": "none",
       "case": "300-600/two",
       "profiles": [
-        "p3_2"
+        "round-canopy-garden"
       ]
     },
     {
@@ -614,7 +614,7 @@
       "defringe_mode": "none",
       "case": "300-600/two",
       "profiles": [
-        "p3_2"
+        "round-canopy-garden"
       ]
     },
     {
@@ -642,7 +642,7 @@
       "defringe_mode": "none",
       "case": "300-600/two",
       "profiles": [
-        "p3_2"
+        "round-canopy-garden"
       ]
     },
     {
@@ -670,7 +670,7 @@
       "defringe_mode": "none",
       "case": "300-600/two",
       "profiles": [
-        "p3_2"
+        "round-canopy-garden"
       ]
     },
     {
@@ -698,7 +698,7 @@
       "defringe_mode": "none",
       "case": "600-1000/one",
       "profiles": [
-        "p4_1"
+        "warm-canopy-court"
       ]
     },
     {
@@ -726,7 +726,7 @@
       "defringe_mode": "none",
       "case": "600-1000/one",
       "profiles": [
-        "p4_1"
+        "warm-canopy-court"
       ]
     },
     {
@@ -754,7 +754,7 @@
       "defringe_mode": "none",
       "case": "600-1000/one",
       "profiles": [
-        "p4_1"
+        "warm-canopy-court"
       ]
     },
     {
@@ -782,7 +782,7 @@
       "defringe_mode": "none",
       "case": "600-1000/two",
       "profiles": [
-        "p4_2"
+        "blue-lake-ripples"
       ]
     },
     {
@@ -810,7 +810,7 @@
       "defringe_mode": "none",
       "case": "600-1000/two",
       "profiles": [
-        "p4_2"
+        "blue-lake-ripples"
       ]
     },
     {
@@ -839,7 +839,7 @@
       "defringe_mode": "none",
       "case": "600-1000/three",
       "profiles": [
-        "p4_3"
+        "round-canopy-minimal"
       ]
     },
     {
@@ -868,7 +868,7 @@
       "defringe_mode": "none",
       "case": "600-1000/three",
       "profiles": [
-        "p4_3"
+        "round-canopy-minimal"
       ]
     },
     {
@@ -896,7 +896,7 @@
       "defringe_mode": "none",
       "case": "1000-2000/one",
       "profiles": [
-        "p1_1"
+        "watercolor-depth"
       ]
     },
     {
@@ -924,7 +924,7 @@
       "defringe_mode": "none",
       "case": "1000-2000/one",
       "profiles": [
-        "p1_1"
+        "watercolor-depth"
       ]
     },
     {
@@ -952,7 +952,7 @@
       "defringe_mode": "none",
       "case": "1000-2000/three",
       "profiles": [
-        "p1_3"
+        "muted-green-ivory"
       ]
     },
     {
@@ -980,7 +980,7 @@
       "defringe_mode": "none",
       "case": "100-200/one",
       "profiles": [
-        "p2_1"
+        "olive-courtyard"
       ]
     },
     {
@@ -1008,7 +1008,7 @@
       "defringe_mode": "none",
       "case": "100-200/one",
       "profiles": [
-        "p2_1"
+        "olive-courtyard"
       ]
     },
     {
@@ -1036,7 +1036,7 @@
       "defringe_mode": "none",
       "case": "100-200/one",
       "profiles": [
-        "p2_1"
+        "olive-courtyard"
       ]
     },
     {
@@ -1064,7 +1064,7 @@
       "defringe_mode": "none",
       "case": "100-200/one",
       "profiles": [
-        "p2_1"
+        "olive-courtyard"
       ]
     }
   ],

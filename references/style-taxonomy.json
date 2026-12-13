@@ -11,11 +11,11 @@
   },
   "families": [
     {
-      "id": "p1_1",
-      "name": "图1-1 · 水彩虚实",
-      "representative_profile": "p1_1",
+      "id": "watercolor-depth",
+      "name": "水彩虚实",
+      "representative_profile": "watercolor-depth",
       "member_profiles": [
-        "p1_1"
+        "watercolor-depth"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -146,11 +146,11 @@
       ]
     },
     {
-      "id": "p1_2",
-      "name": "图1-2 · 柔冠灰铺",
-      "representative_profile": "p1_2",
+      "id": "soft-canopy",
+      "name": "柔冠灰铺",
+      "representative_profile": "soft-canopy",
       "member_profiles": [
-        "p1_2"
+        "soft-canopy"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -273,11 +273,11 @@
       ]
     },
     {
-      "id": "p1_3",
-      "name": "图1-3 · 灰绿米白",
-      "representative_profile": "p1_3",
+      "id": "muted-green-ivory",
+      "name": "灰绿米白",
+      "representative_profile": "muted-green-ivory",
       "member_profiles": [
-        "p1_3"
+        "muted-green-ivory"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -400,11 +400,11 @@
       ]
     },
     {
-      "id": "p2_1",
-      "name": "图2-1 · 橄榄庭园",
-      "representative_profile": "p2_1",
+      "id": "olive-courtyard",
+      "name": "橄榄庭园",
+      "representative_profile": "olive-courtyard",
       "member_profiles": [
-        "p2_1"
+        "olive-courtyard"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -539,11 +539,11 @@
       ]
     },
     {
-      "id": "p2_2",
-      "name": "图2-2 · 林下青潭",
-      "representative_profile": "p2_2",
+      "id": "woodland-pond",
+      "name": "林下青潭",
+      "representative_profile": "woodland-pond",
       "member_profiles": [
-        "p2_2"
+        "woodland-pond"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -670,11 +670,11 @@
       ]
     },
     {
-      "id": "p3_1",
-      "name": "图3-1 · 浅叶花境",
-      "representative_profile": "p3_1",
+      "id": "light-leaf-border",
+      "name": "浅叶花境",
+      "representative_profile": "light-leaf-border",
       "member_profiles": [
-        "p3_1"
+        "light-leaf-border"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -797,11 +797,11 @@
       ]
     },
     {
-      "id": "p3_2",
-      "name": "图3-2 · 圆冠碧园",
-      "representative_profile": "p3_2",
+      "id": "round-canopy-garden",
+      "name": "圆冠碧园",
+      "representative_profile": "round-canopy-garden",
       "member_profiles": [
-        "p3_2"
+        "round-canopy-garden"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -936,11 +936,11 @@
       ]
     },
     {
-      "id": "p3_3",
-      "name": "图3-3 · 细叶条坪",
-      "representative_profile": "p3_3",
+      "id": "fine-leaf-lawn",
+      "name": "细叶条坪",
+      "representative_profile": "fine-leaf-lawn",
       "member_profiles": [
-        "p3_3"
+        "fine-leaf-lawn"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -1071,11 +1071,11 @@
       ]
     },
     {
-      "id": "p4_1",
-      "name": "图4-1 · 团冠暖庭",
-      "representative_profile": "p4_1",
+      "id": "warm-canopy-court",
+      "name": "团冠暖庭",
+      "representative_profile": "warm-canopy-court",
       "member_profiles": [
-        "p4_1"
+        "warm-canopy-court"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -1198,11 +1198,11 @@
       ]
     },
     {
-      "id": "p4_2",
-      "name": "图4-2 · 湖蓝涟漪",
-      "representative_profile": "p4_2",
+      "id": "blue-lake-ripples",
+      "name": "湖蓝涟漪",
+      "representative_profile": "blue-lake-ripples",
       "member_profiles": [
-        "p4_2"
+        "blue-lake-ripples"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -1321,11 +1321,11 @@
       ]
     },
     {
-      "id": "p4_3",
-      "name": "图4-3 · 圆冠留白",
-      "representative_profile": "p4_3",
+      "id": "round-canopy-minimal",
+      "name": "圆冠留白",
+      "representative_profile": "round-canopy-minimal",
       "member_profiles": [
-        "p4_3"
+        "round-canopy-minimal"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -1452,11 +1452,11 @@
       ]
     },
     {
-      "id": "dark_nightscape",
-      "name": "暗底夜景灯光",
-      "representative_profile": "dark_nightscape",
+      "id": "luminous-nightscape",
+      "name": "暗底夜景",
+      "representative_profile": "luminous-nightscape",
       "member_profiles": [
-        "dark_nightscape"
+        "luminous-nightscape"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -1464,34 +1464,34 @@
           "scale": "100-200",
           "case": "native",
           "source_id": "native/night",
-          "name": "暗底夜景灯光"
+          "name": "暗底夜景"
         },
         {
           "scale": "300-600",
           "case": "native",
           "source_id": "native/night",
-          "name": "暗底夜景灯光"
+          "name": "暗底夜景"
         },
         {
           "scale": "600-1000",
           "case": "native",
           "source_id": "native/night",
-          "name": "暗底夜景灯光"
+          "name": "暗底夜景"
         },
         {
           "scale": "1000-2000",
           "case": "native",
           "source_id": "native/night",
-          "name": "暗底夜景灯光"
+          "name": "暗底夜景"
         }
       ]
     },
     {
-      "id": "modern_park",
-      "name": "现代公园 · 云水白枝",
-      "representative_profile": "modern_park",
+      "id": "cloudwater-park",
+      "name": "云水白枝",
+      "representative_profile": "cloudwater-park",
       "member_profiles": [
-        "modern_park"
+        "cloudwater-park"
       ],
       "supported": true,
       "source_cases_by_scale": [
@@ -1499,7 +1499,7 @@
           "scale": "100-200",
           "case": "reference",
           "source_id": "psd/1174578184",
-          "name": "现代公园 · 云水白枝",
+          "name": "云水白枝",
           "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
           "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
           "single_crowns": [
@@ -1527,7 +1527,7 @@
           "scale": "300-600",
           "case": "reference",
           "source_id": "psd/1174578184",
-          "name": "现代公园 · 云水白枝",
+          "name": "云水白枝",
           "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
           "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
           "single_crowns": [
@@ -1555,7 +1555,7 @@
           "scale": "600-1000",
           "case": "reference",
           "source_id": "psd/1174578184",
-          "name": "现代公园 · 云水白枝",
+          "name": "云水白枝",
           "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
           "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
           "single_crowns": [
@@ -1583,7 +1583,7 @@
           "scale": "1000-2000",
           "case": "reference",
           "source_id": "psd/1174578184",
-          "name": "现代公园 · 云水白枝",
+          "name": "云水白枝",
           "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
           "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
           "single_crowns": [

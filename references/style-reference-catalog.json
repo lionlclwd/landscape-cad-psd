@@ -10,8 +10,8 @@
   },
   "style_sets": [
     {
-      "id": "p1_1",
-      "name": "图1-1 · 水彩虚实",
+      "id": "watercolor-depth",
+      "name": "水彩虚实",
       "observed_direction": "浅灰城市底、清晰与虚化两档树冠，透白黄绿笔触和静青水面。",
       "source_cases_by_scale": [
         {
@@ -141,8 +141,8 @@
       ]
     },
     {
-      "id": "p1_2",
-      "name": "图1-2 · 柔冠灰铺",
+      "id": "soft-canopy",
+      "name": "柔冠灰铺",
       "observed_direction": "柔边单冠、黄橄榄细粒草地、暖灰硬地和炭灰特色铺装。",
       "source_cases_by_scale": [
         {
@@ -264,8 +264,8 @@
       ]
     },
     {
-      "id": "p1_3",
-      "name": "图1-3 · 灰绿米白",
+      "id": "muted-green-ivory",
+      "name": "灰绿米白",
       "observed_direction": "大小分级的灰绿圆冠，米白与浅米黄铺装，整块灰蓝静水。",
       "source_cases_by_scale": [
         {
@@ -387,8 +387,8 @@
       ]
     },
     {
-      "id": "p2_1",
-      "name": "图2-1 · 橄榄庭园",
+      "id": "olive-courtyard",
+      "name": "橄榄庭园",
       "observed_direction": "橄榄深浅单株与草毡分层，黄绿短草与亮蓝池水。",
       "source_cases_by_scale": [
         {
@@ -522,8 +522,8 @@
       ]
     },
     {
-      "id": "p2_2",
-      "name": "图2-2 · 林下青潭",
+      "id": "woodland-pond",
+      "name": "林下青潭",
       "observed_direction": "柔边透叠树冠，青绿林底与蓝绿水光，竹丛只用于有依据的种植面。",
       "source_cases_by_scale": [
         {
@@ -649,8 +649,8 @@
       ]
     },
     {
-      "id": "p3_1",
-      "name": "图3-1 · 浅叶花境",
+      "id": "light-leaf-border",
+      "name": "浅叶花境",
       "observed_direction": "浅叶与暖叶穿插，黄绿花境草毡，深蓝静池与灰石材对比。",
       "source_cases_by_scale": [
         {
@@ -772,8 +772,8 @@
       ]
     },
     {
-      "id": "p3_2",
-      "name": "图3-2 · 圆冠碧园",
+      "id": "round-canopy-garden",
+      "name": "圆冠碧园",
       "observed_direction": "叠色圆冠和多级绿色草坪，浅米石路衬托亮蓝碎波。",
       "source_cases_by_scale": [
         {
@@ -907,8 +907,8 @@
       ]
     },
     {
-      "id": "p3_3",
-      "name": "图3-3 · 细叶条坪",
+      "id": "fine-leaf-lawn",
+      "name": "细叶条坪",
       "observed_direction": "红褐暖冠和通透细叶并置，纵向修剪纹、灰铺与靛蓝镜水。",
       "source_cases_by_scale": [
         {
@@ -1038,8 +1038,8 @@
       ]
     },
     {
-      "id": "p4_1",
-      "name": "图4-1 · 团冠暖庭",
+      "id": "warm-canopy-court",
+      "name": "团冠暖庭",
       "observed_direction": "亮绿、深绿、灰绿与金黄团冠，细粒绿地、暖米路面和灰蓝静水。",
       "source_cases_by_scale": [
         {
@@ -1161,8 +1161,8 @@
       ]
     },
     {
-      "id": "p4_2",
-      "name": "图4-2 · 湖蓝涟漪",
+      "id": "blue-lake-ripples",
+      "name": "湖蓝涟漪",
       "observed_direction": "疏透深冠和橙红点景，明亮短草、深色灌丛与钴蓝环波。",
       "source_cases_by_scale": [
         {
@@ -1280,8 +1280,8 @@
       ]
     },
     {
-      "id": "p4_3",
-      "name": "图4-3 · 圆冠留白",
+      "id": "round-canopy-minimal",
+      "name": "圆冠留白",
       "observed_direction": "图解圆冠、柔黄绿草坪，白色曲线园路衬托暗青水面。",
       "source_cases_by_scale": [
         {
@@ -1407,46 +1407,46 @@
       ]
     },
     {
-      "id": "dark_nightscape",
-      "name": "暗底夜景灯光",
+      "id": "luminous-nightscape",
+      "name": "暗底夜景",
       "observed_direction": "以深炭灰/藏青暗底衬托暖金与青蓝发光节点及游线，突出夜景照明分区、夜游动线与重点构筑物视觉焦点。",
       "source_cases_by_scale": [
         {
           "scale": "100-200",
           "case": "native",
           "source_id": "native/night",
-          "name": "暗底夜景灯光"
+          "name": "暗底夜景"
         },
         {
           "scale": "300-600",
           "case": "native",
           "source_id": "native/night",
-          "name": "暗底夜景灯光"
+          "name": "暗底夜景"
         },
         {
           "scale": "600-1000",
           "case": "native",
           "source_id": "native/night",
-          "name": "暗底夜景灯光"
+          "name": "暗底夜景"
         },
         {
           "scale": "1000-2000",
           "case": "native",
           "source_id": "native/night",
-          "name": "暗底夜景灯光"
+          "name": "暗底夜景"
         }
       ]
     },
     {
-      "id": "modern_park",
-      "name": "现代公园 · 云水白枝",
+      "id": "cloudwater-park",
+      "name": "云水白枝",
       "observed_direction": "现代公园原图。三阶草坪、蓝灰云纹池水与白色枝脉，灰色错缝广场和碎石园路。",
       "source_cases_by_scale": [
         {
           "scale": "100-200",
           "case": "reference",
           "source_id": "psd/1174578184",
-          "name": "现代公园 · 云水白枝",
+          "name": "云水白枝",
           "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
           "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
           "single_crowns": [
@@ -1474,7 +1474,7 @@
           "scale": "300-600",
           "case": "reference",
           "source_id": "psd/1174578184",
-          "name": "现代公园 · 云水白枝",
+          "name": "云水白枝",
           "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
           "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
           "single_crowns": [
@@ -1502,7 +1502,7 @@
           "scale": "600-1000",
           "case": "reference",
           "source_id": "psd/1174578184",
-          "name": "现代公园 · 云水白枝",
+          "name": "云水白枝",
           "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
           "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
           "single_crowns": [
@@ -1530,7 +1530,7 @@
           "scale": "1000-2000",
           "case": "reference",
           "source_id": "psd/1174578184",
-          "name": "现代公园 · 云水白枝",
+          "name": "云水白枝",
           "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
           "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
           "single_crowns": [

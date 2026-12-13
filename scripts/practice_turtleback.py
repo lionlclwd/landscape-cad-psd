@@ -33,7 +33,7 @@ def exercise(variant, width, depth):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output",type=Path)
-    parser.add_argument("--style",default="p4_1")
+    parser.add_argument("--style",default="warm-canopy-court")
     args = parser.parse_args()
     args.output.mkdir(exist_ok=True,parents=True)
     png = args.output/"龟背地被线-原图与九组练习.png"

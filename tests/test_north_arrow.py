@@ -29,7 +29,7 @@ class NorthArrowTests(unittest.TestCase):
             self.assertEqual({row['id']: row['north_arrow'] for row in catalog[key]},
                              {style: preset_info(style) for style in PRESETS})
         selected = call_tool('landscape_select_style', {'query': '图4第1列', 'compact': True})
-        self.assertEqual(selected['north_arrow'], preset_info('p4_1'))
+        self.assertEqual(selected['north_arrow'], preset_info('warm-canopy-court'))
 
     def test_all_styles_follow_case_and_print_palette(self):
         brief = read(SKILL/'references/xincheng-print.json')
@@ -56,11 +56,11 @@ class NorthArrowTests(unittest.TestCase):
 
     def test_dual_axis_follows_render_medium(self):
         profiles = load_profiles(SKILL/'references/style-profiles.json')
-        next(row for row in profiles['profiles'] if row['id']=='p4_2')['axis']='site_domain'
-        matches = [dict(id='p4_2', score=10), dict(id='p1_1', score=9)]
+        next(row for row in profiles['profiles'] if row['id']=='blue-lake-ripples')['axis']='site_domain'
+        matches = [dict(id='blue-lake-ripples', score=10), dict(id='watercolor-depth', score=9)]
         recipe = build_replication_recipe(profiles, matches, [], [], None, None)
         self.assertEqual(recipe['axis_composition']['mode'], 'dual_axis')
-        self.assertEqual(recipe['north_arrow'], preset_info('p1_1'))
+        self.assertEqual(recipe['north_arrow'], preset_info('watercolor-depth'))
         cfg, summary = apply_style_recipe(read(SKILL/'references/xincheng-print.json'), recipe)
         bind_board_case(cfg, None, summary)
         cfg['north_arrow'] = dict(source=SOURCE, clockwise_deg=90)
@@ -118,7 +118,7 @@ class NorthArrowTests(unittest.TestCase):
                             shape = Polygon(ring)
                             self.assertTrue(shape.is_valid and shape.area > 0)
                             self.assertGreater(shape.distance(label), 1)
-                    if style == 'p2_2':
+                    if style == 'woodland-pond':
                         for arc in parts['等高弧']:
                             self.assertGreater(Polygon(arc).distance(Polygon(parts['针尖'][0])), 3)
                     xml = ElementTree.fromstring(svg(group))
@@ -127,7 +127,7 @@ class NorthArrowTests(unittest.TestCase):
 
     def test_print_layout_has_either_one_arrow_or_original_cad_axes(self):
         cfg = dict(solid='FFFFFF', title='校样', sheet_title='景观总平面图', date='2026.12', sheet_code='LP-01',
-                   scale=750, dpi=300, context='示意', training=dict(profile='p4_1', surfaces=[]),
+                   scale=750, dpi=300, context='示意', training=dict(profile='warm-canopy-court', surfaces=[]),
                    map_frame=[132, 345, 4829, 2908], insets=[], legend=[])
         axes = {'X', 'Y', 'CAD'}
         for size in (None, False, 12, 16, 16.5):

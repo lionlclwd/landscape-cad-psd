@@ -715,7 +715,7 @@ GREENWAY_TRACK_SPECS = {
                 "real_world_hex": "2A5E94",
                 "plan_harmonized_hex": "4D7296",
                 "material_basis": "深海蓝彩色透水沥青",
-                "recommended_styles": ["lush_realistic_park", "urban_hardscape", "dark_nightscape"],
+                "recommended_styles": ["lush_realistic_park", "urban_hardscape", "luminous-nightscape"],
             },
             "haze_slate_blue": {
                 "name_cn": "雾霾灰蓝慢跑道（低饱和住区）",
@@ -744,7 +744,7 @@ GREENWAY_TRACK_SPECS = {
                 "real_world_hex": "6B466C",
                 "plan_harmonized_hex": "785B78",
                 "material_basis": "深紫色彩色沥青 / 透水混凝土",
-                "recommended_styles": ["lush_realistic_park", "terrain_narrative", "dark_nightscape"],
+                "recommended_styles": ["lush_realistic_park", "terrain_narrative", "luminous-nightscape"],
             },
             "morandi_gray_purple": {
                 "name_cn": "莫兰迪灰紫绿道（克制滨江/住区）",

@@ -27,19 +27,19 @@ _AUTO_TOKENS = {None, '', True, 'auto', 'default', 'fixed'}
 _TRACK_NAME_RE = re.compile(r'跑道|绿道|慢跑|漫步道|健身步道|慢行环路|慢行道|greenway|jogging|running\s*track', re.I)
 
 STYLE_DEFAULT_TRACKS = {
-    'p1_1': ('gray_track', 'mid_gray_permeable'),
-    'p1_2': ('gray_track', 'mid_gray_permeable'),
-    'p1_3': ('gray_track', 'mid_gray_permeable'),
-    'p2_1': ('red_track', 'ochre_terracotta_red'),
-    'p2_2': ('blue_track', 'deep_sea_blue'),
-    'p3_1': ('red_track', 'classic_iron_red'),
-    'p3_2': ('blue_track', 'lake_blue_standard'),
-    'p3_3': ('gray_track', 'mid_gray_permeable'),
-    'p4_1': ('red_track', 'ochre_terracotta_red'),
-    'p4_2': ('blue_track', 'lake_blue_standard'),
-    'p4_3': ('gray_track', 'mid_gray_permeable'),
-    'modern_park': ('gray_track', 'mid_gray_permeable'),
-    'dark_nightscape': ('blue_track', 'deep_sea_blue'),
+    'watercolor-depth': ('gray_track', 'mid_gray_permeable'),
+    'soft-canopy': ('gray_track', 'mid_gray_permeable'),
+    'muted-green-ivory': ('gray_track', 'mid_gray_permeable'),
+    'olive-courtyard': ('red_track', 'ochre_terracotta_red'),
+    'woodland-pond': ('blue_track', 'deep_sea_blue'),
+    'light-leaf-border': ('red_track', 'classic_iron_red'),
+    'round-canopy-garden': ('blue_track', 'lake_blue_standard'),
+    'fine-leaf-lawn': ('gray_track', 'mid_gray_permeable'),
+    'warm-canopy-court': ('red_track', 'ochre_terracotta_red'),
+    'blue-lake-ripples': ('blue_track', 'lake_blue_standard'),
+    'round-canopy-minimal': ('gray_track', 'mid_gray_permeable'),
+    'cloudwater-park': ('gray_track', 'mid_gray_permeable'),
+    'luminous-nightscape': ('blue_track', 'deep_sea_blue'),
 }
 
 
@@ -428,7 +428,8 @@ def paint_settings(cfg, recipe):
     water, accent = p('water', '7B99A6'), p('accent', 'AD8773')
     dark = medium == 'nightscape_luminous' or relative_luminance(paper) < 0.22
     locked_roles = set((hard_constraints.get('brand_colors') or {}).keys())
-    warm_base = stone if 'paving' in locked_roles else p('warm_paving', stone)
+    warm_locked = 'warm_paving' in locked_roles
+    warm_base = p('warm_paving', stone) if warm_locked or 'paving' not in locked_roles else stone
     if forbidden_specs and 'paving' not in locked_roles and matches_forbidden(warm_base, forbidden_specs):
         warm_base = stone
     source_case = (recipe or {}).get('source_case') if isinstance(recipe, dict) else None
@@ -440,7 +441,7 @@ def paint_settings(cfg, recipe):
                       track=stone, coping=stone, site=lawn)
     else:
         track = _safe_mix(stone, accent, .46 if not dark else .56, forbidden_specs)
-        sand = warm_base if 'paving' in locked_roles else _safe_mix(warm_base, 'DBC3A0' if not dark else accent, .18, forbidden_specs)
+        sand = warm_base if warm_locked or 'paving' in locked_roles else _safe_mix(warm_base, 'DBC3A0' if not dark else accent, .18, forbidden_specs)
         site = lawn if 'site_base' in locked_roles else _safe_mix(stone, lawn, .17, forbidden_specs)
         colors = dict(lawn=lawn, shade=_safe_mix(plant, lawn, .34, forbidden_specs), planting=plant, stone=stone,
                       sand=sand,
@@ -476,6 +477,8 @@ def paint_settings(cfg, recipe):
         forbidden_specs=forbidden_specs,
     )
     base_palette = dict(paper_bg=paper, site_base=lawn, paving=stone, planting=plant, water=water, accent=resolved_accent)
+    if warm_locked:
+        base_palette["warm_paving"] = warm_base
     contrast_audit = audit_palette_contrast(
         base_palette,
         ink_hex=ink_choice['hex'],

@@ -16,7 +16,7 @@
 & "<skill-root>\scripts\run_skill.ps1" render-batch `
   --source-job "<plan-job.json>" --dxf "<source.dxf>" --brief "<brief.json>" `
   --work-root "<work-root>" --delivery-root "<delivery-root>" `
-  --styles "pale_editorial,dark_nightscape" --profile fast
+  --styles "pale_editorial,luminous-nightscape" --profile fast
 ```
 
 ## 视觉检查建议

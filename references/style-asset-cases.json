@@ -1,19 +1,19 @@
 {
   "scales":["100-200","300-600","600-1000","1000-2000"],
   "profiles":{
-    "p1_1":"1000-2000/one",
-    "p1_2":"1000-2000/two",
-    "p1_3":"1000-2000/three",
-    "p2_1":"100-200/one",
-    "p2_2":"100-200/two",
-    "p3_1":"300-600/one",
-    "p3_2":"300-600/two",
-    "p3_3":"300-600/three",
-    "p4_1":"600-1000/one",
-    "p4_2":"600-1000/two",
-    "p4_3":"600-1000/three",
-    "dark_nightscape":"native/night",
-    "modern_park":"psd/1174578184"
+    "watercolor-depth":"1000-2000/one",
+    "soft-canopy":"1000-2000/two",
+    "muted-green-ivory":"1000-2000/three",
+    "olive-courtyard":"100-200/one",
+    "woodland-pond":"100-200/two",
+    "light-leaf-border":"300-600/one",
+    "round-canopy-garden":"300-600/two",
+    "fine-leaf-lawn":"300-600/three",
+    "warm-canopy-court":"600-1000/one",
+    "blue-lake-ripples":"600-1000/two",
+    "round-canopy-minimal":"600-1000/three",
+    "luminous-nightscape":"native/night",
+    "cloudwater-park":"psd/1174578184"
   },
   "native":{
     "night":["PLANT-1117e858d81d2be9","PLANT-9c5d174eb5b4ce31","PLANT-c82d63f79f2543c3","PLANT-10c0757bc1ced5ca","PLANT-af314a2c48a88a25"]

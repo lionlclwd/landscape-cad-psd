@@ -30,10 +30,10 @@ class SurfaceFinishTests(unittest.TestCase):
         self.assertEqual({row['id']: row['surface_finish'] for row in inventory},
                          {key: finish_info(key) for key in FINISHES})
         profiles = read(SKILL/'references/style-profiles.json')['profiles']
-        quiet_water={'p1_1','p1_2','p1_3','p3_1','p3_3','p4_1','p4_3'}
-        source_spans={'p1_1':(36,0),'p1_2':(31,0),'p1_3':(0,0),'p2_1':(19,11),'p2_2':(14,18),
-                      'p3_1':(23,0),'p3_2':(9,20),'p3_3':(14,0),'p4_1':(21,0),'p4_2':(41,10),
-                      'p4_3':(22,0),'dark_nightscape':(4,6),'modern_park':(22,38)}
+        quiet_water={'watercolor-depth','soft-canopy','muted-green-ivory','light-leaf-border','fine-leaf-lawn','warm-canopy-court','round-canopy-minimal'}
+        source_spans={'watercolor-depth':(36,0),'soft-canopy':(31,0),'muted-green-ivory':(0,0),'olive-courtyard':(19,11),'woodland-pond':(14,18),
+                      'light-leaf-border':(23,0),'round-canopy-garden':(9,20),'fine-leaf-lawn':(14,0),'warm-canopy-court':(21,0),'blue-lake-ripples':(41,10),
+                      'round-canopy-minimal':(22,0),'luminous-nightscape':(4,6),'cloudwater-park':(22,38)}
         for scale in (150, 450, 750, 1500):
             metrics = {}
             combinations=set()
@@ -53,7 +53,7 @@ class SurfaceFinishTests(unittest.TestCase):
                         result=metrics[style][domain]
                         self.assertLessEqual(result['max_channel_error'], 6)
                         self.assertLess(result['delta_e76'], 3)
-                        if (domain=='water' and style in quiet_water) or (domain=='lawn' and style=='p1_3'):
+                        if (domain=='water' and style in quiet_water) or (domain=='lawn' and style=='muted-green-ivory'):
                             self.assertEqual(result['fine_contrast_rms'],0)
                             self.assertEqual(result['contrast_p90_p10'],0)
                         else:
@@ -62,8 +62,8 @@ class SurfaceFinishTests(unittest.TestCase):
                             self.assertGreaterEqual(result['contrast_p90_p10'], 1)
                             self.assertAlmostEqual(result['contrast_p90_p10'],span,delta=4)
             self.assertEqual(len(combinations),13)
-            self.assertGreater(metrics['p4_2']['lawn']['fine_contrast_rms'],
-                               2*metrics['p4_3']['lawn']['fine_contrast_rms'])
+            self.assertGreater(metrics['blue-lake-ripples']['lawn']['fine_contrast_rms'],
+                               2*metrics['round-canopy-minimal']['lawn']['fine_contrast_rms'])
 
     def test_surface_fields_are_registered_across_crops(self):
         for domain in ('lawn', 'water'):
@@ -74,7 +74,7 @@ class SurfaceFinishTests(unittest.TestCase):
                 self.assertTrue(np.isfinite(full).all())
 
     def test_material_priority_beats_contour_extent_and_protects_holes(self):
-        cfg, summary = apply_style_recipe(self.brief, named_recipe(None, 'p4_2'))
+        cfg, summary = apply_style_recipe(self.brief, named_recipe(None, 'blue-lake-ripples'))
         geom, _ = scene(cfg, summary, SIZE)
         cfg['presentation']['contour'] = '局部等高线'
         cfg['detail_linework'] = [dict(name='局部等高线', field_ids=['F01'])]
@@ -103,7 +103,7 @@ class SurfaceFinishTests(unittest.TestCase):
                         self.assertIsNone(mask.crop((0, 0, 520, SIZE[1])).getbbox())
 
     def test_explicit_colors_and_project_supplied_textures_have_priority(self):
-        cfg, summary = apply_style_recipe(self.brief, named_recipe(None, 'p4_1'))
+        cfg, summary = apply_style_recipe(self.brief, named_recipe(None, 'warm-canopy-court'))
         scene(cfg, summary, SIZE)
         cfg['paint']['colors'].update(water='305678', lawn='507138')
         cfg['paint']['locked_roles'] = ['water', 'site_base']
@@ -116,7 +116,7 @@ class SurfaceFinishTests(unittest.TestCase):
             self.assertIsNone(configure_finish(cfg, self.library))
 
     def test_lawn_and_waterless_board_creates_no_texture(self):
-        cfg, summary = apply_style_recipe(self.brief, named_recipe(None, 'p4_3'))
+        cfg, summary = apply_style_recipe(self.brief, named_recipe(None, 'round-canopy-minimal'))
         scene(cfg, summary, SIZE)
         configure_finish(cfg, self.library)
         self.assertEqual(build_finishes(cfg, effect_domains(cfg, {}), Path('.')), [])

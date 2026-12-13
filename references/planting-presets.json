@@ -10,7 +10,7 @@
     "watercolor_handdrawn":    {"trees_per_ha": 33, "tier_ratio": [2, 5, 3], "grove_strength": 0.68, "ground_cover": 0.30},
     "editorial_collage":       {"trees_per_ha": 29, "tier_ratio": [3, 4, 3], "grove_strength": 0.73, "ground_cover": 0.32},
     "flat_fresh_vector":       {"trees_per_ha": 32, "tier_ratio": [2, 4, 4], "grove_strength": 0.56, "ground_cover": 0.28},
-    "dark_nightscape":         {"trees_per_ha": 24, "tier_ratio": [4, 4, 2], "grove_strength": 0.72, "ground_cover": 0.24}
+    "luminous-nightscape":         {"trees_per_ha": 24, "tier_ratio": [4, 4, 2], "grove_strength": 0.72, "ground_cover": 0.24}
   },
   "tiers": {
     "high": {"height_m": 13, "crown_m": 7.0},

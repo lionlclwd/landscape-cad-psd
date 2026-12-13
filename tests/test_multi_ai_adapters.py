@@ -75,7 +75,7 @@ class MultiAiAdaptersTest(unittest.TestCase):
 
         canonical = landscape_cli.get_canonical_tools()
         canonical_names = [t["name"] for t in canonical]
-        self.assertEqual(len(canonical_names), 12)
+        self.assertEqual(len(canonical_names), 13)
 
         manifest = json.loads((SKILL / "adapters" / "manifest.json").read_text("utf-8"))
         self.assertEqual(manifest.get("tools"), canonical_names)
@@ -121,6 +121,10 @@ class MultiAiAdaptersTest(unittest.TestCase):
         for row in styles_res["styles"]:
             self.assertTrue(row["summary"].strip(), f"Missing summary for {row['id']}")
             self.assertEqual(len(row["source_cases_by_scale"]), 4)
+            self.assertRegex(row["id"], r"^[a-z]+(?:-[a-z]+)+$")
+            self.assertRegex(row["name"], r"^[一-龥]{4}$")
+            self.assertTrue((SKILL / row["preview_image"]).is_file())
+        self.assertTrue((SKILL / styles_res["preview_gallery"]).is_file())
 
         # Shorthand aliases (A / low) + OpenAI strict explicit nulls
         sel = landscape_cli.call_tool(
@@ -135,7 +139,7 @@ class MultiAiAdaptersTest(unittest.TestCase):
             },
         )
         self.assertEqual(sel["status"], "ok")
-        self.assertEqual(sel["selected_style"], "p1_1")
+        self.assertEqual(sel["selected_style"], "watercolor-depth")
         self.assertEqual(sel["color_strategy"], "accent_driven")
 
         # Canonical enum names + scale/case
@@ -150,9 +154,33 @@ class MultiAiAdaptersTest(unittest.TestCase):
             },
         )
         recipe = sel2["replication_recipe"]
-        self.assertEqual(recipe["base_profile_id"], "dark_nightscape")
+        self.assertEqual(recipe["base_profile_id"], "luminous-nightscape")
         self.assertEqual(recipe["asset_selection"]["id"], "native/night")
         self.assertEqual(recipe["aesthetic_system"]["decision_axes"]["color_strategy"], "theme_driven")
+
+    def test_custom_preset_reaches_board_colors_shadow_and_linework(self):
+        from prepare_print_board import apply_style_recipe, bind_board_case
+
+        path = SKILL / "templates/custom-style-preset.json"
+        data = landscape_cli.call_tool("landscape_validate_preset", {"file": str(path)})
+        self.assertEqual(data["preset"]["base_style"], "muted-green-ivory")
+        raw = json.loads(path.read_text("utf-8"))
+        raw["palette"]["warm_paving"] = "#C3AA88"
+        brief = dict(scale=500, solid="FFFFFF", sites="BBBBBB", planting="888888",
+                     line_styles={"path": ["FFFFFF", 2]}, training={"surfaces": []})
+        board, summary = apply_style_recipe(brief, raw)
+        bind_board_case(board, None, summary)
+        self.assertEqual(summary["preset_id"], "campus-sage")
+        self.assertEqual(board["training"]["asset_case"], "three")
+        self.assertEqual(board["paint"]["colors"]["water"], "7298A1")
+        self.assertEqual(board["paint"]["colors"]["sand"], "C3AA88")
+        self.assertEqual(board["training"]["shadow_preset"]["cast_alpha"], 82)
+        self.assertEqual(board["line_styles"]["path"], ["FFFFFF", 1.8])
+        self.assertEqual(brief["line_styles"]["path"], ["FFFFFF", 2])
+        with self.assertRaisesRegex(ValueError, "base_style"):
+            apply_style_recipe(brief, dict(raw, base_style="unknown-preset"))
+        with self.assertRaisesRegex(ValueError, "kind"):
+            apply_style_recipe(brief, dict(raw, kind="incorrect"))
 
     def test_validation_rules(self):
         with self.assertRaises(KeyError):
@@ -173,10 +201,10 @@ class MultiAiAdaptersTest(unittest.TestCase):
                 "brief": "c",
                 "work_root": "d",
                 "delivery_root": "e",
-                "styles": ["p1_1", "dark_nightscape"],
+                "styles": ["watercolor-depth", "luminous-nightscape"],
             },
         )
-        self.assertEqual(norm["styles"], "p1_1,dark_nightscape")
+        self.assertEqual(norm["styles"], "watercolor-depth,luminous-nightscape")
 
     def test_cli_json_flag_and_input_json_chinese_paths(self):
         py = str(landscape_cli.discover_python())
@@ -210,7 +238,7 @@ class MultiAiAdaptersTest(unittest.TestCase):
             )
             self.assertEqual(proc.returncode, 0, proc.stderr or proc.stdout)
             res = json.loads(proc.stdout)
-            self.assertEqual(res["selected_style"], "p4_3")
+            self.assertEqual(res["selected_style"], "round-canopy-minimal")
             self.assertTrue(recipe_path.is_file())
 
     def test_structured_and_legacy_patch_board(self):
@@ -333,11 +361,11 @@ class MultiAiAdaptersTest(unittest.TestCase):
         self.assertEqual(len(replies), 13)  # notification produced no response
         self.assertEqual(by_id[1]["result"]["protocolVersion"], "2025-03-26")
         self.assertEqual(by_id[2]["result"], {})
-        self.assertEqual(len(by_id[3]["result"]["tools"]), 12)
+        self.assertEqual(len(by_id[3]["result"]["tools"]), 13)
         self.assertFalse(by_id[4]["result"]["isError"])
         self.assertTrue(by_id[4]["result"]["structuredContent"]["toolchain_ready"])
         self.assertEqual(by_id[5]["result"]["structuredContent"]["count"], 13)
-        self.assertEqual(by_id[6]["result"]["structuredContent"]["selected_style"], "p1_1")
+        self.assertEqual(by_id[6]["result"]["structuredContent"]["selected_style"], "watercolor-depth")
         self.assertEqual(by_id[7]["error"]["code"], -32602)
         self.assertEqual(by_id[8]["error"]["code"], -32602)
         self.assertGreaterEqual(len(by_id[9]["result"]["resources"]), 5)
@@ -397,7 +425,7 @@ class MultiAiAdaptersTest(unittest.TestCase):
             self.assertEqual(proc.returncode, 0, f"{shell}: {proc.stderr or proc.stdout}")
             data = json.loads(proc.stdout)
             self.assertEqual(data["count"], 13)
-            self.assertEqual(data["styles"][0]["name"], "图1-1 · 水彩虚实")
+            self.assertEqual(data["styles"][0]["name"], "水彩虚实")
 
         proc_cmd = subprocess.run(
             [cmd, "doctor", "--no-ps"],

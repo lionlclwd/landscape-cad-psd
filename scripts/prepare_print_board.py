@@ -31,6 +31,7 @@ from trained_plan_assets import CROWN_OPTIONS, bind_crowns, rendered_crown, crow
 from planting_design import SEASON_NAMES, TIERS, assign_retained_species, design_planting, palette_crowns, project_settings, visible_crowns
 from trained_plan_assets import displayed_crown
 from style_asset_cases import apply_case, select_case
+from custom_style_preset import KIND as CUSTOM_PRESET_KIND, apply_custom_overrides, validate_custom_preset
 from hardscape import FACILITIES
 from landscape_elements import GROUND_ELEMENTS, GROUND_OBSTACLES
 from style_atmosphere import build_style_atmosphere
@@ -132,6 +133,10 @@ def _clean_hex(value):
 def apply_style_recipe(cfg, recipe_path):
     """Overlay a select_landscape_style.py replication recipe onto a project brief without altering CAD geometry."""
     raw=recipe_path if isinstance(recipe_path,dict) else read(recipe_path)
+    custom = None
+    if isinstance(raw, dict) and (raw.get("kind") == CUSTOM_PRESET_KIND or "base_style" in raw):
+        custom = validate_custom_preset(raw)
+        raw = named_recipe(None, custom["base_style"], brand_colors=custom["palette"])
     recipe=raw.get('replication_recipe') if isinstance(raw,dict) and 'replication_recipe' in raw else raw
     if not isinstance(recipe,dict):
         raise ValueError('Invalid style recipe JSON: '+str(recipe_path))
@@ -169,6 +174,9 @@ def apply_style_recipe(cfg, recipe_path):
             training.pop('crown_treatment',None)
         training.update(small_crowns=selection['small_crowns'],large_crowns=selection['large_crowns'],
                         focal_crowns=[],asset_case=selection['case'])
+    if custom:
+        apply_custom_overrides(recipe, custom)
+        training["custom_surface_palette"] = custom["palette"]
     palette=recipe.get('target_palette') or {}
     for rec_key,cfg_key in [('paper_bg_hex','solid'),('site_base_hex','sites'),('planting_hex','planting')]:
         entry=palette.get(rec_key)
@@ -180,6 +188,8 @@ def apply_style_recipe(cfg, recipe_path):
     if recipe.get('shadow_preset'):
         training['shadow_preset']=dict(recipe['shadow_preset'])
     line_scale=None if recipe.get('source_case') else recipe.get('linework_weight_scale',(recipe.get('shadow_and_linework') or {}).get('linework_weight_scale'))
+    if custom and "linework_scale" in custom:
+        line_scale = custom["linework_scale"]
     if isinstance(line_scale,(int,float)) and 0.4<=float(line_scale)<=2.5:
         for key,style in list(updated.get('line_styles',{}).items()):
             if isinstance(style,list) and len(style)>=2:
@@ -195,7 +205,7 @@ def apply_style_recipe(cfg, recipe_path):
         )
     elif isinstance(recipe.get('crown_treatment'),dict):
         training['crown_treatment']=dict(recipe['crown_treatment'])
-    elif owner=='dark_nightscape' or (owner and selection['id']=='native/night'):
+    elif owner=='luminous-nightscape' or (owner and selection['id']=='native/night'):
         training['crown_treatment']=dict(
             night_darken=0.42,
             desaturate=0.14,
@@ -220,6 +230,8 @@ def apply_style_recipe(cfg, recipe_path):
         linework_weight_scale=line_scale,
         aesthetic_system=recipe.get('aesthetic_system'),
     )
+    if custom:
+        summary.update(preset_id=custom["id"], preset_name=custom["name"], custom_preset=custom)
     if updated.get('presentation') or (palette and 'solid' in cfg and 'sites' in cfg and 'planting' in cfg):
         paint_settings(updated,recipe)
         if updated.get('paint') and recipe.get('surface_palette_overrides'):

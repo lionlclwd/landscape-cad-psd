@@ -21,9 +21,9 @@ TITLE = '景观彩平 - 十三套指北针'
 
 
 def card_position(style, height):
-    if style=='modern_park':
+    if style=='cloudwater-park':
         return 1440,0
-    if style=='dark_nightscape':
+    if style=='luminous-nightscape':
         return 1440,2*height
     return (int(style[-1])-1)*720,int(style[1])*height
 

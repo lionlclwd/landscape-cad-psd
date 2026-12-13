@@ -140,6 +140,7 @@ def cmd_styles(args: argparse.Namespace) -> dict[str, Any]:
         family_summaries.append({
             "id": style["id"],
             "name": style["name"],
+            "preview_image": f"assets/style-previews/{style['id']}.webp",
             "north_arrow": preset_info(style["id"]),
             "surface_finish": finish_info(style["id"]),
             "member_profiles": [style["id"]],
@@ -158,6 +159,7 @@ def cmd_styles(args: argparse.Namespace) -> dict[str, Any]:
         items.append({
             "id": row["id"],
             "name": row["name"],
+            "preview_image": f"assets/style-previews/{row['id']}.webp",
             "style_family": {"id": row["id"], "name": row["name"]},
             "source_id": row['source_id'],
             "north_arrow": preset_info(row["id"]),
@@ -181,6 +183,7 @@ def cmd_styles(args: argparse.Namespace) -> dict[str, Any]:
     return {
         "count": len(items),
         "family_count": len(family_summaries),
+        "preview_gallery": "references/style-gallery.md",
         "style_families": family_summaries,
         "styles": items,
         "published_plan_precedents": source_catalog["published_projects"],
@@ -490,12 +493,13 @@ def _render_stages(params: dict[str, Any]) -> dict[str, Any]:
     )
 
     aa = report.get("aesthetic_audit") or {}
+    applied_style = registration.get("applied_style_recipe") or {}
     compact_summary = {
         "status": "ok",
         "profile": profile,
         "native_profile": native_profile,
         "verify_level": verify_level,
-        "style": params.get("style") or (registration.get("applied_style_recipe") or {}).get("style_id") or "project_reference",
+        "style": params.get("style") or applied_style.get("preset_id") or applied_style.get("style_id") or "project_reference",
         "total_seconds": round(total_s, 3),
         "timings": {
             "prepare_s": round(prep_s, 3),
@@ -1049,7 +1053,7 @@ def get_canonical_tools() -> list[dict[str, Any]]:
         },
         {
             "name": "landscape_list_styles",
-            "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+            "description": "List 13 built-in landscape presets with preview image paths and the selection gallery. Preview paths are relative to the skill root.",
             "parameters": {"type": "object", "properties": {}, "additionalProperties": False},
         },
         {
@@ -1082,6 +1086,18 @@ def get_canonical_tools() -> list[dict[str, Any]]:
                     "ref_image": {"type": "array", "items": {"type": "string"}, "description": "Reference roles in role=path format."},
                     "recipe_out": {"type": "string", "description": "Destination JSON path to save the style recipe."},
                     "compact": {"type": "boolean", "default": True, "description": "Return a concise summary instead of the full recipe payload."},
+                },
+                "additionalProperties": False,
+            },
+        },
+        {
+            "name": "landscape_validate_preset",
+            "description": "Validate a saved custom landscape style preset before passing the same file to landscape_render_board as style_recipe.",
+            "parameters": {
+                "type": "object",
+                "required": ["file"],
+                "properties": {
+                    "file": {"type": "string", "description": "Path to the project-owned custom preset JSON."},
                 },
                 "additionalProperties": False,
             },
@@ -1142,8 +1158,8 @@ def get_canonical_tools() -> list[dict[str, Any]]:
                     "brief": {"type": "string", "description": "Path to project board brief JSON (e.g. references/xincheng-print.json)."},
                     "work": {"type": "string", "description": "Fresh working directory for staging and audit files."},
                     "delivery": {"type": "string", "description": "Fresh output directory for final PSD, PNG and AI preview JPG."},
-                    "style": {"type": "string", "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."},
-                    "style_recipe": {"type": "string", "description": "Optional recipe JSON from landscape_select_style."},
+                    "style": {"type": "string", "description": "Optional style ID or name (e.g. watercolor-depth, cloudwater-park, luminous-nightscape)."},
+                    "style_recipe": {"type": "string", "description": "A generated style recipe or custom preset JSON. Supply either style or style_recipe."},
                     "planting_design": {"type": "string", "description": "Optional planting proposal JSON overriding brief.planting_design."},
                     "profile": {"type": "string", "enum": ["fast", "balanced", "strict"], "default": "balanced", "description": "Speed/audit tier: fast (~8-14s), balanced (~14-22s), strict (~24-36s full commercial proofs)."},
                     "verify_level": {"type": "string", "enum": ["fast", "balanced", "strict"], "description": "Optional readback audit depth overriding the speed profile default."},
@@ -1173,7 +1189,7 @@ def get_canonical_tools() -> list[dict[str, Any]]:
                     "brief": {"type": "string"},
                     "work_root": {"type": "string"},
                     "delivery_root": {"type": "string"},
-                    "styles": {"type": "string", "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."},
+                    "styles": {"type": "string", "description": "Comma-separated style IDs (e.g. watercolor-depth,luminous-nightscape,cloudwater-park)."},
                     "planting_design": {"type": "string", "description": "Optional planting proposal JSON overriding brief.planting_design."},
                     "profile": {"type": "string", "enum": ["fast", "balanced", "strict"], "default": "fast"},
                     "verify_level": {"type": "string", "enum": ["fast", "balanced", "strict"], "description": "Optional readback audit depth override."},
@@ -1518,6 +1534,8 @@ def _dispatch_tool_call(tool_name: str, arguments: dict[str, Any]) -> dict[str, 
         return cmd_doctor(argparse.Namespace(warm_ps=bool(arguments.get("warm_ps", False)), no_ps=bool(arguments.get("no_ps", False))))
     if tool_name == "landscape_list_styles":
         return cmd_styles(argparse.Namespace())
+    if tool_name == "landscape_validate_preset":
+        return cmd_validate_preset(argparse.Namespace(file=arguments["file"]))
     if tool_name == "landscape_select_style":
         return cmd_select_style(
             argparse.Namespace(
@@ -1636,6 +1654,14 @@ def cmd_stone(args):
     return lookup(args.query)
 
 
+def cmd_validate_preset(args):
+    from custom_style_preset import validate_custom_preset
+
+    path = Path(args.file).resolve()
+    preset = validate_custom_preset(json.loads(path.read_text("utf-8-sig")))
+    return {"status": "ok", "file": str(path), "preset": preset}
+
+
 def build_parser() -> argparse.ArgumentParser:
     common = argparse.ArgumentParser(add_help=False)
     common.add_argument("--json", action="store_true", help="Emit JSON output (always enabled for structured callers).")
@@ -1655,6 +1681,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     st = sub.add_parser("styles", help="List available styles, strategies and speed profiles.", parents=[common])
     st.set_defaults(func=cmd_styles)
+
+    preset = sub.add_parser("validate-preset", help="Validate a user-defined style preset JSON.", parents=[common])
+    preset.add_argument("file")
+    preset.set_defaults(func=cmd_validate_preset)
 
     sel = sub.add_parser("select-style", help="Match a style and generate an aesthetic recipe.", parents=[common])
     sel.add_argument("query", nargs="?")

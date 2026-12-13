@@ -49,8 +49,11 @@ description: 从景观彩平方案意向图、总平 PNG/JPG 或分层 PSD 逆�
 
 ## 风格预设与素材来源
 
+- 让用户挑选风格时展示 [13 套选样图册](references/style-gallery.md)。CLI `styles` 和 MCP `landscape_list_styles` 返回正式 ID 及配图的仓库相对路径。用选中的 ID 调用 `select-style` 或出图的 `--style`。
+- 用户要求创建或复用自己的预设时，在项目目录保存一份 [预设模板](templates/custom-style-preset.json) 的 JSON 副本，按 [自定义预设](references/custom-style-presets.md) 登记基础预设、色板、树冠投影和线宽。用 `validate-preset` 或 `landscape_validate_preset` 核验文件，出图时将同一文件交给 `--style-recipe` 或 MCP `style_recipe`。用户仅要求保存预设时交付文件与校验结果。正式出图回读应用的自定义 ID 和源预设。
+
 - **指北针跟随同套预设，不猜北向。** 在[风格素材索引](assets/README.md)选风格和输出比例，输入图面角度后可下载 SVG。正式出图先核对目标图框、块变换及北向来源；不能把样册朝上当成工程北向。标准 A3 用 `north_arrow` 登记依据和方向，未核实保留 CAD 坐标轴。[13 款对应表与用法](references/north-arrows.md)
-- 从 `styles` 或 `landscape_list_styles` 读取 13 套：四张原板的 11 列、原夜景 `dark_nightscape`、独立的现代公园 `modern_park`。原板每列独立，改变比例不换列。按同列确定树冠、草水颗粒、色调、对比与铺装；无 LAWN 时用同列 SHRUB。用户未指定时给出两三套候选。不把旧的配植疏密模板当视觉预设。[预设与比例对照](references/style-asset-selection.md)
+- 从 `styles` 或 `landscape_list_styles` 读取 13 套：四张原板的 11 列、原夜景 `luminous-nightscape`、独立的现代公园 `cloudwater-park`。原板每列独立，改变比例不换列。按同列确定树冠、草水颗粒、色调、对比与铺装；无 LAWN 时用同列 SHRUB。用户未指定时给出两三套候选。不把旧的配植疏密模板当视觉预设。[预设与比例对照](references/style-asset-selection.md)
 - **中式空间风格先做案例证据化，再落总图。** 用户说新中式、江南山水、京派院落、岭南庭园、巴蜀山居或传统园林时，先读[中式风格案例学习与总图落地](references/chinese-style-masterplan.md)和[六类结构化预设](references/chinese-style-presets.json)。按案例编号区分直接观察、可迁移推演与待核项；先锁 CAD 硬边、动线、视点和剖面，再画草灌树，最后选择彩平媒介。中式空间风格不自动替换植物清单、规范参数或 PSD 配色；商业交付按该参考中的图层契约、几何/可读性门禁和 `audit_delivery_manifest.py` 闭环验收。提交前运行 `py -3 scripts/verify_chinese_presets.py --json`，确认六类预设、案例来源和验收字段完整。真正的模型训练须另建授权数据集，不把案例索引或网页图片宣称为训练集。
 - **整图控制焦点。** 先核主景和用地界线，主景草坪浅绿、灌丛和树冠透亮，陪景草坪及树丛逐渐转深绿。不能按地块编号切深浅，也不使用画布暗角。红线外默认轻退 20%，靠近边界更轻，保留道路、路缘和水纹。分别关闭草坪、灌丛、树冠明度曲线、场外组验图。[焦点与微弱场外背景](references/visual-hierarchy.md#整图焦点与红线外)
 - 意向图用来匹配预设并校样。对照色相与冷暖、明暗层级、饱和度、边缘虚实、笔触、肌理和阴影，选最相近的画法。意向图禁止抠图、切片、导出图层或把取样色直接写入成图。已选预设继续有效。工作稿的色值、笔触和素材由预设、配套素材及用户明确指定的约束提供。

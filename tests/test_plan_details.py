@@ -189,7 +189,7 @@ class PlanDetailsTest(unittest.TestCase):
         for row in catalog['trees']+catalog['symbols']+catalog['textures']:
             self.assertEqual(file_hash(PLAN_LIBRARY/row['file']),row.get('png_sha256') or row['sha256'])
         with tempfile.TemporaryDirectory() as tmp:
-            for profile,scale in [('p2_2',150),('p3_3',500),('p4_1',800),('p1_1',1500)]:
+            for profile,scale in [('woodland-pond',150),('fine-leaf-lawn',500),('warm-canopy-court',800),('watercolor-depth',1500)]:
                 path = Path(tmp)/'recipe.json'
                 path.write_text(json.dumps({'base_profile_id':profile}),'utf8')
                 cfg, _ = apply_style_recipe({'scale':scale},path)
