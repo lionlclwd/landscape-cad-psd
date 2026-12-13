@@ -1,0 +1,84 @@
+{
+  "name": "蜗牛景观 · 新城水彩植物",
+  "directory": "PSD/【蜗牛景观】彩平植物素材",
+  "archive_sha256": "fae25a330ce44f977799d25c668f1a789bef8bb80c0211ce553396c9a4b7597b",
+  "plants": {
+    "SNAIL-WC-01": {
+      "file": "各类平面树PSD/水彩平面树/水彩平面树 (1).png",
+      "sha256": "25da537a68817243702b740164cbe0e431ecc172181ceb323654eb4732d05838",
+      "size_px": [
+        900,
+        900
+      ],
+      "role": "crown"
+    },
+    "SNAIL-WC-04": {
+      "file": "各类平面树PSD/水彩平面树/水彩平面树 (4).png",
+      "sha256": "b11fe19a27ed23bb7919e680565f69f8248793fdcb6b58a461e867dc88aa91ae",
+      "size_px": [
+        900,
+        900
+      ],
+      "role": "crown"
+    },
+    "SNAIL-WC-09": {
+      "file": "各类平面树PSD/水彩平面树/水彩平面树 (9).png",
+      "sha256": "f432c70a168eabe34dfd58bfdd7b580603d1ca3ac3afc417bb48ba7eac186980",
+      "size_px": [
+        900,
+        900
+      ],
+      "role": "crown"
+    },
+    "SNAIL-WC-11": {
+      "file": "各类平面树PSD/水彩平面树/水彩平面树 (11).png",
+      "sha256": "fdb568ecc7547ef57be64099ab302bee0ce3ddbf11c0c56fc178ccd630daf458",
+      "size_px": [
+        900,
+        900
+      ],
+      "role": "crown"
+    },
+    "SNAIL-WC-29": {
+      "file": "各类平面树PSD/水彩平面树/水彩平面树 (29).png",
+      "sha256": "4f6ace28deca92b751595f8aea8d9306f9add3c93ec52b4eae32be5769fe2210",
+      "size_px": [
+        900,
+        900
+      ],
+      "role": "understory"
+    }
+  },
+  "materials": {
+    "SNAIL-GRASS-19": {
+      "file": "草地纹理/草地纹理 (19).jpg",
+      "sha256": "5cd03b5efc62894bf45523c44942295fa490fb91be9a600122471fe58a2102b8",
+      "size_px": [
+        1200,
+        1200
+      ]
+    },
+    "SNAIL-GRASS-22": {
+      "file": "草地纹理/草地纹理 (22).jpg",
+      "sha256": "7ef7b905944e0e071873ebc462f69bbf9cbbb81a089df6f89e91324037d29222",
+      "size_px": [
+        1200,
+        1200
+      ]
+    },
+    "SNAIL-GRASS-26": {
+      "file": "草地纹理/草地纹理 (26).jpg",
+      "sha256": "4c4c697b779994bc40763240d80c3925d9b14c0bf095c66e827c572a32c680e9",
+      "size_px": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "reference_base": "SNAIL-GRASS-26",
+  "reference": [
+    "SNAIL-GRASS-19",
+    "SNAIL-GRASS-26"
+  ],
+  "profiles": {}
+}

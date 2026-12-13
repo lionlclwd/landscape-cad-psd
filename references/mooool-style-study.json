@@ -1,0 +1,998 @@
+{
+  "checked_at": "2026-12-10",
+  "source_search": "https://mooool.com/?s=%E5%BD%A9%E5%B9%B3",
+  "search_page_sha256": "697be201068d1ce06afd2c102a4557fa2c9ec6a6b061c93d8b7a84896efd636a",
+  "scope": "Twenty-five published mooool article figures, seven local PSD composites and twelve local review images were audited (44 total candidates). All 25 published figures and local observations were visually reviewed individually. All seven landscape style profiles now have visually verified mooool references. Full-plan, detail-plan, monochrome, animated-GIF, duplicate and non-plan roles remain strictly separated.",
+  "style_profiles": [
+    {
+      "id": "pale_editorial",
+      "name": "浅底克制叙事",
+      "evidence": [
+        {
+          "case_id": "MOO-9eb291a2f273",
+          "feature": "caption identifies the item as a project overall plan; article describes a roof-level public park above commercial space and a sequence of entry plaza, steps, platform and flower border."
+        },
+        {
+          "case_id": "MOO-ef545a62e5ee",
+          "feature": "captioned plan and structural views are present, with article text describing plaza axis, central water and grass slope, four-part site organization and a winding corridor."
+        },
+        {
+          "case_id": "MOO-f869cd2abb70",
+          "feature": "Published overall park plan balances warm-gray urban backdrop with celadon-green canopies, mist-blue lotus pond, classical pavilions and numbered callouts."
+        },
+        {
+          "case_id": "MOO-15635f62584c",
+          "feature": "Published plan uses crisp white building footprints, red dashed demonstration boundary, soft sage canopies and warm travertine entry paving."
+        }
+      ],
+      "visual_classification": "Visual observations are limited to the listed figures and are not an aesthetic score. Compare the referenced artwork with the requested style and preserve project-specific exceptions.",
+      "visual_reference_case_ids": [
+        "MOO-9eb291a2f273",
+        "MOO-a8993f5ec025",
+        "MOO-39bc7afb48f0",
+        "MOO-f869cd2abb70",
+        "MOO-15635f62584c"
+      ],
+      "linework_reference_case_ids": [
+        "MOO-1290f332cded"
+      ]
+    },
+    {
+      "id": "residential_gray_green",
+      "name": "住宅灰绿实景表达",
+      "evidence": [
+        {
+          "case_id": "MOO-a8993f5ec025",
+          "feature": "article text identifies ginkgo, red maple and basswood as woodland framework trees, plant density adjusted for movement and views, a flowing stone water feature and a light connection structure between interior and garden."
+        },
+        {
+          "case_id": "MOO-9eb291a2f273",
+          "feature": "residential or commercial context is not inferred from this case. Its article text only supports mixed-use public-space sequence and activity zoning."
+        },
+        {
+          "case_id": "MOO-852b42431050",
+          "feature": "Published plan shows charcoal architectural massing, central blue-gray water court, muted stone paving, sage green lawn and delicate ornamental canopy accents."
+        },
+        {
+          "case_id": "MOO-e087c44c1b88",
+          "feature": "Published plan combines pale architectural base with layered gray-green terrain mounds, stone walkways, water court and bilingual callouts."
+        },
+        {
+          "case_id": "MOO-15635f62584c",
+          "feature": "Published plan uses crisp white building footprints, red dashed demonstration boundary, soft sage canopies and warm travertine entry paving."
+        }
+      ],
+      "visual_classification": "Visual observations are limited to the listed figures and are not an aesthetic score. Compare the referenced artwork with the requested style and preserve project-specific exceptions.",
+      "visual_reference_case_ids": [
+        "MOO-a8993f5ec025",
+        "MOO-0de0f508082e",
+        "MOO-852b42431050",
+        "MOO-e087c44c1b88",
+        "MOO-15635f62584c"
+      ]
+    },
+    {
+      "id": "lush_realistic_park",
+      "name": "浓绿写实公园",
+      "evidence": [
+        {
+          "case_id": "MOO-9eb291a2f273",
+          "feature": "article text names social, leisure, children's and sports uses, a water-play plaza, an activity route and a rooftop park over retail."
+        },
+        {
+          "case_id": "MOO-84c95a964d72",
+          "feature": "article text mentions planting trees and landscape bands, an adapted railway bridge as a viewing platform, and waterfront steps."
+        }
+      ],
+      "visual_classification": "Visual observations are limited to the listed figures and are not an aesthetic score. Compare the referenced artwork with the requested style and preserve project-specific exceptions.",
+      "visual_reference_case_ids": [
+        "MOO-0de0f508082e",
+        "MOO-79edf47bd9db"
+      ]
+    },
+    {
+      "id": "urban_hardscape",
+      "name": "城市公共空间硬景图解",
+      "evidence": [
+        {
+          "case_id": "MOO-ef545a62e5ee",
+          "feature": "article text describes an axial plaza, water feature, grass slope, four-part site, winding corridor and civic activities."
+        },
+        {
+          "case_id": "MOO-912143fae754",
+          "feature": "article text describes retaining railway platform and tracks, replacing paving selectively, adding diagonal boardwalk links and retaining the canopy structure."
+        }
+      ],
+      "visual_classification": "Visual observations are limited to the listed figures and are not an aesthetic score. Compare the referenced artwork with the requested style and preserve project-specific exceptions.",
+      "visual_reference_case_ids": [
+        "MOO-912143fae754",
+        "MOO-39bc7afb48f0"
+      ]
+    },
+    {
+      "id": "waterfront_ecological",
+      "name": "滨水生态与连续绿地",
+      "evidence": [
+        {
+          "case_id": "MOO-8799d08f6557",
+          "feature": "article text describes a wetland visitor centre with a sinuous building, waterside timber platform, landscape deck and spiral stair."
+        },
+        {
+          "case_id": "MOO-84c95a964d72",
+          "feature": "article text describes riverfront context, existing railway structures, tree planting, rain gardens and waterfront steps."
+        },
+        {
+          "case_id": "MOO-c4257981f0b5",
+          "feature": "Published masterplan frames a broad pale teal-blue lake with muted gray urban context and layered ecological wetland edges."
+        },
+        {
+          "case_id": "MOO-0b765a38a979",
+          "feature": "Published general design plan pairs pale mist-blue river water with crisp white contour embankments, olive-green terraces and numbered legend."
+        }
+      ],
+      "visual_classification": "Visual observations are limited to the listed figures and are not an aesthetic score. Compare the referenced artwork with the requested style and preserve project-specific exceptions.",
+      "visual_reference_case_ids": [
+        "MOO-39bc7afb48f0",
+        "MOO-84c95a964d72",
+        "MOO-c4257981f0b5",
+        "MOO-0b765a38a979"
+      ]
+    },
+    {
+      "id": "terrain_narrative",
+      "name": "山地地形与遗址叙事",
+      "evidence": [
+        {
+          "case_id": "MOO-912143fae754",
+          "feature": "article text describes adaptive reuse of railway tracks, platforms and canopies, with paving replacement and a diagonal boardwalk."
+        },
+        {
+          "case_id": "MOO-84c95a964d72",
+          "feature": "article text describes railway-bridge reuse, topographic adjustment, a forest theatre and rain gardens."
+        },
+        {
+          "case_id": "MOO-9eb291a2f273",
+          "feature": "catalog metadata contains a caption candidate for a site overall plan; it contains no verified project scale evidence."
+        },
+        {
+          "case_id": "MOO-0b765a38a979",
+          "feature": "Published general design plan pairs pale mist-blue river water with crisp white contour embankments, olive-green terraces and numbered legend."
+        }
+      ],
+      "visual_classification": "Visual observations are limited to the listed figures and are not an aesthetic score. Compare the referenced artwork with the requested style and preserve project-specific exceptions.",
+      "visual_reference_case_ids": [
+        "MOO-912143fae754",
+        "MOO-84c95a964d72",
+        "MOO-0b765a38a979"
+      ],
+      "linework_reference_case_ids": [
+        "MOO-7539e13c7a4e",
+        "MOO-e56b968789a7",
+        "MOO-c06e487f2951"
+      ]
+    },
+    {
+      "id": "traditional_garden",
+      "name": "传统园林与新中式",
+      "evidence": [
+        {
+          "case_id": "MOO-a8993f5ec025",
+          "feature": "article text includes planting and stone-water descriptions without identifying the project as traditional Chinese garden architecture."
+        },
+        {
+          "case_id": "MOO-852b42431050",
+          "feature": "Published plan shows charcoal architectural massing, central blue-gray water court, muted stone paving, sage green lawn and delicate ornamental canopy accents."
+        },
+        {
+          "case_id": "MOO-f869cd2abb70",
+          "feature": "Published overall park plan balances warm-gray urban backdrop with celadon-green canopies, mist-blue lotus pond, classical pavilions and numbered callouts."
+        },
+        {
+          "case_id": "MOO-e087c44c1b88",
+          "feature": "Published plan combines pale architectural base with layered gray-green terrain mounds, stone walkways, water court and bilingual callouts."
+        }
+      ],
+      "visual_classification": "This is a requested style category, not a conclusion from the currently reviewed mooool article text. Match it only when the user or project reference explicitly requests it.",
+      "visual_reference_case_ids": [
+        "MOO-852b42431050",
+        "MOO-f869cd2abb70",
+        "MOO-e087c44c1b88"
+      ],
+      "linework_reference_case_ids": [
+        "MOO-1290f332cded",
+        "MOO-2b7ce9ddc0b4"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "MOO-0de0f508082e",
+      "title": "福州国贸天琴湾-第四代立体生态住宅 / 上景设计",
+      "article_url": "https://mooool.com/fuzhou-guomao-topscape-boundless-scenery-a-landscape-unto-itself-by-topscape.html",
+      "credited_designers": [
+        "上景设计"
+      ],
+      "drawing_caption": "▽ 项目平面图",
+      "article_page_sha256": "20543d9a84d0902e929349c5dcb4ff97deb2dce6dbf684d68dba69526f70d2cc",
+      "figure_url": "https://i.mooool.com/img/2025/04/%E5%BD%A9%E5%B9%B3.jpg?x-oss-process=style%2Flarge",
+      "figure_sha256": "ab7befd92b38b57a5b7d06dbba277edf0f8267a8be9920dca742f69f8f226c30",
+      "figure_dimensions_px": [
+        1016,
+        870
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-0de0f508082e.webp",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "住宅全场总平",
+        "深绿植物层次与灰色道路清楚",
+        "原图带红色边界和建筑标注"
+      ],
+      "figure_state": "Published figure source and SHA-256 recorded, visually reviewed"
+    },
+    {
+      "case_id": "MOO-1ed977d6bf4d",
+      "title": "花幕：以开合界面组织可变花园 / ‘空间之间’工作室",
+      "article_url": "https://mooool.com/blooming-action-by-cqu-inter-space-studio.html",
+      "credited_designers": [
+        "‘空间之间’工作室"
+      ],
+      "drawing_caption": "▽平面图 ©CQU Inter-Space Studio",
+      "article_page_sha256": "47249eae84a030d41b8277e53754f1ad34867b0c971e915f3ee43b71c959fe1c",
+      "figure_url": "https://i.mooool.com/img/2026/11/01-27-2sv.jpg?x-oss-process=style%2Ffull",
+      "figure_state": "Published figure source and SHA-256 recorded, visually reviewed",
+      "figure_sha256": "88a2e7d4acc67711137534e324677ee0da053a409956b244b9df165515583f0d",
+      "figure_dimensions_px": [
+        2000,
+        1466
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-1ed977d6bf4d.webp",
+      "visual_review": "completed",
+      "training_cohort": "detail_plan",
+      "training_disposition": "detail_reference_only",
+      "visual_observations": [
+        "单体可变花园局部平面",
+        "清晰阴影和木构细节"
+      ]
+    },
+    {
+      "case_id": "MOO-39bc7afb48f0",
+      "title": "克罗地亚 · 米拉马尔滨水广场 / NFO",
+      "article_url": "https://mooool.com/miramare-square-by-nfo.html",
+      "credited_designers": [
+        "NFO"
+      ],
+      "drawing_caption": "▽广场平面图 Plan",
+      "article_page_sha256": "4f1aff9cf0d1d839e3ea938476c5329a0ab005c1d3dfc1ff3cc80421ed3d3bb9",
+      "figure_url": "https://i.mooool.com/img/2024/11/situacija-scaled.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "fe000f7576342af513c105d38feec9105f86275f469ec379b81569c265ee34f5",
+      "figure_dimensions_px": [
+        2560,
+        1700
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-39bc7afb48f0.webp",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "滨水广场总图",
+        "极浅背景和低饱和蓝绿",
+        "边线与水陆分区可辨"
+      ],
+      "figure_state": "Published figure source and SHA-256 recorded, visually reviewed"
+    },
+    {
+      "case_id": "MOO-4e1704bf9852",
+      "title": "两条人食志（慢闪店），杭州 / ZAMIN LAB丈设计",
+      "article_url": "https://mooool.com/two-lines-food-hangzhou-by-zamin-lab.html",
+      "credited_designers": [
+        "ZAMIN LAB丈设计"
+      ],
+      "drawing_caption": "▽平面图 ©ZAMIN LAB",
+      "article_page_sha256": "f9297c3502538906abb2435fe197da176c6355e1dffd8d8a6c0927f1e6cf0d07",
+      "figure_url": "https://i.mooool.com/img/2026/11/01-35-dvy.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "887b206ee80b94e1dda0684977a25704ecb87b6951609712c8047d8fed53814a",
+      "figure_dimensions_px": [
+        2000,
+        1125
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-4e1704bf9852.webp",
+      "visual_review": "completed",
+      "training_cohort": "detail_plan",
+      "training_disposition": "monochrome_reference_only",
+      "visual_observations": [
+        "餐饮与露营分区的建筑功能平面",
+        "灰度线稿，非景观彩平"
+      ],
+      "figure_state": "original article figure fetched for visual review; article page relation inherited from source catalog"
+    },
+    {
+      "case_id": "MOO-7539e13c7a4e",
+      "title": "黄蜂岩露营公园访客中心 / 象界设计机构",
+      "article_url": "https://mooool.com/huangfengyan-camping-park-visitor-center-by-xj-design.html",
+      "credited_designers": [
+        "象界设计机构"
+      ],
+      "drawing_caption": "▽ 总平面图",
+      "article_page_sha256": "b5b225f637c095ab7954faf86a63d1f5e2e59e60b2f7c17df515594b4d921d27",
+      "figure_url": "https://i.mooool.com/img/2026/08/01-27-yte.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "8ac0b133358310adf7f5d952b308f7496f9cbf0f4148c8d611c61085f8f5321d",
+      "figure_dimensions_px": [
+        2000,
+        1401
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-7539e13c7a4e.webp",
+      "visual_review": "completed",
+      "training_cohort": "monochrome_plan",
+      "training_disposition": "exclude_from_style_training",
+      "visual_observations": [
+        "大幅地形等高线总平",
+        "绝大部分为灰白细线，建筑节点局部加深",
+        "不作为彩色景观风格样本，可供地形线稿信息层级参考"
+      ],
+      "figure_state": "live article caption and matching figure URL verified; original figure SHA-256 recorded"
+    },
+    {
+      "case_id": "MOO-79edf47bd9db",
+      "title": "泰国湄公河畔木屋酒店 / PAVA architects",
+      "article_url": "https://mooool.com/thailand-mekong-river-house-hotel-by-pava-architects.html",
+      "credited_designers": [
+        "PAVA architects"
+      ],
+      "drawing_caption": "Sustainable and Holistic Productive Landscape Master Plan",
+      "article_page_sha256": "fd942d6bce2086ebb33ed42b0b70478ccd847e41a7bac1b50d838cd97f115391",
+      "figure_url": "https://i.mooool.com/img/2026/08/119623-full_7492-2_119623_sc_v2com.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "bb6d3f617cf8f138e97b735d89314d8cf4bdff9c979541783549787d44cce93f",
+      "figure_dimensions_px": [
+        4000,
+        5000
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-79edf47bd9db.webp",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "农场景观全场总平",
+        "手绘植物、农田纹理和水体",
+        "色彩较丰富且边界清晰"
+      ],
+      "figure_state": "original article figure fetched for visual review; article page relation inherited from source catalog"
+    },
+    {
+      "case_id": "MOO-84c95a964d72",
+      "title": "衢州龙游滨水文化客厅，铁路遗址公园一期 / Metrostudio 迈丘设计",
+      "article_url": "https://mooool.com/phase-1-of-the-railway-heritage-park-by-metrostudio.html",
+      "credited_designers": [
+        "Metrostudio 迈丘设计"
+      ],
+      "drawing_caption": "▽ 龙游铁路遗址公园 一期总图",
+      "article_page_sha256": "6f43bd6f10c554a3fa2279018b8a0413c81ed230293e4631b443c81d6daf1019",
+      "figure_url": "https://i.mooool.com/img/2024/11/11-龙游铁路遗址公园总图-scaled.jpg?x-oss-process=style%2Ffull",
+      "figure_state": "Published figure source and SHA-256 recorded, visually reviewed",
+      "figure_sha256": "e50222f5af66f2261cb36949067b5ba12b03a8e2a96e5ae9090cb9888f4f4857",
+      "figure_dimensions_px": [
+        2560,
+        1211
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-84c95a964d72.webp",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "铁路遗址滨水公园总图",
+        "深灰底图上绿色场地和红色边界突出",
+        "等高线可见"
+      ]
+    },
+    {
+      "case_id": "MOO-8799d08f6557",
+      "title": "凫岛 · 鲁家滩湿地公园商业服务中心 / MUDA慕达建筑",
+      "article_url": "https://mooool.com/lujiatan-wetland-park-commercial-service-center-by-muda-architects.html",
+      "credited_designers": [
+        "慕达建筑"
+      ],
+      "drawing_caption": "▽ 总平面图 ©MUDA慕达建筑",
+      "article_page_sha256": "43dd53f6cc51ed18114535cb98343aaabda2cf15e45d0eb9019823bee87fb255",
+      "figure_url": "https://i.mooool.com/img/2025/10/01-51-smj.jpg?x-oss-process=style%2Ffull",
+      "figure_state": "Published figure source and SHA-256 recorded, visually reviewed",
+      "figure_sha256": "e10a8c84ba0c009c085fd96ed8fe644c79992426c260fe764d10fbeb7b2ec84e",
+      "figure_dimensions_px": [
+        2000,
+        2000
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-8799d08f6557.webp",
+      "visual_review": "completed",
+      "training_cohort": "monochrome_plan",
+      "training_disposition": "monochrome_reference_only",
+      "visual_observations": [
+        "湿地项目总图为灰度线稿",
+        "不适合作为彩色风格训练样本"
+      ]
+    },
+    {
+      "case_id": "MOO-912143fae754",
+      "title": "中国黄海湿地博物馆铁道公园：废弃铁路的创新活化利用 / 都设营造",
+      "article_url": "https://mooool.com/china-yellow-sea-wetland-museum-railway-park-by-dushe-architectural-design.html",
+      "credited_designers": [
+        "都设营造"
+      ],
+      "drawing_caption": "▽ 铁道公园总图平面 © 都设设计",
+      "article_page_sha256": "52be97972553bbc53a547d3bcbf08c6c5fac52119421390669c4b37b160d6d88",
+      "figure_url": "https://i.mooool.com/img/2025/05/01-11-fcy.jpg?x-oss-process=style%2Ffull",
+      "figure_state": "Published figure source and SHA-256 recorded, visually reviewed",
+      "figure_sha256": "ac2b49aa3230ff4e9757767a811db81fe99ec6f27df1bd647176c2324c5e9820",
+      "figure_dimensions_px": [
+        2560,
+        776
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-912143fae754.webp",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "铁路遗址公园超长总平",
+        "浅灰底、锈色廊道、绿色种植带",
+        "建筑线稿细节较多"
+      ]
+    },
+    {
+      "case_id": "MOO-956b166d21fa",
+      "title": "穿行楼宇间：湖州仁皇山桔子水晶酒店景观 / boll是园",
+      "article_url": "https://mooool.com/landscape-design-of-orange-crystal-hotel-renhuang-mountain-huzhou-by-boll-design-studio.html",
+      "credited_designers": [
+        "boll Design Studio"
+      ],
+      "drawing_caption": "▽平面图",
+      "article_page_sha256": "122b7e99835a1e40b912287d9167de397b1a8e1fb1bbfabbfdf8e4a921f6e6ee",
+      "figure_url": "https://i.mooool.com/img/2026/09/01-1-zkq.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "ceab381670dd7a607f57bbdae4ee0017175dc6c950d8810f34a6f659962f8631",
+      "figure_dimensions_px": [
+        2000,
+        1413
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-956b166d21fa.webp",
+      "visual_review": "completed",
+      "training_cohort": "detail_plan",
+      "training_disposition": "detail_reference_only",
+      "visual_observations": [
+        "建筑酒店植物配置平面",
+        "手绘植物和标注",
+        "非全场总平"
+      ],
+      "figure_state": "original article figure fetched for visual review; article page relation inherited from source catalog"
+    },
+    {
+      "case_id": "MOO-9eb291a2f273",
+      "title": "左海·光年PARK——在屋顶上散步 在公园下购物 / 荷于景观",
+      "article_url": "https://mooool.com/zuohai-light-year-park-by-waterlily.html",
+      "credited_designers": [
+        "荷于景观"
+      ],
+      "drawing_caption": "▽ 项目总平面图 © Waterlily荷于",
+      "article_page_sha256": "d08d70309045656b3a0157340bb7cc300c2f97adc00ecd21da1179db15b8e830",
+      "figure_url": "https://i.mooool.com/img/2025/10/20231229-福州市民广场景观-顶层彩平-A2-1000-300dpi-RU.jpg?x-oss-process=style%2Flarge",
+      "figure_sha256": "0b369cd3ef0a3a599b2d6459e405555cfa5328fd750e6a37bc9064f72ae59fdb",
+      "figure_dimensions_px": [
+        1160,
+        855
+      ],
+      "local_review_image": "分析成果/mooool案例库/review_9eb291a2.jpg",
+      "local_match_rgb_mean_absolute_error_0_255": 2.97,
+      "figure_state": "published figure downloaded and compared against previously visually inspected local review image; source catalog page hash and caption-image adjacency matched",
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-9eb291a2f273.webp",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "visual_observations": [
+        "屋顶公园全场总平",
+        "浅灰暖白环境、层次绿地、灰色造型铺装、粉色次级路径和蓝色水体",
+        "使用原文同图注发布图"
+      ],
+      "training_disposition": "primary_training_candidate"
+    },
+    {
+      "case_id": "MOO-a8993f5ec025",
+      "title": "让自然回到日常｜长春伟峰文华府北区 / 未琦设计",
+      "article_url": "https://mooool.com/changchun-weifeng-wenhua-mansion-north-district-by-viki-design-research-studio.html",
+      "credited_designers": [
+        "未琦设计"
+      ],
+      "drawing_caption": "▽平面图",
+      "article_page_sha256": "557b6899ad602d5f0b06fc171751af5fe84f16a505187a71d7a93a2e038fa19e",
+      "figure_url": "https://i.mooool.com/img/2026/11/69-kpi.jpg?x-oss-process=style%2Ffull",
+      "figure_state": "Published figure source and SHA-256 recorded, visually reviewed",
+      "figure_sha256": "73f5313407c1c29cf6a2687fe213d5a4a03247c57a47a6473d3edbe2b4e07bf5",
+      "figure_dimensions_px": [
+        1445,
+        2229
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-a8993f5ec025.webp",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "住宅全场彩平",
+        "浅米白底与灰绿乔木",
+        "楼栋标注及场地分区可读"
+      ]
+    },
+    {
+      "case_id": "MOO-ef545a62e5ee",
+      "title": "红盒子与白廊架：昆山城市广场地上景观建筑 / 大舟建筑设计",
+      "article_url": "https://mooool.com/the-above-ground-landscape-architecture-by-dazhou-and-associates.html",
+      "credited_designers": [
+        "大舟建筑"
+      ],
+      "drawing_caption": "▽平面图 ©大舟建筑",
+      "article_page_sha256": "17f22f7cbb12cf6f51288d35b98c07ddca9f75859925c7a5cb2bf2789b5f6c34",
+      "figure_url": "https://i.mooool.com/img/2025/11/1-1-vtc.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "c70958f8bc59a7e720aa846646b28b799ab3e791fcd87f6c874d0810e51644a3",
+      "figure_dimensions_px": [
+        2000,
+        1448
+      ],
+      "local_review_image": "分析成果/mooool案例库/review_ef545a62.jpg",
+      "local_match_rgb_mean_absolute_error_0_255": 1.36,
+      "figure_state": "Published overall plan is pale architectural linework with highlighted building footprints; retained for monochrome and building-outline reference",
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-ef545a62e5ee.webp",
+      "visual_review": "completed",
+      "training_cohort": "monochrome_plan",
+      "visual_observations": [
+        "浅底城市广场总图",
+        "重点突出建筑轮廓，主要为线稿表达",
+        "不作为彩色景观风格样本"
+      ],
+      "training_disposition": "monochrome_reference_only"
+    },
+    {
+      "case_id": "MOO-852b42431050",
+      "title": "一池云湖，物我合一 | 苏州建发·檀府 / 广州知行景观",
+      "article_url": "https://mooool.com/suzhou-jianfa-tanfu-by-guangzhou-zhixing-landscape-studio.html",
+      "credited_designers": [
+        "广州知行景观"
+      ],
+      "drawing_caption": "▽平面图",
+      "article_page_sha256": "249da61a0ba047d9312c0f967061ebfc0c9e0bebf6570cc3eb29272c9443f886",
+      "figure_url": "https://i.mooool.com/img/2025/09/01-1-ql7.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "5d284d376ea254d9f7943cd7578c3f5329d4b4c32c22097710609eed0addc1e5",
+      "figure_dimensions_px": [
+        1900,
+        1037
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-852b42431050.webp",
+      "figure_state": "Published full plan reviewed visually; flagship New Chinese / residential courtyard color plan",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "新中式住区入口院落彩平",
+        "深炭灰建筑体量带柔和投影，中心蓝灰水院与淡鼠尾草绿地形成克制对比",
+        "写实单株乔木搭配少量白花点景树，边界、游廊与出入口注记清晰"
+      ]
+    },
+    {
+      "case_id": "MOO-1290f332cded",
+      "title": "送柘城一座可以传世的院子| 金沙柘城青云书院 / 蓝调国际",
+      "article_url": "https://mooool.com/jinsha-qingyun-academy-by-blues.html",
+      "credited_designers": [
+        "蓝调国际"
+      ],
+      "drawing_caption": "▽总平面图",
+      "article_page_sha256": "511efc714c012519ef0ca08dbf51b0fe663cc1b7c9f747b1ff1a15985cfa9eab",
+      "figure_url": "https://i.mooool.com/img/2025/06/1-6-akl.png?x-oss-process=style%2Ffull",
+      "figure_sha256": "06987a235bc2b3023758ac733916ae22ecad2cf4630a627eebe7c74483464f09",
+      "figure_dimensions_px": [
+        2001,
+        3605
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-1290f332cded.webp",
+      "figure_state": "Published conceptual ink-wash plan reviewed visually; retained as linework and compositional reference only",
+      "visual_review": "completed",
+      "training_cohort": "monochrome_plan",
+      "training_disposition": "monochrome_reference_only",
+      "visual_observations": [
+        "新中式书院概念手绘总平",
+        "白底黑线自由曲水构图，仅带极淡青蓝与灰绿水墨点染（彩色覆盖 2.95%）",
+        "归入线稿与淡墨构图参照，不混入常规彩色风格主训练集"
+      ]
+    },
+    {
+      "case_id": "MOO-f869cd2abb70",
+      "title": "跨越时空的溪山行旅：漕溪公园 / 孙轶家、朱宇晖",
+      "article_url": "https://mooool.com/caoxi-park-renewal-by-viascape-design.html",
+      "credited_designers": [
+        "VIA 维亚景观"
+      ],
+      "drawing_caption": "▽漕溪公园设计总平面图 ©VIA维亚景观",
+      "article_page_sha256": "df69e44f4e7276bb9a7eec374ea3c32dab9b97d0c0bf44f87ebb5a97de1d068c",
+      "figure_url": "https://i.mooool.com/img/2026/08/01-56.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "d15a12536dcf5b93a802e2daae8404f8aefbcf5227c694a5234aa23ce673e733",
+      "figure_dimensions_px": [
+        2000,
+        2666
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-f869cd2abb70.webp",
+      "figure_state": "Published overall park plan reviewed visually; flagship traditional-garden and pale-editorial reference",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "新中式与古典园林更新全场总平（漕溪公园）",
+        "暖灰纸面弱化周边现状，红线内采用低饱和青瓷绿树冠、淡雾蓝荷池与素雅园路",
+        "带 1-21 编号索引、亭廊建筑轮廓、指北针与图示比例尺，图面商业可读性极佳"
+      ]
+    },
+    {
+      "case_id": "MOO-e087c44c1b88",
+      "title": "新山系，用抬升重塑大地的风景-上东金茂·观棠 / 蓝调国际",
+      "article_url": "https://mooool.com/upper-dong-jinmao-guantang-by-blues.html",
+      "credited_designers": [
+        "蓝调国际"
+      ],
+      "drawing_caption": "▽平面图",
+      "article_page_sha256": "7765e308c93282caef04b5a7de7d8d47eb88e5d74c8d55696218d3736b97bd10",
+      "figure_url": "https://i.mooool.com/img/2026/08/61.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "032a0e6439f6dddbbd9a941dc23576618db7264737c396c1325220056c9b141b",
+      "figure_dimensions_px": [
+        2000,
+        2269
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-e087c44c1b88.webp",
+      "figure_state": "Published showcase-phase residential plan reviewed visually; gray-green terrain courtyard with muted architectural backdrop",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "山系新中式住区示范区彩平（上东金茂·观棠）",
+        "浅灰建筑底图衬托中东侧灰绿微地形丘林、石材折径与水院",
+        "首开渲染区与未渲染远期体量分层清晰，双语节点注记可读"
+      ]
+    },
+    {
+      "case_id": "MOO-e56b968789a7",
+      "title": "江豚逐浪，山麓湖畔的水游乐实践——六泉湖水探索乐园 / HID翰地景观",
+      "article_url": "https://mooool.com/liuquan-lake-water-discovery-park-by-hid.html",
+      "credited_designers": [
+        "HID翰地景观"
+      ],
+      "drawing_caption": "▽平面图",
+      "article_page_sha256": "eda8679a067985ef8b55a7f9f509228f482b4ffefffd60f88e5b616a0b4d63a3",
+      "figure_url": "https://i.mooool.com/img/2026/08/01-51-so2.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "51564649d8f0a50890c7bebb0acd4b157c102208780ab5412c8daf13b7adabc9",
+      "figure_dimensions_px": [
+        2000,
+        2476
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-e56b968789a7.webp",
+      "figure_state": "Published contour-line plan reviewed visually; near-monochrome terrain linework reference only",
+      "visual_review": "completed",
+      "training_cohort": "monochrome_plan",
+      "training_disposition": "monochrome_reference_only",
+      "visual_observations": [
+        "山地湖畔等高线线稿总平（六泉湖）",
+        "淡灰蓝水面与细灰等高线、圆形树符号为主，近乎无彩色景观填充",
+        "仅作山地等高线图面层级参考，自动排查归入单色参照"
+      ]
+    },
+    {
+      "case_id": "MOO-c06e487f2951",
+      "title": "美国西雅图，山地花园 / WITTMAN ESTES",
+      "article_url": "https://mooool.com/laurelhurst-hillside-garden-by-wittman-estes.html",
+      "credited_designers": [
+        "WITTMAN ESTES ARCHITECTURE + LANDSCAPE"
+      ],
+      "drawing_caption": "▼项目平面图 Plan",
+      "article_page_sha256": "2a3c23d6419b2b6ccf1b3871d33160c7b179a1ce04e9d1bf0c6b911986a17df2",
+      "figure_url": "https://i.mooool.com/img/2020/05/20200522170756595.jpg?x-oss-process=style%2Flarge",
+      "figure_sha256": "0e05221939cced127bae000631ac066d77013026e6a6dde8bce4ceb35aec29a3",
+      "figure_dimensions_px": [
+        1126,
+        870
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-c06e487f2951.webp",
+      "figure_state": "Published grayscale shading plan reviewed visually; monochrome reference only",
+      "visual_review": "completed",
+      "training_cohort": "monochrome_plan",
+      "training_disposition": "monochrome_reference_only",
+      "visual_observations": [
+        "纯灰度山地庭院阴影平面（西雅图山地花园）",
+        "白屋面配合灰度阶梯、平台与柔化树影，零彩色信息",
+        "仅作灰度光影层次参考，自动排查移出彩色风格训练"
+      ]
+    },
+    {
+      "case_id": "MOO-c4257981f0b5",
+      "title": "长三角一体化示范区环元荡滨水景观设计 / 启迪设计",
+      "article_url": "https://mooool.com/waterfront-landscape-design-of-the-yangtze-river-delta-integrated-demonstration-zone-by-tus-design.html",
+      "credited_designers": [
+        "启迪设计"
+      ],
+      "drawing_caption": "▽项目总平面图 Masterplan",
+      "article_page_sha256": "6b27494f4e55b217a36f63f8ca8d747250032901117e3c9232501a0868dfe3e1",
+      "figure_url": "https://i.mooool.com/img/2023/07/001-1.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "eb07a1483f83959506fa537aab0e28d91c5da24b0d49ed64b1cacc151d1fe994",
+      "figure_dimensions_px": [
+        2000,
+        1269
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-c4257981f0b5.webp",
+      "figure_state": "Published waterfront masterplan reviewed visually; flagship waterfront_ecological reference",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "大尺度滨水生态总平（环元荡滨水景观）",
+        "大面积水彩感青绿湖面居于中心，外围灰白城市肌理弱化背景",
+        "东西岸生态湿地与农田带层次鲜明，连续滨水绿道清晰可读"
+      ]
+    },
+    {
+      "case_id": "MOO-0b765a38a979",
+      "title": "扬州运河三湾风景区东岸滨水空间改造：岸河互动，古运新生 / 格境设计",
+      "article_url": "https://mooool.com/the-east-bank-waterfront-space-transformation-of-canal-sanwan-scenic-spot-yangzhou-by-ged-design.html",
+      "credited_designers": [
+        "GED 格境设计"
+      ],
+      "drawing_caption": "▽设计总平面 General Design Plan",
+      "article_page_sha256": "dcbe70441aa5d155f96a38580a1ea95c1db6163ef028896d41b77e80c5c45fd9",
+      "figure_url": "https://i.mooool.com/img/2023/03/001-6-yvf.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "0183822a8fe34cf775410f279051c0e6c5765339af7033ebbcd28fc3350a2794",
+      "figure_dimensions_px": [
+        1800,
+        2083
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-0b765a38a979.webp",
+      "figure_state": "Published waterfront-terrain masterplan reviewed visually; strong reference for waterfront_ecological and terrain_narrative",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "滨水与地形等高线结合型全场总平（扬州运河三湾东岸）",
+        "淡雾蓝运河水域与东岸明快黄绿台地等高线形成清爽层次",
+        "西岸半透明退让、东岸红线清晰，带 01-20 编号、图例、指北针和比例尺"
+      ]
+    },
+    {
+      "case_id": "MOO-15635f62584c",
+      "title": "慢下来的地方，才是真正的抵达 ——郑州电建·高新华曦府 / 蓝调国际",
+      "article_url": "https://mooool.com/royal-mansion-by-blues.html",
+      "credited_designers": [
+        "蓝调国际"
+      ],
+      "drawing_caption": "▽ 总平面图",
+      "article_page_sha256": "3823e5c1a84c7ce2178732db4b06c955347617b8ce5277e63373515965883f9f",
+      "figure_url": "https://i.mooool.com/img/2026/09/01-2-ybi-e1788850289814.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "c038850de9dfd0d771c2d056cbacd317d390a3dd49274aff46d813866a8feffb",
+      "figure_dimensions_px": [
+        2000,
+        1435
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-15635f62584c.webp",
+      "figure_state": "Published residential overall plan reviewed visually; flagship residential_gray_green reference",
+      "visual_review": "completed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [
+        "现代灰绿住区示范区彩平（郑州高新华曦府）",
+        "红色虚线界定核心示范区，纯白住宅楼栋突出，半透明浅绿乔木与暖米石材入口清晰",
+        "外围体量柔和退隐，水景蓝灰克制，带比例尺与指北针"
+      ]
+    },
+    {
+      "case_id": "MOO-2b7ce9ddc0b4",
+      "title": "溪山院-别墅庭院景观 / 南京金石景观+精也园社",
+      "article_url": "https://mooool.com/villa-courtyard-landscape-by-js-studio-jingye-studio.html",
+      "credited_designers": [
+        "金石景观"
+      ],
+      "drawing_caption": "▽项目平面图 ©精也园社",
+      "article_page_sha256": "8d4c9a3c83a72b497cb43ef399c7d8d7a21f832b0c593c55145144764f973107",
+      "figure_url": "https://i.mooool.com/img/2025/02/%E5%9B%BE%E7%89%871.png?x-oss-process=style%2Ffull",
+      "figure_sha256": "cd94fcd55a04e3e90a08c36ee1020479bacb155c2185b36a7fa5a5bd5bcb10be",
+      "figure_dimensions_px": [
+        1057,
+        717
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-2b7ce9ddc0b4.webp",
+      "figure_state": "Published grayscale villa courtyard plan reviewed visually; monochrome reference only",
+      "visual_review": "completed",
+      "training_cohort": "monochrome_plan",
+      "training_disposition": "monochrome_reference_only",
+      "visual_observations": [
+        "别墅私家庭院纯灰度平面（溪山院）",
+        "建筑室内外与假山石阶均为灰度表现，不含彩色景观信息",
+        "自动排查识别为单色图，仅留作单色空间参照"
+      ]
+    },
+    {
+      "case_id": "MOO-21079e7c06b9",
+      "title": "翠林乐影—借木草堂庭院设计 / 佑铭景观",
+      "article_url": "https://mooool.com/cuilin-leying-wood-borrowing-grass-hall-courtyard-design-by.html",
+      "credited_designers": [
+        "佑铭景观"
+      ],
+      "drawing_caption": "▽平面图 Plan",
+      "article_page_sha256": "ca7b0f90af2952eb71d3d0b006de480f1baf56dc12c09daa311194256d6e568e",
+      "figure_url": "https://i.mooool.com/img/2024/09/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20240920113600.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "f517259ea41fb65351257d363490cf904e5de80a4e89213643e8a3e5808f7f12",
+      "figure_dimensions_px": [
+        2000,
+        2010
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-21079e7c06b9.webp",
+      "figure_state": "Published private courtyard detail plan reviewed visually; retained as detail_reference_only",
+      "visual_review": "completed",
+      "training_cohort": "detail_plan",
+      "training_disposition": "detail_reference_only",
+      "visual_observations": [
+        "私家小庭院手绘彩平局部（借木草堂）",
+        "粗黑线稿边界配高饱和翠绿植被、钴蓝曲池与灰石汀步，手写汉字标注",
+        "属单体私家庭院细部表达，单列为局部细节参考，不代表大场地全场风格"
+      ]
+    },
+    {
+      "case_id": "MOO-5eaae5b9e1d0",
+      "title": "西岸公园·氧痒乐园：遗落的潮间带 / 派澜儿童游乐设计",
+      "article_url": "https://mooool.com/west-park-o%c2%b2-park-by-partner-playgrounds-design.html",
+      "credited_designers": [
+        "派澜设计事务所"
+      ],
+      "drawing_caption": "▽总平面图",
+      "article_page_sha256": "3e2a1349d3f52c45bd059c683e6ffdaabdd4e8f6d7daa0f3d5b57cde31db8621",
+      "figure_url": "https://i.mooool.com/img/2026/09/%E6%BC%94%E7%A4%BA%E6%96%87%E7%A8%BF%E4%B8%A7%E4%B8%A712.gif",
+      "figure_sha256": "ae7f26660d2b13ef842caf8815437bf4c3258da82ac94a0ef379b39f96528068",
+      "figure_dimensions_px": [
+        1344,
+        754
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-5eaae5b9e1d0.gif",
+      "figure_state": "Published animated 99-frame GIF reviewed visually; automatically excluded from static color-plan training",
+      "visual_review": "completed",
+      "training_cohort": "non_plan_asset",
+      "training_disposition": "exclude_from_style_training",
+      "visual_observations": [
+        "99 帧动态演示 GIF（西岸公园·氧痒乐园）",
+        "帧间平均像素差达 35.37 且含明显 256 色 GIF 抖动噪点",
+        "自动排查命中 animated_gif_not_static_plan，移出静态彩平像素风格主训练集"
+      ]
+    },
+    {
+      "case_id": "MOO-a18954656515",
+      "title": "中海·海上和集 / USAD都境景观",
+      "article_url": "https://mooool.com/china-overseas-the-gathering-by-usad.html",
+      "credited_designers": [
+        "USAD都境景观"
+      ],
+      "drawing_caption": "景观彩平",
+      "article_page_sha256": "f02712071e6d448b6f6b683014a188b39b3afd33b47f1c84a6362c6edfeb1ed3",
+      "figure_url": "https://i.mooool.com/img/2025/08/%E6%99%AF%E8%A7%82%E5%BD%A9%E5%B9%B3.jpg?x-oss-process=style%2Flarge",
+      "figure_sha256": "bf19ae2a514e3ddb8061e5adf7882a187e7ef01eca33931d98dea58297f43602",
+      "figure_dimensions_px": [
+        1160,
+        734
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-a18954656515.jpg",
+      "visual_review": "reviewed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [],
+      "figure_state": "verified_primary_plan_anchor"
+    },
+    {
+      "case_id": "MOO-5b758d4974ac",
+      "title": "山溪树屋 · 阿那亚崇礼户外儿童空间 / 喜随设计",
+      "article_url": "https://mooool.com/mountain-stream-treehouse-an-outdoor-childrens-space-at-aranya-chongli-by-xisui-design.html",
+      "credited_designers": [
+        "喜随设计"
+      ],
+      "drawing_caption": "▽灯光平面图 © 喜随设计",
+      "article_page_sha256": "b4a0d48e9946f55c743f0c2523604b3265fe2ab7c70aa38701505171cae8417d",
+      "figure_url": "https://i.mooool.com/img/2026/10/01-27-sdm.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "af5b0717146c0ab67fc4a4c11ebf947037be11a91f2a67daaab00c8fbb4e8d85",
+      "figure_dimensions_px": [
+        2000,
+        1381
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-5b758d4974ac.jpg",
+      "visual_review": "reviewed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [],
+      "figure_state": "verified_primary_plan_anchor"
+    },
+    {
+      "case_id": "MOO-28f56028190b",
+      "title": "拼贴乡村：长冲村乡村旅游服务聚落设计 / VIA维亚景观",
+      "article_url": "https://mooool.com/collage-the-village-changchong-village-tourism-service-cluster-anhui-by-viascape-design.html",
+      "credited_designers": [
+        "VIA 维亚景观"
+      ],
+      "drawing_caption": "B05-一层平面图-@VIA维亚景观",
+      "article_page_sha256": "110366ec873361ca2e0824c8701ce4438e8450ff251c65e0469c01d15f793607",
+      "figure_url": "https://i.mooool.com/img/2025/07/B05-%E4%B8%80%E5%B1%82%E5%B9%B3%E9%9D%A2%E5%9B%BE-@VIA%E7%BB%B4%E4%BA%9A%E6%99%AF%E8%A7%82.jpg?x-oss-process=style%2Flarge",
+      "figure_sha256": "10ea153c7fa40e99cc4598360c7ddc9dc380c168eb3b2685b8c288ee508cc202",
+      "figure_dimensions_px": [
+        1160,
+        668
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-28f56028190b.jpg",
+      "visual_review": "reviewed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [],
+      "figure_state": "verified_primary_plan_anchor"
+    },
+    {
+      "case_id": "MOO-e05d114d15ae",
+      "title": "从“爱”出发的奇幻冒险——树蛙哇哦乐园整体设计篇 / PDS派澜设计事务所",
+      "article_url": "https://mooool.com/tree-wow-park-by-pds.html",
+      "credited_designers": [
+        "派澜设计事务所"
+      ],
+      "drawing_caption": "▽仙女湖树蛙哇哦乐园总平",
+      "article_page_sha256": "8d2de19eca6c2eaaa1753a686cda3c0c3d1b33e4ec6a33e21b7cc97f6c0f6dd3",
+      "figure_url": "https://i.mooool.com/img/2025/12/01-41.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "902198e01bbde3162860ecd501fa832beb7a325f5d844564de6c600efae265fe",
+      "figure_dimensions_px": [
+        2000,
+        2554
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-e05d114d15ae.jpg",
+      "visual_review": "reviewed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [],
+      "figure_state": "verified_primary_plan_anchor"
+    },
+    {
+      "case_id": "MOO-bed8a9b1bbdc",
+      "title": "万宁华润石梅湾七期 | 雨林溪谷度假森居 / WTD纬图设计",
+      "article_url": "https://mooool.com/wanning-china-resources-shimeiwan-phase-vii-by-wtd.html",
+      "credited_designers": [
+        "WTD纬图设计"
+      ],
+      "drawing_caption": "▽项目景观总平面，红线内是已呈现的展示区范围",
+      "article_page_sha256": "5f8725512aac77e91fd6c995b43902d4c2e17077cc7863202584818c2b09e8a4",
+      "figure_url": "https://i.mooool.com/img/2025/04/ce9adbd837a7ba45bb62501ecb7f7be7.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "ead91def357679cc7a035ac2032ec4bde321072892ded7b3ba32223ebdb4d7ec",
+      "figure_dimensions_px": [
+        2000,
+        1780
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-bed8a9b1bbdc.jpg",
+      "visual_review": "reviewed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [],
+      "figure_state": "verified_primary_plan_anchor"
+    },
+    {
+      "case_id": "MOO-25f75da5d02b",
+      "title": "上海泾彩绿地口袋公园：流动的社区生态会客厅 / U+ Design Lab",
+      "article_url": "https://mooool.com/shanghai-jingcai-pocket-park-by-u-design-lab.html",
+      "credited_designers": [
+        "U+ Design Lab"
+      ],
+      "drawing_caption": "▽ 总平面图 ©U+ Design Lab",
+      "article_page_sha256": "e4f68e3b8911394fccca0c53e55332fc1edf8a78ff6ffe723a84f6e1ae315084",
+      "figure_url": "https://i.mooool.com/img/2026/07/01-29-wie.jpg?x-oss-process=style%2Ffull",
+      "figure_sha256": "d2f01da397c00827cfe80d5ad0cd8d874559ecd58cbbf94fd1ee5eec37549056",
+      "figure_dimensions_px": [
+        2000,
+        1682
+      ],
+      "figure_file": "分析成果/mooool案例库/verified-figures/MOO-25f75da5d02b.jpg",
+      "visual_review": "reviewed",
+      "training_cohort": "primary_full_plan",
+      "training_disposition": "primary_training_candidate",
+      "visual_observations": [],
+      "figure_state": "verified_primary_plan_anchor"
+    }
+  ],
+  "source_rules": [
+    "The website search result page is a bounded discovery source and not a complete catalogue of all landscape color plans.",
+    "Use only designers credited on the same article page. Do not propagate recommendation links from neighboring articles.",
+    "A figure caption identifies a published figure but does not establish its scale, CAD accuracy, technical material specification or permission to reuse it.",
+    "Do not convert article text into code requirements. Apply regulations from the maintained official register and applicable source clauses."
+  ]
+}

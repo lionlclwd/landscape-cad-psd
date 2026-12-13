@@ -1,0 +1,2687 @@
+{
+  "cases": {
+    "100-200/one": {
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "preview": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+      "preview_sha256": "9b5f9362d7e222c2b9d97f0f9a8c9f6a128fec6042510b66e414591126c4de20",
+      "name": "深浅橄榄绿庭园",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            28
+          ],
+          "source_layers": [
+            [
+              20
+            ],
+            [
+              19
+            ],
+            [
+              22
+            ],
+            [
+              21
+            ]
+          ],
+          "sample_bbox": [
+            386,
+            405,
+            1264,
+            642
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            29
+          ],
+          "source_layers": [
+            [
+              23
+            ],
+            [
+              24
+            ]
+          ],
+          "sample_bbox": [
+            406,
+            738,
+            760,
+            886
+          ],
+          "tile": "CASE-100-200-one-shrub"
+        },
+        "LAWN": {
+          "label_layer": [
+            30
+          ],
+          "source_layers": [
+            [
+              25
+            ]
+          ],
+          "sample_bbox": [
+            407,
+            1015,
+            607,
+            1125
+          ],
+          "tile": "CASE-100-200-one-lawn"
+        },
+        "WALL": {
+          "label_layer": [
+            26
+          ],
+          "source_layers": [
+            [
+              16
+            ]
+          ],
+          "sample_bbox": [
+            418,
+            1337,
+            650,
+            1353
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            27
+          ],
+          "source_layers": [
+            [
+              17
+            ],
+            [
+              18
+            ]
+          ],
+          "sample_bbox": [
+            404,
+            1534,
+            629,
+            1644
+          ],
+          "tile": "CASE-100-200-one-water"
+        },
+        "BENCH": {
+          "label_layer": [
+            32
+          ],
+          "source_layers": [
+            [
+              15
+            ]
+          ],
+          "sample_bbox": [
+            429,
+            1824,
+            592,
+            1863
+          ]
+        }
+      },
+      "turf": {
+        "lawn": {
+          "tile": "CASE-100-200-one-turf-lawn",
+          "role": "LAWN",
+          "repeat_m": 10
+        },
+        "shade": {
+          "tile": "CASE-100-200-one-turf-shade",
+          "role": "SHRUB",
+          "repeat_m": 10
+        },
+        "deep_shade": {
+          "tile": "CASE-100-200-one-turf-deep_shade",
+          "role": "SHRUB",
+          "repeat_m": 10
+        }
+      }
+    },
+    "100-200/two": {
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "preview": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+      "preview_sha256": "9b5f9362d7e222c2b9d97f0f9a8c9f6a128fec6042510b66e414591126c4de20",
+      "name": "柔边树冠与林下拼贴",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            35
+          ],
+          "source_layers": [
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              9
+            ],
+            [
+              8
+            ]
+          ],
+          "sample_bbox": [
+            2223,
+            350,
+            2920,
+            622
+          ]
+        },
+        "TREE (Background)": {
+          "label_layer": [
+            36
+          ],
+          "source_layers": [
+            [
+              3
+            ]
+          ],
+          "sample_bbox": [
+            2297,
+            672,
+            2555,
+            846
+          ],
+          "tile": "CASE-100-200-two-tree-background"
+        },
+        "BAMBOO": {
+          "label_layer": [
+            37
+          ],
+          "source_layers": [
+            [
+              10
+            ]
+          ],
+          "sample_bbox": [
+            2278,
+            1013,
+            2638,
+            1106
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            33
+          ],
+          "source_layers": [
+            [
+              11
+            ]
+          ],
+          "sample_bbox": [
+            2292,
+            1258,
+            2541,
+            1416
+          ],
+          "tile": "CASE-100-200-two-shrub"
+        },
+        "WALL": {
+          "label_layer": [
+            34
+          ],
+          "source_layers": [
+            [
+              12
+            ]
+          ],
+          "sample_bbox": [
+            2297,
+            1567,
+            2541,
+            1594
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            39
+          ],
+          "source_layers": [
+            [
+              2
+            ]
+          ],
+          "sample_bbox": [
+            2297,
+            1768,
+            2524,
+            1907
+          ],
+          "tile": "CASE-100-200-two-water"
+        },
+        "VEHICLE": {
+          "label_layer": [
+            40
+          ],
+          "source_layers": [
+            [
+              7
+            ]
+          ],
+          "sample_bbox": [
+            2305,
+            2048,
+            2535,
+            2167
+          ]
+        }
+      }
+    },
+    "300-600/one": {
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "preview": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+      "preview_sha256": "1b45f87a5fef7ecd6dc4a37eb9702276484b385e3f4d907a9ae625a7e6d260cc",
+      "name": "浅叶自然花境",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            39
+          ],
+          "source_layers": [
+            [
+              15
+            ],
+            [
+              14
+            ],
+            [
+              12
+            ]
+          ],
+          "sample_bbox": [
+            592,
+            386,
+            1223,
+            616
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            40
+          ],
+          "source_layers": [
+            [
+              71
+            ],
+            [
+              72
+            ],
+            [
+              74
+            ],
+            [
+              13
+            ]
+          ],
+          "sample_bbox": [
+            616,
+            684,
+            1140,
+            912
+          ],
+          "tile": "CASE-300-600-one-shrub"
+        },
+        "LAWN": {
+          "label_layer": [
+            41
+          ],
+          "source_layers": [
+            [
+              18
+            ]
+          ],
+          "sample_bbox": [
+            618,
+            1003,
+            906,
+            1137
+          ],
+          "tile": "CASE-300-600-one-lawn"
+        },
+        "STRUCTURE": {
+          "label_layer": [
+            42
+          ],
+          "source_layers": [
+            [
+              34
+            ],
+            [
+              35
+            ]
+          ],
+          "sample_bbox": [
+            607,
+            1255,
+            1085,
+            1410
+          ]
+        },
+        "WALL": {
+          "label_layer": [
+            37
+          ],
+          "source_layers": [
+            [
+              32
+            ]
+          ],
+          "sample_bbox": [
+            608,
+            1561,
+            975,
+            1591
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            38
+          ],
+          "source_layers": [
+            [
+              10
+            ]
+          ],
+          "sample_bbox": [
+            612,
+            1746,
+            922,
+            1862
+          ],
+          "tile": "CASE-300-600-one-water"
+        },
+        "VEHICLE": {
+          "label_layer": [
+            44
+          ],
+          "source_layers": [
+            [
+              69
+            ],
+            [
+              36
+            ]
+          ],
+          "sample_bbox": [
+            640,
+            1998,
+            1165,
+            2082
+          ]
+        }
+      },
+      "turf": {
+        "lawn": {
+          "tile": "CASE-300-600-one-turf-lawn",
+          "role": "LAWN",
+          "repeat_m": 15
+        },
+        "shade": {
+          "tile": "CASE-300-600-one-turf-shade",
+          "role": "SHRUB",
+          "repeat_m": 15
+        },
+        "deep_shade": {
+          "tile": "CASE-300-600-one-turf-deep_shade",
+          "role": "SHRUB",
+          "repeat_m": 15
+        }
+      }
+    },
+    "300-600/two": {
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "preview": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+      "preview_sha256": "1b45f87a5fef7ecd6dc4a37eb9702276484b385e3f4d907a9ae625a7e6d260cc",
+      "name": "圆冠拼贴公园",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            47
+          ],
+          "source_layers": [
+            [
+              27
+            ],
+            [
+              28
+            ],
+            [
+              29
+            ],
+            [
+              30
+            ],
+            [
+              31
+            ],
+            [
+              23
+            ]
+          ],
+          "sample_bbox": [
+            1977,
+            396,
+            3058,
+            619
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            48
+          ],
+          "source_layers": [
+            [
+              19
+            ],
+            [
+              20
+            ],
+            [
+              21
+            ],
+            [
+              22
+            ]
+          ],
+          "sample_bbox": [
+            2050,
+            658,
+            2703,
+            933
+          ],
+          "tile": "CASE-300-600-two-shrub"
+        },
+        "LAWN": {
+          "label_layer": [
+            49
+          ],
+          "source_layers": [
+            [
+              16
+            ],
+            [
+              17
+            ]
+          ],
+          "sample_bbox": [
+            2120,
+            1007,
+            2391,
+            1152
+          ],
+          "tile": "CASE-300-600-two-lawn"
+        },
+        "STRUCTURE": {
+          "label_layer": [
+            50
+          ],
+          "source_layers": [
+            [
+              68
+            ]
+          ],
+          "sample_bbox": [
+            2127,
+            1224,
+            2372,
+            1470
+          ]
+        },
+        "WALL": {
+          "label_layer": [
+            45
+          ],
+          "source_layers": [
+            [
+              24
+            ]
+          ],
+          "sample_bbox": [
+            2122,
+            1581,
+            2524,
+            1603
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            46
+          ],
+          "source_layers": [
+            [
+              26
+            ]
+          ],
+          "sample_bbox": [
+            2135,
+            1746,
+            2378,
+            1885
+          ],
+          "tile": "CASE-300-600-two-water"
+        },
+        "BENCH": {
+          "label_layer": [
+            52
+          ],
+          "source_layers": [
+            [
+              25
+            ]
+          ],
+          "sample_bbox": [
+            2136,
+            2022,
+            2372,
+            2051
+          ]
+        },
+        "STONE": {
+          "label_layer": [
+            53
+          ],
+          "source_layers": [
+            [
+              70
+            ]
+          ],
+          "sample_bbox": [
+            2142,
+            2184,
+            2354,
+            2301
+          ]
+        }
+      },
+      "turf": {
+        "lawn": {
+          "tile": "CASE-300-600-two-turf-lawn",
+          "role": "LAWN",
+          "repeat_m": 15
+        },
+        "shade": {
+          "tile": "CASE-300-600-two-turf-shade",
+          "role": "SHRUB",
+          "repeat_m": 15
+        },
+        "deep_shade": {
+          "tile": "CASE-300-600-two-turf-deep_shade",
+          "role": "SHRUB",
+          "repeat_m": 15
+        }
+      }
+    },
+    "300-600/three": {
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "preview": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+      "preview_sha256": "1b45f87a5fef7ecd6dc4a37eb9702276484b385e3f4d907a9ae625a7e6d260cc",
+      "name": "细叶写实与斑驳暖冠",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            58
+          ],
+          "source_layers": [
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "sample_bbox": [
+            3630,
+            433,
+            4044,
+            629
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            59
+          ],
+          "source_layers": [
+            [
+              8
+            ]
+          ],
+          "sample_bbox": [
+            3650,
+            685,
+            3922,
+            837
+          ],
+          "tile": "CASE-300-600-three-shrub"
+        },
+        "LAWN": {
+          "label_layer": [
+            60
+          ],
+          "source_layers": [
+            [
+              9
+            ]
+          ],
+          "sample_bbox": [
+            3651,
+            925,
+            3921,
+            1077
+          ],
+          "tile": "CASE-300-600-three-lawn"
+        },
+        "WALL": {
+          "label_layer": [
+            61
+          ],
+          "source_layers": [
+            [
+              6
+            ]
+          ],
+          "sample_bbox": [
+            3649,
+            1181,
+            4052,
+            1207
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            54
+          ],
+          "source_layers": [
+            [
+              7
+            ]
+          ],
+          "sample_bbox": [
+            3663,
+            1301,
+            3921,
+            1438
+          ],
+          "tile": "CASE-300-600-three-water"
+        },
+        "BENCH": {
+          "label_layer": [
+            55
+          ],
+          "source_layers": [
+            [
+              56
+            ],
+            [
+              57
+            ]
+          ],
+          "sample_bbox": [
+            3682,
+            1534,
+            3914,
+            1642
+          ]
+        },
+        "UMBRELLA": {
+          "label_layer": [
+            63
+          ],
+          "source_layers": [
+            [
+              11
+            ]
+          ],
+          "sample_bbox": [
+            3742,
+            1754,
+            3797,
+            1814
+          ]
+        },
+        "POLE": {
+          "label_layer": [
+            64
+          ],
+          "source_layers": [
+            [
+              5
+            ]
+          ],
+          "sample_bbox": [
+            3718,
+            1909,
+            3814,
+            2021
+          ]
+        },
+        "PEOPLE": {
+          "label_layer": [
+            65
+          ],
+          "source_layers": [
+            [
+              4
+            ]
+          ],
+          "sample_bbox": [
+            3746,
+            2078,
+            3837,
+            2221
+          ]
+        },
+        "VEHICLE": {
+          "label_layer": [
+            66
+          ],
+          "source_layers": [
+            [
+              67
+            ]
+          ],
+          "sample_bbox": [
+            3695,
+            2280,
+            3848,
+            2337
+          ]
+        }
+      },
+      "turf": {
+        "lawn": {
+          "tile": "CASE-300-600-three-turf-lawn",
+          "role": "LAWN",
+          "repeat_m": 15
+        },
+        "deep_shade": {
+          "tile": "CASE-300-600-three-turf-deep_shade",
+          "role": "SHRUB",
+          "repeat_m": 15,
+          "shade_opacity": 0.52
+        }
+      }
+    },
+    "600-1000/one": {
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "preview": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+      "preview_sha256": "ab4b7730426159692e02087a8b7e0749e2ea21bb5c1866e2ebcd30084fc9f5a3",
+      "name": "浓绿团冠与暖色点景",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            22
+          ],
+          "source_layers": [
+            [
+              18
+            ],
+            [
+              16
+            ],
+            [
+              1
+            ],
+            [
+              15
+            ]
+          ],
+          "sample_bbox": [
+            576,
+            355,
+            1436,
+            651
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            23
+          ],
+          "source_layers": [
+            [
+              43
+            ],
+            [
+              3
+            ],
+            [
+              14
+            ],
+            [
+              17
+            ]
+          ],
+          "sample_bbox": [
+            601,
+            653,
+            1266,
+            930
+          ],
+          "tile": "CASE-600-1000-one-shrub"
+        },
+        "LAWN": {
+          "label_layer": [
+            24
+          ],
+          "source_layers": [
+            [
+              44
+            ]
+          ],
+          "sample_bbox": [
+            605,
+            1000,
+            891,
+            1160
+          ],
+          "tile": "CASE-600-1000-one-lawn"
+        },
+        "STRUCTURE": {
+          "label_layer": [
+            25
+          ],
+          "source_layers": [
+            [
+              45
+            ]
+          ],
+          "sample_bbox": [
+            582,
+            1266,
+            984,
+            1493
+          ]
+        },
+        "WALL": {
+          "label_layer": [
+            26
+          ],
+          "source_layers": [
+            [
+              46
+            ]
+          ],
+          "sample_bbox": [
+            616,
+            1660,
+            848,
+            1693
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            21
+          ],
+          "source_layers": [
+            [
+              2
+            ]
+          ],
+          "sample_bbox": [
+            611,
+            1840,
+            905,
+            1976
+          ],
+          "tile": "CASE-600-1000-one-water"
+        }
+      },
+      "turf": {
+        "lawn": {
+          "tile": "CASE-600-1000-one-turf-lawn",
+          "role": "LAWN",
+          "repeat_m": 19
+        },
+        "shade": {
+          "tile": "CASE-600-1000-one-turf-shade",
+          "role": "SHRUB",
+          "repeat_m": 19
+        },
+        "deep_shade": {
+          "tile": "CASE-600-1000-one-turf-deep_shade",
+          "role": "SHRUB",
+          "repeat_m": 19
+        }
+      }
+    },
+    "600-1000/two": {
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "preview": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+      "preview_sha256": "ab4b7730426159692e02087a8b7e0749e2ea21bb5c1866e2ebcd30084fc9f5a3",
+      "name": "通透写实滨水树冠",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            29
+          ],
+          "source_layers": [
+            [
+              6
+            ],
+            [
+              11
+            ],
+            [
+              7
+            ]
+          ],
+          "sample_bbox": [
+            2099,
+            376,
+            2808,
+            638
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            30
+          ],
+          "source_layers": [
+            [
+              5
+            ],
+            [
+              12
+            ]
+          ],
+          "sample_bbox": [
+            2106,
+            683,
+            2805,
+            909
+          ],
+          "tile": "CASE-600-1000-two-shrub"
+        },
+        "LAWN": {
+          "label_layer": [
+            31
+          ],
+          "source_layers": [
+            [
+              8
+            ]
+          ],
+          "sample_bbox": [
+            2105,
+            1007,
+            2393,
+            1173
+          ],
+          "tile": "CASE-600-1000-two-lawn"
+        },
+        "STRUCTURE": {
+          "label_layer": [
+            32
+          ],
+          "source_layers": [
+            [
+              9
+            ]
+          ],
+          "sample_bbox": [
+            2104,
+            1285,
+            2399,
+            1495
+          ]
+        },
+        "WALL": {
+          "label_layer": [
+            33
+          ],
+          "source_layers": [
+            [
+              47
+            ]
+          ],
+          "sample_bbox": [
+            2118,
+            1659,
+            2353,
+            1694
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            28
+          ],
+          "source_layers": [
+            [
+              10
+            ]
+          ],
+          "sample_bbox": [
+            2105,
+            1826,
+            2394,
+            2002
+          ],
+          "tile": "CASE-600-1000-two-water"
+        }
+      },
+      "turf": {
+        "lawn": {
+          "tile": "CASE-600-1000-two-turf-lawn",
+          "role": "LAWN",
+          "repeat_m": 19
+        },
+        "deep_shade": {
+          "tile": "CASE-600-1000-two-turf-deep_shade",
+          "role": "SHRUB",
+          "repeat_m": 19,
+          "opacity": 0.44,
+          "shade_opacity": 0.24
+        }
+      }
+    },
+    "600-1000/three": {
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "preview": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+      "preview_sha256": "ab4b7730426159692e02087a8b7e0749e2ea21bb5c1866e2ebcd30084fc9f5a3",
+      "name": "图解圆冠与建筑留白",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            34,
+            13
+          ],
+          "source_layers": [
+            [
+              34,
+              2
+            ],
+            [
+              34,
+              1
+            ],
+            [
+              34,
+              5
+            ]
+          ],
+          "sample_bbox": [
+            3681,
+            429,
+            4290,
+            605
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            34,
+            14
+          ],
+          "source_layers": [
+            [
+              34,
+              6
+            ],
+            [
+              34,
+              8
+            ],
+            [
+              34,
+              9
+            ]
+          ],
+          "sample_bbox": [
+            3725,
+            636,
+            4169,
+            904
+          ],
+          "tile": "CASE-600-1000-three-shrub"
+        },
+        "LAWN": {
+          "label_layer": [
+            34,
+            15
+          ],
+          "source_layers": [
+            [
+              34,
+              7
+            ]
+          ],
+          "sample_bbox": [
+            3733,
+            999,
+            4027,
+            1153
+          ],
+          "tile": "CASE-600-1000-three-lawn"
+        },
+        "STRUCTURE": {
+          "label_layer": [
+            34,
+            16
+          ],
+          "source_layers": [
+            [
+              35
+            ],
+            [
+              36
+            ],
+            [
+              37
+            ],
+            [
+              38
+            ],
+            [
+              39
+            ],
+            [
+              40
+            ],
+            [
+              41
+            ]
+          ],
+          "sample_bbox": [
+            3731,
+            1245,
+            4746,
+            1629
+          ]
+        },
+        "WALL": {
+          "label_layer": [
+            34,
+            17
+          ],
+          "source_layers": [
+            [
+              48
+            ]
+          ],
+          "sample_bbox": [
+            3715,
+            1682,
+            4081,
+            1706
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            34,
+            10
+          ],
+          "source_layers": [
+            [
+              34,
+              3
+            ]
+          ],
+          "sample_bbox": [
+            3717,
+            1816,
+            4014,
+            1976
+          ],
+          "tile": "CASE-600-1000-three-water"
+        },
+        "VEHICLE": {
+          "label_layer": [
+            34,
+            11
+          ],
+          "source_layers": [
+            [
+              34,
+              4
+            ]
+          ],
+          "sample_bbox": [
+            3777,
+            2057,
+            3936,
+            2136
+          ]
+        },
+        "UMBRELLA": {
+          "label_layer": [
+            34,
+            12
+          ],
+          "source_layers": [
+            [
+              42
+            ]
+          ],
+          "sample_bbox": [
+            3805,
+            2211,
+            3884,
+            2300
+          ]
+        }
+      },
+      "turf": {
+        "lawn": {
+          "tile": "CASE-600-1000-three-turf-lawn",
+          "role": "LAWN",
+          "repeat_m": 19
+        },
+        "shade": {
+          "tile": "CASE-600-1000-three-turf-shade",
+          "role": "SHRUB",
+          "repeat_m": 19
+        },
+        "deep_shade": {
+          "tile": "CASE-600-1000-three-turf-deep_shade",
+          "role": "SHRUB",
+          "repeat_m": 19
+        }
+      }
+    },
+    "1000-2000/one": {
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "preview": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+      "preview_sha256": "ca6fc0d9eb3550ff1f74d8b17fd2e12097e36ee1b91c512ee529d9025ac01401",
+      "name": "同源水彩清晰与虚化冠",
+      "roles": {
+        "TREE-sharp": {
+          "label_layer": [
+            18
+          ],
+          "source_layers": [
+            [
+              13
+            ],
+            [
+              15
+            ]
+          ],
+          "sample_bbox": [
+            451,
+            448,
+            760,
+            600
+          ]
+        },
+        "TREE-fuzzy": {
+          "label_layer": [
+            19
+          ],
+          "source_layers": [
+            [
+              2
+            ],
+            [
+              5
+            ]
+          ],
+          "sample_bbox": [
+            445,
+            697,
+            769,
+            853
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            20
+          ],
+          "source_layers": [
+            [
+              14
+            ]
+          ],
+          "sample_bbox": [
+            443,
+            990,
+            846,
+            1131
+          ],
+          "tile": "CASE-1000-2000-one-shrub"
+        },
+        "PAVE-general": {
+          "label_layer": [
+            21
+          ],
+          "source_layers": [
+            [
+              8
+            ]
+          ],
+          "sample_bbox": [
+            475,
+            1216,
+            699,
+            1440
+          ],
+          "tile": "CASE-1000-2000-one-pave-general"
+        },
+        "PAVE-feature": {
+          "label_layer": [
+            16
+          ],
+          "source_layers": [
+            [
+              10
+            ]
+          ],
+          "sample_bbox": [
+            475,
+            1512,
+            699,
+            1736
+          ],
+          "tile": "CASE-1000-2000-one-pave-feature"
+        },
+        "WALL": {
+          "label_layer": [
+            17
+          ],
+          "source_layers": [
+            [
+              7
+            ]
+          ],
+          "sample_bbox": [
+            462,
+            1826,
+            829,
+            1856
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            23
+          ],
+          "source_layers": [
+            [
+              6
+            ]
+          ],
+          "sample_bbox": [
+            464,
+            2007,
+            826,
+            2139
+          ],
+          "tile": "CASE-1000-2000-one-water"
+        }
+      }
+    },
+    "1000-2000/two": {
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "preview": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+      "preview_sha256": "ca6fc0d9eb3550ff1f74d8b17fd2e12097e36ee1b91c512ee529d9025ac01401",
+      "name": "柔边单冠与灰调铺装",
+      "roles": {
+        "TREE": {
+          "label_layer": [
+            26
+          ],
+          "source_layers": [
+            [
+              11
+            ]
+          ],
+          "sample_bbox": [
+            2136,
+            449,
+            2312,
+            622
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            31
+          ],
+          "source_layers": [
+            [
+              28
+            ]
+          ],
+          "sample_bbox": [
+            2129,
+            675,
+            2353,
+            899
+          ],
+          "tile": "CASE-1000-2000-two-shrub"
+        },
+        "LAWN": {
+          "label_layer": [
+            34
+          ],
+          "source_layers": [
+            [
+              27
+            ]
+          ],
+          "sample_bbox": [
+            2129,
+            944,
+            2353,
+            1168
+          ],
+          "tile": "CASE-1000-2000-two-lawn"
+        },
+        "PAVE-general": {
+          "label_layer": [
+            35
+          ],
+          "source_layers": [
+            [
+              32
+            ]
+          ],
+          "sample_bbox": [
+            2130,
+            1228,
+            2353,
+            1451
+          ],
+          "tile": "CASE-1000-2000-two-pave-general"
+        },
+        "PAVE-feature": {
+          "label_layer": [
+            24
+          ],
+          "source_layers": [
+            [
+              33
+            ]
+          ],
+          "sample_bbox": [
+            2133,
+            1513,
+            2354,
+            1736
+          ],
+          "tile": "CASE-1000-2000-two-pave-feature"
+        },
+        "WALL": {
+          "label_layer": [
+            25
+          ],
+          "source_layers": [
+            [
+              29
+            ]
+          ],
+          "sample_bbox": [
+            2058,
+            1833,
+            2425,
+            1863
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            37
+          ],
+          "source_layers": [
+            [
+              30
+            ]
+          ],
+          "sample_bbox": [
+            2073,
+            2023,
+            2435,
+            2155
+          ],
+          "tile": "CASE-1000-2000-two-water"
+        }
+      },
+      "turf": {
+        "lawn": {
+          "tile": "CASE-1000-2000-two-turf-lawn",
+          "role": "LAWN",
+          "repeat_m": 24
+        },
+        "shade": {
+          "tile": "CASE-1000-2000-two-turf-shade",
+          "role": "SHRUB",
+          "repeat_m": 24
+        },
+        "deep_shade": {
+          "tile": "CASE-1000-2000-two-turf-deep_shade",
+          "role": "SHRUB",
+          "repeat_m": 24
+        }
+      }
+    },
+    "1000-2000/three": {
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "preview": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+      "preview_sha256": "ca6fc0d9eb3550ff1f74d8b17fd2e12097e36ee1b91c512ee529d9025ac01401",
+      "name": "灰绿分级圆冠与米白硬地",
+      "roles": {
+        "TREE-big": {
+          "label_layer": [
+            40
+          ],
+          "source_layers": [
+            [
+              3
+            ]
+          ],
+          "sample_bbox": [
+            3760,
+            422,
+            4000,
+            659
+          ]
+        },
+        "TREE-small": {
+          "label_layer": [
+            44
+          ],
+          "source_layers": [
+            [
+              4
+            ]
+          ],
+          "sample_bbox": [
+            3820,
+            728,
+            3942,
+            848
+          ]
+        },
+        "SHRUB": {
+          "label_layer": [
+            47
+          ],
+          "source_layers": [
+            [
+              41
+            ]
+          ],
+          "sample_bbox": [
+            3788,
+            964,
+            4012,
+            1188
+          ],
+          "tile": "CASE-1000-2000-three-shrub"
+        },
+        "PAVE-general": {
+          "label_layer": [
+            48
+          ],
+          "source_layers": [
+            [
+              45
+            ]
+          ],
+          "sample_bbox": [
+            3788,
+            1243,
+            4013,
+            1468
+          ],
+          "tile": "CASE-1000-2000-three-pave-general"
+        },
+        "PAVE-feature": {
+          "label_layer": [
+            38
+          ],
+          "source_layers": [
+            [
+              46
+            ]
+          ],
+          "sample_bbox": [
+            3792,
+            1513,
+            4014,
+            1736
+          ],
+          "tile": "CASE-1000-2000-three-pave-feature"
+        },
+        "WALL": {
+          "label_layer": [
+            39
+          ],
+          "source_layers": [
+            [
+              42
+            ]
+          ],
+          "sample_bbox": [
+            3717,
+            1833,
+            4084,
+            1863
+          ]
+        },
+        "WATER": {
+          "label_layer": [
+            50
+          ],
+          "source_layers": [
+            [
+              43
+            ]
+          ],
+          "sample_bbox": [
+            3732,
+            2023,
+            4094,
+            2155
+          ],
+          "tile": "CASE-1000-2000-three-water"
+        }
+      }
+    }
+  },
+  "tiles": {
+    "CASE-100-200-one-shrub": {
+      "id": "CASE-100-200-one-shrub",
+      "file": "cases/CASE-100-200-one-shrub.png",
+      "sha256": "b63fd5295fbfb7182b96925e3badd39904800145e78cda77e3cd0e00f9ae0583",
+      "case": "100-200/one",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        436,
+        763,
+        500,
+        827
+      ]
+    },
+    "CASE-100-200-one-lawn": {
+      "id": "CASE-100-200-one-lawn",
+      "file": "cases/CASE-100-200-one-lawn.png",
+      "sha256": "8ae927511506da988ed9f2ac6f2daac057970eb1424be297f6ba152e836aeb0f",
+      "case": "100-200/one",
+      "category": "LAWN",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        431,
+        1031,
+        495,
+        1095
+      ]
+    },
+    "CASE-100-200-one-water": {
+      "id": "CASE-100-200-one-water",
+      "file": "cases/CASE-100-200-one-water.png",
+      "sha256": "3327b31259648717ea3c493aaa4efa01126a42c8a0b50252857d25dc01da5d7b",
+      "case": "100-200/one",
+      "category": "WATER",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        418,
+        1546,
+        617,
+        1631
+      ]
+    },
+    "CASE-100-200-one-turf-lawn": {
+      "id": "CASE-100-200-one-turf-lawn",
+      "file": "cases/CASE-100-200-one-turf-lawn.png",
+      "sha256": "56ede393904c3df23cd49856e60c5962a927b794f370bf46660c531e0d66ba77",
+      "case": "100-200/one",
+      "category": "LAWN",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        25
+      ],
+      "bbox_px": [
+        419,
+        1027,
+        595,
+        1113
+      ]
+    },
+    "CASE-100-200-one-turf-shade": {
+      "id": "CASE-100-200-one-turf-shade",
+      "file": "cases/CASE-100-200-one-turf-shade.png",
+      "sha256": "22158d5c7d79e88feb28a53748992770c474f25d45885d4d1a1e27eca3ac6a20",
+      "case": "100-200/one",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        24
+      ],
+      "bbox_px": [
+        552,
+        804,
+        748,
+        874
+      ]
+    },
+    "CASE-100-200-one-turf-deep_shade": {
+      "id": "CASE-100-200-one-turf-deep_shade",
+      "file": "cases/CASE-100-200-one-turf-deep_shade.png",
+      "sha256": "6641a994c637ec3ebe2c1da36e2d191fcbe4f5a91979fd23ac768f4ed6007fdd",
+      "case": "100-200/one",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        23
+      ],
+      "bbox_px": [
+        418,
+        750,
+        616,
+        834
+      ]
+    },
+    "CASE-100-200-two-tree-background": {
+      "id": "CASE-100-200-two-tree-background",
+      "file": "cases/CASE-100-200-two-tree-background.png",
+      "sha256": "18d8f482761010915763407b180dbbeb38a05ab92a1fe7e189d1b32821fdb0f3",
+      "case": "100-200/two",
+      "category": "TREE (Background)",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        2333,
+        706,
+        2397,
+        770
+      ]
+    },
+    "CASE-100-200-two-shrub": {
+      "id": "CASE-100-200-two-shrub",
+      "file": "cases/CASE-100-200-two-shrub.png",
+      "sha256": "fad39417547857916695102155c04780b19503bf966c7fce39d34faa89247660",
+      "case": "100-200/two",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        2321,
+        1280,
+        2385,
+        1344
+      ]
+    },
+    "CASE-100-200-two-water": {
+      "id": "CASE-100-200-two-water",
+      "file": "cases/CASE-100-200-two-water.png",
+      "sha256": "ba635c9fa95531d104bdb39e52012e0ba3f9154f664664510ff586f37666864b",
+      "case": "100-200/two",
+      "category": "WATER",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "bbox_px": [
+        2311,
+        1780,
+        2512,
+        1891
+      ]
+    },
+    "CASE-300-600-one-shrub": {
+      "id": "CASE-300-600-one-shrub",
+      "file": "cases/CASE-300-600-one-shrub.png",
+      "sha256": "4e106a5bd2241adaf87a4240b2195634bace67f52fec0b40568050c91f4d1bd4",
+      "case": "300-600/one",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        649,
+        755,
+        713,
+        819
+      ]
+    },
+    "CASE-300-600-one-lawn": {
+      "id": "CASE-300-600-one-lawn",
+      "file": "cases/CASE-300-600-one-lawn.png",
+      "sha256": "c0ec925af29578dbfed454399fe80e480a6838e6bcca2838cda9f07f4de9bb81",
+      "case": "300-600/one",
+      "category": "LAWN",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        652,
+        1031,
+        716,
+        1095
+      ]
+    },
+    "CASE-300-600-one-water": {
+      "id": "CASE-300-600-one-water",
+      "file": "cases/CASE-300-600-one-water.png",
+      "sha256": "f1ef6f05bda2561545d1e43d0dcda40b99c33b80459a0e3aa9979b316c5a1e8a",
+      "case": "300-600/one",
+      "category": "WATER",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        644,
+        1774,
+        708,
+        1838
+      ]
+    },
+    "CASE-300-600-one-turf-lawn": {
+      "id": "CASE-300-600-one-turf-lawn",
+      "file": "cases/CASE-300-600-one-turf-lawn.png",
+      "sha256": "7070267157475ff8c77d9825f4823fba726f822ef755f2e9e128602319b6fd10",
+      "case": "300-600/one",
+      "category": "LAWN",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        18
+      ],
+      "bbox_px": [
+        630,
+        1015,
+        894,
+        1125
+      ]
+    },
+    "CASE-300-600-one-turf-shade": {
+      "id": "CASE-300-600-one-turf-shade",
+      "file": "cases/CASE-300-600-one-turf-shade.png",
+      "sha256": "ada325b1d4f6fc39b7ea11c59cd59b1a291962d2870d1b2aeb495828aae60b19",
+      "case": "300-600/one",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        71
+      ],
+      "bbox_px": [
+        778,
+        696,
+        1005,
+        780
+      ]
+    },
+    "CASE-300-600-one-turf-deep_shade": {
+      "id": "CASE-300-600-one-turf-deep_shade",
+      "file": "cases/CASE-300-600-one-turf-deep_shade.png",
+      "sha256": "2719c57e3be17b112d0e518e4bcc6b7db0c1165236e42476341ca0502a15d98f",
+      "case": "300-600/one",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        74
+      ],
+      "bbox_px": [
+        628,
+        742,
+        847,
+        843
+      ]
+    },
+    "CASE-300-600-two-shrub": {
+      "id": "CASE-300-600-two-shrub",
+      "file": "cases/CASE-300-600-two-shrub.png",
+      "sha256": "1876e3046c344e9fba3befc272b3a1e3f5d9bd243143b9675ddb4fb20e781911",
+      "case": "300-600/two",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        2333,
+        681,
+        2397,
+        745
+      ]
+    },
+    "CASE-300-600-two-lawn": {
+      "id": "CASE-300-600-two-lawn",
+      "file": "cases/CASE-300-600-two-lawn.png",
+      "sha256": "b62a915fd0f91ad5dd2116e844d14d320ccb2ba410688d20cc8540b03183d891",
+      "case": "300-600/two",
+      "category": "LAWN",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        2163,
+        1033,
+        2227,
+        1097
+      ]
+    },
+    "CASE-300-600-two-water": {
+      "id": "CASE-300-600-two-water",
+      "file": "cases/CASE-300-600-two-water.png",
+      "sha256": "786e1bf916014cc86a45de23cd9658be5e68baafee5fb264396b50a9708dd34b",
+      "case": "300-600/two",
+      "category": "WATER",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        2149,
+        1758,
+        2366,
+        1871
+      ]
+    },
+    "CASE-300-600-two-turf-lawn": {
+      "id": "CASE-300-600-two-turf-lawn",
+      "file": "cases/CASE-300-600-two-turf-lawn.png",
+      "sha256": "fc41d7b75024c88bbb70ac83431bc6f9f6bbad12c3fc357886ca6fb59def815e",
+      "case": "300-600/two",
+      "category": "LAWN",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        17
+      ],
+      "bbox_px": [
+        2132,
+        1019,
+        2379,
+        1140
+      ]
+    },
+    "CASE-300-600-two-turf-shade": {
+      "id": "CASE-300-600-two-turf-shade",
+      "file": "cases/CASE-300-600-two-turf-shade.png",
+      "sha256": "68aa322538facd8e15881f8de84a9d97008cc0252417a9405bff57f47499886e",
+      "case": "300-600/two",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        21
+      ],
+      "bbox_px": [
+        2233,
+        787,
+        2463,
+        921
+      ]
+    },
+    "CASE-300-600-two-turf-deep_shade": {
+      "id": "CASE-300-600-two-turf-deep_shade",
+      "file": "cases/CASE-300-600-two-turf-deep_shade.png",
+      "sha256": "5248946d922c621be37bb753a016f5982eed132b08218d754944dbed65b40698",
+      "case": "300-600/two",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        19
+      ],
+      "bbox_px": [
+        2431,
+        757,
+        2691,
+        878
+      ]
+    },
+    "CASE-300-600-three-shrub": {
+      "id": "CASE-300-600-three-shrub",
+      "file": "cases/CASE-300-600-three-shrub.png",
+      "sha256": "600d31d6e67fd0877d5159ccf8fe918015e63f1dd5e85ff107274449d66f6b18",
+      "case": "300-600/three",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        3683,
+        710,
+        3747,
+        774
+      ]
+    },
+    "CASE-300-600-three-lawn": {
+      "id": "CASE-300-600-three-lawn",
+      "file": "cases/CASE-300-600-three-lawn.png",
+      "sha256": "1768c761047c9c2337f9cb62c722a843d31a28c55700e228a1e21f9ece2331e8",
+      "case": "300-600/three",
+      "category": "LAWN",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        3690,
+        955,
+        3754,
+        1019
+      ]
+    },
+    "CASE-300-600-three-water": {
+      "id": "CASE-300-600-three-water",
+      "file": "cases/CASE-300-600-three-water.png",
+      "sha256": "485f5e75ead71ee985c4af43d76da579c22e2c65b95eb20d5fe0f42186e2604d",
+      "case": "300-600/three",
+      "category": "WATER",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "bbox_px": [
+        3702,
+        1337,
+        3766,
+        1401
+      ]
+    },
+    "CASE-300-600-three-turf-lawn": {
+      "id": "CASE-300-600-three-turf-lawn",
+      "file": "cases/CASE-300-600-three-turf-lawn.png",
+      "sha256": "1ce6695625e431cabb003d0f393ac030cbde89837796d21615414e84e536efff",
+      "case": "300-600/three",
+      "category": "LAWN",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        9
+      ],
+      "bbox_px": [
+        3663,
+        937,
+        3909,
+        1065
+      ]
+    },
+    "CASE-300-600-three-turf-deep_shade": {
+      "id": "CASE-300-600-three-turf-deep_shade",
+      "file": "cases/CASE-300-600-three-turf-deep_shade.png",
+      "sha256": "9b04201db0f4e6c42b9a8edab403b338c10e7cd78e25df71174bf3db33fd9a20",
+      "case": "300-600/three",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        8
+      ],
+      "bbox_px": [
+        3662,
+        697,
+        3910,
+        825
+      ]
+    },
+    "CASE-600-1000-one-shrub": {
+      "id": "CASE-600-1000-one-shrub",
+      "file": "cases/CASE-600-1000-one-shrub.png",
+      "sha256": "b10925f8ee3abc96c7d99d0468329d6f0e0c60717e789651340dbcc8158f04c9",
+      "case": "600-1000/one",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        636,
+        733,
+        700,
+        797
+      ]
+    },
+    "CASE-600-1000-one-lawn": {
+      "id": "CASE-600-1000-one-lawn",
+      "file": "cases/CASE-600-1000-one-lawn.png",
+      "sha256": "b678043a36fdeb9a42278e94239e7c0ebd0b7aa250336ef2c9c554434111b94d",
+      "case": "600-1000/one",
+      "category": "LAWN",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        634,
+        1035,
+        698,
+        1099
+      ]
+    },
+    "CASE-600-1000-one-water": {
+      "id": "CASE-600-1000-one-water",
+      "file": "cases/CASE-600-1000-one-water.png",
+      "sha256": "5db84d27531714dd59129b40ed8870bcdc470bfeb45f03909ed2c365a0ad9cd6",
+      "case": "600-1000/one",
+      "category": "WATER",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        649,
+        1868,
+        713,
+        1932
+      ]
+    },
+    "CASE-600-1000-one-turf-lawn": {
+      "id": "CASE-600-1000-one-turf-lawn",
+      "file": "cases/CASE-600-1000-one-turf-lawn.png",
+      "sha256": "ab7546425d47a038e974d0be4a77b042ac17c96e9c1a94df0b343f767594ef06",
+      "case": "600-1000/one",
+      "category": "LAWN",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        44
+      ],
+      "bbox_px": [
+        617,
+        1012,
+        879,
+        1148
+      ]
+    },
+    "CASE-600-1000-one-turf-shade": {
+      "id": "CASE-600-1000-one-turf-shade",
+      "file": "cases/CASE-600-1000-one-turf-shade.png",
+      "sha256": "a8770cdb9ca1dd5ed56db2099833a67f3775414e9ae40b8d10f233f615c92598",
+      "case": "600-1000/one",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        3
+      ],
+      "bbox_px": [
+        749,
+        788,
+        1019,
+        918
+      ]
+    },
+    "CASE-600-1000-one-turf-deep_shade": {
+      "id": "CASE-600-1000-one-turf-deep_shade",
+      "file": "cases/CASE-600-1000-one-turf-deep_shade.png",
+      "sha256": "a0e84c04a1946d3825c1c6d8dd7e2417e3214ccab10bf1a8230d8bbb7daad330",
+      "case": "600-1000/one",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        43
+      ],
+      "bbox_px": [
+        613,
+        718,
+        874,
+        850
+      ]
+    },
+    "CASE-600-1000-two-shrub": {
+      "id": "CASE-600-1000-two-shrub",
+      "file": "cases/CASE-600-1000-two-shrub.png",
+      "sha256": "a085b04c056ee156ec0876a6d4dfbe5adac6040cc7c8ffeb8dbc2cfa868e76fb",
+      "case": "600-1000/two",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        2130,
+        779,
+        2194,
+        843
+      ]
+    },
+    "CASE-600-1000-two-lawn": {
+      "id": "CASE-600-1000-two-lawn",
+      "file": "cases/CASE-600-1000-two-lawn.png",
+      "sha256": "907daaf7c06ea48562567b393b74af32c45f692c7059d7a6c243bf0991436865",
+      "case": "600-1000/two",
+      "category": "LAWN",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        2144,
+        1036,
+        2208,
+        1100
+      ]
+    },
+    "CASE-600-1000-two-water": {
+      "id": "CASE-600-1000-two-water",
+      "file": "cases/CASE-600-1000-two-water.png",
+      "sha256": "9adc9afc1acc8e8a2aa9f4b6e6f38cc09b38d85149cba580c29a7e2847837078",
+      "case": "600-1000/two",
+      "category": "WATER",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        2115,
+        1836,
+        2384,
+        1992
+      ]
+    },
+    "CASE-600-1000-two-turf-lawn": {
+      "id": "CASE-600-1000-two-turf-lawn",
+      "file": "cases/CASE-600-1000-two-turf-lawn.png",
+      "sha256": "5e8eab8caea54dc6bfcc78387721d14f609df2d3933cca78a85b5107f0efc896",
+      "case": "600-1000/two",
+      "category": "LAWN",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        8
+      ],
+      "bbox_px": [
+        2117,
+        1019,
+        2381,
+        1161
+      ]
+    },
+    "CASE-600-1000-two-turf-deep_shade": {
+      "id": "CASE-600-1000-two-turf-deep_shade",
+      "file": "cases/CASE-600-1000-two-turf-deep_shade.png",
+      "sha256": "f80b82078067a52d6ccb5de5266b06dc8ca0692722265278e5228d8bb750c93c",
+      "case": "600-1000/two",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        5
+      ],
+      "bbox_px": [
+        2118,
+        773,
+        2381,
+        844
+      ]
+    },
+    "CASE-600-1000-three-shrub": {
+      "id": "CASE-600-1000-three-shrub",
+      "file": "cases/CASE-600-1000-three-shrub.png",
+      "sha256": "ddd15da5d6ff144e0dd673a4b0d50478e4a90719380d5c2668d3e51d43c2a08d",
+      "case": "600-1000/three",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        3753,
+        735,
+        3817,
+        799
+      ]
+    },
+    "CASE-600-1000-three-lawn": {
+      "id": "CASE-600-1000-three-lawn",
+      "file": "cases/CASE-600-1000-three-lawn.png",
+      "sha256": "5045ebfb4ba3f836ec8671aef869a4df9e8d2b2b54d43f47ca4232a20d4adee2",
+      "case": "600-1000/three",
+      "category": "LAWN",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        3776,
+        1031,
+        3840,
+        1095
+      ]
+    },
+    "CASE-600-1000-three-water": {
+      "id": "CASE-600-1000-three-water",
+      "file": "cases/CASE-600-1000-three-water.png",
+      "sha256": "546fbcc6ad783ded89fb4ccd24826cd8baa679f66b415915c31c674c793b936e",
+      "case": "600-1000/three",
+      "category": "WATER",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "bbox_px": [
+        3761,
+        1850,
+        3825,
+        1914
+      ]
+    },
+    "CASE-600-1000-three-turf-lawn": {
+      "id": "CASE-600-1000-three-turf-lawn",
+      "file": "cases/CASE-600-1000-three-turf-lawn.png",
+      "sha256": "a6ff3f056b84e4d5add016f9d132b5b23c3f00fa44968d30ffed8009ed33be51",
+      "case": "600-1000/three",
+      "category": "LAWN",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        7
+      ],
+      "bbox_px": [
+        3745,
+        1011,
+        4015,
+        1141
+      ]
+    },
+    "CASE-600-1000-three-turf-shade": {
+      "id": "CASE-600-1000-three-turf-shade",
+      "file": "cases/CASE-600-1000-three-turf-shade.png",
+      "sha256": "702fc41c1bdcf398d339b9ee5ff734a8a20c6eebf87ae108d24e280fd22ea600",
+      "case": "600-1000/three",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        6
+      ],
+      "bbox_px": [
+        3857,
+        648,
+        4085,
+        744
+      ]
+    },
+    "CASE-600-1000-three-turf-deep_shade": {
+      "id": "CASE-600-1000-three-turf-deep_shade",
+      "file": "cases/CASE-600-1000-three-turf-deep_shade.png",
+      "sha256": "1825054eb246de102f758c59fdb6213c99636e9e04695a9112c5c2619fb2c913",
+      "case": "600-1000/three",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        8
+      ],
+      "bbox_px": [
+        3737,
+        716,
+        3995,
+        855
+      ]
+    },
+    "CASE-1000-2000-one-shrub": {
+      "id": "CASE-1000-2000-one-shrub",
+      "file": "cases/CASE-1000-2000-one-shrub.png",
+      "sha256": "c68ed2b09f2db769be4e86d192c5e8443cc5a4a40dd4572e2bbcec0d007888ca",
+      "case": "1000-2000/one",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        482,
+        1015,
+        546,
+        1079
+      ]
+    },
+    "CASE-1000-2000-one-pave-general": {
+      "id": "CASE-1000-2000-one-pave-general",
+      "file": "cases/CASE-1000-2000-one-pave-general.png",
+      "sha256": "f9968cb62e3183f24544d5466f9d77cbfa0350ede81763ea2312db33b299b33b",
+      "case": "1000-2000/one",
+      "category": "PAVE-general",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        516,
+        1256,
+        580,
+        1320
+      ]
+    },
+    "CASE-1000-2000-one-pave-feature": {
+      "id": "CASE-1000-2000-one-pave-feature",
+      "file": "cases/CASE-1000-2000-one-pave-feature.png",
+      "sha256": "fc8d5163157f0d7d3f191c2a864337a301a0f494beff159163bf17d4024d16cd",
+      "case": "1000-2000/one",
+      "category": "PAVE-feature",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        516,
+        1553,
+        580,
+        1617
+      ]
+    },
+    "CASE-1000-2000-one-water": {
+      "id": "CASE-1000-2000-one-water",
+      "file": "cases/CASE-1000-2000-one-water.png",
+      "sha256": "121d1914a5b884ab4d340bd5b4ac2dc2720ad4255eec88bbe8f7c69d623f2b8e",
+      "case": "1000-2000/one",
+      "category": "WATER",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        505,
+        2040,
+        569,
+        2104
+      ]
+    },
+    "CASE-1000-2000-two-shrub": {
+      "id": "CASE-1000-2000-two-shrub",
+      "file": "cases/CASE-1000-2000-two-shrub.png",
+      "sha256": "499059a3df30e786020954cab7991d9ea0378ff8610bb6d0e7cfdb42e42d2c9c",
+      "case": "1000-2000/two",
+      "category": "SHRUB",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2170,
+        716,
+        2234,
+        780
+      ]
+    },
+    "CASE-1000-2000-two-lawn": {
+      "id": "CASE-1000-2000-two-lawn",
+      "file": "cases/CASE-1000-2000-two-lawn.png",
+      "sha256": "3128a2e74bf8f0bb6cbef59440e3e8bea95bcab8096bb6e05d97d774f7e31ca5",
+      "case": "1000-2000/two",
+      "category": "LAWN",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2170,
+        985,
+        2234,
+        1049
+      ]
+    },
+    "CASE-1000-2000-two-pave-general": {
+      "id": "CASE-1000-2000-two-pave-general",
+      "file": "cases/CASE-1000-2000-two-pave-general.png",
+      "sha256": "d9902d2777e89b9ce0c1ac2f7b82a5c5f285813fed16a6ec33ca674313243fb8",
+      "case": "1000-2000/two",
+      "category": "PAVE-general",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2170,
+        1268,
+        2234,
+        1332
+      ]
+    },
+    "CASE-1000-2000-two-pave-feature": {
+      "id": "CASE-1000-2000-two-pave-feature",
+      "file": "cases/CASE-1000-2000-two-pave-feature.png",
+      "sha256": "ed649f04c40807fd20946649dda8152d0a02334c22aef2071a279c361f82fa28",
+      "case": "1000-2000/two",
+      "category": "PAVE-feature",
+      "uniform_swatch": false,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2173,
+        1554,
+        2237,
+        1618
+      ]
+    },
+    "CASE-1000-2000-two-water": {
+      "id": "CASE-1000-2000-two-water",
+      "file": "cases/CASE-1000-2000-two-water.png",
+      "sha256": "ecc346309d0c985d33a62a192c6a6bdf03746c7d6cd59b12e723fe347c06336c",
+      "case": "1000-2000/two",
+      "category": "WATER",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        2114,
+        2064,
+        2178,
+        2128
+      ]
+    },
+    "CASE-1000-2000-two-turf-lawn": {
+      "id": "CASE-1000-2000-two-turf-lawn",
+      "file": "cases/CASE-1000-2000-two-turf-lawn.png",
+      "sha256": "6bce558aac34a5a192c3e441c19de2196333e02e4525d40631ddb4e190665a8b",
+      "case": "1000-2000/two",
+      "category": "LAWN",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        27
+      ],
+      "bbox_px": [
+        2141,
+        956,
+        2341,
+        1156
+      ]
+    },
+    "CASE-1000-2000-two-turf-shade": {
+      "id": "CASE-1000-2000-two-turf-shade",
+      "file": "cases/CASE-1000-2000-two-turf-shade.png",
+      "sha256": "d463421bbd601d84e4fe31c03e189939f77eb1d4fb2b9298c13dd2c77ee56d73",
+      "case": "1000-2000/two",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        28
+      ],
+      "bbox_px": [
+        2141,
+        687,
+        2341,
+        887
+      ]
+    },
+    "CASE-1000-2000-two-turf-deep_shade": {
+      "id": "CASE-1000-2000-two-turf-deep_shade",
+      "file": "cases/CASE-1000-2000-two-turf-deep_shade.png",
+      "sha256": "d463421bbd601d84e4fe31c03e189939f77eb1d4fb2b9298c13dd2c77ee56d73",
+      "case": "1000-2000/two",
+      "category": "SHRUB",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        28
+      ],
+      "bbox_px": [
+        2141,
+        687,
+        2341,
+        887
+      ]
+    },
+    "CASE-1000-2000-three-shrub": {
+      "id": "CASE-1000-2000-three-shrub",
+      "file": "cases/CASE-1000-2000-three-shrub.png",
+      "sha256": "0f05f249102022ace6256b6df59015324550499e280d888a7fe145b98c3bf18e",
+      "case": "1000-2000/three",
+      "category": "SHRUB",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        3828,
+        1005,
+        3892,
+        1069
+      ]
+    },
+    "CASE-1000-2000-three-pave-general": {
+      "id": "CASE-1000-2000-three-pave-general",
+      "file": "cases/CASE-1000-2000-three-pave-general.png",
+      "sha256": "af74b4022df062e315d17fa13f7ffb4255e46753404ebf2425b936c1d3284c3c",
+      "case": "1000-2000/three",
+      "category": "PAVE-general",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        3829,
+        1284,
+        3893,
+        1348
+      ]
+    },
+    "CASE-1000-2000-three-pave-feature": {
+      "id": "CASE-1000-2000-three-pave-feature",
+      "file": "cases/CASE-1000-2000-three-pave-feature.png",
+      "sha256": "a93fff03a495450454ff14353a8292deb04a5639d57a1141aa83c40e4a433f3e",
+      "case": "1000-2000/three",
+      "category": "PAVE-feature",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        3834,
+        1555,
+        3898,
+        1619
+      ]
+    },
+    "CASE-1000-2000-three-water": {
+      "id": "CASE-1000-2000-three-water",
+      "file": "cases/CASE-1000-2000-three-water.png",
+      "sha256": "b391884af5e9b0a0c51cf773531728c8a32704484cc8bcc26e92fdfb486a66ac",
+      "case": "1000-2000/three",
+      "category": "WATER",
+      "uniform_swatch": true,
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "bbox_px": [
+        3773,
+        2064,
+        3837,
+        2128
+      ]
+    }
+  }
+}

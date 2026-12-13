@@ -1,0 +1,20 @@
+{
+  "drawing": "安康某运动公园 LS-02~05 绿化配置平面图",
+  "dwg_sha256": "07b1f2c268df69365e47c9d3c6e549bb544416d2fdd1dc27fe911ddd5055c799",
+  "table": "*T1871 乔灌数量统计表",
+  "unit": "原表规格为 cm，以下冠幅和树高均换算为 m。用于种植当年方案示例。",
+  "grades": {
+    "AK04":{"species":"朴树","label":"H12 丛生朴树","crown_m":[7,8],"height_m":[12,13]},
+    "AK07":{"species":"香樟","label":"H8 丛生香樟","crown_m":[5,6],"height_m":[8,8.5]},
+    "AK08":{"species":"雪松","label":"H7 雪松","crown_m":[4,4.5],"height_m":[7,7.5]},
+    "AK09":{"species":"雪松","label":"H5 雪松","crown_m":[3,3.5],"height_m":[5,5.5]},
+    "AK12":{"species":"银杏","label":"胸径25 cm 银杏","crown_m":[5,6],"height_m":[10,11]},
+    "AK14":{"species":"香樟","label":"胸径20 cm 香樟","crown_m":[4.5,5],"height_m":[8,8.5]},
+    "AK16":{"species":"广玉兰","label":"胸径12 cm 广玉兰","crown_m":[2.5,3],"height_m":[4.5,5]},
+    "AK35":{"species":"桂花","label":"地径15 cm 桂花","crown_m":[3.5,4],"height_m":[5,5.5]},
+    "AK41":{"species":"鸡爪槭","label":"地径12 cm 鸡爪槭","crown_m":[3,3.5],"height_m":[3,3.5]},
+    "AK47":{"species":"紫薇","label":"地径10 cm 紫薇","crown_m":[2.5,3],"height_m":[3,3.5]},
+    "AK51":{"species":"紫薇","label":"H2.2 丛生紫薇","crown_m":[2.5,2.8],"height_m":[2.2,2.5]},
+    "AK52":{"species":"紫薇","label":"H1.8 丛生紫薇","crown_m":[2,2.2],"height_m":[1.8,2]}
+  }
+}

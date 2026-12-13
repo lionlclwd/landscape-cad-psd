@@ -1,0 +1,4555 @@
+{
+  "schema_version": "1.2.0",
+  "skill": "landscape-cad-psd",
+  "mcp": [
+    {
+      "name": "landscape_doctor",
+      "description": "Check Python, Node.js, ag-psd, ICC color profile, shared cache and Adobe Photoshop COM availability; optionally pre-warm Photoshop.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "warm_ps": {
+            "type": "boolean",
+            "description": "Launch or attach Photoshop COM to avoid cold-start delay during rendering.",
+            "default": false
+          },
+          "no_ps": {
+            "type": "boolean",
+            "description": "Skip Photoshop COM check for fast environment-only preflight.",
+            "default": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_list_styles",
+      "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_select_style",
+      "description": "Match a landscape colored-plan style and generate an aesthetic recipe JSON with WCAG contrast checks, brand/forbidden color rules and multi-reference roles.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Style ID, Chinese name or natural-language brief."
+          },
+          "image": {
+            "type": "string",
+            "description": "Optional reference image for matching a preset by tone and rendering style."
+          },
+          "scale": {
+            "type": "string",
+            "description": "Optional print scale hint such as 1:200, 1:500 or 1:1000."
+          },
+          "case": {
+            "type": "string",
+            "enum": [
+              "one",
+              "two",
+              "three",
+              "native"
+            ],
+            "description": "Optional source column assertion. A different column requires a different preset."
+          },
+          "color_strategy": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "accent_driven",
+              "theme_driven",
+              "analogous_driven",
+              "complementary_driven",
+              "custom_constrained",
+              "A",
+              "B",
+              "C",
+              "D",
+              "custom"
+            ],
+            "description": "Primary color strategy (canonical name or A/B/C/D/custom shorthand)."
+          },
+          "secondary_strategy": {
+            "type": "string",
+            "enum": [
+              "accent_driven",
+              "theme_driven",
+              "analogous_driven",
+              "complementary_driven",
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "description": "Optional secondary accent strategy."
+          },
+          "text_density": {
+            "type": "string",
+            "enum": [
+              "normal",
+              "high",
+              "low",
+              "medium"
+            ],
+            "description": "Board text density tier (normal or high; low/medium map to normal)."
+          },
+          "brand_color": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Hard-locked brand colors in role=#HEX format."
+          },
+          "forbid_color": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Forbidden hues or #HEX colors."
+          },
+          "ref_image": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Reference roles in role=path format."
+          },
+          "recipe_out": {
+            "type": "string",
+            "description": "Destination JSON path to save the style recipe."
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return a concise summary instead of the full recipe payload."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_classify_cad",
+      "description": "Classify landscape CAD/DXF annotations, layers and block cues to support intake preflight before registration.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "dxf"
+        ],
+        "properties": {
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "output": {
+            "type": "string",
+            "description": "Optional JSON file path to save the full classification report."
+          },
+          "mapping": {
+            "type": "string",
+            "description": "Optional explicit project mapping JSON for geometry calibration."
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return a concise classification summary when output is omitted."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_prepare_cad",
+      "description": "Register a reviewed landscape DXF with a project mapping JSON into a plan-job.json and inventory.json for Photoshop rendering.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "dxf",
+          "mapping",
+          "output"
+        ],
+        "properties": {
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "mapping": {
+            "type": "string",
+            "description": "Path to reviewed project mapping JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "Fresh directory to write plan-job.json and inventory.json."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_inspect_psd",
+      "description": "Inventory a PSD/PSB and export reusable full-size layer assets with provenance. Set visual_reference for a composite-only style reference.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "source",
+          "output"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Path to a PSD/PSB file or folder of PSD files."
+          },
+          "output": {
+            "type": "string",
+            "description": "Output directory for inventory, preview and source asset index."
+          },
+          "thumbnails": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 500,
+            "default": 48,
+            "description": "Maximum number of layer thumbnails to render per file."
+          },
+          "visual_reference": {
+            "type": "boolean",
+            "default": false,
+            "description": "Treat the file as a visual reference and skip exporting layer images."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_render_board",
+      "description": "Render an editable A3 300ppi layered Photoshop PSD colored plan from registered CAD geometry and DXF, with automatic environment resolution, caching, AI preview JPEG and verification.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "source_job",
+          "dxf",
+          "brief",
+          "work",
+          "delivery"
+        ],
+        "properties": {
+          "source_job": {
+            "type": "string",
+            "description": "Path to registered plan-job.json."
+          },
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "brief": {
+            "type": "string",
+            "description": "Path to project board brief JSON (e.g. references/xincheng-print.json)."
+          },
+          "work": {
+            "type": "string",
+            "description": "Fresh working directory for staging and audit files."
+          },
+          "delivery": {
+            "type": "string",
+            "description": "Fresh output directory for final PSD, PNG and AI preview JPG."
+          },
+          "style": {
+            "type": "string",
+            "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+          },
+          "style_recipe": {
+            "type": "string",
+            "description": "Optional recipe JSON from landscape_select_style."
+          },
+          "planting_design": {
+            "type": "string",
+            "description": "Optional planting proposal JSON overriding brief.planting_design."
+          },
+          "profile": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "balanced",
+            "description": "Speed/audit tier: fast (~8-14s), balanced (~14-22s), strict (~24-36s full commercial proofs)."
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "description": "Optional readback audit depth overriding the speed profile default."
+          },
+          "cad_cache": {
+            "type": "string",
+            "description": "Optional shared cache directory (auto-created by default)."
+          },
+          "workers": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "Worker threads for parallel asset preparation."
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "description": "Fail if explicit CAD fill coverage falls below this threshold."
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false,
+            "description": "Fail if aesthetic scorecard reports hard fails or score below pass threshold."
+          },
+          "benchmark": {
+            "type": "boolean",
+            "default": false,
+            "description": "Record detailed preparation stage timing breakdown."
+          },
+          "no_ai_preview": {
+            "type": "boolean",
+            "default": false,
+            "description": "Skip generating the lightweight *-ai-preview.jpg visual review image."
+          },
+          "preview_max_width": {
+            "type": "integer",
+            "minimum": 320,
+            "maximum": 4096,
+            "default": 1600,
+            "description": "Max width in pixels for the generated *-ai-preview.jpg."
+          },
+          "lock_timeout": {
+            "type": "integer",
+            "minimum": 10,
+            "maximum": 3600,
+            "default": 300,
+            "description": "Photoshop writer mutex timeout in seconds."
+          },
+          "icc": {
+            "type": "string",
+            "description": "Optional explicit sRGB ICC profile path."
+          },
+          "full": {
+            "type": "boolean",
+            "default": false,
+            "description": "Include full nested production.json payload in the response."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_render_batch",
+      "description": "Pipelined batch rendering of multiple styles in Photoshop: overlaps Python/Node staging and readback verification with serial Photoshop COM execution for high throughput.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "source_job",
+          "dxf",
+          "brief",
+          "work_root",
+          "delivery_root",
+          "styles"
+        ],
+        "properties": {
+          "source_job": {
+            "type": "string"
+          },
+          "dxf": {
+            "type": "string"
+          },
+          "brief": {
+            "type": "string"
+          },
+          "work_root": {
+            "type": "string"
+          },
+          "delivery_root": {
+            "type": "string"
+          },
+          "styles": {
+            "type": "string",
+            "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+          },
+          "planting_design": {
+            "type": "string",
+            "description": "Optional planting proposal JSON overriding brief.planting_design."
+          },
+          "profile": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "fast"
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "description": "Optional readback audit depth override."
+          },
+          "cad_cache": {
+            "type": "string"
+          },
+          "workers": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "Total worker budget shared across concurrent pipeline lanes."
+          },
+          "pipeline_concurrency": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4,
+            "default": 2
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false
+          },
+          "no_ai_preview": {
+            "type": "boolean",
+            "default": false
+          },
+          "preview_max_width": {
+            "type": "integer",
+            "minimum": 320,
+            "maximum": 4096,
+            "default": 1600
+          },
+          "lock_timeout": {
+            "type": "integer",
+            "minimum": 10,
+            "maximum": 3600,
+            "default": 300
+          },
+          "icc": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_verify_board",
+      "description": "Independently read back and audit a generated Photoshop PSD against source DXF geometry, tree pixels, print resolution and aesthetic scorecard.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "work",
+          "dxf"
+        ],
+        "properties": {
+          "work": {
+            "type": "string",
+            "description": "Working directory containing print-job.json and registration.json."
+          },
+          "dxf": {
+            "type": "string",
+            "description": "Source DXF path."
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "balanced"
+          },
+          "cad_cache": {
+            "type": "string"
+          },
+          "report": {
+            "type": "string",
+            "description": "Optional destination path for the audit JSON report."
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return concise audit metrics instead of the full report JSON."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_patch_board",
+      "description": "Apply localized non-destructive board edits (cutout, patch-region, replace-region, retype-box) via structured fields or legacy patch_args without re-rendering the entire PSD.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": [
+              "cutout",
+              "patch-region",
+              "replace-region",
+              "retype-box"
+            ],
+            "description": "Structured patch operation."
+          },
+          "input": {
+            "type": "string",
+            "description": "Source image path for cutout."
+          },
+          "output": {
+            "type": "string",
+            "description": "Destination PNG path for cutout, patch-region, replace-region, or retype-box."
+          },
+          "base": {
+            "type": "string",
+            "description": "Source board PNG for patch-region, replace-region, or retype-box."
+          },
+          "replacement": {
+            "type": "string",
+            "description": "Replacement image PNG for replace-region."
+          },
+          "box": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "Target bounding box [X0, Y0, X1, Y1] in pixels."
+          },
+          "fields": {
+            "type": "string",
+            "description": "Comma-separated Label:Value pairs for retype-box."
+          },
+          "grid": {
+            "type": "string",
+            "description": "Optional grid layout such as 2x2 for retype-box."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "warm",
+              "sat",
+              "dist"
+            ],
+            "description": "Background removal mode for cutout."
+          },
+          "lo": {
+            "type": "number",
+            "description": "Lower alpha ramp threshold for cutout."
+          },
+          "hi": {
+            "type": "number",
+            "description": "Upper alpha ramp threshold for cutout."
+          },
+          "denoise": {
+            "type": "boolean",
+            "description": "Enable edge speckle cleanup for cutout."
+          },
+          "fit": {
+            "type": "string",
+            "enum": [
+              "contain",
+              "fill"
+            ],
+            "description": "Placement fit mode for replace-region."
+          },
+          "height": {
+            "type": "integer",
+            "description": "Optional target object height in pixels for replace-region."
+          },
+          "ref_box": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "Optional reference box [X0, Y0, X1, Y1] for replace-region scale matching."
+          },
+          "shadow": {
+            "type": "boolean",
+            "description": "Add soft contact shadow in replace-region."
+          },
+          "feather": {
+            "type": "integer",
+            "description": "Feather width in pixels for patch-region or replace-region."
+          },
+          "strip": {
+            "type": "integer",
+            "description": "Sampling strip width in pixels for patch-region or replace-region."
+          },
+          "warm_tol": {
+            "type": "number",
+            "description": "Background warmth tolerance for patch-region."
+          },
+          "label_size": {
+            "type": "integer",
+            "description": "Label font size for retype-box."
+          },
+          "value_size": {
+            "type": "integer",
+            "description": "Value font size for retype-box."
+          },
+          "label_color": {
+            "type": "string",
+            "description": "Label #HEX color for retype-box."
+          },
+          "value_color": {
+            "type": "string",
+            "description": "Value #HEX color for retype-box."
+          },
+          "no_auto_contrast": {
+            "type": "boolean",
+            "description": "Disable WCAG auto-contrast rescue for retype-box."
+          },
+          "font": {
+            "type": "string",
+            "description": "Regular font file path for retype-box."
+          },
+          "font_bold": {
+            "type": "string",
+            "description": "Bold font file path for retype-box."
+          },
+          "patch_args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Legacy raw CLI arguments passed directly to scripts/board_patch.py."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_reverse_plan",
+      "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "project",
+          "output"
+        ],
+        "properties": {
+          "project": {
+            "type": "string",
+            "description": "Path to the reviewed registration JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "Path to a new directory for the DXF, overlay, and report."
+          },
+          "native_verify": {
+            "type": "boolean",
+            "description": "Also audit the DXF in AutoCAD Core Console when installed."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_chamfer_plan",
+      "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "brief",
+          "output",
+          "report"
+        ],
+        "properties": {
+          "brief": {
+            "type": "string",
+            "description": "Path to the modern chamfer masterplan brief JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "New destination DXF path (will not overwrite an existing file)."
+          },
+          "report": {
+            "type": "string",
+            "description": "New destination JSON audit report path."
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "openai": [
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_doctor",
+        "description": "Check Python, Node.js, ag-psd, ICC color profile, shared cache and Adobe Photoshop COM availability; optionally pre-warm Photoshop.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "warm_ps": {
+              "type": "boolean",
+              "description": "Launch or attach Photoshop COM to avoid cold-start delay during rendering.",
+              "default": false
+            },
+            "no_ps": {
+              "type": "boolean",
+              "description": "Skip Photoshop COM check for fast environment-only preflight.",
+              "default": false
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_list_styles",
+        "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_select_style",
+        "description": "Match a landscape colored-plan style and generate an aesthetic recipe JSON with WCAG contrast checks, brand/forbidden color rules and multi-reference roles.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "query": {
+              "type": "string",
+              "description": "Style ID, Chinese name or natural-language brief."
+            },
+            "image": {
+              "type": "string",
+              "description": "Optional reference image for matching a preset by tone and rendering style."
+            },
+            "scale": {
+              "type": "string",
+              "description": "Optional print scale hint such as 1:200, 1:500 or 1:1000."
+            },
+            "case": {
+              "type": "string",
+              "enum": [
+                "one",
+                "two",
+                "three",
+                "native"
+              ],
+              "description": "Optional source column assertion. A different column requires a different preset."
+            },
+            "color_strategy": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "accent_driven",
+                "theme_driven",
+                "analogous_driven",
+                "complementary_driven",
+                "custom_constrained",
+                "A",
+                "B",
+                "C",
+                "D",
+                "custom"
+              ],
+              "description": "Primary color strategy (canonical name or A/B/C/D/custom shorthand)."
+            },
+            "secondary_strategy": {
+              "type": "string",
+              "enum": [
+                "accent_driven",
+                "theme_driven",
+                "analogous_driven",
+                "complementary_driven",
+                "A",
+                "B",
+                "C",
+                "D"
+              ],
+              "description": "Optional secondary accent strategy."
+            },
+            "text_density": {
+              "type": "string",
+              "enum": [
+                "normal",
+                "high",
+                "low",
+                "medium"
+              ],
+              "description": "Board text density tier (normal or high; low/medium map to normal)."
+            },
+            "brand_color": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Hard-locked brand colors in role=#HEX format."
+            },
+            "forbid_color": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Forbidden hues or #HEX colors."
+            },
+            "ref_image": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Reference roles in role=path format."
+            },
+            "recipe_out": {
+              "type": "string",
+              "description": "Destination JSON path to save the style recipe."
+            },
+            "compact": {
+              "type": "boolean",
+              "default": true,
+              "description": "Return a concise summary instead of the full recipe payload."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_classify_cad",
+        "description": "Classify landscape CAD/DXF annotations, layers and block cues to support intake preflight before registration.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "dxf"
+          ],
+          "properties": {
+            "dxf": {
+              "type": "string",
+              "description": "Path to source DXF file."
+            },
+            "output": {
+              "type": "string",
+              "description": "Optional JSON file path to save the full classification report."
+            },
+            "mapping": {
+              "type": "string",
+              "description": "Optional explicit project mapping JSON for geometry calibration."
+            },
+            "compact": {
+              "type": "boolean",
+              "default": true,
+              "description": "Return a concise classification summary when output is omitted."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_prepare_cad",
+        "description": "Register a reviewed landscape DXF with a project mapping JSON into a plan-job.json and inventory.json for Photoshop rendering.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "dxf",
+            "mapping",
+            "output"
+          ],
+          "properties": {
+            "dxf": {
+              "type": "string",
+              "description": "Path to source DXF file."
+            },
+            "mapping": {
+              "type": "string",
+              "description": "Path to reviewed project mapping JSON."
+            },
+            "output": {
+              "type": "string",
+              "description": "Fresh directory to write plan-job.json and inventory.json."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_inspect_psd",
+        "description": "Inventory a PSD/PSB and export reusable full-size layer assets with provenance. Set visual_reference for a composite-only style reference.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "source",
+            "output"
+          ],
+          "properties": {
+            "source": {
+              "type": "string",
+              "description": "Path to a PSD/PSB file or folder of PSD files."
+            },
+            "output": {
+              "type": "string",
+              "description": "Output directory for inventory, preview and source asset index."
+            },
+            "thumbnails": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 500,
+              "default": 48,
+              "description": "Maximum number of layer thumbnails to render per file."
+            },
+            "visual_reference": {
+              "type": "boolean",
+              "default": false,
+              "description": "Treat the file as a visual reference and skip exporting layer images."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_render_board",
+        "description": "Render an editable A3 300ppi layered Photoshop PSD colored plan from registered CAD geometry and DXF, with automatic environment resolution, caching, AI preview JPEG and verification.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "source_job",
+            "dxf",
+            "brief",
+            "work",
+            "delivery"
+          ],
+          "properties": {
+            "source_job": {
+              "type": "string",
+              "description": "Path to registered plan-job.json."
+            },
+            "dxf": {
+              "type": "string",
+              "description": "Path to source DXF file."
+            },
+            "brief": {
+              "type": "string",
+              "description": "Path to project board brief JSON (e.g. references/xincheng-print.json)."
+            },
+            "work": {
+              "type": "string",
+              "description": "Fresh working directory for staging and audit files."
+            },
+            "delivery": {
+              "type": "string",
+              "description": "Fresh output directory for final PSD, PNG and AI preview JPG."
+            },
+            "style": {
+              "type": "string",
+              "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+            },
+            "style_recipe": {
+              "type": "string",
+              "description": "Optional recipe JSON from landscape_select_style."
+            },
+            "planting_design": {
+              "type": "string",
+              "description": "Optional planting proposal JSON overriding brief.planting_design."
+            },
+            "profile": {
+              "type": "string",
+              "enum": [
+                "fast",
+                "balanced",
+                "strict"
+              ],
+              "default": "balanced",
+              "description": "Speed/audit tier: fast (~8-14s), balanced (~14-22s), strict (~24-36s full commercial proofs)."
+            },
+            "verify_level": {
+              "type": "string",
+              "enum": [
+                "fast",
+                "balanced",
+                "strict"
+              ],
+              "description": "Optional readback audit depth overriding the speed profile default."
+            },
+            "cad_cache": {
+              "type": "string",
+              "description": "Optional shared cache directory (auto-created by default)."
+            },
+            "workers": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16,
+              "description": "Worker threads for parallel asset preparation."
+            },
+            "min_coverage_ratio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "description": "Fail if explicit CAD fill coverage falls below this threshold."
+            },
+            "strict_aesthetic": {
+              "type": "boolean",
+              "default": false,
+              "description": "Fail if aesthetic scorecard reports hard fails or score below pass threshold."
+            },
+            "benchmark": {
+              "type": "boolean",
+              "default": false,
+              "description": "Record detailed preparation stage timing breakdown."
+            },
+            "no_ai_preview": {
+              "type": "boolean",
+              "default": false,
+              "description": "Skip generating the lightweight *-ai-preview.jpg visual review image."
+            },
+            "preview_max_width": {
+              "type": "integer",
+              "minimum": 320,
+              "maximum": 4096,
+              "default": 1600,
+              "description": "Max width in pixels for the generated *-ai-preview.jpg."
+            },
+            "lock_timeout": {
+              "type": "integer",
+              "minimum": 10,
+              "maximum": 3600,
+              "default": 300,
+              "description": "Photoshop writer mutex timeout in seconds."
+            },
+            "icc": {
+              "type": "string",
+              "description": "Optional explicit sRGB ICC profile path."
+            },
+            "full": {
+              "type": "boolean",
+              "default": false,
+              "description": "Include full nested production.json payload in the response."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_render_batch",
+        "description": "Pipelined batch rendering of multiple styles in Photoshop: overlaps Python/Node staging and readback verification with serial Photoshop COM execution for high throughput.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "source_job",
+            "dxf",
+            "brief",
+            "work_root",
+            "delivery_root",
+            "styles"
+          ],
+          "properties": {
+            "source_job": {
+              "type": "string"
+            },
+            "dxf": {
+              "type": "string"
+            },
+            "brief": {
+              "type": "string"
+            },
+            "work_root": {
+              "type": "string"
+            },
+            "delivery_root": {
+              "type": "string"
+            },
+            "styles": {
+              "type": "string",
+              "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+            },
+            "planting_design": {
+              "type": "string",
+              "description": "Optional planting proposal JSON overriding brief.planting_design."
+            },
+            "profile": {
+              "type": "string",
+              "enum": [
+                "fast",
+                "balanced",
+                "strict"
+              ],
+              "default": "fast"
+            },
+            "verify_level": {
+              "type": "string",
+              "enum": [
+                "fast",
+                "balanced",
+                "strict"
+              ],
+              "description": "Optional readback audit depth override."
+            },
+            "cad_cache": {
+              "type": "string"
+            },
+            "workers": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 16,
+              "description": "Total worker budget shared across concurrent pipeline lanes."
+            },
+            "pipeline_concurrency": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4,
+              "default": 2
+            },
+            "min_coverage_ratio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "strict_aesthetic": {
+              "type": "boolean",
+              "default": false
+            },
+            "no_ai_preview": {
+              "type": "boolean",
+              "default": false
+            },
+            "preview_max_width": {
+              "type": "integer",
+              "minimum": 320,
+              "maximum": 4096,
+              "default": 1600
+            },
+            "lock_timeout": {
+              "type": "integer",
+              "minimum": 10,
+              "maximum": 3600,
+              "default": 300
+            },
+            "icc": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_verify_board",
+        "description": "Independently read back and audit a generated Photoshop PSD against source DXF geometry, tree pixels, print resolution and aesthetic scorecard.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "work",
+            "dxf"
+          ],
+          "properties": {
+            "work": {
+              "type": "string",
+              "description": "Working directory containing print-job.json and registration.json."
+            },
+            "dxf": {
+              "type": "string",
+              "description": "Source DXF path."
+            },
+            "verify_level": {
+              "type": "string",
+              "enum": [
+                "fast",
+                "balanced",
+                "strict"
+              ],
+              "default": "balanced"
+            },
+            "cad_cache": {
+              "type": "string"
+            },
+            "report": {
+              "type": "string",
+              "description": "Optional destination path for the audit JSON report."
+            },
+            "min_coverage_ratio": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "strict_aesthetic": {
+              "type": "boolean",
+              "default": false
+            },
+            "compact": {
+              "type": "boolean",
+              "default": true,
+              "description": "Return concise audit metrics instead of the full report JSON."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_patch_board",
+        "description": "Apply localized non-destructive board edits (cutout, patch-region, replace-region, retype-box) via structured fields or legacy patch_args without re-rendering the entire PSD.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "operation": {
+              "type": "string",
+              "enum": [
+                "cutout",
+                "patch-region",
+                "replace-region",
+                "retype-box"
+              ],
+              "description": "Structured patch operation."
+            },
+            "input": {
+              "type": "string",
+              "description": "Source image path for cutout."
+            },
+            "output": {
+              "type": "string",
+              "description": "Destination PNG path for cutout, patch-region, replace-region, or retype-box."
+            },
+            "base": {
+              "type": "string",
+              "description": "Source board PNG for patch-region, replace-region, or retype-box."
+            },
+            "replacement": {
+              "type": "string",
+              "description": "Replacement image PNG for replace-region."
+            },
+            "box": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              },
+              "description": "Target bounding box [X0, Y0, X1, Y1] in pixels."
+            },
+            "fields": {
+              "type": "string",
+              "description": "Comma-separated Label:Value pairs for retype-box."
+            },
+            "grid": {
+              "type": "string",
+              "description": "Optional grid layout such as 2x2 for retype-box."
+            },
+            "mode": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "warm",
+                "sat",
+                "dist"
+              ],
+              "description": "Background removal mode for cutout."
+            },
+            "lo": {
+              "type": "number",
+              "description": "Lower alpha ramp threshold for cutout."
+            },
+            "hi": {
+              "type": "number",
+              "description": "Upper alpha ramp threshold for cutout."
+            },
+            "denoise": {
+              "type": "boolean",
+              "description": "Enable edge speckle cleanup for cutout."
+            },
+            "fit": {
+              "type": "string",
+              "enum": [
+                "contain",
+                "fill"
+              ],
+              "description": "Placement fit mode for replace-region."
+            },
+            "height": {
+              "type": "integer",
+              "description": "Optional target object height in pixels for replace-region."
+            },
+            "ref_box": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              },
+              "description": "Optional reference box [X0, Y0, X1, Y1] for replace-region scale matching."
+            },
+            "shadow": {
+              "type": "boolean",
+              "description": "Add soft contact shadow in replace-region."
+            },
+            "feather": {
+              "type": "integer",
+              "description": "Feather width in pixels for patch-region or replace-region."
+            },
+            "strip": {
+              "type": "integer",
+              "description": "Sampling strip width in pixels for patch-region or replace-region."
+            },
+            "warm_tol": {
+              "type": "number",
+              "description": "Background warmth tolerance for patch-region."
+            },
+            "label_size": {
+              "type": "integer",
+              "description": "Label font size for retype-box."
+            },
+            "value_size": {
+              "type": "integer",
+              "description": "Value font size for retype-box."
+            },
+            "label_color": {
+              "type": "string",
+              "description": "Label #HEX color for retype-box."
+            },
+            "value_color": {
+              "type": "string",
+              "description": "Value #HEX color for retype-box."
+            },
+            "no_auto_contrast": {
+              "type": "boolean",
+              "description": "Disable WCAG auto-contrast rescue for retype-box."
+            },
+            "font": {
+              "type": "string",
+              "description": "Regular font file path for retype-box."
+            },
+            "font_bold": {
+              "type": "string",
+              "description": "Bold font file path for retype-box."
+            },
+            "patch_args": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "description": "Legacy raw CLI arguments passed directly to scripts/board_patch.py."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_reverse_plan",
+        "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "project",
+            "output"
+          ],
+          "properties": {
+            "project": {
+              "type": "string",
+              "description": "Path to the reviewed registration JSON."
+            },
+            "output": {
+              "type": "string",
+              "description": "Path to a new directory for the DXF, overlay, and report."
+            },
+            "native_verify": {
+              "type": "boolean",
+              "description": "Also audit the DXF in AutoCAD Core Console when installed."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_chamfer_plan",
+        "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "brief",
+            "output",
+            "report"
+          ],
+          "properties": {
+            "brief": {
+              "type": "string",
+              "description": "Path to the modern chamfer masterplan brief JSON."
+            },
+            "output": {
+              "type": "string",
+              "description": "New destination DXF path (will not overwrite an existing file)."
+            },
+            "report": {
+              "type": "string",
+              "description": "New destination JSON audit report path."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    }
+  ],
+  "openai_responses": [
+    {
+      "type": "function",
+      "name": "landscape_doctor",
+      "description": "Check Python, Node.js, ag-psd, ICC color profile, shared cache and Adobe Photoshop COM availability; optionally pre-warm Photoshop.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "warm_ps": {
+            "type": "boolean",
+            "description": "Launch or attach Photoshop COM to avoid cold-start delay during rendering.",
+            "default": false
+          },
+          "no_ps": {
+            "type": "boolean",
+            "description": "Skip Photoshop COM check for fast environment-only preflight.",
+            "default": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_list_styles",
+      "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_select_style",
+      "description": "Match a landscape colored-plan style and generate an aesthetic recipe JSON with WCAG contrast checks, brand/forbidden color rules and multi-reference roles.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Style ID, Chinese name or natural-language brief."
+          },
+          "image": {
+            "type": "string",
+            "description": "Optional reference image for matching a preset by tone and rendering style."
+          },
+          "scale": {
+            "type": "string",
+            "description": "Optional print scale hint such as 1:200, 1:500 or 1:1000."
+          },
+          "case": {
+            "type": "string",
+            "enum": [
+              "one",
+              "two",
+              "three",
+              "native"
+            ],
+            "description": "Optional source column assertion. A different column requires a different preset."
+          },
+          "color_strategy": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "accent_driven",
+              "theme_driven",
+              "analogous_driven",
+              "complementary_driven",
+              "custom_constrained",
+              "A",
+              "B",
+              "C",
+              "D",
+              "custom"
+            ],
+            "description": "Primary color strategy (canonical name or A/B/C/D/custom shorthand)."
+          },
+          "secondary_strategy": {
+            "type": "string",
+            "enum": [
+              "accent_driven",
+              "theme_driven",
+              "analogous_driven",
+              "complementary_driven",
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "description": "Optional secondary accent strategy."
+          },
+          "text_density": {
+            "type": "string",
+            "enum": [
+              "normal",
+              "high",
+              "low",
+              "medium"
+            ],
+            "description": "Board text density tier (normal or high; low/medium map to normal)."
+          },
+          "brand_color": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Hard-locked brand colors in role=#HEX format."
+          },
+          "forbid_color": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Forbidden hues or #HEX colors."
+          },
+          "ref_image": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Reference roles in role=path format."
+          },
+          "recipe_out": {
+            "type": "string",
+            "description": "Destination JSON path to save the style recipe."
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return a concise summary instead of the full recipe payload."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_classify_cad",
+      "description": "Classify landscape CAD/DXF annotations, layers and block cues to support intake preflight before registration.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "dxf"
+        ],
+        "properties": {
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "output": {
+            "type": "string",
+            "description": "Optional JSON file path to save the full classification report."
+          },
+          "mapping": {
+            "type": "string",
+            "description": "Optional explicit project mapping JSON for geometry calibration."
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return a concise classification summary when output is omitted."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_prepare_cad",
+      "description": "Register a reviewed landscape DXF with a project mapping JSON into a plan-job.json and inventory.json for Photoshop rendering.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "dxf",
+          "mapping",
+          "output"
+        ],
+        "properties": {
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "mapping": {
+            "type": "string",
+            "description": "Path to reviewed project mapping JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "Fresh directory to write plan-job.json and inventory.json."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_inspect_psd",
+      "description": "Inventory a PSD/PSB and export reusable full-size layer assets with provenance. Set visual_reference for a composite-only style reference.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "source",
+          "output"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Path to a PSD/PSB file or folder of PSD files."
+          },
+          "output": {
+            "type": "string",
+            "description": "Output directory for inventory, preview and source asset index."
+          },
+          "thumbnails": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 500,
+            "default": 48,
+            "description": "Maximum number of layer thumbnails to render per file."
+          },
+          "visual_reference": {
+            "type": "boolean",
+            "default": false,
+            "description": "Treat the file as a visual reference and skip exporting layer images."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_render_board",
+      "description": "Render an editable A3 300ppi layered Photoshop PSD colored plan from registered CAD geometry and DXF, with automatic environment resolution, caching, AI preview JPEG and verification.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "source_job",
+          "dxf",
+          "brief",
+          "work",
+          "delivery"
+        ],
+        "properties": {
+          "source_job": {
+            "type": "string",
+            "description": "Path to registered plan-job.json."
+          },
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "brief": {
+            "type": "string",
+            "description": "Path to project board brief JSON (e.g. references/xincheng-print.json)."
+          },
+          "work": {
+            "type": "string",
+            "description": "Fresh working directory for staging and audit files."
+          },
+          "delivery": {
+            "type": "string",
+            "description": "Fresh output directory for final PSD, PNG and AI preview JPG."
+          },
+          "style": {
+            "type": "string",
+            "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+          },
+          "style_recipe": {
+            "type": "string",
+            "description": "Optional recipe JSON from landscape_select_style."
+          },
+          "planting_design": {
+            "type": "string",
+            "description": "Optional planting proposal JSON overriding brief.planting_design."
+          },
+          "profile": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "balanced",
+            "description": "Speed/audit tier: fast (~8-14s), balanced (~14-22s), strict (~24-36s full commercial proofs)."
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "description": "Optional readback audit depth overriding the speed profile default."
+          },
+          "cad_cache": {
+            "type": "string",
+            "description": "Optional shared cache directory (auto-created by default)."
+          },
+          "workers": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "Worker threads for parallel asset preparation."
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "description": "Fail if explicit CAD fill coverage falls below this threshold."
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false,
+            "description": "Fail if aesthetic scorecard reports hard fails or score below pass threshold."
+          },
+          "benchmark": {
+            "type": "boolean",
+            "default": false,
+            "description": "Record detailed preparation stage timing breakdown."
+          },
+          "no_ai_preview": {
+            "type": "boolean",
+            "default": false,
+            "description": "Skip generating the lightweight *-ai-preview.jpg visual review image."
+          },
+          "preview_max_width": {
+            "type": "integer",
+            "minimum": 320,
+            "maximum": 4096,
+            "default": 1600,
+            "description": "Max width in pixels for the generated *-ai-preview.jpg."
+          },
+          "lock_timeout": {
+            "type": "integer",
+            "minimum": 10,
+            "maximum": 3600,
+            "default": 300,
+            "description": "Photoshop writer mutex timeout in seconds."
+          },
+          "icc": {
+            "type": "string",
+            "description": "Optional explicit sRGB ICC profile path."
+          },
+          "full": {
+            "type": "boolean",
+            "default": false,
+            "description": "Include full nested production.json payload in the response."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_render_batch",
+      "description": "Pipelined batch rendering of multiple styles in Photoshop: overlaps Python/Node staging and readback verification with serial Photoshop COM execution for high throughput.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "source_job",
+          "dxf",
+          "brief",
+          "work_root",
+          "delivery_root",
+          "styles"
+        ],
+        "properties": {
+          "source_job": {
+            "type": "string"
+          },
+          "dxf": {
+            "type": "string"
+          },
+          "brief": {
+            "type": "string"
+          },
+          "work_root": {
+            "type": "string"
+          },
+          "delivery_root": {
+            "type": "string"
+          },
+          "styles": {
+            "type": "string",
+            "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+          },
+          "planting_design": {
+            "type": "string",
+            "description": "Optional planting proposal JSON overriding brief.planting_design."
+          },
+          "profile": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "fast"
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "description": "Optional readback audit depth override."
+          },
+          "cad_cache": {
+            "type": "string"
+          },
+          "workers": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "Total worker budget shared across concurrent pipeline lanes."
+          },
+          "pipeline_concurrency": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4,
+            "default": 2
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false
+          },
+          "no_ai_preview": {
+            "type": "boolean",
+            "default": false
+          },
+          "preview_max_width": {
+            "type": "integer",
+            "minimum": 320,
+            "maximum": 4096,
+            "default": 1600
+          },
+          "lock_timeout": {
+            "type": "integer",
+            "minimum": 10,
+            "maximum": 3600,
+            "default": 300
+          },
+          "icc": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_verify_board",
+      "description": "Independently read back and audit a generated Photoshop PSD against source DXF geometry, tree pixels, print resolution and aesthetic scorecard.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "work",
+          "dxf"
+        ],
+        "properties": {
+          "work": {
+            "type": "string",
+            "description": "Working directory containing print-job.json and registration.json."
+          },
+          "dxf": {
+            "type": "string",
+            "description": "Source DXF path."
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "balanced"
+          },
+          "cad_cache": {
+            "type": "string"
+          },
+          "report": {
+            "type": "string",
+            "description": "Optional destination path for the audit JSON report."
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return concise audit metrics instead of the full report JSON."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_patch_board",
+      "description": "Apply localized non-destructive board edits (cutout, patch-region, replace-region, retype-box) via structured fields or legacy patch_args without re-rendering the entire PSD.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": [
+              "cutout",
+              "patch-region",
+              "replace-region",
+              "retype-box"
+            ],
+            "description": "Structured patch operation."
+          },
+          "input": {
+            "type": "string",
+            "description": "Source image path for cutout."
+          },
+          "output": {
+            "type": "string",
+            "description": "Destination PNG path for cutout, patch-region, replace-region, or retype-box."
+          },
+          "base": {
+            "type": "string",
+            "description": "Source board PNG for patch-region, replace-region, or retype-box."
+          },
+          "replacement": {
+            "type": "string",
+            "description": "Replacement image PNG for replace-region."
+          },
+          "box": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "Target bounding box [X0, Y0, X1, Y1] in pixels."
+          },
+          "fields": {
+            "type": "string",
+            "description": "Comma-separated Label:Value pairs for retype-box."
+          },
+          "grid": {
+            "type": "string",
+            "description": "Optional grid layout such as 2x2 for retype-box."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "warm",
+              "sat",
+              "dist"
+            ],
+            "description": "Background removal mode for cutout."
+          },
+          "lo": {
+            "type": "number",
+            "description": "Lower alpha ramp threshold for cutout."
+          },
+          "hi": {
+            "type": "number",
+            "description": "Upper alpha ramp threshold for cutout."
+          },
+          "denoise": {
+            "type": "boolean",
+            "description": "Enable edge speckle cleanup for cutout."
+          },
+          "fit": {
+            "type": "string",
+            "enum": [
+              "contain",
+              "fill"
+            ],
+            "description": "Placement fit mode for replace-region."
+          },
+          "height": {
+            "type": "integer",
+            "description": "Optional target object height in pixels for replace-region."
+          },
+          "ref_box": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "Optional reference box [X0, Y0, X1, Y1] for replace-region scale matching."
+          },
+          "shadow": {
+            "type": "boolean",
+            "description": "Add soft contact shadow in replace-region."
+          },
+          "feather": {
+            "type": "integer",
+            "description": "Feather width in pixels for patch-region or replace-region."
+          },
+          "strip": {
+            "type": "integer",
+            "description": "Sampling strip width in pixels for patch-region or replace-region."
+          },
+          "warm_tol": {
+            "type": "number",
+            "description": "Background warmth tolerance for patch-region."
+          },
+          "label_size": {
+            "type": "integer",
+            "description": "Label font size for retype-box."
+          },
+          "value_size": {
+            "type": "integer",
+            "description": "Value font size for retype-box."
+          },
+          "label_color": {
+            "type": "string",
+            "description": "Label #HEX color for retype-box."
+          },
+          "value_color": {
+            "type": "string",
+            "description": "Value #HEX color for retype-box."
+          },
+          "no_auto_contrast": {
+            "type": "boolean",
+            "description": "Disable WCAG auto-contrast rescue for retype-box."
+          },
+          "font": {
+            "type": "string",
+            "description": "Regular font file path for retype-box."
+          },
+          "font_bold": {
+            "type": "string",
+            "description": "Bold font file path for retype-box."
+          },
+          "patch_args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Legacy raw CLI arguments passed directly to scripts/board_patch.py."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_reverse_plan",
+      "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "project",
+          "output"
+        ],
+        "properties": {
+          "project": {
+            "type": "string",
+            "description": "Path to the reviewed registration JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "Path to a new directory for the DXF, overlay, and report."
+          },
+          "native_verify": {
+            "type": "boolean",
+            "description": "Also audit the DXF in AutoCAD Core Console when installed."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_chamfer_plan",
+      "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "brief",
+          "output",
+          "report"
+        ],
+        "properties": {
+          "brief": {
+            "type": "string",
+            "description": "Path to the modern chamfer masterplan brief JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "New destination DXF path (will not overwrite an existing file)."
+          },
+          "report": {
+            "type": "string",
+            "description": "New destination JSON audit report path."
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "openai_strict": [
+    {
+      "type": "function",
+      "name": "landscape_doctor",
+      "description": "Check Python, Node.js, ag-psd, ICC color profile, shared cache and Adobe Photoshop COM availability; optionally pre-warm Photoshop.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "warm_ps": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Launch or attach Photoshop COM to avoid cold-start delay during rendering."
+          },
+          "no_ps": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Skip Photoshop COM check for fast environment-only preflight."
+          }
+        },
+        "required": [
+          "warm_ps",
+          "no_ps"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_list_styles",
+      "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_select_style",
+      "description": "Match a landscape colored-plan style and generate an aesthetic recipe JSON with WCAG contrast checks, brand/forbidden color rules and multi-reference roles.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Style ID, Chinese name or natural-language brief."
+          },
+          "image": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional reference image for matching a preset by tone and rendering style."
+          },
+          "scale": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional print scale hint such as 1:200, 1:500 or 1:1000."
+          },
+          "case": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "one",
+                  "two",
+                  "three",
+                  "native"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Optional source column assertion. A different column requires a different preset."
+          },
+          "color_strategy": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "accent_driven",
+                  "theme_driven",
+                  "analogous_driven",
+                  "complementary_driven",
+                  "custom_constrained",
+                  "A",
+                  "B",
+                  "C",
+                  "D",
+                  "custom"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Primary color strategy (canonical name or A/B/C/D/custom shorthand)."
+          },
+          "secondary_strategy": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "accent_driven",
+                  "theme_driven",
+                  "analogous_driven",
+                  "complementary_driven",
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Optional secondary accent strategy."
+          },
+          "text_density": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "normal",
+                  "high",
+                  "low",
+                  "medium"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Board text density tier (normal or high; low/medium map to normal)."
+          },
+          "brand_color": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "Hard-locked brand colors in role=#HEX format."
+          },
+          "forbid_color": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "Forbidden hues or #HEX colors."
+          },
+          "ref_image": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "Reference roles in role=path format."
+          },
+          "recipe_out": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Destination JSON path to save the style recipe."
+          },
+          "compact": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Return a concise summary instead of the full recipe payload."
+          }
+        },
+        "required": [
+          "query",
+          "image",
+          "scale",
+          "case",
+          "color_strategy",
+          "secondary_strategy",
+          "text_density",
+          "brand_color",
+          "forbid_color",
+          "ref_image",
+          "recipe_out",
+          "compact"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_classify_cad",
+      "description": "Classify landscape CAD/DXF annotations, layers and block cues to support intake preflight before registration.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "output": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional JSON file path to save the full classification report."
+          },
+          "mapping": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional explicit project mapping JSON for geometry calibration."
+          },
+          "compact": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Return a concise classification summary when output is omitted."
+          }
+        },
+        "required": [
+          "dxf",
+          "output",
+          "mapping",
+          "compact"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_prepare_cad",
+      "description": "Register a reviewed landscape DXF with a project mapping JSON into a plan-job.json and inventory.json for Photoshop rendering.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "mapping": {
+            "type": "string",
+            "description": "Path to reviewed project mapping JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "Fresh directory to write plan-job.json and inventory.json."
+          }
+        },
+        "required": [
+          "dxf",
+          "mapping",
+          "output"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_inspect_psd",
+      "description": "Inventory a PSD/PSB and export reusable full-size layer assets with provenance. Set visual_reference for a composite-only style reference.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Path to a PSD/PSB file or folder of PSD files."
+          },
+          "output": {
+            "type": "string",
+            "description": "Output directory for inventory, preview and source asset index."
+          },
+          "thumbnails": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Maximum number of layer thumbnails to render per file."
+          },
+          "visual_reference": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Treat the file as a visual reference and skip exporting layer images."
+          }
+        },
+        "required": [
+          "source",
+          "output",
+          "thumbnails",
+          "visual_reference"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_render_board",
+      "description": "Render an editable A3 300ppi layered Photoshop PSD colored plan from registered CAD geometry and DXF, with automatic environment resolution, caching, AI preview JPEG and verification.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "source_job": {
+            "type": "string",
+            "description": "Path to registered plan-job.json."
+          },
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "brief": {
+            "type": "string",
+            "description": "Path to project board brief JSON (e.g. references/xincheng-print.json)."
+          },
+          "work": {
+            "type": "string",
+            "description": "Fresh working directory for staging and audit files."
+          },
+          "delivery": {
+            "type": "string",
+            "description": "Fresh output directory for final PSD, PNG and AI preview JPG."
+          },
+          "style": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+          },
+          "style_recipe": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional recipe JSON from landscape_select_style."
+          },
+          "planting_design": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional planting proposal JSON overriding brief.planting_design."
+          },
+          "profile": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Speed/audit tier: fast (~8-14s), balanced (~14-22s), strict (~24-36s full commercial proofs)."
+          },
+          "verify_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Optional readback audit depth overriding the speed profile default."
+          },
+          "cad_cache": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional shared cache directory (auto-created by default)."
+          },
+          "workers": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Worker threads for parallel asset preparation."
+          },
+          "min_coverage_ratio": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Fail if explicit CAD fill coverage falls below this threshold."
+          },
+          "strict_aesthetic": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Fail if aesthetic scorecard reports hard fails or score below pass threshold."
+          },
+          "benchmark": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Record detailed preparation stage timing breakdown."
+          },
+          "no_ai_preview": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Skip generating the lightweight *-ai-preview.jpg visual review image."
+          },
+          "preview_max_width": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Max width in pixels for the generated *-ai-preview.jpg."
+          },
+          "lock_timeout": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Photoshop writer mutex timeout in seconds."
+          },
+          "icc": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional explicit sRGB ICC profile path."
+          },
+          "full": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Include full nested production.json payload in the response."
+          }
+        },
+        "required": [
+          "source_job",
+          "dxf",
+          "brief",
+          "work",
+          "delivery",
+          "style",
+          "style_recipe",
+          "planting_design",
+          "profile",
+          "verify_level",
+          "cad_cache",
+          "workers",
+          "min_coverage_ratio",
+          "strict_aesthetic",
+          "benchmark",
+          "no_ai_preview",
+          "preview_max_width",
+          "lock_timeout",
+          "icc",
+          "full"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_render_batch",
+      "description": "Pipelined batch rendering of multiple styles in Photoshop: overlaps Python/Node staging and readback verification with serial Photoshop COM execution for high throughput.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "source_job": {
+            "type": "string"
+          },
+          "dxf": {
+            "type": "string"
+          },
+          "brief": {
+            "type": "string"
+          },
+          "work_root": {
+            "type": "string"
+          },
+          "delivery_root": {
+            "type": "string"
+          },
+          "styles": {
+            "type": "string",
+            "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+          },
+          "planting_design": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional planting proposal JSON overriding brief.planting_design."
+          },
+          "profile": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "verify_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Optional readback audit depth override."
+          },
+          "cad_cache": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "workers": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Total worker budget shared across concurrent pipeline lanes."
+          },
+          "pipeline_concurrency": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "min_coverage_ratio": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "strict_aesthetic": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "no_ai_preview": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "preview_max_width": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "lock_timeout": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "icc": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "source_job",
+          "dxf",
+          "brief",
+          "work_root",
+          "delivery_root",
+          "styles",
+          "planting_design",
+          "profile",
+          "verify_level",
+          "cad_cache",
+          "workers",
+          "pipeline_concurrency",
+          "min_coverage_ratio",
+          "strict_aesthetic",
+          "no_ai_preview",
+          "preview_max_width",
+          "lock_timeout",
+          "icc"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_verify_board",
+      "description": "Independently read back and audit a generated Photoshop PSD against source DXF geometry, tree pixels, print resolution and aesthetic scorecard.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "work": {
+            "type": "string",
+            "description": "Working directory containing print-job.json and registration.json."
+          },
+          "dxf": {
+            "type": "string",
+            "description": "Source DXF path."
+          },
+          "verify_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "cad_cache": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "report": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional destination path for the audit JSON report."
+          },
+          "min_coverage_ratio": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "strict_aesthetic": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "compact": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Return concise audit metrics instead of the full report JSON."
+          }
+        },
+        "required": [
+          "work",
+          "dxf",
+          "verify_level",
+          "cad_cache",
+          "report",
+          "min_coverage_ratio",
+          "strict_aesthetic",
+          "compact"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_patch_board",
+      "description": "Apply localized non-destructive board edits (cutout, patch-region, replace-region, retype-box) via structured fields or legacy patch_args without re-rendering the entire PSD.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "cutout",
+                  "patch-region",
+                  "replace-region",
+                  "retype-box"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Structured patch operation."
+          },
+          "input": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Source image path for cutout."
+          },
+          "output": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Destination PNG path for cutout, patch-region, replace-region, or retype-box."
+          },
+          "base": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Source board PNG for patch-region, replace-region, or retype-box."
+          },
+          "replacement": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Replacement image PNG for replace-region."
+          },
+          "box": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "integer"
+            },
+            "description": "Target bounding box [X0, Y0, X1, Y1] in pixels."
+          },
+          "fields": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Comma-separated Label:Value pairs for retype-box."
+          },
+          "grid": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional grid layout such as 2x2 for retype-box."
+          },
+          "mode": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "warm",
+                  "sat",
+                  "dist"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Background removal mode for cutout."
+          },
+          "lo": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Lower alpha ramp threshold for cutout."
+          },
+          "hi": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Upper alpha ramp threshold for cutout."
+          },
+          "denoise": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Enable edge speckle cleanup for cutout."
+          },
+          "fit": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "contain",
+                  "fill"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "description": "Placement fit mode for replace-region."
+          },
+          "height": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Optional target object height in pixels for replace-region."
+          },
+          "ref_box": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "integer"
+            },
+            "description": "Optional reference box [X0, Y0, X1, Y1] for replace-region scale matching."
+          },
+          "shadow": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Add soft contact shadow in replace-region."
+          },
+          "feather": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Feather width in pixels for patch-region or replace-region."
+          },
+          "strip": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Sampling strip width in pixels for patch-region or replace-region."
+          },
+          "warm_tol": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "Background warmth tolerance for patch-region."
+          },
+          "label_size": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Label font size for retype-box."
+          },
+          "value_size": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "description": "Value font size for retype-box."
+          },
+          "label_color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Label #HEX color for retype-box."
+          },
+          "value_color": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Value #HEX color for retype-box."
+          },
+          "no_auto_contrast": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Disable WCAG auto-contrast rescue for retype-box."
+          },
+          "font": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Regular font file path for retype-box."
+          },
+          "font_bold": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Bold font file path for retype-box."
+          },
+          "patch_args": {
+            "type": [
+              "array",
+              "null"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "description": "Legacy raw CLI arguments passed directly to scripts/board_patch.py."
+          }
+        },
+        "required": [
+          "operation",
+          "input",
+          "output",
+          "base",
+          "replacement",
+          "box",
+          "fields",
+          "grid",
+          "mode",
+          "lo",
+          "hi",
+          "denoise",
+          "fit",
+          "height",
+          "ref_box",
+          "shadow",
+          "feather",
+          "strip",
+          "warm_tol",
+          "label_size",
+          "value_size",
+          "label_color",
+          "value_color",
+          "no_auto_contrast",
+          "font",
+          "font_bold",
+          "patch_args"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_reverse_plan",
+      "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "project": {
+            "type": "string",
+            "description": "Path to the reviewed registration JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "Path to a new directory for the DXF, overlay, and report."
+          },
+          "native_verify": {
+            "type": [
+              "boolean",
+              "null"
+            ],
+            "description": "Also audit the DXF in AutoCAD Core Console when installed."
+          }
+        },
+        "required": [
+          "project",
+          "output",
+          "native_verify"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_chamfer_plan",
+      "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "brief": {
+            "type": "string",
+            "description": "Path to the modern chamfer masterplan brief JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "New destination DXF path (will not overwrite an existing file)."
+          },
+          "report": {
+            "type": "string",
+            "description": "New destination JSON audit report path."
+          }
+        },
+        "required": [
+          "brief",
+          "output",
+          "report"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ],
+  "anthropic": [
+    {
+      "name": "landscape_doctor",
+      "description": "Check Python, Node.js, ag-psd, ICC color profile, shared cache and Adobe Photoshop COM availability; optionally pre-warm Photoshop.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "warm_ps": {
+            "type": "boolean",
+            "description": "Launch or attach Photoshop COM to avoid cold-start delay during rendering.",
+            "default": false
+          },
+          "no_ps": {
+            "type": "boolean",
+            "description": "Skip Photoshop COM check for fast environment-only preflight.",
+            "default": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_list_styles",
+      "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces.",
+      "input_schema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_select_style",
+      "description": "Match a landscape colored-plan style and generate an aesthetic recipe JSON with WCAG contrast checks, brand/forbidden color rules and multi-reference roles.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Style ID, Chinese name or natural-language brief."
+          },
+          "image": {
+            "type": "string",
+            "description": "Optional reference image for matching a preset by tone and rendering style."
+          },
+          "scale": {
+            "type": "string",
+            "description": "Optional print scale hint such as 1:200, 1:500 or 1:1000."
+          },
+          "case": {
+            "type": "string",
+            "enum": [
+              "one",
+              "two",
+              "three",
+              "native"
+            ],
+            "description": "Optional source column assertion. A different column requires a different preset."
+          },
+          "color_strategy": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "accent_driven",
+              "theme_driven",
+              "analogous_driven",
+              "complementary_driven",
+              "custom_constrained",
+              "A",
+              "B",
+              "C",
+              "D",
+              "custom"
+            ],
+            "description": "Primary color strategy (canonical name or A/B/C/D/custom shorthand)."
+          },
+          "secondary_strategy": {
+            "type": "string",
+            "enum": [
+              "accent_driven",
+              "theme_driven",
+              "analogous_driven",
+              "complementary_driven",
+              "A",
+              "B",
+              "C",
+              "D"
+            ],
+            "description": "Optional secondary accent strategy."
+          },
+          "text_density": {
+            "type": "string",
+            "enum": [
+              "normal",
+              "high",
+              "low",
+              "medium"
+            ],
+            "description": "Board text density tier (normal or high; low/medium map to normal)."
+          },
+          "brand_color": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Hard-locked brand colors in role=#HEX format."
+          },
+          "forbid_color": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Forbidden hues or #HEX colors."
+          },
+          "ref_image": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Reference roles in role=path format."
+          },
+          "recipe_out": {
+            "type": "string",
+            "description": "Destination JSON path to save the style recipe."
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return a concise summary instead of the full recipe payload."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_classify_cad",
+      "description": "Classify landscape CAD/DXF annotations, layers and block cues to support intake preflight before registration.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "dxf"
+        ],
+        "properties": {
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "output": {
+            "type": "string",
+            "description": "Optional JSON file path to save the full classification report."
+          },
+          "mapping": {
+            "type": "string",
+            "description": "Optional explicit project mapping JSON for geometry calibration."
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return a concise classification summary when output is omitted."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_prepare_cad",
+      "description": "Register a reviewed landscape DXF with a project mapping JSON into a plan-job.json and inventory.json for Photoshop rendering.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "dxf",
+          "mapping",
+          "output"
+        ],
+        "properties": {
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "mapping": {
+            "type": "string",
+            "description": "Path to reviewed project mapping JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "Fresh directory to write plan-job.json and inventory.json."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_inspect_psd",
+      "description": "Inventory a PSD/PSB and export reusable full-size layer assets with provenance. Set visual_reference for a composite-only style reference.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "source",
+          "output"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "Path to a PSD/PSB file or folder of PSD files."
+          },
+          "output": {
+            "type": "string",
+            "description": "Output directory for inventory, preview and source asset index."
+          },
+          "thumbnails": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 500,
+            "default": 48,
+            "description": "Maximum number of layer thumbnails to render per file."
+          },
+          "visual_reference": {
+            "type": "boolean",
+            "default": false,
+            "description": "Treat the file as a visual reference and skip exporting layer images."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_render_board",
+      "description": "Render an editable A3 300ppi layered Photoshop PSD colored plan from registered CAD geometry and DXF, with automatic environment resolution, caching, AI preview JPEG and verification.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "source_job",
+          "dxf",
+          "brief",
+          "work",
+          "delivery"
+        ],
+        "properties": {
+          "source_job": {
+            "type": "string",
+            "description": "Path to registered plan-job.json."
+          },
+          "dxf": {
+            "type": "string",
+            "description": "Path to source DXF file."
+          },
+          "brief": {
+            "type": "string",
+            "description": "Path to project board brief JSON (e.g. references/xincheng-print.json)."
+          },
+          "work": {
+            "type": "string",
+            "description": "Fresh working directory for staging and audit files."
+          },
+          "delivery": {
+            "type": "string",
+            "description": "Fresh output directory for final PSD, PNG and AI preview JPG."
+          },
+          "style": {
+            "type": "string",
+            "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+          },
+          "style_recipe": {
+            "type": "string",
+            "description": "Optional recipe JSON from landscape_select_style."
+          },
+          "planting_design": {
+            "type": "string",
+            "description": "Optional planting proposal JSON overriding brief.planting_design."
+          },
+          "profile": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "balanced",
+            "description": "Speed/audit tier: fast (~8-14s), balanced (~14-22s), strict (~24-36s full commercial proofs)."
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "description": "Optional readback audit depth overriding the speed profile default."
+          },
+          "cad_cache": {
+            "type": "string",
+            "description": "Optional shared cache directory (auto-created by default)."
+          },
+          "workers": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "Worker threads for parallel asset preparation."
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1,
+            "description": "Fail if explicit CAD fill coverage falls below this threshold."
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false,
+            "description": "Fail if aesthetic scorecard reports hard fails or score below pass threshold."
+          },
+          "benchmark": {
+            "type": "boolean",
+            "default": false,
+            "description": "Record detailed preparation stage timing breakdown."
+          },
+          "no_ai_preview": {
+            "type": "boolean",
+            "default": false,
+            "description": "Skip generating the lightweight *-ai-preview.jpg visual review image."
+          },
+          "preview_max_width": {
+            "type": "integer",
+            "minimum": 320,
+            "maximum": 4096,
+            "default": 1600,
+            "description": "Max width in pixels for the generated *-ai-preview.jpg."
+          },
+          "lock_timeout": {
+            "type": "integer",
+            "minimum": 10,
+            "maximum": 3600,
+            "default": 300,
+            "description": "Photoshop writer mutex timeout in seconds."
+          },
+          "icc": {
+            "type": "string",
+            "description": "Optional explicit sRGB ICC profile path."
+          },
+          "full": {
+            "type": "boolean",
+            "default": false,
+            "description": "Include full nested production.json payload in the response."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_render_batch",
+      "description": "Pipelined batch rendering of multiple styles in Photoshop: overlaps Python/Node staging and readback verification with serial Photoshop COM execution for high throughput.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "source_job",
+          "dxf",
+          "brief",
+          "work_root",
+          "delivery_root",
+          "styles"
+        ],
+        "properties": {
+          "source_job": {
+            "type": "string"
+          },
+          "dxf": {
+            "type": "string"
+          },
+          "brief": {
+            "type": "string"
+          },
+          "work_root": {
+            "type": "string"
+          },
+          "delivery_root": {
+            "type": "string"
+          },
+          "styles": {
+            "type": "string",
+            "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+          },
+          "planting_design": {
+            "type": "string",
+            "description": "Optional planting proposal JSON overriding brief.planting_design."
+          },
+          "profile": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "fast"
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "description": "Optional readback audit depth override."
+          },
+          "cad_cache": {
+            "type": "string"
+          },
+          "workers": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 16,
+            "description": "Total worker budget shared across concurrent pipeline lanes."
+          },
+          "pipeline_concurrency": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4,
+            "default": 2
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false
+          },
+          "no_ai_preview": {
+            "type": "boolean",
+            "default": false
+          },
+          "preview_max_width": {
+            "type": "integer",
+            "minimum": 320,
+            "maximum": 4096,
+            "default": 1600
+          },
+          "lock_timeout": {
+            "type": "integer",
+            "minimum": 10,
+            "maximum": 3600,
+            "default": 300
+          },
+          "icc": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_verify_board",
+      "description": "Independently read back and audit a generated Photoshop PSD against source DXF geometry, tree pixels, print resolution and aesthetic scorecard.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "work",
+          "dxf"
+        ],
+        "properties": {
+          "work": {
+            "type": "string",
+            "description": "Working directory containing print-job.json and registration.json."
+          },
+          "dxf": {
+            "type": "string",
+            "description": "Source DXF path."
+          },
+          "verify_level": {
+            "type": "string",
+            "enum": [
+              "fast",
+              "balanced",
+              "strict"
+            ],
+            "default": "balanced"
+          },
+          "cad_cache": {
+            "type": "string"
+          },
+          "report": {
+            "type": "string",
+            "description": "Optional destination path for the audit JSON report."
+          },
+          "min_coverage_ratio": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "strict_aesthetic": {
+            "type": "boolean",
+            "default": false
+          },
+          "compact": {
+            "type": "boolean",
+            "default": true,
+            "description": "Return concise audit metrics instead of the full report JSON."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_patch_board",
+      "description": "Apply localized non-destructive board edits (cutout, patch-region, replace-region, retype-box) via structured fields or legacy patch_args without re-rendering the entire PSD.",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "operation": {
+            "type": "string",
+            "enum": [
+              "cutout",
+              "patch-region",
+              "replace-region",
+              "retype-box"
+            ],
+            "description": "Structured patch operation."
+          },
+          "input": {
+            "type": "string",
+            "description": "Source image path for cutout."
+          },
+          "output": {
+            "type": "string",
+            "description": "Destination PNG path for cutout, patch-region, replace-region, or retype-box."
+          },
+          "base": {
+            "type": "string",
+            "description": "Source board PNG for patch-region, replace-region, or retype-box."
+          },
+          "replacement": {
+            "type": "string",
+            "description": "Replacement image PNG for replace-region."
+          },
+          "box": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "Target bounding box [X0, Y0, X1, Y1] in pixels."
+          },
+          "fields": {
+            "type": "string",
+            "description": "Comma-separated Label:Value pairs for retype-box."
+          },
+          "grid": {
+            "type": "string",
+            "description": "Optional grid layout such as 2x2 for retype-box."
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "warm",
+              "sat",
+              "dist"
+            ],
+            "description": "Background removal mode for cutout."
+          },
+          "lo": {
+            "type": "number",
+            "description": "Lower alpha ramp threshold for cutout."
+          },
+          "hi": {
+            "type": "number",
+            "description": "Upper alpha ramp threshold for cutout."
+          },
+          "denoise": {
+            "type": "boolean",
+            "description": "Enable edge speckle cleanup for cutout."
+          },
+          "fit": {
+            "type": "string",
+            "enum": [
+              "contain",
+              "fill"
+            ],
+            "description": "Placement fit mode for replace-region."
+          },
+          "height": {
+            "type": "integer",
+            "description": "Optional target object height in pixels for replace-region."
+          },
+          "ref_box": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            },
+            "description": "Optional reference box [X0, Y0, X1, Y1] for replace-region scale matching."
+          },
+          "shadow": {
+            "type": "boolean",
+            "description": "Add soft contact shadow in replace-region."
+          },
+          "feather": {
+            "type": "integer",
+            "description": "Feather width in pixels for patch-region or replace-region."
+          },
+          "strip": {
+            "type": "integer",
+            "description": "Sampling strip width in pixels for patch-region or replace-region."
+          },
+          "warm_tol": {
+            "type": "number",
+            "description": "Background warmth tolerance for patch-region."
+          },
+          "label_size": {
+            "type": "integer",
+            "description": "Label font size for retype-box."
+          },
+          "value_size": {
+            "type": "integer",
+            "description": "Value font size for retype-box."
+          },
+          "label_color": {
+            "type": "string",
+            "description": "Label #HEX color for retype-box."
+          },
+          "value_color": {
+            "type": "string",
+            "description": "Value #HEX color for retype-box."
+          },
+          "no_auto_contrast": {
+            "type": "boolean",
+            "description": "Disable WCAG auto-contrast rescue for retype-box."
+          },
+          "font": {
+            "type": "string",
+            "description": "Regular font file path for retype-box."
+          },
+          "font_bold": {
+            "type": "string",
+            "description": "Bold font file path for retype-box."
+          },
+          "patch_args": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Legacy raw CLI arguments passed directly to scripts/board_patch.py."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_reverse_plan",
+      "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "project",
+          "output"
+        ],
+        "properties": {
+          "project": {
+            "type": "string",
+            "description": "Path to the reviewed registration JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "Path to a new directory for the DXF, overlay, and report."
+          },
+          "native_verify": {
+            "type": "boolean",
+            "description": "Also audit the DXF in AutoCAD Core Console when installed."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "landscape_chamfer_plan",
+      "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "brief",
+          "output",
+          "report"
+        ],
+        "properties": {
+          "brief": {
+            "type": "string",
+            "description": "Path to the modern chamfer masterplan brief JSON."
+          },
+          "output": {
+            "type": "string",
+            "description": "New destination DXF path (will not overwrite an existing file)."
+          },
+          "report": {
+            "type": "string",
+            "description": "New destination JSON audit report path."
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  ],
+  "gemini": [
+    {
+      "functionDeclarations": [
+        {
+          "name": "landscape_doctor",
+          "description": "Check Python, Node.js, ag-psd, ICC color profile, shared cache and Adobe Photoshop COM availability; optionally pre-warm Photoshop.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "warm_ps": {
+                "type": "boolean",
+                "description": "Launch or attach Photoshop COM to avoid cold-start delay during rendering."
+              },
+              "no_ps": {
+                "type": "boolean",
+                "description": "Skip Photoshop COM check for fast environment-only preflight."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_list_styles",
+          "description": "List 13 landscape presets: 11 fixed photo columns, original nightscape and independent modern park PSD, including north arrows and surfaces."
+        },
+        {
+          "name": "landscape_select_style",
+          "description": "Match a landscape colored-plan style and generate an aesthetic recipe JSON with WCAG contrast checks, brand/forbidden color rules and multi-reference roles.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "query": {
+                "type": "string",
+                "description": "Style ID, Chinese name or natural-language brief."
+              },
+              "image": {
+                "type": "string",
+                "description": "Optional reference image for matching a preset by tone and rendering style."
+              },
+              "scale": {
+                "type": "string",
+                "description": "Optional print scale hint such as 1:200, 1:500 or 1:1000."
+              },
+              "case": {
+                "type": "string",
+                "enum": [
+                  "one",
+                  "two",
+                  "three",
+                  "native"
+                ],
+                "description": "Optional source column assertion. A different column requires a different preset."
+              },
+              "color_strategy": {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "accent_driven",
+                  "theme_driven",
+                  "analogous_driven",
+                  "complementary_driven",
+                  "custom_constrained",
+                  "A",
+                  "B",
+                  "C",
+                  "D",
+                  "custom"
+                ],
+                "description": "Primary color strategy (canonical name or A/B/C/D/custom shorthand)."
+              },
+              "secondary_strategy": {
+                "type": "string",
+                "enum": [
+                  "accent_driven",
+                  "theme_driven",
+                  "analogous_driven",
+                  "complementary_driven",
+                  "A",
+                  "B",
+                  "C",
+                  "D"
+                ],
+                "description": "Optional secondary accent strategy."
+              },
+              "text_density": {
+                "type": "string",
+                "enum": [
+                  "normal",
+                  "high",
+                  "low",
+                  "medium"
+                ],
+                "description": "Board text density tier (normal or high; low/medium map to normal)."
+              },
+              "brand_color": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Hard-locked brand colors in role=#HEX format."
+              },
+              "forbid_color": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Forbidden hues or #HEX colors."
+              },
+              "ref_image": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Reference roles in role=path format."
+              },
+              "recipe_out": {
+                "type": "string",
+                "description": "Destination JSON path to save the style recipe."
+              },
+              "compact": {
+                "type": "boolean",
+                "description": "Return a concise summary instead of the full recipe payload."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_classify_cad",
+          "description": "Classify landscape CAD/DXF annotations, layers and block cues to support intake preflight before registration.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "dxf"
+            ],
+            "properties": {
+              "dxf": {
+                "type": "string",
+                "description": "Path to source DXF file."
+              },
+              "output": {
+                "type": "string",
+                "description": "Optional JSON file path to save the full classification report."
+              },
+              "mapping": {
+                "type": "string",
+                "description": "Optional explicit project mapping JSON for geometry calibration."
+              },
+              "compact": {
+                "type": "boolean",
+                "description": "Return a concise classification summary when output is omitted."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_prepare_cad",
+          "description": "Register a reviewed landscape DXF with a project mapping JSON into a plan-job.json and inventory.json for Photoshop rendering.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "dxf",
+              "mapping",
+              "output"
+            ],
+            "properties": {
+              "dxf": {
+                "type": "string",
+                "description": "Path to source DXF file."
+              },
+              "mapping": {
+                "type": "string",
+                "description": "Path to reviewed project mapping JSON."
+              },
+              "output": {
+                "type": "string",
+                "description": "Fresh directory to write plan-job.json and inventory.json."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_inspect_psd",
+          "description": "Inventory a PSD/PSB and export reusable full-size layer assets with provenance. Set visual_reference for a composite-only style reference.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "source",
+              "output"
+            ],
+            "properties": {
+              "source": {
+                "type": "string",
+                "description": "Path to a PSD/PSB file or folder of PSD files."
+              },
+              "output": {
+                "type": "string",
+                "description": "Output directory for inventory, preview and source asset index."
+              },
+              "thumbnails": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 500,
+                "description": "Maximum number of layer thumbnails to render per file."
+              },
+              "visual_reference": {
+                "type": "boolean",
+                "description": "Treat the file as a visual reference and skip exporting layer images."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_render_board",
+          "description": "Render an editable A3 300ppi layered Photoshop PSD colored plan from registered CAD geometry and DXF, with automatic environment resolution, caching, AI preview JPEG and verification.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "source_job",
+              "dxf",
+              "brief",
+              "work",
+              "delivery"
+            ],
+            "properties": {
+              "source_job": {
+                "type": "string",
+                "description": "Path to registered plan-job.json."
+              },
+              "dxf": {
+                "type": "string",
+                "description": "Path to source DXF file."
+              },
+              "brief": {
+                "type": "string",
+                "description": "Path to project board brief JSON (e.g. references/xincheng-print.json)."
+              },
+              "work": {
+                "type": "string",
+                "description": "Fresh working directory for staging and audit files."
+              },
+              "delivery": {
+                "type": "string",
+                "description": "Fresh output directory for final PSD, PNG and AI preview JPG."
+              },
+              "style": {
+                "type": "string",
+                "description": "Optional style ID or name (e.g. p1_1, modern_park, dark_nightscape)."
+              },
+              "style_recipe": {
+                "type": "string",
+                "description": "Optional recipe JSON from landscape_select_style."
+              },
+              "planting_design": {
+                "type": "string",
+                "description": "Optional planting proposal JSON overriding brief.planting_design."
+              },
+              "profile": {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ],
+                "description": "Speed/audit tier: fast (~8-14s), balanced (~14-22s), strict (~24-36s full commercial proofs)."
+              },
+              "verify_level": {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ],
+                "description": "Optional readback audit depth overriding the speed profile default."
+              },
+              "cad_cache": {
+                "type": "string",
+                "description": "Optional shared cache directory (auto-created by default)."
+              },
+              "workers": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 16,
+                "description": "Worker threads for parallel asset preparation."
+              },
+              "min_coverage_ratio": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1,
+                "description": "Fail if explicit CAD fill coverage falls below this threshold."
+              },
+              "strict_aesthetic": {
+                "type": "boolean",
+                "description": "Fail if aesthetic scorecard reports hard fails or score below pass threshold."
+              },
+              "benchmark": {
+                "type": "boolean",
+                "description": "Record detailed preparation stage timing breakdown."
+              },
+              "no_ai_preview": {
+                "type": "boolean",
+                "description": "Skip generating the lightweight *-ai-preview.jpg visual review image."
+              },
+              "preview_max_width": {
+                "type": "integer",
+                "minimum": 320,
+                "maximum": 4096,
+                "description": "Max width in pixels for the generated *-ai-preview.jpg."
+              },
+              "lock_timeout": {
+                "type": "integer",
+                "minimum": 10,
+                "maximum": 3600,
+                "description": "Photoshop writer mutex timeout in seconds."
+              },
+              "icc": {
+                "type": "string",
+                "description": "Optional explicit sRGB ICC profile path."
+              },
+              "full": {
+                "type": "boolean",
+                "description": "Include full nested production.json payload in the response."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_render_batch",
+          "description": "Pipelined batch rendering of multiple styles in Photoshop: overlaps Python/Node staging and readback verification with serial Photoshop COM execution for high throughput.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "source_job",
+              "dxf",
+              "brief",
+              "work_root",
+              "delivery_root",
+              "styles"
+            ],
+            "properties": {
+              "source_job": {
+                "type": "string"
+              },
+              "dxf": {
+                "type": "string"
+              },
+              "brief": {
+                "type": "string"
+              },
+              "work_root": {
+                "type": "string"
+              },
+              "delivery_root": {
+                "type": "string"
+              },
+              "styles": {
+                "type": "string",
+                "description": "Comma-separated style IDs (e.g. p1_1,dark_nightscape,modern_park)."
+              },
+              "planting_design": {
+                "type": "string",
+                "description": "Optional planting proposal JSON overriding brief.planting_design."
+              },
+              "profile": {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ]
+              },
+              "verify_level": {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ],
+                "description": "Optional readback audit depth override."
+              },
+              "cad_cache": {
+                "type": "string"
+              },
+              "workers": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 16,
+                "description": "Total worker budget shared across concurrent pipeline lanes."
+              },
+              "pipeline_concurrency": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 4
+              },
+              "min_coverage_ratio": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "strict_aesthetic": {
+                "type": "boolean"
+              },
+              "no_ai_preview": {
+                "type": "boolean"
+              },
+              "preview_max_width": {
+                "type": "integer",
+                "minimum": 320,
+                "maximum": 4096
+              },
+              "lock_timeout": {
+                "type": "integer",
+                "minimum": 10,
+                "maximum": 3600
+              },
+              "icc": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_verify_board",
+          "description": "Independently read back and audit a generated Photoshop PSD against source DXF geometry, tree pixels, print resolution and aesthetic scorecard.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "work",
+              "dxf"
+            ],
+            "properties": {
+              "work": {
+                "type": "string",
+                "description": "Working directory containing print-job.json and registration.json."
+              },
+              "dxf": {
+                "type": "string",
+                "description": "Source DXF path."
+              },
+              "verify_level": {
+                "type": "string",
+                "enum": [
+                  "fast",
+                  "balanced",
+                  "strict"
+                ]
+              },
+              "cad_cache": {
+                "type": "string"
+              },
+              "report": {
+                "type": "string",
+                "description": "Optional destination path for the audit JSON report."
+              },
+              "min_coverage_ratio": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "strict_aesthetic": {
+                "type": "boolean"
+              },
+              "compact": {
+                "type": "boolean",
+                "description": "Return concise audit metrics instead of the full report JSON."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_patch_board",
+          "description": "Apply localized non-destructive board edits (cutout, patch-region, replace-region, retype-box) via structured fields or legacy patch_args without re-rendering the entire PSD.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "operation": {
+                "type": "string",
+                "enum": [
+                  "cutout",
+                  "patch-region",
+                  "replace-region",
+                  "retype-box"
+                ],
+                "description": "Structured patch operation."
+              },
+              "input": {
+                "type": "string",
+                "description": "Source image path for cutout."
+              },
+              "output": {
+                "type": "string",
+                "description": "Destination PNG path for cutout, patch-region, replace-region, or retype-box."
+              },
+              "base": {
+                "type": "string",
+                "description": "Source board PNG for patch-region, replace-region, or retype-box."
+              },
+              "replacement": {
+                "type": "string",
+                "description": "Replacement image PNG for replace-region."
+              },
+              "box": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "description": "Target bounding box [X0, Y0, X1, Y1] in pixels."
+              },
+              "fields": {
+                "type": "string",
+                "description": "Comma-separated Label:Value pairs for retype-box."
+              },
+              "grid": {
+                "type": "string",
+                "description": "Optional grid layout such as 2x2 for retype-box."
+              },
+              "mode": {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "warm",
+                  "sat",
+                  "dist"
+                ],
+                "description": "Background removal mode for cutout."
+              },
+              "lo": {
+                "type": "number",
+                "description": "Lower alpha ramp threshold for cutout."
+              },
+              "hi": {
+                "type": "number",
+                "description": "Upper alpha ramp threshold for cutout."
+              },
+              "denoise": {
+                "type": "boolean",
+                "description": "Enable edge speckle cleanup for cutout."
+              },
+              "fit": {
+                "type": "string",
+                "enum": [
+                  "contain",
+                  "fill"
+                ],
+                "description": "Placement fit mode for replace-region."
+              },
+              "height": {
+                "type": "integer",
+                "description": "Optional target object height in pixels for replace-region."
+              },
+              "ref_box": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "description": "Optional reference box [X0, Y0, X1, Y1] for replace-region scale matching."
+              },
+              "shadow": {
+                "type": "boolean",
+                "description": "Add soft contact shadow in replace-region."
+              },
+              "feather": {
+                "type": "integer",
+                "description": "Feather width in pixels for patch-region or replace-region."
+              },
+              "strip": {
+                "type": "integer",
+                "description": "Sampling strip width in pixels for patch-region or replace-region."
+              },
+              "warm_tol": {
+                "type": "number",
+                "description": "Background warmth tolerance for patch-region."
+              },
+              "label_size": {
+                "type": "integer",
+                "description": "Label font size for retype-box."
+              },
+              "value_size": {
+                "type": "integer",
+                "description": "Value font size for retype-box."
+              },
+              "label_color": {
+                "type": "string",
+                "description": "Label #HEX color for retype-box."
+              },
+              "value_color": {
+                "type": "string",
+                "description": "Value #HEX color for retype-box."
+              },
+              "no_auto_contrast": {
+                "type": "boolean",
+                "description": "Disable WCAG auto-contrast rescue for retype-box."
+              },
+              "font": {
+                "type": "string",
+                "description": "Regular font file path for retype-box."
+              },
+              "font_bold": {
+                "type": "string",
+                "description": "Bold font file path for retype-box."
+              },
+              "patch_args": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Legacy raw CLI arguments passed directly to scripts/board_patch.py."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_reverse_plan",
+          "description": "Rebuild an editable DXF from a reviewed raster plan registration, with an overlay and readback report. Use reverse_colored_plan.py --template-from-image to create the registration.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "project",
+              "output"
+            ],
+            "properties": {
+              "project": {
+                "type": "string",
+                "description": "Path to the reviewed registration JSON."
+              },
+              "output": {
+                "type": "string",
+                "description": "Path to a new directory for the DXF, overlay, and report."
+              },
+              "native_verify": {
+                "type": "boolean",
+                "description": "Also audit the DXF in AutoCAD Core Console when installed."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_chamfer_plan",
+          "description": "Compile and verify a modern straight-line + chamfer/fillet landscape masterplan DXF from a structured brief JSON with four-tier corner hierarchy, concentric vehicle fillets, equal-width chamfer ribbons, hollowed copings, paving seams, step treads and readback audit.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "brief",
+              "output",
+              "report"
+            ],
+            "properties": {
+              "brief": {
+                "type": "string",
+                "description": "Path to the modern chamfer masterplan brief JSON."
+              },
+              "output": {
+                "type": "string",
+                "description": "New destination DXF path (will not overwrite an existing file)."
+              },
+              "report": {
+                "type": "string",
+                "description": "New destination JSON audit report path."
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

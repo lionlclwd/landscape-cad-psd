@@ -1,0 +1,20 @@
+{
+  "species": {
+    "香樟":{"habit":"常绿","green":"deep","grade":"AK14","use":"开敞根域中的林带骨架、遮荫树列"},
+    "桂花":{"habit":"常绿","green":"middle","grade":"AK35","use":"林缘中层、近人节点，秋季闻香"},
+    "广玉兰":{"habit":"常绿","green":"deep","grade":"AK16","use":"宽绿带背景、林缘常绿体量"},
+    "雪松":{"habit":"常绿","green":"middle","grade":"AK08","use":"开敞背景或孤植，预留低枝空间"},
+    "银杏":{"habit":"落叶","green":"light","autumn":"gold","grade":"AK12","use":"同规格列植或树阵，秋黄、冬季透光；通行侧选雄株"},
+    "朴树":{"habit":"落叶","green":"light","grade":"AK04","use":"宽草坪主树、疏丛纳荫；丛生规格留足冠展"},
+    "鸡爪槭":{"habit":"落叶","green":"light","autumn":"red","grade":"AK41","use":"避曝晒的林缘、近人花池，秋色点景"},
+    "紫薇":{"habit":"落叶","green":"middle","grade":"AK47","use":"向阳节点的小乔木，夏季观花"}
+  },
+  "scenes": {
+    "开敞草坪":{"row":"银杏","main":"朴树","edge":"桂花","specimen":"朴树"},
+    "林缘":{"row":"香樟","main":"香樟","edge":"桂花","specimen":"朴树"},
+    "遮蔽绿带":{"row":"香樟","main":"香樟","edge":"鸡爪槭","specimen":"香樟"},
+    "停车与场边":{"row":"银杏","main":"香樟","edge":"桂花","specimen":"银杏"},
+    "近人节点":{"row":"桂花","main":"桂花","edge":"鸡爪槭","specimen":"鸡爪槭"},
+    "向阳花池":{"row":"紫薇","main":"紫薇","edge":"桂花","specimen":"紫薇"}
+  }
+}

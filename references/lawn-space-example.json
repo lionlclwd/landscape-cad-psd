@@ -1,0 +1,23 @@
+{
+  "plantable": {"type":"Polygon","coordinates":[[[0,0],[96,0],[96,30],[0,30],[0,0]]]},
+  "lawn_axis": {"points_m":[[2,21],[94,21]],"width_m":12},
+  "groups": [{
+    "id": "长草坪南缘",
+    "widths_m": [],
+    "outer": {
+      "frontage": [[1,0],[45,0],[95,0]],
+      "lawn": {
+        "depth_m": 7,
+        "spaces": [
+          {"id":"入口侧林下","role":"bed","geometry":{"type":"Polygon","coordinates":[[[7,4],[8,8],[12,10],[16,8],[17,3],[7,4]]]}},
+          {"id":"林下草坪窗口","role":"lawn","geometry":{"type":"Polygon","coordinates":[[[19,12],[24,4],[27,4],[32,12],[19,12]]]}},
+          {"id":"主树组下盘","role":"bed","geometry":{"type":"Polygon","coordinates":[[[31,5],[36,11],[42,14],[48,12],[52,8],[50,5],[31,5]]]}},
+          {"id":"活动草坪侧翼","role":"lawn","geometry":{"type":"Polygon","coordinates":[[[53,18],[57,9],[61,5],[65,5],[69,13],[53,18]]]}},
+          {"id":"伴生灌丛","role":"bed","geometry":{"type":"Polygon","coordinates":[[[68,5],[72,10],[74,8],[75,4],[68,5]]]}},
+          {"id":"坐凳前留草","role":"lawn","geometry":{"type":"Polygon","coordinates":[[[74,12],[78,3],[80,4],[83,13],[74,12]]]}},
+          {"id":"端景花境","role":"bed","geometry":{"type":"Polygon","coordinates":[[[82,4],[86,10],[89,9],[91,4],[82,4]]]}}
+        ]
+      }
+    }
+  }]
+}

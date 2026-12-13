@@ -1,0 +1,41 @@
+{
+  "reference_sha256": "219d10be11d15d81b9832f84e7e22eb9f2207531c918ed30b1021ade84a6e6e2",
+  "flower_plan_sha256": "0aebadaab297bd139b777f1f32ef97ab3daa07c18188a66c4ba72336f7a04603",
+  "forms": {
+    "1": "三角折带",
+    "2": "直角台阶",
+    "3": "折返回纹",
+    "4": "随形叠带",
+    "5": "大弧围合与点景",
+    "6": "多品种咬合花团",
+    "7": "留白分岛",
+    "8": "宽幅双层云纹",
+    "9": "硬折边与软弧过渡"
+  },
+  "styles": {
+    "pale_editorial": 7,
+    "residential_gray_green": 8,
+    "lush_realistic_park": 6,
+    "urban_hardscape": 2,
+    "waterfront_ecological": 4,
+    "terrain_narrative": 9,
+    "traditional_garden": 3,
+    "watercolor_handdrawn": 5,
+    "editorial_collage": 6,
+    "flat_fresh_vector": 1,
+    "dark_nightscape": 5
+  },
+  "planting_scenes": {
+    "general_community": 8,
+    "open_civic_space": 2,
+    "woodland_park": 6,
+    "waterfront_habitat": 4,
+    "slope_narrative": 9,
+    "garden_enclosure": 3,
+    "open_lawn_grove": 7,
+    "garden_mixed_border": 5,
+    "courtyard_focus": 6,
+    "formal_tree_array": 1,
+    "low_canopy_buffer": 8
+  }
+}

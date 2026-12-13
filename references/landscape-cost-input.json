@@ -1,0 +1,14 @@
+{
+  "total_area_m2": 1000,
+  "budget_per_m2_cny": 240,
+  "project_type": "residential_community",
+  "region": "zhejiang_general",
+  "pricing_mode": "standard_zhejiang",
+  "soil_condition": "normal",
+  "irrigation": "none",
+  "focus_area_ratio": 0.18,
+  "evergreen_ratio": 0.55,
+  "zones": [],
+  "custom_prices": {},
+  "fee_overrides": {}
+}

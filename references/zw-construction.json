@@ -1,0 +1,16 @@
+{
+  "drawing": "CAD/绿化施工图/ZW-03~16植物施工图2014.12.14.dwg",
+  "dwg_sha256": "e4a34402bbc7fa5c3c40dea1d573dafd109cc1e3ac56454ce1acee493f3978b5",
+  "model_to_m": 0.001,
+  "sections": ["6C7D7","6C7D9","6C7DC","6C7DF"],
+  "paper": "布局1",
+  "ground_layer": "灌木线",
+  "retained_layer": "保留原有植物",
+  "accent_shrub_layer": "0-pt-点缀灌木",
+  "schedule_rows": ["9663B","9663C","9663D","9663E","9662A","9662B","9662C","9662D","9662E","9662F","96630"],
+  "table_x": {"name":[4712,4740],"height_cm":[4745,4770],"crown_cm":[4772,4797],"trunk_cm":[4798,4823],"branch_cm":[4825,4850],"count":[4852,4880]},
+  "table_headers": {"height_cm":"树高(H)","crown_cm":"冠幅(P)","trunk_cm":"胸径(Ø)","branch_cm":"分枝点(h)"},
+  "table_aliases": {"槐树":"国槐"},
+  "style": "waterfront_ecological",
+  "detail_scale": 600
+}

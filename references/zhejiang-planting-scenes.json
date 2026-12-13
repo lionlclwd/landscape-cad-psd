@@ -1,0 +1,38 @@
+{
+  "basis": "浙江项目的方案候选。权重、图示冠幅、每公顷株数和线形为设计起点。按场地、种源、养护及用户要求调整。采购规格与地被密度由项目另定。",
+  "species": {
+    "香樟":     {"role":"tree", "crown_m":8, "light":["sun","part"], "water":["fresh"], "symbol":"evergreen"},
+    "榉树":     {"role":"tree", "crown_m":7, "light":["sun"], "water":["fresh"], "symbol":"deciduous"},
+    "朴树":     {"role":"tree", "crown_m":8, "light":["sun","part"], "water":["fresh"], "symbol":"deciduous"},
+    "枫香":     {"role":"tree", "crown_m":7, "light":["sun"], "water":["fresh"], "symbol":"deciduous"},
+    "乌桕":     {"role":"tree", "crown_m":6, "light":["sun"], "water":["fresh","alternating"], "symbol":"deciduous"},
+    "桂花":     {"role":"small_tree", "crown_m":4, "light":["sun","part"], "water":["fresh"], "symbol":"evergreen"},
+    "鸡爪槭":   {"role":"small_tree", "crown_m":4, "light":["part"], "water":["fresh"], "symbol":"deciduous"},
+    "紫薇":     {"role":"small_tree", "crown_m":3.6, "light":["sun"], "water":["fresh","dry"], "symbol":"deciduous"},
+    "山茶":     {"role":"shrub", "crown_m":2.2, "light":["part"], "water":["fresh"], "symbol":"shrub"},
+    "海桐":     {"role":"shrub", "crown_m":2, "light":["sun","part"], "water":["fresh","dry"], "symbol":"shrub"},
+    "紫花地丁": {"role":"ground", "light":["sun","part"], "water":["fresh"], "color":"A5AC92"},
+    "麦冬":     {"role":"ground", "light":["part","shade"], "water":["fresh"], "color":"839977"},
+    "沿阶草":   {"role":"ground", "light":["part","shade"], "water":["fresh"], "color":"A4B78A"},
+    "阔叶山麦冬": {"role":"ground", "light":["sun","part","shade"], "water":["fresh"], "color":"93A784"},
+    "吉祥草":   {"role":"ground", "light":["part","shade"], "water":["fresh"], "color":"B5BE9C"},
+    "结缕草":   {"role":"ground", "light":["sun"], "water":["fresh","dry"], "color":"C7D2A2"},
+    "细叶芒":   {"role":"ground", "light":["sun"], "water":["fresh","dry"], "color":"B8B993"},
+    "狭叶马兰": {"role":"ground", "light":["sun"], "water":["fresh"], "color":"A3AAA4"},
+    "狼尾草":   {"role":"ground", "light":["sun"], "water":["fresh","dry"], "color":"B9AB89"},
+    "马蔺":     {"role":"ground", "light":["sun"], "water":["fresh","dry","alternating"], "color":"ADB79F"},
+    "灯心草":   {"role":"ground", "light":["sun","part"], "water":["wet","alternating"], "color":"779889"},
+    "水葱":     {"role":"ground", "light":["sun"], "water":["wet"], "color":"93AAA0"},
+    "石菖蒲":   {"role":"ground", "light":["part","shade"], "water":["wet"], "color":"87A486"}
+  },
+  "scenes": {
+    "sports_park": {"label":"运动公园", "method":"drift", "per_ha":85, "wood":{"榉树":4,"朴树":2,"紫薇":2,"海桐":3}, "ground":{"结缕草":7,"细叶芒":2,"狼尾草":1}},
+    "street": {"label":"街道绿带", "method":"ribbon", "per_ha":65, "wood":{"榉树":1}, "ground":{"阔叶山麦冬":3,"紫花地丁":1}},
+    "courtyard": {"label":"庭院与口袋公园", "method":"island", "per_ha":130, "wood":{"朴树":1,"鸡爪槭":2,"山茶":3}, "ground":{"麦冬":5,"吉祥草":3,"沿阶草":2}},
+    "entrance": {"label":"入口节点", "method":"island", "per_ha":90, "wood":{"桂花":2,"紫薇":1,"海桐":2}, "ground":{"阔叶山麦冬":5,"紫花地丁":2}},
+    "woodland": {"label":"林缘与林下", "method":"drift", "per_ha":140, "wood":{"香樟":2,"桂花":2,"山茶":3}, "ground":{"麦冬":5,"沿阶草":3,"吉祥草":2}},
+    "flower_border": {"label":"自然式宿根花境", "method":"drift", "per_ha":25, "wood":{"紫薇":1}, "ground":{"细叶芒":4,"狭叶马兰":3,"狼尾草":2}},
+    "waterfront": {"label":"滨水缓冲带", "method":"ribbon", "per_ha":45, "wood":{"乌桕":2,"朴树":1}, "ground":{"马蔺":3,"灯心草":2,"水葱":1,"细叶芒":2}},
+    "rain_garden": {"label":"雨水花园", "method":"drift", "per_ha":0, "wood":{}, "ground":{"灯心草":4,"水葱":2,"石菖蒲":2,"马蔺":3,"细叶芒":2,"狼尾草":1}}
+  }
+}

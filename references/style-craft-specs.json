@@ -1,0 +1,1092 @@
+{
+  "version": "2.0.0",
+  "description": "11-style intention-matched craft specifications derived from verified Mooool landscape plans. Every layer is generated strictly from registered CAD geometry as editable native Photoshop layers.",
+  "styles": {
+    "pale_editorial": {
+      "name": "浅底克制叙事",
+      "reference_case_id": "MOO-9eb291a2f273",
+      "reference_title": "左海·光年PARK——在屋顶上散步 在公园下购物 / 荷于景观",
+      "intention_benchmarks": [
+        "红线外周边城市路网压浅为雾白低对比底图，与红线内彩度清晰的公园主景形成利落图底关系",
+        "清晰红色虚线项目红线框定设计范围",
+        "内部草地呈明快黄绿至深橄榄绿多层过渡，配沿路精致灌木花境带",
+        "慢行环路带清晰白色中虚线与边界收口，中央广场叠石材分格微阴影与局部暖调点景"
+      ],
+      "context": {
+        "mode": "frosted_white_veil",
+        "veil_hex": "F7F8F5",
+        "veil_opacity": 172,
+        "exclude_water": false,
+        "water_veil_opacity": 42,
+        "grain_strength": 0.03,
+        "grain_hex": "DDE0DA",
+        "fade_edge_m": 2.4
+      },
+      "redline": {
+        "enabled": true,
+        "color": "C83B35",
+        "width_px": 2.6,
+        "dash_px": 14,
+        "gap_px": 7,
+        "opacity": 232,
+        "halo_color": "FFFFFF",
+        "halo_width_px": 4.4,
+        "halo_opacity": 150,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "8FB3C2",
+        "shallow_hex": "DCEBEF",
+        "shallow_width_m": 8.5,
+        "deep_opacity": 115,
+        "shallow_opacity": 135,
+        "bank_shadow_hex": "476470",
+        "bank_shadow_width_m": 2.6,
+        "bank_shadow_opacity": 82,
+        "ripple_color": "F2F9FA",
+        "ripple_offsets_m": [1.5, 3.6],
+        "ripple_width_px": 1.1,
+        "ripple_opacity": 92,
+        "mist_strength": 0.24,
+        "wet_edge_bloom": 0.0
+      },
+      "paving": {
+        "edge_ao_hex": "3D463E",
+        "edge_ao_width_px": 4.2,
+        "edge_ao_offset_px": [-1.2, 1.8],
+        "edge_ao_opacity": 66,
+        "edge_hairline_hex": "6B736C",
+        "edge_hairline_width_px": 0.9,
+        "edge_hairline_opacity": 78,
+        "track_style": "dashed_centerline",
+        "track_detail_hex": "FAF8F3",
+        "track_detail_opacity": 205,
+        "plaza_pattern": "ashlar_bands",
+        "plaza_pattern_hex": "757B76",
+        "plaza_pattern_opacity": 44
+      },
+      "terrain": {
+        "relief_strength": 0.32,
+        "sunlit_hex": "D9E4A0",
+        "shaded_hex": "5B7344",
+        "contour_glow_hex": "F3F6EC",
+        "contour_glow_width_px": 1.2,
+        "contour_glow_opacity": 115,
+        "terrace_bands": 0
+      },
+      "understory": {
+        "mode": "sage_ribbons",
+        "primary_hex": "688547",
+        "secondary_hex": "8BA55D",
+        "accent_hex": "D4B95E",
+        "shadow_hex": "324228",
+        "density": 0.72,
+        "opacity": 195,
+        "shore_marsh": false
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.14,
+        "ring_style": "none",
+        "glaze_hex": null,
+        "glaze_opacity": 0
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.03,
+        "paper_tooth_hex": "F7F7F3",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "residential_gray_green": {
+      "name": "住宅灰绿实景表达",
+      "reference_case_id": "MOO-15635f62584c",
+      "reference_title": "郑州电建·高新华曦府 / 蓝调国际",
+      "intention_benchmarks": [
+        "示范区红虚线与高雾感浅白退让周边，突出核心展示区空间层次",
+        "主广场暖米洞石/灰石精细格网铺装与柔和建筑级边影",
+        "灰绿雅致林缘灌木层次与透白脉络/轻盈灰绿乔木冠层",
+        "克制静谧的蓝灰镜面水景，岸边带柔和浅水晕边与细波纹"
+      ],
+      "context": {
+        "mode": "frosted_white_veil",
+        "veil_hex": "F9F9F6",
+        "veil_opacity": 190,
+        "exclude_water": false,
+        "water_veil_opacity": 68,
+        "grain_strength": 0.025,
+        "grain_hex": "E4E5DF",
+        "fade_edge_m": 2.8
+      },
+      "redline": {
+        "enabled": true,
+        "color": "B82D29",
+        "width_px": 3.0,
+        "dash_px": 16,
+        "gap_px": 8,
+        "opacity": 238,
+        "halo_color": "FFFFFF",
+        "halo_width_px": 4.8,
+        "halo_opacity": 175,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "7C99A6",
+        "shallow_hex": "D6E4E8",
+        "shallow_width_m": 7.5,
+        "deep_opacity": 110,
+        "shallow_opacity": 128,
+        "bank_shadow_hex": "475A63",
+        "bank_shadow_width_m": 2.4,
+        "bank_shadow_opacity": 88,
+        "ripple_color": "EEF5F7",
+        "ripple_offsets_m": [1.4, 3.2],
+        "ripple_width_px": 1.0,
+        "ripple_opacity": 84,
+        "mist_strength": 0.28,
+        "wet_edge_bloom": 0.0
+      },
+      "paving": {
+        "edge_ao_hex": "424A45",
+        "edge_ao_width_px": 4.8,
+        "edge_ao_offset_px": [-1.5, 2.2],
+        "edge_ao_opacity": 78,
+        "edge_hairline_hex": "737872",
+        "edge_hairline_width_px": 0.9,
+        "edge_hairline_opacity": 92,
+        "track_style": "curb_trim",
+        "track_detail_hex": "EFECE4",
+        "track_detail_opacity": 140,
+        "plaza_pattern": "fine_grid",
+        "plaza_pattern_hex": "7F7A6F",
+        "plaza_pattern_opacity": 54
+      },
+      "terrain": {
+        "relief_strength": 0.26,
+        "sunlit_hex": "CFD9B6",
+        "shaded_hex": "5C6E52",
+        "contour_glow_hex": "EFF2E8",
+        "contour_glow_width_px": 1.0,
+        "contour_glow_opacity": 82,
+        "terrace_bands": 0
+      },
+      "understory": {
+        "mode": "sage_ribbons",
+        "primary_hex": "637857",
+        "secondary_hex": "8B9D7D",
+        "accent_hex": "C4B28B",
+        "shadow_hex": "364332",
+        "density": 0.78,
+        "opacity": 182,
+        "shore_marsh": false
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.12,
+        "ring_style": "soft_veil_rim",
+        "ring_hex": "F4F6F1",
+        "ring_opacity": 122,
+        "glaze_hex": "DCE4DB",
+        "glaze_opacity": 28
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.025,
+        "paper_tooth_hex": "F8F8F5",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "lush_realistic_park": {
+      "name": "浓绿写实公园",
+      "reference_case_id": "MOO-0de0f508082e",
+      "reference_title": "福州国贸天琴湾-第四代立体生态住宅 / 上景设计",
+      "intention_benchmarks": [
+        "周边道路压暗为深炭灰沥青底图配清晰红线，衬托园内鲜活浓绿群落与明亮阳光草坪",
+        "深森绿林缘浓密灌木丛与开敞暖黄绿大草坪形成高反差光影层次",
+        "深岩灰铺装路径、清晰白石格网与强烈树冠投影建立扎实立体感",
+        "混植深绿浓密乔木、明亮嫩绿乔木与少量金黄/暖色点景孤植树"
+      ],
+      "context": {
+        "mode": "dark_charcoal_asphalt",
+        "veil_hex": "2E3235",
+        "veil_opacity": 218,
+        "exclude_water": true,
+        "water_veil_opacity": 0,
+        "grain_strength": 0.12,
+        "grain_hex": "454A4F",
+        "fade_edge_m": 1.4,
+        "road_lines_hex": "C8CDC9",
+        "road_lines_opacity": 105
+      },
+      "redline": {
+        "enabled": true,
+        "color": "D1322B",
+        "width_px": 3.0,
+        "dash_px": 16,
+        "gap_px": 7,
+        "opacity": 240,
+        "halo_color": "FFFFFF",
+        "halo_width_px": 4.4,
+        "halo_opacity": 110,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "497585",
+        "shallow_hex": "A7CFD4",
+        "shallow_width_m": 7.0,
+        "deep_opacity": 148,
+        "shallow_opacity": 135,
+        "bank_shadow_hex": "213840",
+        "bank_shadow_width_m": 3.2,
+        "bank_shadow_opacity": 132,
+        "ripple_color": "DDF1F2",
+        "ripple_offsets_m": [1.2, 2.8],
+        "ripple_width_px": 1.1,
+        "ripple_opacity": 95,
+        "mist_strength": 0.34,
+        "wet_edge_bloom": 0.0
+      },
+      "paving": {
+        "edge_ao_hex": "1F291A",
+        "edge_ao_width_px": 6.0,
+        "edge_ao_offset_px": [-2.0, 2.8],
+        "edge_ao_opacity": 115,
+        "edge_hairline_hex": "3F4741",
+        "edge_hairline_width_px": 1.0,
+        "edge_hairline_opacity": 95,
+        "track_style": "curb_trim",
+        "track_detail_hex": "EFE9DA",
+        "track_detail_opacity": 155,
+        "plaza_pattern": "fine_grid",
+        "plaza_pattern_hex": "5A5F5A",
+        "plaza_pattern_opacity": 58
+      },
+      "terrain": {
+        "relief_strength": 0.48,
+        "sunlit_hex": "D4E48A",
+        "shaded_hex": "2E4820",
+        "contour_glow_hex": "ECF2D8",
+        "contour_glow_width_px": 1.2,
+        "contour_glow_opacity": 105,
+        "terrace_bands": 0
+      },
+      "understory": {
+        "mode": "lush_clusters",
+        "primary_hex": "355423",
+        "secondary_hex": "597E33",
+        "accent_hex": "A4BA4E",
+        "shadow_hex": "1C2E14",
+        "density": 1.0,
+        "opacity": 222,
+        "shore_marsh": true
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.16,
+        "ring_style": "none",
+        "glaze_hex": null,
+        "glaze_opacity": 0
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.02,
+        "paper_tooth_hex": "F9F9F5",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "urban_hardscape": {
+      "name": "城市公共空间硬景图解",
+      "reference_case_id": "MOO-912143fae754",
+      "reference_title": "中国黄海湿地博物馆铁道公园：废弃铁路的创新活化利用 / 都设营造",
+      "intention_benchmarks": [
+        "高秩序感冷灰花岗岩模数条带铺装，突出线性石材韵律与精细接缝",
+        "耐候钢/暖木色线性主脊与结构嵌条切穿硬质广场，形成鲜明材质对比",
+        "克制冷灰绿乔木与整齐树池/硬边绿篱，投影紧凑利落不脏糊",
+        "周边街区以纯净建筑图纸感浅冷灰线面退让，建筑与铺装界线锐利"
+      ],
+      "context": {
+        "mode": "editorial_cool_gray",
+        "veil_hex": "EFF1F0",
+        "veil_opacity": 168,
+        "exclude_water": true,
+        "water_veil_opacity": 0,
+        "grain_strength": 0.04,
+        "grain_hex": "D4D8D6",
+        "fade_edge_m": 1.6
+      },
+      "redline": {
+        "enabled": true,
+        "color": "4E5553",
+        "width_px": 2.2,
+        "dash_px": 14,
+        "gap_px": 6,
+        "opacity": 210,
+        "halo_color": "FFFFFF",
+        "halo_width_px": 3.4,
+        "halo_opacity": 120,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "77919B",
+        "shallow_hex": "C2D1D6",
+        "shallow_width_m": 6.5,
+        "deep_opacity": 118,
+        "shallow_opacity": 108,
+        "bank_shadow_hex": "3D4E56",
+        "bank_shadow_width_m": 2.4,
+        "bank_shadow_opacity": 102,
+        "ripple_color": "E5EEF0",
+        "ripple_offsets_m": [1.6],
+        "ripple_width_px": 1.0,
+        "ripple_opacity": 72,
+        "mist_strength": 0.18,
+        "wet_edge_bloom": 0.0
+      },
+      "paving": {
+        "edge_ao_hex": "2E3433",
+        "edge_ao_width_px": 4.4,
+        "edge_ao_offset_px": [-1.4, 2.0],
+        "edge_ao_opacity": 96,
+        "edge_hairline_hex": "464D4B",
+        "edge_hairline_width_px": 1.15,
+        "edge_hairline_opacity": 135,
+        "track_style": "corten_planks",
+        "track_detail_hex": "6B3E2B",
+        "track_detail_opacity": 168,
+        "plaza_pattern": "ashlar_bands",
+        "plaza_pattern_hex": "5C6260",
+        "plaza_pattern_opacity": 82
+      },
+      "terrain": {
+        "relief_strength": 0.22,
+        "sunlit_hex": "C8D1BE",
+        "shaded_hex": "5C6957",
+        "contour_glow_hex": "E9ECE8",
+        "contour_glow_width_px": 0.9,
+        "contour_glow_opacity": 76,
+        "terrace_bands": 0
+      },
+      "understory": {
+        "mode": "architectural_hedge",
+        "primary_hex": "586E4E",
+        "secondary_hex": "7A8E6C",
+        "accent_hex": "9E6245",
+        "shadow_hex": "2F3B2C",
+        "density": 0.65,
+        "opacity": 190,
+        "shore_marsh": false
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.10,
+        "ring_style": "none",
+        "glaze_hex": null,
+        "glaze_opacity": 0
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.035,
+        "paper_tooth_hex": "F4F5F3",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "waterfront_ecological": {
+      "name": "滨水生态与连续绿地",
+      "reference_case_id": "MOO-c4257981f0b5",
+      "reference_title": "长三角一体化示范区环元荡滨水景观设计 / 启迪设计",
+      "intention_benchmarks": [
+        "开阔青碧生态水体由深水湖心向浅滩亮青柔和过渡，带云雾水纹与平缓岸线波纹",
+        "水陆交界沿线布置自然芦苇滩涂与湿生植物缓冲带，打破生硬驳岸线",
+        "湿地草甸呈鲜活黄绿至苍翠生态色阶渐变，慢行线表现为暖原木亲水栈道纹理",
+        "外围城市肌理退为雾感浅灰底图，完整突出水系与连续生态绿带"
+      ],
+      "context": {
+        "mode": "editorial_cool_gray",
+        "veil_hex": "E4E9E9",
+        "veil_opacity": 175,
+        "exclude_water": true,
+        "water_veil_opacity": 0,
+        "grain_strength": 0.04,
+        "grain_hex": "CBD3D4",
+        "fade_edge_m": 3.0
+      },
+      "redline": {
+        "enabled": true,
+        "color": "457A7F",
+        "width_px": 2.2,
+        "dash_px": 14,
+        "gap_px": 8,
+        "opacity": 195,
+        "halo_color": "FFFFFF",
+        "halo_width_px": 3.8,
+        "halo_opacity": 120,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "68A5B0",
+        "shallow_hex": "CBEAE8",
+        "shallow_width_m": 13.5,
+        "deep_opacity": 158,
+        "shallow_opacity": 182,
+        "bank_shadow_hex": "3B6A6E",
+        "bank_shadow_width_m": 2.4,
+        "bank_shadow_opacity": 78,
+        "ripple_color": "ECF9F8",
+        "ripple_offsets_m": [1.3, 3.2, 5.6],
+        "ripple_width_px": 1.25,
+        "ripple_opacity": 128,
+        "mist_strength": 0.44,
+        "wet_edge_bloom": 0.0
+      },
+      "paving": {
+        "edge_ao_hex": "394E3E",
+        "edge_ao_width_px": 4.2,
+        "edge_ao_offset_px": [-1.2, 1.8],
+        "edge_ao_opacity": 68,
+        "edge_hairline_hex": "6E7D73",
+        "edge_hairline_width_px": 0.85,
+        "edge_hairline_opacity": 75,
+        "track_style": "timber_boardwalk",
+        "track_detail_hex": "8B6B49",
+        "track_detail_opacity": 148,
+        "plaza_pattern": "mineral_grain",
+        "plaza_pattern_hex": "7C8278",
+        "plaza_pattern_opacity": 42
+      },
+      "terrain": {
+        "relief_strength": 0.36,
+        "sunlit_hex": "D4E68E",
+        "shaded_hex": "4B7341",
+        "contour_glow_hex": "ECF5DE",
+        "contour_glow_width_px": 1.2,
+        "contour_glow_opacity": 110,
+        "terrace_bands": 0
+      },
+      "understory": {
+        "mode": "riparian_reeds",
+        "primary_hex": "558245",
+        "secondary_hex": "8DB85B",
+        "accent_hex": "C9CE6E",
+        "shadow_hex": "2E4A2C",
+        "density": 0.94,
+        "opacity": 212,
+        "shore_marsh": true
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.14,
+        "ring_style": "none",
+        "glaze_hex": null,
+        "glaze_opacity": 0
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.025,
+        "paper_tooth_hex": "F4F7F6",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "terrain_narrative": {
+      "name": "山地地形与遗址叙事",
+      "reference_case_id": "MOO-84c95a964d72",
+      "reference_title": "衢州龙游滨水文化客厅，铁路遗址公园一期 / Metrostudio 迈丘设计",
+      "intention_benchmarks": [
+        "红线外周边城市与现状水岸整体压暗为深板岩灰航拍底图，搭配醒目鲜红虚线红线形成戏剧化聚焦",
+        "红线内依托真实 CAD 地形线构建强烈立体山体台地明暗与亮象牙白等高线阶梯",
+        "沿主慢行廊道点缀标志性紫红/秋枫观赏乔灌木与耐候钢深褐铺装纹理",
+        "工业/遗址水池呈深青岩色调，树冠与坡地投影浓重有雕塑感"
+      ],
+      "context": {
+        "mode": "dark_aerial_topographic",
+        "veil_hex": "474C4D",
+        "veil_opacity": 216,
+        "exclude_water": false,
+        "water_veil_opacity": 142,
+        "grain_strength": 0.16,
+        "grain_hex": "616768",
+        "fade_edge_m": 1.6,
+        "road_lines_hex": "CFD4D2",
+        "road_lines_opacity": 92
+      },
+      "redline": {
+        "enabled": true,
+        "color": "DF2E26",
+        "width_px": 3.6,
+        "dash_px": 18,
+        "gap_px": 8,
+        "opacity": 248,
+        "halo_color": "221818",
+        "halo_width_px": 5.4,
+        "halo_opacity": 120,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "3D616E",
+        "shallow_hex": "6E8F99",
+        "shallow_width_m": 6.5,
+        "deep_opacity": 152,
+        "shallow_opacity": 110,
+        "bank_shadow_hex": "1E2E35",
+        "bank_shadow_width_m": 3.4,
+        "bank_shadow_opacity": 135,
+        "ripple_color": "BFD3D8",
+        "ripple_offsets_m": [1.5],
+        "ripple_width_px": 1.0,
+        "ripple_opacity": 65,
+        "mist_strength": 0.25,
+        "wet_edge_bloom": 0.0
+      },
+      "paving": {
+        "edge_ao_hex": "242921",
+        "edge_ao_width_px": 6.2,
+        "edge_ao_offset_px": [-2.0, 2.8],
+        "edge_ao_opacity": 125,
+        "edge_hairline_hex": "3B3935",
+        "edge_hairline_width_px": 1.15,
+        "edge_hairline_opacity": 115,
+        "track_style": "corten_planks",
+        "track_detail_hex": "5C3325",
+        "track_detail_opacity": 185,
+        "plaza_pattern": "mineral_grain",
+        "plaza_pattern_hex": "56534C",
+        "plaza_pattern_opacity": 68
+      },
+      "terrain": {
+        "relief_strength": 0.88,
+        "sunlit_hex": "C8D78A",
+        "shaded_hex": "364A26",
+        "contour_glow_hex": "F3F5EA",
+        "contour_glow_width_px": 1.75,
+        "contour_glow_opacity": 195,
+        "terrace_bands": 5
+      },
+      "understory": {
+        "mode": "slope_burgundy",
+        "primary_hex": "455D30",
+        "secondary_hex": "6B8147",
+        "accent_hex": "A8535D",
+        "shadow_hex": "222E1A",
+        "density": 0.88,
+        "opacity": 215,
+        "shore_marsh": false
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.22,
+        "ring_style": "none",
+        "glaze_hex": null,
+        "glaze_opacity": 0
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.04,
+        "paper_tooth_hex": "ECEEEB",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "traditional_garden": {
+      "name": "传统园林与新中式",
+      "reference_case_id": "MOO-f869cd2abb70",
+      "reference_title": "跨越时空的溪山行旅：漕溪公园 / 孙轶家、朱宇晖",
+      "intention_benchmarks": [
+        "宣纸矿物暖灰底纹与浅墨灰城市肌理，搭配传统黑白交替虚线园界",
+        "青瓷玉绿半透明水墨晕染林冠与多层次浅黛灌木云团，辅以岸边与转角墨石置石点景",
+        "象牙素白曲折游园小径配精致淡墨边线，清晰勾勒园林动线",
+        "雾蓝月白静谧水院，岸边叠淡墨青晕染与轻盈水波环线"
+      ],
+      "context": {
+        "mode": "xuan_paper_ink_wash",
+        "veil_hex": "E6E5DE",
+        "veil_opacity": 178,
+        "exclude_water": false,
+        "water_veil_opacity": 36,
+        "grain_strength": 0.14,
+        "grain_hex": "CECDC3",
+        "fade_edge_m": 2.4
+      },
+      "redline": {
+        "enabled": true,
+        "color": "3B4341",
+        "secondary_color": "F5F4EE",
+        "width_px": 2.6,
+        "dash_px": 18,
+        "gap_px": 12,
+        "opacity": 228,
+        "halo_color": "F4F3EC",
+        "halo_width_px": 4.2,
+        "halo_opacity": 175,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "9AB4BE",
+        "shallow_hex": "D6E3E6",
+        "shallow_width_m": 9.5,
+        "deep_opacity": 115,
+        "shallow_opacity": 140,
+        "bank_shadow_hex": "5C7378",
+        "bank_shadow_width_m": 2.8,
+        "bank_shadow_opacity": 82,
+        "ripple_color": "EEF4F5",
+        "ripple_offsets_m": [1.4, 3.4, 5.8],
+        "ripple_width_px": 1.0,
+        "ripple_opacity": 105,
+        "mist_strength": 0.36,
+        "wet_edge_bloom": 0.32
+      },
+      "paving": {
+        "edge_ao_hex": "4B5954",
+        "edge_ao_width_px": 3.4,
+        "edge_ao_offset_px": [-1.0, 1.4],
+        "edge_ao_opacity": 54,
+        "edge_hairline_hex": "57615D",
+        "edge_hairline_width_px": 1.05,
+        "edge_hairline_opacity": 142,
+        "track_style": "ink_edging",
+        "track_detail_hex": "58625E",
+        "track_detail_opacity": 128,
+        "plaza_pattern": "fine_grid",
+        "plaza_pattern_hex": "7C837E",
+        "plaza_pattern_opacity": 44
+      },
+      "terrain": {
+        "relief_strength": 0.34,
+        "sunlit_hex": "CFE0D3",
+        "shaded_hex": "6B8A7E",
+        "contour_glow_hex": "EDF2EC",
+        "contour_glow_width_px": 1.0,
+        "contour_glow_opacity": 92,
+        "terrace_bands": 3
+      },
+      "understory": {
+        "mode": "celadon_wash",
+        "primary_hex": "6E9185",
+        "secondary_hex": "95B5A7",
+        "accent_hex": "565F5D",
+        "shadow_hex": "4A635B",
+        "density": 0.86,
+        "opacity": 172,
+        "shore_marsh": true
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.12,
+        "ring_style": "celadon_edge_wash",
+        "ring_hex": "5D7E73",
+        "ring_opacity": 110,
+        "glaze_hex": "8FB0A5",
+        "glaze_opacity": 68
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.14,
+        "paper_tooth_hex": "E9E8E0",
+        "watercolor_wet_edge_strength": 0.34,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "watercolor_handdrawn": {
+      "name": "水彩手绘淡彩",
+      "reference_case_id": "MOO-21079e7c06b9",
+      "reference_title": "借木草堂与漕溪水彩淡彩语汇融合（冷压水彩纸与湿画沉淀边）",
+      "intention_benchmarks": [
+        "全幅冷压暖白水彩棉纸凹凸纸纹，周边自然柔雾淡出留纸白",
+        "草地、种植面与水体内部呈现真实水彩湿画沉淀边（边缘微深、中心透亮晕染）",
+        "清透钴蓝/天青水彩水面配手绘留白高光点，搭配赭黄/暖橙秋色点景水彩树冠",
+        "柔和褐灰手绘钢笔/铅笔细线收边，与传统新中式的冷青瓷水墨清晰区分"
+      ],
+      "context": {
+        "mode": "cold_press_paper",
+        "veil_hex": "F7F3E7",
+        "veil_opacity": 196,
+        "exclude_water": false,
+        "water_veil_opacity": 28,
+        "grain_strength": 0.22,
+        "grain_hex": "DFD6C0",
+        "fade_edge_m": 4.2
+      },
+      "redline": {
+        "enabled": true,
+        "color": "6E6254",
+        "width_px": 2.2,
+        "dash_px": 13,
+        "gap_px": 8,
+        "opacity": 195,
+        "halo_color": "FAF7EE",
+        "halo_width_px": 3.6,
+        "halo_opacity": 130,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "6B9EC0",
+        "shallow_hex": "CDE6F0",
+        "shallow_width_m": 9.0,
+        "deep_opacity": 135,
+        "shallow_opacity": 148,
+        "bank_shadow_hex": "446D8A",
+        "bank_shadow_width_m": 2.6,
+        "bank_shadow_opacity": 92,
+        "ripple_color": "FAFDFC",
+        "ripple_offsets_m": [1.6, 3.8],
+        "ripple_width_px": 1.3,
+        "ripple_opacity": 118,
+        "mist_strength": 0.48,
+        "wet_edge_bloom": 0.68
+      },
+      "paving": {
+        "edge_ao_hex": "6A604E",
+        "edge_ao_width_px": 3.8,
+        "edge_ao_offset_px": [-1.2, 1.8],
+        "edge_ao_opacity": 58,
+        "edge_hairline_hex": "5C5447",
+        "edge_hairline_width_px": 1.1,
+        "edge_hairline_opacity": 135,
+        "track_style": "ink_edging",
+        "track_detail_hex": "7C5642",
+        "track_detail_opacity": 122,
+        "plaza_pattern": "mineral_grain",
+        "plaza_pattern_hex": "998E79",
+        "plaza_pattern_opacity": 42
+      },
+      "terrain": {
+        "relief_strength": 0.42,
+        "sunlit_hex": "E5E39B",
+        "shaded_hex": "6D9155",
+        "contour_glow_hex": "FAF6E8",
+        "contour_glow_width_px": 1.1,
+        "contour_glow_opacity": 102,
+        "terrace_bands": 3
+      },
+      "understory": {
+        "mode": "watercolor_bloom",
+        "primary_hex": "6A9652",
+        "secondary_hex": "A7BE67",
+        "accent_hex": "D99A58",
+        "shadow_hex": "4A6839",
+        "density": 0.88,
+        "opacity": 182,
+        "shore_marsh": true
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.24,
+        "ring_style": "soft_watercolor_halo",
+        "ring_hex": "708F52",
+        "ring_opacity": 92,
+        "glaze_hex": "E8D8A8",
+        "glaze_opacity": 26
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.24,
+        "paper_tooth_hex": "F6F1E2",
+        "watercolor_wet_edge_strength": 0.72,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "editorial_collage": {
+      "name": "拼贴插画图解",
+      "reference_case_id": "MOO-28f56028190b",
+      "reference_title": "拼贴乡村：长冲村乡村旅游服务聚落设计 / VIA维亚景观",
+      "intention_benchmarks": [
+        "标志性半透明圆形图解树冠：纯白细圆外框 + 树心精致白色十字准星 + 干净偏位灰影",
+        "哑光卡纸剪切质感色面与细颗粒拼贴广场纹理，外围退为低饱和浅灰拼贴底图",
+        "利落深炭黑细虚线场地红线与清晰建筑平面图解线，具有国际竞赛专刊辨识度",
+        "克制陶土暖点缀与柔和雾灰绿/米石拼贴对比，杜绝写实糊树混杂"
+      ],
+      "context": {
+        "mode": "collage_cutout_gray",
+        "veil_hex": "E5E5DF",
+        "veil_opacity": 188,
+        "exclude_water": true,
+        "water_veil_opacity": 24,
+        "grain_strength": 0.14,
+        "grain_hex": "C8C8C0",
+        "fade_edge_m": 1.2
+      },
+      "redline": {
+        "enabled": true,
+        "color": "2A2F2D",
+        "width_px": 2.8,
+        "dash_px": 10,
+        "gap_px": 6,
+        "opacity": 238,
+        "halo_color": "F5F3EC",
+        "halo_width_px": 4.2,
+        "halo_opacity": 140,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "9BB2BD",
+        "shallow_hex": "CDDCE2",
+        "shallow_width_m": 8.0,
+        "deep_opacity": 105,
+        "shallow_opacity": 115,
+        "bank_shadow_hex": "5C6D75",
+        "bank_shadow_width_m": 2.0,
+        "bank_shadow_opacity": 66,
+        "ripple_color": "FFFFFF",
+        "ripple_offsets_m": [1.8, 4.2],
+        "ripple_width_px": 1.1,
+        "ripple_opacity": 110,
+        "mist_strength": 0.14,
+        "wet_edge_bloom": 0.0
+      },
+      "paving": {
+        "edge_ao_hex": "3B403D",
+        "edge_ao_width_px": 3.2,
+        "edge_ao_offset_px": [-1.2, 1.6],
+        "edge_ao_opacity": 58,
+        "edge_hairline_hex": "333A37",
+        "edge_hairline_width_px": 1.15,
+        "edge_hairline_opacity": 168,
+        "track_style": "ink_edging",
+        "track_detail_hex": "3B403D",
+        "track_detail_opacity": 140,
+        "plaza_pattern": "collage_stipple",
+        "plaza_pattern_hex": "8A7D6B",
+        "plaza_pattern_opacity": 74
+      },
+      "terrain": {
+        "relief_strength": 0.18,
+        "sunlit_hex": "CFD9BE",
+        "shaded_hex": "6B8163",
+        "contour_glow_hex": "F4F2EA",
+        "contour_glow_width_px": 1.0,
+        "contour_glow_opacity": 88,
+        "terrace_bands": 2
+      },
+      "understory": {
+        "mode": "collage_cutout",
+        "primary_hex": "6E8566",
+        "secondary_hex": "97AA8C",
+        "accent_hex": "C77754",
+        "shadow_hex": "444E43",
+        "density": 0.68,
+        "opacity": 180,
+        "shore_marsh": false
+      },
+      "crowns": {
+        "use_accent_crowns": false,
+        "accent_ratio": 0.0,
+        "ring_style": "collage_white_crosshair",
+        "ring_hex": "FFFFFF",
+        "ring_opacity": 232,
+        "glaze_hex": "D9E0D4",
+        "glaze_opacity": 72
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.11,
+        "paper_tooth_hex": "F2EFE7",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.18
+      }
+    },
+    "flat_fresh_vector": {
+      "name": "扁平小清新矢量",
+      "reference_case_id": "MOO-0b765a38a979",
+      "reference_title": "扬州运河三湾东岸 & 上海泾彩绿地（清新矢量公园彩平）",
+      "intention_benchmarks": [
+        "清澈薄荷青渐变水体，岸边带明快白色同心水纹与洁净浅滩",
+        "高明度春芽黄绿草坪叠流畅白色矢量等高线台地，珊瑚橘红慢行环路带清晰白色跑道虚线",
+        "剪纸感明快清爽矢量树冠配少量暖黄/花境色点，投影轻盈通透无脏灰",
+        "外围干净浅冷灰矢量道路退让，配利落细红虚线红线"
+      ],
+      "context": {
+        "mode": "clean_vector_road",
+        "veil_hex": "E2E5E2",
+        "veil_opacity": 148,
+        "exclude_water": true,
+        "water_veil_opacity": 0,
+        "grain_strength": 0.0,
+        "grain_hex": "E2E5E2",
+        "fade_edge_m": 1.0
+      },
+      "redline": {
+        "enabled": true,
+        "color": "D94D43",
+        "width_px": 2.2,
+        "dash_px": 10,
+        "gap_px": 7,
+        "opacity": 220,
+        "halo_color": "FFFFFF",
+        "halo_width_px": 3.6,
+        "halo_opacity": 150,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "8BCFD9",
+        "shallow_hex": "D9F4F6",
+        "shallow_width_m": 12.0,
+        "deep_opacity": 135,
+        "shallow_opacity": 175,
+        "bank_shadow_hex": "589BA6",
+        "bank_shadow_width_m": 1.8,
+        "bank_shadow_opacity": 54,
+        "ripple_color": "FFFFFF",
+        "ripple_offsets_m": [1.3, 3.0, 5.2],
+        "ripple_width_px": 1.4,
+        "ripple_opacity": 152,
+        "mist_strength": 0.12,
+        "wet_edge_bloom": 0.0
+      },
+      "paving": {
+        "edge_ao_hex": "6B856E",
+        "edge_ao_width_px": 2.8,
+        "edge_ao_offset_px": [-1.0, 1.4],
+        "edge_ao_opacity": 44,
+        "edge_hairline_hex": "FFFFFF",
+        "edge_hairline_width_px": 1.1,
+        "edge_hairline_opacity": 165,
+        "track_style": "dashed_centerline",
+        "track_detail_hex": "FFFFFF",
+        "track_detail_opacity": 238,
+        "plaza_pattern": "fine_grid",
+        "plaza_pattern_hex": "C8C4B6",
+        "plaza_pattern_opacity": 55
+      },
+      "terrain": {
+        "relief_strength": 0.36,
+        "sunlit_hex": "DFF29E",
+        "shaded_hex": "7EBA6B",
+        "contour_glow_hex": "FFFFFF",
+        "contour_glow_width_px": 1.5,
+        "contour_glow_opacity": 185,
+        "terrace_bands": 4
+      },
+      "understory": {
+        "mode": "vector_scallop",
+        "primary_hex": "70B262",
+        "secondary_hex": "A7D67C",
+        "accent_hex": "E698AC",
+        "shadow_hex": "548750",
+        "density": 0.76,
+        "opacity": 195,
+        "shore_marsh": false
+      },
+      "crowns": {
+        "use_accent_crowns": true,
+        "accent_ratio": 0.14,
+        "ring_style": "none",
+        "glaze_hex": null,
+        "glaze_opacity": 0
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.0,
+        "paper_tooth_hex": "FBFBF8",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.0
+      }
+    },
+    "dark_nightscape": {
+      "name": "暗底夜景灯光",
+      "reference_case_id": "MOO-5b758d4974ac",
+      "reference_title": "山溪树屋 · 阿那亚崇礼户外儿童空间 / 喜随设计",
+      "intention_benchmarks": [
+        "深炭黑哑光质感夜底与微颗粒暗岩铺装，衬托暖金与象牙白实感夜景照明",
+        "沿 CAD 慢行环路、滨水步道与主路叠加多层次暖金 LED 发光灯带（滤色发光）",
+        "中央广场、球场、条形坐具与设施节点叠加径向暖金泛光池，形成鲜明明暗夜游焦点",
+        "重点乔木配置绑树上照暖光扇形光池，全部树冠叠柔和发亮白色虚线/毛玻璃冠环，水岸映出暖金倒影"
+      ],
+      "context": {
+        "mode": "night_obsidian",
+        "veil_hex": "14181F",
+        "veil_opacity": 182,
+        "exclude_water": true,
+        "water_veil_opacity": 0,
+        "grain_strength": 0.14,
+        "grain_hex": "2A313D",
+        "fade_edge_m": 2.2
+      },
+      "redline": {
+        "enabled": true,
+        "color": "B4C2D1",
+        "width_px": 2.0,
+        "dash_px": 14,
+        "gap_px": 8,
+        "opacity": 170,
+        "halo_color": null,
+        "halo_width_px": 0,
+        "halo_opacity": 0,
+        "above_trees": true
+      },
+      "water": {
+        "deep_hex": "101F2E",
+        "shallow_hex": "243E52",
+        "shallow_width_m": 8.0,
+        "deep_opacity": 165,
+        "shallow_opacity": 115,
+        "bank_shadow_hex": "091018",
+        "bank_shadow_width_m": 2.5,
+        "bank_shadow_opacity": 145,
+        "ripple_color": "6D95AE",
+        "ripple_offsets_m": [1.8, 4.0],
+        "ripple_width_px": 0.9,
+        "ripple_opacity": 65,
+        "mist_strength": 0.22,
+        "wet_edge_bloom": 0.0,
+        "night_shore_glow": true
+      },
+      "paving": {
+        "edge_ao_hex": "0A0D12",
+        "edge_ao_width_px": 5.5,
+        "edge_ao_offset_px": [-1.4, 2.0],
+        "edge_ao_opacity": 145,
+        "edge_hairline_hex": "8A9AB0",
+        "edge_hairline_width_px": 0.85,
+        "edge_hairline_opacity": 110,
+        "track_style": "led_strip",
+        "track_detail_hex": "FFE08E",
+        "track_detail_opacity": 235,
+        "plaza_pattern": "mineral_grain",
+        "plaza_pattern_hex": "47505E",
+        "plaza_pattern_opacity": 72
+      },
+      "terrain": {
+        "relief_strength": 0.25,
+        "sunlit_hex": "2F443E",
+        "shaded_hex": "121C1A",
+        "contour_glow_hex": "6B817C",
+        "contour_glow_width_px": 0.9,
+        "contour_glow_opacity": 82,
+        "terrace_bands": 0
+      },
+      "understory": {
+        "mode": "night_silhouette",
+        "primary_hex": "1C3029",
+        "secondary_hex": "274238",
+        "accent_hex": "3D5446",
+        "shadow_hex": "0D1714",
+        "density": 0.72,
+        "opacity": 185,
+        "shore_marsh": false
+      },
+      "crowns": {
+        "use_accent_crowns": false,
+        "accent_ratio": 0.0,
+        "ring_style": "night_luminous_dashed",
+        "ring_hex": "E8EEF5",
+        "ring_opacity": 185,
+        "glaze_hex": "18222B",
+        "glaze_opacity": 128
+      },
+      "medium_finish": {
+        "paper_tooth_strength": 0.08,
+        "paper_tooth_hex": "1F252F",
+        "watercolor_wet_edge_strength": 0.0,
+        "collage_stipple_strength": 0.0,
+        "night_lighting": {
+          "enabled": true,
+          "led_core_hex": "FFF8DF",
+          "led_mid_hex": "FFD97D",
+          "led_bloom_hex": "E59B3E",
+          "plaza_core_hex": "FFF4CE",
+          "plaza_glow_hex": "F2B555",
+          "plaza_opacity": 218,
+          "tree_uplight_hex": "FFE08F",
+          "tree_uplight_ratio": 0.26,
+          "tree_uplight_opacity": 195,
+          "water_reflect_hex": "F0B45A",
+          "water_reflect_opacity": 148
+        }
+      }
+    }
+  }
+}

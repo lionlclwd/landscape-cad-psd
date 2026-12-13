@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "landscape-cad-psd": {
+      "command": "/absolute/path/to/python",
+      "args": [
+        "/absolute/path/to/landscape-cad-psd/scripts/mcp_server.py"
+      ],
+      "env": {
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

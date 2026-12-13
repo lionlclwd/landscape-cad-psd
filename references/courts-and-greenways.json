@@ -1,0 +1,2227 @@
+{
+  "version": "1.0.0",
+  "checked_at": "2026-12-11",
+  "archive_dir": "分析成果/球场与绿道意向图",
+  "archive_catalog": "分析成果/球场与绿道意向图/catalog.json",
+  "html_guide": "references/courts-and-greenways-guide.html",
+  "counts": {
+    "sport_court_types": 8,
+    "court_presets": 21,
+    "track_color_families": 4,
+    "track_categories_with_dual": 5,
+    "track_variants": 14,
+    "verified_reference_images": 55
+  },
+  "white_edging_standard": {
+    "required": true,
+    "side_edge_color": "FFFFFF",
+    "side_edge_style": "continuous_double_solid",
+    "side_edge_physical_width_m": 0.12,
+    "side_edge_plan_width_by_scale_m": {
+      "100-200": 0.14,
+      "300-600": 0.18,
+      "600-1000": 0.24,
+      "1000-2000": 0.34
+    },
+    "side_edge_inset_m": 0.1,
+    "outer_curb_optional_hex": "D2D4CE",
+    "center_divider": {
+      "enabled_when_width_m_gte": 2.4,
+      "color": "FFFFFF",
+      "style": "dashed",
+      "width_m": 0.1,
+      "dash_m": 2.0,
+      "gap_m": 2.0,
+      "opacity": 0.9
+    },
+    "pictograms": {
+      "color": "FFFFFF",
+      "opacity": 0.9,
+      "items": [
+        "距离里程标(100M/500M)",
+        "慢跑/骑行地标图标",
+        "方向箭头"
+      ]
+    },
+    "rendering_note": "所有绿道与慢跑道均须在彩色面层两侧拉出连续、清晰的纯白(#FFFFFF)实线收边，彩色铺面贴图保持低反差细颗粒（如 MAT-0347 或 MAT-0351）以保证白线锐利可读。"
+  },
+  "sports_courts": {
+    "basketball": {
+      "name_cn": "篮球场",
+      "aliases": [
+        "篮球",
+        "篮球场",
+        "全场篮球",
+        "半场篮球",
+        "三人篮球",
+        "basketball",
+        "basketball_full",
+        "basketball_half"
+      ],
+      "standard_dimensions_m": {
+        "full": [
+          28.0,
+          15.0
+        ],
+        "half_3x3": [
+          15.0,
+          11.0
+        ],
+        "runoff_min_m": 2.0
+      },
+      "marking_spec": {
+        "line_color": "FFFFFF",
+        "physical_width_cm": 5.0,
+        "plan_graphic_width_m": 0.14
+      },
+      "default_preset": "red_green_classic",
+      "presets": {
+        "red_green_classic": {
+          "name_cn": "经典红绿撞色（硅PU/丙烯酸）",
+          "real_world_hex": {
+            "inner_court": "3B8A63",
+            "outer_apron": "A6463D",
+            "accent_zone": "A6463D",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "5A8C6E",
+            "outer_apron": "A86359",
+            "accent_zone": "A86359",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "三分线内外主赛区为草绿/翠绿，场外缓冲区、三秒区与中圈为铁红/砖红，全套纯白标线。",
+          "recommended_styles": [
+            "p2_1",
+            "p3_2",
+            "p4_1",
+            "modern_park"
+          ]
+        },
+        "dual_blue_gold_key": {
+          "name_cn": "现代双蓝配暖黄三秒区",
+          "real_world_hex": {
+            "inner_court": "246EB9",
+            "outer_apron": "4DA1E0",
+            "accent_zone": "E8B84B",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "4A7BA3",
+            "outer_apron": "789EC0",
+            "accent_zone": "D6B46A",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "主赛区深宝蓝、缓冲区天蓝，三秒区及中圈用明黄或暖橙提亮，适合活力运动公园与滨水公园。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_3",
+            "p4_2",
+            "p4_3"
+          ]
+        },
+        "slate_blue_terracotta": {
+          "name_cn": "低饱和灰蓝配砖红（现代住区/公园）",
+          "real_world_hex": {
+            "inner_court": "4F6F8C",
+            "outer_apron": "8DA3B5",
+            "accent_zone": "B85B48",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "647F96",
+            "outer_apron": "99AAB8",
+            "accent_zone": "B47363",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "克制冷蓝灰底搭配砖红三秒区或外围，与浅底叙事和灰绿住区彩平极度协调。",
+          "recommended_styles": [
+            "p1_3",
+            "p3_1",
+            "p4_1"
+          ]
+        }
+      },
+      "reference_ids": [
+        "court-bball-01",
+        "court-bball-02",
+        "court-bball-03",
+        "court-bball-04",
+        "court-bball-05"
+      ]
+    },
+    "tennis": {
+      "name_cn": "网球场",
+      "aliases": [
+        "网球",
+        "网球场",
+        "硬地网球",
+        "红土网球",
+        "tennis",
+        "tennis_doubles",
+        "tennis_singles"
+      ],
+      "standard_dimensions_m": {
+        "doubles": [
+          23.77,
+          10.97
+        ],
+        "singles": [
+          23.77,
+          8.23
+        ],
+        "enclosure_typical": [
+          36.6,
+          18.3
+        ]
+      },
+      "marking_spec": {
+        "line_color": "FFFFFF",
+        "physical_width_cm": 5.0,
+        "plan_graphic_width_m": 0.14
+      },
+      "default_preset": "us_open_blue_green",
+      "presets": {
+        "us_open_blue_green": {
+          "name_cn": "美网经典蓝绿硬地（蓝内场+绿外场）",
+          "real_world_hex": {
+            "inner_court": "326BA8",
+            "outer_apron": "39865E",
+            "accent_zone": "326BA8",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "517CA3",
+            "outer_apron": "58896D",
+            "accent_zone": "517CA3",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "景观彩平辨识度最高的网球场固定配色，宝蓝有效赛区搭配森林绿外围缓冲区与纯白单双打线。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_2",
+            "p3_3",
+            "p4_1",
+            "p4_2",
+            "modern_park"
+          ]
+        },
+        "aus_open_dual_blue": {
+          "name_cn": "澳网经典双蓝硬地（深蓝内场+浅蓝外场）",
+          "real_world_hex": {
+            "inner_court": "295E9E",
+            "outer_apron": "4DA4DF",
+            "accent_zone": "295E9E",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "4C749E",
+            "outer_apron": "7CA8C9",
+            "accent_zone": "4C749E",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "深蓝有效区配亮天蓝缓冲外场，清新现代，常见于大型体育公园与滨水场地。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_3",
+            "p4_2",
+            "p4_3"
+          ]
+        },
+        "classic_double_green": {
+          "name_cn": "传统双绿硬地（深灰绿内场+草绿外场）",
+          "real_world_hex": {
+            "inner_court": "416B55",
+            "outer_apron": "65986D",
+            "accent_zone": "416B55",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "587A66",
+            "outer_apron": "7B9C7C",
+            "accent_zone": "587A66",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "双层绿调自然融入公园林地与高端住区，色彩克制柔和。",
+          "recommended_styles": [
+            "p1_1",
+            "p1_3",
+            "p2_1",
+            "p4_1"
+          ]
+        },
+        "roland_garros_clay": {
+          "name_cn": "法网红土球场（赤陶砖红）",
+          "real_world_hex": {
+            "inner_court": "C25D3B",
+            "outer_apron": "CF7554",
+            "accent_zone": "C25D3B",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "B86E54",
+            "outer_apron": "C78A72",
+            "accent_zone": "B86E54",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "暖赤陶红土内场配略浅红土缓冲区，在浓绿树阵中形成经典度假公园焦点。",
+          "recommended_styles": [
+            "p1_1",
+            "p2_2",
+            "p3_1",
+            "p3_2",
+            "modern_park"
+          ]
+        }
+      },
+      "reference_ids": [
+        "court-tennis-01",
+        "court-tennis-02",
+        "court-tennis-03",
+        "court-tennis-04",
+        "court-tennis-05"
+      ]
+    },
+    "badminton": {
+      "name_cn": "羽毛球场",
+      "aliases": [
+        "羽毛球",
+        "羽毛球场",
+        "badminton",
+        "badminton_doubles",
+        "badminton_singles"
+      ],
+      "standard_dimensions_m": {
+        "doubles": [
+          13.4,
+          6.1
+        ],
+        "singles": [
+          13.4,
+          5.18
+        ],
+        "runoff_min_m": 1.5
+      },
+      "marking_spec": {
+        "line_color": "FFFFFF",
+        "physical_width_cm": 4.0,
+        "plan_graphic_width_m": 0.14
+      },
+      "default_preset": "bwf_emerald_green",
+      "presets": {
+        "bwf_emerald_green": {
+          "name_cn": "经典羽联双绿（翡翠绿内场+深绿外围）",
+          "real_world_hex": {
+            "inner_court": "209673",
+            "outer_apron": "1E6F57",
+            "accent_zone": "209673",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "548A78",
+            "outer_apron": "467162",
+            "accent_zone": "548A78",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "翡翠蓝绿比赛面配深绿外围与纯白单双打线，与现有新城样图 548A78 完全衔接。",
+          "recommended_styles": [
+            "p1_3",
+            "p3_2",
+            "p4_1",
+            "modern_park"
+          ]
+        },
+        "green_terracotta_apron": {
+          "name_cn": "社区绿场配砖红围边",
+          "real_world_hex": {
+            "inner_court": "249B74",
+            "outer_apron": "B24A45",
+            "accent_zone": "249B74",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "528B77",
+            "outer_apron": "A9655E",
+            "accent_zone": "528B77",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "翡翠绿赛区外包砖红缓冲走道，在绿地中更容易与周边草坪区分边界。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_2",
+            "p3_3",
+            "p4_3",
+            "modern_park"
+          ]
+        },
+        "modern_ice_blue": {
+          "name_cn": "现代公园冰蓝/湖蓝双色",
+          "real_world_hex": {
+            "inner_court": "3B7CC4",
+            "outer_apron": "7DB2DE",
+            "accent_zone": "3B7CC4",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "5A86AD",
+            "outer_apron": "8EB0CC",
+            "accent_zone": "5A86AD",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "蓝调塑胶羽毛球场与绿地色相差大，林荫树群下依然清晰易读。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_1",
+            "p3_3",
+            "p4_2"
+          ]
+        }
+      },
+      "reference_ids": [
+        "court-badminton-01",
+        "court-badminton-02",
+        "court-badminton-03",
+        "court-badminton-04"
+      ]
+    },
+    "volleyball": {
+      "name_cn": "排球场",
+      "aliases": [
+        "排球",
+        "排球场",
+        "volleyball"
+      ],
+      "standard_dimensions_m": {
+        "court": [
+          18.0,
+          9.0
+        ],
+        "attack_zone_m": 3.0,
+        "runoff_min_m": 3.0
+      },
+      "marking_spec": {
+        "line_color": "FFFFFF",
+        "physical_width_cm": 5.0,
+        "plan_graphic_width_m": 0.14
+      },
+      "default_preset": "fivb_orange_blue",
+      "presets": {
+        "fivb_orange_blue": {
+          "name_cn": "FIVB国际经典蓝橙配色（橙内场+海蓝外围）",
+          "real_world_hex": {
+            "inner_court": "E0682A",
+            "outer_apron": "2086D6",
+            "accent_zone": "E88342",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "CC7E56",
+            "outer_apron": "548BB8",
+            "accent_zone": "D6946E",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "排球场标志性高辨识固定配色，暖橙内场配海蓝无障区，3米进攻区可用微深或微浅橙区分。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_2",
+            "p3_3",
+            "p4_3",
+            "modern_park"
+          ]
+        },
+        "dual_blue_slate": {
+          "name_cn": "现代三阶蓝灰配色",
+          "real_world_hex": {
+            "inner_court": "5B8CC4",
+            "outer_apron": "2C4870",
+            "accent_zone": "8EA6B8",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "6E91B5",
+            "outer_apron": "4A607D",
+            "accent_zone": "9BAEB8",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "深海蓝外围、灰蓝后场与中蓝进攻区，呈现低饱和现代运动风。",
+          "recommended_styles": [
+            "p1_3",
+            "p4_1",
+            "p4_2"
+          ]
+        },
+        "terracotta_sage_pu": {
+          "name_cn": "硅PU砖红内场配灰绿外围",
+          "real_world_hex": {
+            "inner_court": "B36A5E",
+            "outer_apron": "6E8A7C",
+            "accent_zone": "B36A5E",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "AD766B",
+            "outer_apron": "789184",
+            "accent_zone": "AD766B",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "沉稳低饱和砖红配灰绿，适合校园与社区公园。",
+          "recommended_styles": [
+            "p1_1",
+            "p4_1"
+          ]
+        }
+      },
+      "reference_ids": [
+        "court-volleyball-01",
+        "court-volleyball-02",
+        "court-volleyball-03",
+        "court-volleyball-04"
+      ]
+    },
+    "pickleball": {
+      "name_cn": "匹克球场",
+      "aliases": [
+        "匹克球",
+        "匹克球场",
+        "pickleball"
+      ],
+      "standard_dimensions_m": {
+        "court": [
+          13.4112,
+          6.096
+        ],
+        "nvz_kitchen_m": 2.1336,
+        "runoff_min_m": 2.4
+      },
+      "marking_spec": {
+        "line_color": "FFFFFF",
+        "physical_width_cm": 5.0,
+        "plan_graphic_width_m": 0.14
+      },
+      "default_preset": "three_zone_blue_green",
+      "presets": {
+        "three_zone_blue_green": {
+          "name_cn": "经典三区撞色（深蓝发球区+浅蓝厨房区+草绿外围）",
+          "real_world_hex": {
+            "inner_court": "2460A7",
+            "outer_apron": "3F8852",
+            "accent_zone": "64BCE8",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "4C76A3",
+            "outer_apron": "5F8E6A",
+            "accent_zone": "84B6CF",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "匹克球最核心的视觉特征是网前两侧 2.13m 非截击区（厨房区 Kitchen）单独分色，一眼区别于羽毛球场。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_2",
+            "p3_3",
+            "p4_3",
+            "modern_park"
+          ]
+        },
+        "blue_terracotta_kitchen": {
+          "name_cn": "潮流灰蓝配赤陶厨房区",
+          "real_world_hex": {
+            "inner_court": "4A759E",
+            "outer_apron": "688573",
+            "accent_zone": "C86A50",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "5E81A1",
+            "outer_apron": "789180",
+            "accent_zone": "BA7965",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "蓝灰主区配暖赤陶厨房区，适合精品社区与潮流城市更新公园。",
+          "recommended_styles": [
+            "p1_3",
+            "p3_1",
+            "p4_1"
+          ]
+        }
+      },
+      "reference_ids": [
+        "court-pickleball-01",
+        "court-pickleball-02"
+      ]
+    },
+    "football_futsal": {
+      "name_cn": "足球场 / 五人制足球场",
+      "aliases": [
+        "足球",
+        "足球场",
+        "五人制足球",
+        "五人制足球场",
+        "七人制足球场",
+        "futsal",
+        "football",
+        "soccer"
+      ],
+      "standard_dimensions_m": {
+        "futsal": [
+          40.0,
+          20.0
+        ],
+        "seven_a_side": [
+          60.0,
+          40.0
+        ],
+        "eleven_a_side": [
+          105.0,
+          68.0
+        ]
+      },
+      "marking_spec": {
+        "line_color": "FFFFFF",
+        "physical_width_cm": 10.0,
+        "plan_graphic_width_m": 0.18
+      },
+      "default_preset": "striped_turf_red_apron",
+      "presets": {
+        "striped_turf_red_apron": {
+          "name_cn": "经典双色条纹人造草坪+铁红外围",
+          "real_world_hex": {
+            "inner_court": "397D2E",
+            "outer_apron": "B55449",
+            "accent_zone": "589C42",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "5B8449",
+            "outer_apron": "AD6C62",
+            "accent_zone": "759B5D",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "深绿与浅绿按 4 至 6m 等宽横向交替形成剪草条纹，配合纯白标线和砖红外围缓冲跑道。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_2",
+            "p3_3",
+            "p4_3",
+            "modern_park"
+          ]
+        },
+        "striped_turf_slate_apron": {
+          "name_cn": "公园双绿条纹草坪+灰蓝外围",
+          "real_world_hex": {
+            "inner_court": "457C3A",
+            "outer_apron": "5C8496",
+            "accent_zone": "679B52",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "618552",
+            "outer_apron": "738E9B",
+            "accent_zone": "7C9E69",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "柔和草绿条纹配灰蓝或浅灰外框，适合滨水与生态主题公园。",
+          "recommended_styles": [
+            "p1_3",
+            "p4_1",
+            "p4_2"
+          ]
+        }
+      },
+      "reference_ids": [
+        "court-football-01",
+        "court-football-02",
+        "court-football-03"
+      ]
+    },
+    "table_tennis": {
+      "name_cn": "乒乓球场",
+      "aliases": [
+        "乒乓球",
+        "乒乓球场",
+        "乒乓球区",
+        "table_tennis",
+        "ping_pong"
+      ],
+      "standard_dimensions_m": {
+        "table": [
+          2.74,
+          1.525
+        ],
+        "single_unit_space": [
+          9.0,
+          5.0
+        ]
+      },
+      "marking_spec": {
+        "line_color": "FFFFFF",
+        "physical_width_cm": 2.0,
+        "plan_graphic_width_m": 0.08
+      },
+      "default_preset": "red_pu_blue_tables",
+      "presets": {
+        "red_pu_blue_tables": {
+          "name_cn": "铁红塑胶地坪+经典深蓝球台",
+          "real_world_hex": {
+            "inner_court": "A84B45",
+            "outer_apron": "B8B9B4",
+            "accent_zone": "2A5D9E",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "A86B63",
+            "outer_apron": "C0C1BC",
+            "accent_zone": "4872A1",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "地坪采用铁红或砖红塑胶，俯视球台以标准深蓝矩形台面加纯白边线和中线绘制，并叠加轻微实体投影。",
+          "recommended_styles": [
+            "p1_2",
+            "p3_2",
+            "p3_3",
+            "p4_3",
+            "modern_park"
+          ]
+        },
+        "gray_stone_blue_tables": {
+          "name_cn": "灰石/透水地坪+深蓝/墨绿球台",
+          "real_world_hex": {
+            "inner_court": "A5A8A3",
+            "outer_apron": "C2C4BE",
+            "accent_zone": "2E618F",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "AEB0AB",
+            "outer_apron": "C6C7C2",
+            "accent_zone": "4C7496",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "素雅灰调地坪衬托深蓝或墨绿乒乓球台，适合老龄友好与克制住区彩平。",
+          "recommended_styles": [
+            "p1_3",
+            "p2_1",
+            "p4_1"
+          ]
+        }
+      },
+      "reference_ids": [
+        "court-tabletennis-01",
+        "court-tabletennis-02"
+      ]
+    },
+    "gateball": {
+      "name_cn": "门球场",
+      "aliases": [
+        "门球",
+        "门球场",
+        "gateball"
+      ],
+      "standard_dimensions_m": {
+        "inner_field": [
+          20.0,
+          15.0
+        ],
+        "outer_free_zone_m": 1.0,
+        "total_typical": [
+          22.0,
+          17.0
+        ]
+      },
+      "marking_spec": {
+        "line_color": "FFFFFF",
+        "physical_width_cm": 5.0,
+        "plan_graphic_width_m": 0.14
+      },
+      "default_preset": "turf_green_red_border",
+      "presets": {
+        "turf_green_red_border": {
+          "name_cn": "标准草绿草坪+砖红外圈缓冲带",
+          "real_world_hex": {
+            "inner_court": "378F4A",
+            "outer_apron": "BF4A39",
+            "accent_zone": "2A6D3C",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "5C8E62",
+            "outer_apron": "B0685A",
+            "accent_zone": "4A7250",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "规范门球场固定涂装为均匀翠绿人造草赛区、清晰纯白限制线及 1m 宽砖红外围缓冲带。",
+          "recommended_styles": [
+            "p2_1",
+            "p3_2",
+            "p4_1",
+            "modern_park"
+          ]
+        },
+        "turf_green_stone_border": {
+          "name_cn": "草绿草坪+浅灰硬质外框（克制住区版）",
+          "real_world_hex": {
+            "inner_court": "458A52",
+            "outer_apron": "B5B7B0",
+            "accent_zone": "356B41",
+            "line_color": "FFFFFF"
+          },
+          "plan_harmonized_hex": {
+            "inner_court": "648C69",
+            "outer_apron": "BCBEB7",
+            "accent_zone": "517457",
+            "line_color": "FFFFFF"
+          },
+          "zoning_note": "保留草绿人造草场与纯白边线，外围缓冲采用浅灰透水石材，适合浅底低饱和方案。",
+          "recommended_styles": [
+            "p1_1",
+            "p1_3",
+            "p4_2"
+          ]
+        }
+      },
+      "reference_ids": [
+        "court-gateball-01",
+        "court-gateball-02",
+        "court-gateball-03"
+      ]
+    }
+  },
+  "greenways_and_jogging_tracks": {
+    "blue_track": {
+      "name_cn": "蓝色跑道（明确白色收边）",
+      "aliases": [
+        "蓝色跑道",
+        "蓝跑道",
+        "蓝色绿道",
+        "蓝色慢跑道",
+        "blue",
+        "blue_track"
+      ],
+      "default_variant": "lake_blue_standard",
+      "white_edging": {
+        "required": true,
+        "side_edge_color": "FFFFFF",
+        "side_edge_style": "continuous_double_solid",
+        "side_edge_physical_width_m": 0.12,
+        "side_edge_plan_width_by_scale_m": {
+          "100-200": 0.14,
+          "300-600": 0.18,
+          "600-1000": 0.24,
+          "1000-2000": 0.34
+        },
+        "side_edge_inset_m": 0.1,
+        "outer_curb_optional_hex": "D2D4CE",
+        "center_divider": {
+          "enabled_when_width_m_gte": 2.4,
+          "color": "FFFFFF",
+          "style": "dashed",
+          "width_m": 0.1,
+          "dash_m": 2.0,
+          "gap_m": 2.0,
+          "opacity": 0.9
+        },
+        "pictograms": {
+          "color": "FFFFFF",
+          "opacity": 0.9,
+          "items": [
+            "距离里程标(100M/500M)",
+            "慢跑/骑行地标图标",
+            "方向箭头"
+          ]
+        },
+        "rendering_note": "所有绿道与慢跑道均须在彩色面层两侧拉出连续、清晰的纯白(#FFFFFF)实线收边，彩色铺面贴图保持低反差细颗粒（如 MAT-0347 或 MAT-0351）以保证白线锐利可读。"
+      },
+      "variants": {
+        "lake_blue_standard": {
+          "name_cn": "活力湖蓝跑道（公园/滨水高频）",
+          "real_world_hex": "2E88C7",
+          "plan_harmonized_hex": "5A8FB3",
+          "material_basis": "蓝色透水沥青 / EPDM塑胶 / 蓝色艺术混凝土",
+          "recommended_styles": [
+            "p3_2",
+            "p4_2",
+            "p4_3",
+            "modern_park"
+          ]
+        },
+        "deep_sea_blue": {
+          "name_cn": "沉稳海蓝绿道（林荫/湿地）",
+          "real_world_hex": "2A5E94",
+          "plan_harmonized_hex": "4D7296",
+          "material_basis": "深海蓝彩色透水沥青",
+          "recommended_styles": [
+            "p1_2",
+            "p3_2",
+            "p3_3",
+            "dark_nightscape",
+            "modern_park"
+          ]
+        },
+        "haze_slate_blue": {
+          "name_cn": "雾霾灰蓝慢跑道（低饱和住区）",
+          "real_world_hex": "5B82A3",
+          "plan_harmonized_hex": "7491A8",
+          "material_basis": "低饱和灰蓝细颗粒塑胶或彩色沥青",
+          "recommended_styles": [
+            "p1_1",
+            "p1_3",
+            "p4_1"
+          ]
+        }
+      },
+      "reference_ids": [
+        "track-blue-01",
+        "track-blue-02",
+        "track-blue-03",
+        "track-blue-04",
+        "track-blue-05"
+      ]
+    },
+    "purple_track": {
+      "name_cn": "紫色跑道（明确白色收边）",
+      "aliases": [
+        "紫色跑道",
+        "紫跑道",
+        "紫色绿道",
+        "紫色慢跑道",
+        "巴黎紫跑道",
+        "purple",
+        "purple_track",
+        "violet_track"
+      ],
+      "default_variant": "paris_lavender",
+      "white_edging": {
+        "required": true,
+        "side_edge_color": "FFFFFF",
+        "side_edge_style": "continuous_double_solid",
+        "side_edge_physical_width_m": 0.12,
+        "side_edge_plan_width_by_scale_m": {
+          "100-200": 0.14,
+          "300-600": 0.18,
+          "600-1000": 0.24,
+          "1000-2000": 0.34
+        },
+        "side_edge_inset_m": 0.1,
+        "outer_curb_optional_hex": "D2D4CE",
+        "center_divider": {
+          "enabled_when_width_m_gte": 2.4,
+          "color": "FFFFFF",
+          "style": "dashed",
+          "width_m": 0.1,
+          "dash_m": 2.0,
+          "gap_m": 2.0,
+          "opacity": 0.9
+        },
+        "pictograms": {
+          "color": "FFFFFF",
+          "opacity": 0.9,
+          "items": [
+            "距离里程标(100M/500M)",
+            "慢跑/骑行地标图标",
+            "方向箭头"
+          ]
+        },
+        "rendering_note": "所有绿道与慢跑道均须在彩色面层两侧拉出连续、清晰的纯白(#FFFFFF)实线收边，彩色铺面贴图保持低反差细颗粒（如 MAT-0347 或 MAT-0351）以保证白线锐利可读。"
+      },
+      "variants": {
+        "paris_lavender": {
+          "name_cn": "巴黎奥运薰衣草紫跑道（明亮时尚）",
+          "real_world_hex": "8473BD",
+          "plan_harmonized_hex": "8B7FA8",
+          "material_basis": "薰衣草紫预制塑胶 / EPDM慢跑面层",
+          "recommended_styles": [
+            "p1_2",
+            "p3_1",
+            "p3_2",
+            "p3_3",
+            "p4_3",
+            "modern_park"
+          ]
+        },
+        "plum_violet_greenway": {
+          "name_cn": "深梅紫生态绿道（林下耐看）",
+          "real_world_hex": "6B466C",
+          "plan_harmonized_hex": "785B78",
+          "material_basis": "深紫色彩色沥青 / 透水混凝土",
+          "recommended_styles": [
+            "p2_2",
+            "p3_2",
+            "dark_nightscape",
+            "modern_park"
+          ]
+        },
+        "morandi_gray_purple": {
+          "name_cn": "莫兰迪灰紫绿道（克制滨江/住区）",
+          "real_world_hex": "7C6E8A",
+          "plan_harmonized_hex": "8A8094",
+          "material_basis": "灰紫彩色沥青（参考广州紫泥堂环岛绿道）",
+          "recommended_styles": [
+            "p1_1",
+            "p1_3",
+            "p4_1"
+          ]
+        }
+      },
+      "reference_ids": [
+        "track-purple-01",
+        "track-purple-02",
+        "track-purple-03",
+        "track-purple-04",
+        "track-purple-05"
+      ]
+    },
+    "red_track": {
+      "name_cn": "红色跑道（明确白色收边）",
+      "aliases": [
+        "红色跑道",
+        "红跑道",
+        "红色绿道",
+        "红色慢跑道",
+        "砖红跑道",
+        "red",
+        "red_track"
+      ],
+      "default_variant": "classic_iron_red",
+      "white_edging": {
+        "required": true,
+        "side_edge_color": "FFFFFF",
+        "side_edge_style": "continuous_double_solid",
+        "side_edge_physical_width_m": 0.12,
+        "side_edge_plan_width_by_scale_m": {
+          "100-200": 0.14,
+          "300-600": 0.18,
+          "600-1000": 0.24,
+          "1000-2000": 0.34
+        },
+        "side_edge_inset_m": 0.1,
+        "outer_curb_optional_hex": "D2D4CE",
+        "center_divider": {
+          "enabled_when_width_m_gte": 2.4,
+          "color": "FFFFFF",
+          "style": "dashed",
+          "width_m": 0.1,
+          "dash_m": 2.0,
+          "gap_m": 2.0,
+          "opacity": 0.9
+        },
+        "pictograms": {
+          "color": "FFFFFF",
+          "opacity": 0.9,
+          "items": [
+            "距离里程标(100M/500M)",
+            "慢跑/骑行地标图标",
+            "方向箭头"
+          ]
+        },
+        "rendering_note": "所有绿道与慢跑道均须在彩色面层两侧拉出连续、清晰的纯白(#FFFFFF)实线收边，彩色铺面贴图保持低反差细颗粒（如 MAT-0347 或 MAT-0351）以保证白线锐利可读。"
+      },
+      "variants": {
+        "classic_iron_red": {
+          "name_cn": "经典铁红/砖红慢跑道（最通用）",
+          "real_world_hex": "B54A41",
+          "plan_harmonized_hex": "B06A5E",
+          "material_basis": "铁红塑胶EPDM / 红色彩色沥青",
+          "recommended_styles": [
+            "p2_1",
+            "p3_2",
+            "p4_1",
+            "modern_park"
+          ]
+        },
+        "coral_vibrant_red": {
+          "name_cn": "活力珊瑚红跑道环（运动公园）",
+          "real_world_hex": "D14E3E",
+          "plan_harmonized_hex": "C26B5C",
+          "material_basis": "高明度暖红塑胶跑道",
+          "recommended_styles": [
+            "p1_2",
+            "p3_1",
+            "p3_3",
+            "p4_3"
+          ]
+        },
+        "ochre_terracotta_red": {
+          "name_cn": "生态赭红/陶土红绿道（低饱和自然）",
+          "real_world_hex": "A86855",
+          "plan_harmonized_hex": "B58470",
+          "material_basis": "暖陶土色透水沥青（衔接现有新城环路色带）",
+          "recommended_styles": [
+            "p1_1",
+            "p1_3",
+            "p2_2"
+          ]
+        }
+      },
+      "reference_ids": [
+        "track-red-01",
+        "track-red-02",
+        "track-red-03",
+        "track-red-04",
+        "track-red-05",
+        "track-red-06"
+      ]
+    },
+    "gray_track": {
+      "name_cn": "灰色跑道（明确白色收边）",
+      "aliases": [
+        "灰色跑道",
+        "灰跑道",
+        "灰色绿道",
+        "灰色慢跑道",
+        "沥青绿道",
+        "黑灰绿道",
+        "gray",
+        "grey",
+        "gray_track"
+      ],
+      "default_variant": "charcoal_asphalt",
+      "white_edging": {
+        "required": true,
+        "side_edge_color": "FFFFFF",
+        "side_edge_style": "continuous_double_solid",
+        "side_edge_physical_width_m": 0.12,
+        "side_edge_plan_width_by_scale_m": {
+          "100-200": 0.14,
+          "300-600": 0.18,
+          "600-1000": 0.24,
+          "1000-2000": 0.34
+        },
+        "side_edge_inset_m": 0.1,
+        "outer_curb_optional_hex": "D2D4CE",
+        "center_divider": {
+          "enabled_when_width_m_gte": 2.4,
+          "color": "FFFFFF",
+          "style": "dashed",
+          "width_m": 0.1,
+          "dash_m": 2.0,
+          "gap_m": 2.0,
+          "opacity": 0.9
+        },
+        "pictograms": {
+          "color": "FFFFFF",
+          "opacity": 0.9,
+          "items": [
+            "距离里程标(100M/500M)",
+            "慢跑/骑行地标图标",
+            "方向箭头"
+          ]
+        },
+        "rendering_note": "所有绿道与慢跑道均须在彩色面层两侧拉出连续、清晰的纯白(#FFFFFF)实线收边，彩色铺面贴图保持低反差细颗粒（如 MAT-0347 或 MAT-0351）以保证白线锐利可读。"
+      },
+      "variants": {
+        "charcoal_asphalt": {
+          "name_cn": "深炭灰沥青绿道（白边反差最强）",
+          "real_world_hex": "4B5156",
+          "plan_harmonized_hex": "63686B",
+          "material_basis": "细粒深炭灰沥青混凝土配双侧高亮白实线收边",
+          "recommended_styles": [
+            "p1_2",
+            "p3_2",
+            "p3_3",
+            "p4_2",
+            "modern_park"
+          ]
+        },
+        "mid_gray_permeable": {
+          "name_cn": "中灰透水沥青慢跑道（通用现代）",
+          "real_world_hex": "6D7276",
+          "plan_harmonized_hex": "7E8385",
+          "material_basis": "中灰透水沥青配白色双边实线与白色里程标",
+          "recommended_styles": [
+            "p1_3",
+            "p4_1",
+            "p4_2"
+          ]
+        },
+        "warm_light_gray": {
+          "name_cn": "浅暖灰生态慢行绿道",
+          "real_world_hex": "969893",
+          "plan_harmonized_hex": "A1A29D",
+          "material_basis": "浅灰细骨料沥青或透水砼配加粗纯白双侧收边与路缘石",
+          "recommended_styles": [
+            "p1_1",
+            "p1_3",
+            "p2_1"
+          ]
+        }
+      },
+      "reference_ids": [
+        "track-gray-01",
+        "track-gray-02",
+        "track-gray-03",
+        "track-gray-04",
+        "track-gray-05"
+      ]
+    },
+    "dual_lane_track": {
+      "name_cn": "双色分流绿道（慢跑+骑行并行，白色收边）",
+      "aliases": [
+        "双色分流",
+        "双色分流绿道",
+        "双色绿道",
+        "双色跑道",
+        "人车分流绿道",
+        "dual_lane",
+        "dual_lane_track"
+      ],
+      "default_variant": "blue_gray_split",
+      "white_edging": {
+        "required": true,
+        "side_edge_color": "FFFFFF",
+        "side_edge_style": "triple_white_lines_outer_and_divider",
+        "side_edge_physical_width_m": 0.12,
+        "side_edge_plan_width_by_scale_m": {
+          "100-200": 0.14,
+          "300-600": 0.18,
+          "600-1000": 0.24,
+          "1000-2000": 0.34
+        },
+        "side_edge_inset_m": 0.1,
+        "outer_curb_optional_hex": "D2D4CE",
+        "center_divider": {
+          "enabled_when_width_m_gte": 2.4,
+          "color": "FFFFFF",
+          "style": "dashed",
+          "width_m": 0.1,
+          "dash_m": 2.0,
+          "gap_m": 2.0,
+          "opacity": 0.9
+        },
+        "pictograms": {
+          "color": "FFFFFF",
+          "opacity": 0.9,
+          "items": [
+            "距离里程标(100M/500M)",
+            "慢跑/骑行地标图标",
+            "方向箭头"
+          ]
+        },
+        "rendering_note": "所有绿道与慢跑道均须在彩色面层两侧拉出连续、清晰的纯白(#FFFFFF)实线收边，彩色铺面贴图保持低反差细颗粒（如 MAT-0347 或 MAT-0351）以保证白线锐利可读。"
+      },
+      "variants": {
+        "blue_gray_split": {
+          "name_cn": "湖蓝骑行道 + 深灰步行道",
+          "real_world_hex": "2E88C7",
+          "secondary_real_world_hex": "5C6368",
+          "plan_harmonized_hex": "5A8FB3",
+          "secondary_plan_harmonized_hex": "757A7D",
+          "material_basis": "蓝色彩色沥青并行灰沥青，外边与中缝均设纯白实线收边",
+          "recommended_styles": [
+            "p1_2",
+            "p3_3",
+            "p4_2"
+          ]
+        },
+        "red_blue_split": {
+          "name_cn": "砖红慢跑道 + 海蓝骑行道",
+          "real_world_hex": "B54A41",
+          "secondary_real_world_hex": "2E7BBF",
+          "plan_harmonized_hex": "B06A5E",
+          "secondary_plan_harmonized_hex": "5A8BB0",
+          "material_basis": "红蓝双色塑胶或透水沥青并行，外侧与中缝全线白线收边",
+          "recommended_styles": [
+            "p3_2",
+            "p4_3",
+            "modern_park"
+          ]
+        }
+      },
+      "reference_ids": [
+        "track-dual-01",
+        "track-dual-02"
+      ]
+    }
+  },
+  "reference_images": [
+    {
+      "id": "court-bball-01",
+      "domain": "sports_courts",
+      "category": "basketball",
+      "subcategory": "red_green_classic",
+      "view_type": "bird_eye",
+      "title": "经典红绿撞色硅PU室外篮球场",
+      "observed_features": "草绿比赛主区配铁红缓冲区、三秒区与中圈，纯白5cm标准标线边界清晰。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/01-篮球场/court-bball-01.jpg",
+      "image_sha256": "77e55bfa2b0dbfce022ff03a35d24d8a63dac04afe08a8a25a3138d549faad14",
+      "dimensions_px": [
+        800,
+        672
+      ],
+      "source_url": "https://b2b-web-memb-plat.bj.bcebos.com/1709399371599332023.jpg",
+      "source_page": "https://b2b-web-memb-plat.bj.bcebos.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-bball-02",
+      "domain": "sports_courts",
+      "category": "basketball",
+      "subcategory": "dual_blue_gold_key",
+      "view_type": "aerial_top_down",
+      "title": "北京密云奥林匹克公园双蓝配黄三秒区篮球场航拍",
+      "observed_features": "宝蓝内场配天蓝外围缓冲带，明黄三秒区与中圈锚定视觉焦点，纯白标线清晰，顶部衔接白色收边红色跑道。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/01-篮球场/court-bball-02.jpg",
+      "image_sha256": "914d0898e1e8d495769a530e6f95b0504eb0ff92c0c6fa2e65b51861299f6fab",
+      "dimensions_px": [
+        700,
+        428
+      ],
+      "source_url": "https://tyj.beijing.gov.cn/bjsports/gzdt84/qxdt/543466950/2024112609265645048.jpg",
+      "source_page": "https://tyj.beijing.gov.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-bball-03",
+      "domain": "sports_courts",
+      "category": "basketball",
+      "subcategory": "modern_ice_blue",
+      "view_type": "eye_level",
+      "title": "鄂尔多斯智慧体育公园低饱和双蓝篮球场（PLAT ASIA）",
+      "observed_features": "灰蓝外围配雾蓝/浅蓝活动区与圆环图形，色调克制，融入周边林荫绿地。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/01-篮球场/court-bball-03.jpg",
+      "image_sha256": "8c44966e8d3b1ba56f9108bd5d35756f40539741411c03f5574def65c1249897",
+      "dimensions_px": [
+        2000,
+        1334
+      ],
+      "source_url": "https://i.mooool.com/img/2024/02/01-6-fsp.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/ordos-smart-sports-park-by-plat-asia.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-bball-04",
+      "domain": "sports_courts",
+      "category": "basketball",
+      "subcategory": "modern_warm_yellow_gray",
+      "view_type": "bird_eye",
+      "title": "宜昌发展大道篮球公园暖黄灰主题球场（HID）",
+      "observed_features": "中灰硬质底面配低饱和暖黄与浅灰分区圆场，适合城市更新与现代活力公园主题。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/01-篮球场/court-bball-04.jpg",
+      "image_sha256": "d9020d3dd927a5ab65c20425655c857fad441575a1bc25ceb7d86a4d97da9074",
+      "dimensions_px": [
+        1160,
+        773
+      ],
+      "source_url": "https://i.mooool.com/img/2024/06/01-23-vnn.jpg?x-oss-process=style%2Flarge",
+      "source_page": "https://mooool.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-bball-05",
+      "domain": "sports_courts",
+      "category": "basketball",
+      "subcategory": "blue_green_combo",
+      "view_type": "eye_level",
+      "title": "蓝绿分区室外复合篮球与羽毛球场",
+      "observed_features": "宝蓝外围底色承托深翠绿内场，白线清晰区隔多球种区域。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/01-篮球场/court-bball-05.jpg",
+      "image_sha256": "d9594266e9527a4e5a099eea9072fc498bb8715d4b84b71fd6dec8c0c35f237c",
+      "dimensions_px": [
+        800,
+        800
+      ],
+      "source_url": "https://b2b-web-memb-plat.bj.bcebos.com/1709399371694093729.jpg",
+      "source_page": "https://b2b-web-memb-plat.bj.bcebos.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-tennis-01",
+      "domain": "sports_courts",
+      "category": "tennis",
+      "subcategory": "us_open_blue_green",
+      "view_type": "bird_eye",
+      "title": "美网经典蓝内场配绿外场标准硬地网球场",
+      "observed_features": "最经典硬地网球场配色，宝蓝有效赛区与翡翠绿缓冲区高辨识度分色，纯白单双打线清晰利落。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/02-网球场/court-tennis-01.jpg",
+      "image_sha256": "38fafc76a0007fc41252aba22bb9a3365dd94fc6fb11152202550ecbc8e1c8ef",
+      "dimensions_px": [
+        2048,
+        1366
+      ],
+      "source_url": "https://n.sinaimg.cn/sinakd10111/214/w2048h1366/20220610/f583-8ea00cb7a8f336f9cf1c689354d3f16e.jpg",
+      "source_page": "https://news.sina.com.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-tennis-02",
+      "domain": "sports_courts",
+      "category": "tennis",
+      "subcategory": "aus_open_dual_blue",
+      "view_type": "bird_eye",
+      "title": "澳网经典深蓝内场配浅蓝外场硬地网球场",
+      "observed_features": "深海蓝赛区配明亮天蓝缓冲区，同色系明度拉开，白色球场标线辨识度高。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/02-网球场/court-tennis-02.jpg",
+      "image_sha256": "9b5b31f1acb4a89657973088a17a239de50fd9b0c0c71ba7f3bebabeec88fa66",
+      "dimensions_px": [
+        1920,
+        1080
+      ],
+      "source_url": "https://n.sinaimg.cn/sinakd10113/600/w1920h1080/20230125/5a58-a552c15cde9d8d0b50ae83a5357737d2.jpg",
+      "source_page": "https://news.sina.com.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-tennis-03",
+      "domain": "sports_courts",
+      "category": "tennis",
+      "subcategory": "aus_open_dual_blue",
+      "view_type": "aerial_top_down",
+      "title": "垂直俯视双蓝配色硬地网球场",
+      "observed_features": "近垂直俯拍视角直观展示双蓝内外场面积比例与纯白单双打标线排版。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/02-网球场/court-tennis-03.jpg",
+      "image_sha256": "2e1a46c7c0c6131334fc6dbb26ef98eede59f5b8a33176ccf5c43d944f5de947",
+      "dimensions_px": [
+        1080,
+        1413
+      ],
+      "source_url": "https://am.zdmimg.com/202506/03/683eb83ca99d18085.jpg_e1080.jpg",
+      "source_page": "https://post.smzdm.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-tennis-04",
+      "domain": "sports_courts",
+      "category": "tennis",
+      "subcategory": "classic_double_green",
+      "view_type": "bird_eye",
+      "title": "传统双绿硬地网球场（深灰绿内场配浅草绿外场）",
+      "observed_features": "沉稳深灰绿比赛区搭配柔和草绿外围，低饱和且与公园绿地自然协调，适合住宅与生态公园彩平。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/02-网球场/court-tennis-04.jpg",
+      "image_sha256": "87b6b9af33a42b4ea07bcfe5aa1a4d39bf5a9267a98f96ab5ea1d4f1228ff5dd",
+      "dimensions_px": [
+        1920,
+        1440
+      ],
+      "source_url": "https://www.roadmarkingservices.co.uk/wp-content/uploads/2021/04/Dark-Green-Inner-Light-green-outer.jpeg",
+      "source_page": "https://www.roadmarkingservices.co.uk/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-tennis-05",
+      "domain": "sports_courts",
+      "category": "tennis",
+      "subcategory": "roland_garros_clay",
+      "view_type": "aerial_top_down",
+      "title": "法网红土网球场正俯瞰航拍",
+      "observed_features": "经典赤陶砖红土场地嵌入浓绿树阵与灰白硬质广场中，红绿对比鲜明，纯白标线锐利可读。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/02-网球场/court-tennis-05.jpg",
+      "image_sha256": "949f66bf093984735d670c3b827493a0daa9e07fa8da8abaadc004c9656bd2e8",
+      "dimensions_px": [
+        1922,
+        835
+      ],
+      "source_url": "https://www.uphos.com.cn/upload/0d/eff33499de03830c5651b892dcce1e.webp",
+      "source_page": "https://www.uphos.com.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-badminton-01",
+      "domain": "sports_courts",
+      "category": "badminton",
+      "subcategory": "bwf_emerald_green",
+      "view_type": "bird_eye",
+      "title": "羽联经典翠绿配深绿外围羽毛球场",
+      "observed_features": "标准翡翠绿赛区配略深墨绿外围与纯白4cm单双打线，视觉识别度最高。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/03-羽毛球场/court-badminton-01.jpg",
+      "image_sha256": "574e77329c00c147966c7555524a3978531796236a8a51e040361ab369cf0c4d",
+      "dimensions_px": [
+        600,
+        400
+      ],
+      "source_url": "http://www.ascec.cn/uploads/20220124/e2432b137a8e2695abd08efcd99c9400.jpg",
+      "source_page": "http://www.ascec.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-badminton-02",
+      "domain": "sports_courts",
+      "category": "badminton",
+      "subcategory": "green_terracotta_apron",
+      "view_type": "eye_level",
+      "title": "室外翠绿内场配砖红缓冲区羽毛球场",
+      "observed_features": "鲜明翠绿塑胶比赛区搭配砖红收边缓冲带与白色双打标线，常见于社区公园室外球场。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/03-羽毛球场/court-badminton-02.jpg",
+      "image_sha256": "e5435b232a1e21abab358f9a20dc2a9a65193cc554d6ebfb64736b0505d9de09",
+      "dimensions_px": [
+        800,
+        533
+      ],
+      "source_url": "https://www.hzblty.com/attached/image/20201221/20201221135118_86350.jpg",
+      "source_page": "https://www.hzblty.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-badminton-03",
+      "domain": "sports_courts",
+      "category": "badminton",
+      "subcategory": "modern_sky_blue_park",
+      "view_type": "aerial_top_down",
+      "title": "鄂尔多斯智慧体育公园林荫蓝调羽毛球场（PLAT ASIA）",
+      "observed_features": "现代运动公园低饱和冰蓝内场配雾霾蓝外围，白色标线与树阵阴影层次清楚。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/03-羽毛球场/court-badminton-03.jpg",
+      "image_sha256": "1b33b4512284492430ac27f345a7bda8acaafee77421c127077b823d461e72ff",
+      "dimensions_px": [
+        2000,
+        1500
+      ],
+      "source_url": "https://i.mooool.com/img/2024/02/01-10-pkv.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/ordos-smart-sports-park-by-plat-asia.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-badminton-04",
+      "domain": "sports_courts",
+      "category": "badminton",
+      "subcategory": "cobalt_blue_forest_green",
+      "view_type": "bird_eye",
+      "title": "小区室外EPDM宝蓝配深绿羽毛球场",
+      "observed_features": "宝蓝赛区配深绿围边与白色标线，适合住宅区与综合运动场。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/03-羽毛球场/court-badminton-04.jpg",
+      "image_sha256": "67d3a7f1c6fc1a25f8806367c78865bab3a18541e0431b2178eb114c75f91cbf",
+      "dimensions_px": [
+        909,
+        1920
+      ],
+      "source_url": "https://p0.itc.cn/images01/20200516/f401507a69884309ae422b291dca19f6.jpeg",
+      "source_page": "https://www.sohu.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-volleyball-01",
+      "domain": "sports_courts",
+      "category": "volleyball",
+      "subcategory": "fivb_orange_blue",
+      "view_type": "bird_eye",
+      "title": "国际经典橙色内场配海蓝外围室外排球场",
+      "observed_features": "FIVB 标准暖橙/珊瑚橙比赛区搭配明亮天蓝/海蓝无障缓冲区，纯白5cm边线及3米进攻线分明。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/04-排球场/court-volleyball-01.jpg",
+      "image_sha256": "6ba9ad8dca58a0bf50de29782ced2d169f50cb9a9ffe8271aefd09a13e8e5023",
+      "dimensions_px": [
+        768,
+        520
+      ],
+      "source_url": "https://vmkonsport.com/wp-content/uploads/2024/08/image-10-6-768x520.jpg",
+      "source_page": "https://vmkonsport.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-volleyball-02",
+      "domain": "sports_courts",
+      "category": "volleyball",
+      "subcategory": "dual_blue_slate",
+      "view_type": "aerial_top_down",
+      "title": "正俯瞰深蓝外框配冰蓝与宝蓝分区排球场",
+      "observed_features": "高空正拍清晰呈现三层蓝灰冷色阶（深海蓝外围、浅灰蓝赛区与宝蓝核心区）及白色标线。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/04-排球场/court-volleyball-02.jpg",
+      "image_sha256": "d5e747ef3aee7a1cc9634ddae1a32ff2f2c36c475215212b89e69cb083b2df70",
+      "dimensions_px": [
+        2560,
+        1920
+      ],
+      "source_url": "https://www.austincourts.com/wp-content/uploads/acf-sca___-21-scaled.jpg",
+      "source_page": "https://www.austincourts.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-volleyball-03",
+      "domain": "sports_courts",
+      "category": "volleyball",
+      "subcategory": "terracotta_sage_pu",
+      "view_type": "eye_level",
+      "title": "室外硅PU砖红配灰绿排球场",
+      "observed_features": "沉稳砖红内场配低饱和灰绿外场及纯白标线，贴合公园与学校运动场日常配色。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/04-排球场/court-volleyball-03.jpg",
+      "image_sha256": "1bb7ce3dabc91f092a63d3c8263264d10ae5824230541e9c3f65724fed24e273",
+      "dimensions_px": [
+        720,
+        540
+      ],
+      "source_url": "http://www.wangqiuchang.cn/uploads/allimg/161126/195920GP-0.jpg",
+      "source_page": "http://www.wangqiuchang.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-volleyball-04",
+      "domain": "sports_courts",
+      "category": "volleyball",
+      "subcategory": "modern_dual_blue",
+      "view_type": "eye_level",
+      "title": "现代双蓝拼装室外排球场",
+      "observed_features": "浅蓝与灰蓝组合搭配纯白标线，整体清透低噪。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/04-排球场/court-volleyball-04.jpg",
+      "image_sha256": "cdcdea205736e07a205e284c0cac3c111a8a9c1a89b990a42035e3facc30b650",
+      "dimensions_px": [
+        1920,
+        800
+      ],
+      "source_url": "https://www.snapsports.com/wp-content/uploads/2022/03/res-vball-gallery-1.webp",
+      "source_page": "https://www.snapsports.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-pickleball-01",
+      "domain": "sports_courts",
+      "category": "pickleball",
+      "subcategory": "three_zone_blue_green",
+      "view_type": "aerial_top_down",
+      "title": "四联标准匹克球场三区撞色航拍",
+      "observed_features": "典型匹克球三区配色，深宝蓝发球区配浅冰蓝非截击区（厨房区NVZ）与草绿缓冲区，纯白标线清晰。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/05-匹克球场/court-pickleball-01.jpg",
+      "image_sha256": "edb168c8aad99da4257bab03e9e668c2c0dd0084109b1ecb40f804dc55bcbd44",
+      "dimensions_px": [
+        1300,
+        733
+      ],
+      "source_url": "https://ferandelltenniscourts.com/wp-content/uploads/PC-015.jpg",
+      "source_page": "https://ferandelltenniscourts.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-pickleball-02",
+      "domain": "sports_courts",
+      "category": "pickleball",
+      "subcategory": "blue_inner_slate_green",
+      "view_type": "bird_eye",
+      "title": "室外宝蓝内场配灰绿外围匹克球场",
+      "observed_features": "明快宝蓝比赛区配低饱和灰绿外围铺面与纯白标线，边缘干净利落。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/05-匹克球场/court-pickleball-02.jpg",
+      "image_sha256": "0f9becb44c4ffe7f92d2b13895e1351bdab800e95ee79eabd5bec27a47a0d21b",
+      "dimensions_px": [
+        2560,
+        1920
+      ],
+      "source_url": "https://lonestaraz.com/wp-content/uploads/2023/03/green-and-blue-pickleball-court.jpg",
+      "source_page": "https://lonestaraz.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-football-01",
+      "domain": "sports_courts",
+      "category": "football_futsal",
+      "subcategory": "striped_turf_red_apron",
+      "view_type": "aerial_top_down",
+      "title": "双色条纹人造草坪足球场配红色外围跑道航拍",
+      "observed_features": "正俯瞰呈现经典深浅双绿交替剪草条纹、纯白禁区与中圈标线及外侧铁红缓冲跑道。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/06-足球场与五人制/court-football-01.jpg",
+      "image_sha256": "ce67906c1d941da568b43f4999619cfaf6ee3b31c1284bd2d7190592cc07801e",
+      "dimensions_px": [
+        1000,
+        564
+      ],
+      "source_url": "https://www.dorelom.cn/static/upload/image/20220611/1654914458710561.jpg",
+      "source_page": "https://www.dorelom.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-football-02",
+      "domain": "sports_courts",
+      "category": "football_futsal",
+      "subcategory": "futsal_striped_green_blue",
+      "view_type": "bird_eye",
+      "title": "五人制双色草坪足球场配蓝绿外框",
+      "observed_features": "明快双色绿条纹人造草皮配清晰白线，外侧衔接蓝绿色塑胶缓冲带。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/06-足球场与五人制/court-football-02.jpg",
+      "image_sha256": "ffc513c87aedc10d5872987e2dee0d327a4161a363a1e43c71ce5bfe399f332d",
+      "dimensions_px": [
+        800,
+        532
+      ],
+      "source_url": "https://www.ascec.cn/uploads/20220415/5234e9589b175e96b436782043573f26.jpg",
+      "source_page": "https://www.ascec.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-football-03",
+      "domain": "sports_courts",
+      "category": "football_futsal",
+      "subcategory": "park_natural_turf",
+      "view_type": "eye_level",
+      "title": "鄂尔多斯智慧体育公园林荫人造草足球场（PLAT ASIA）",
+      "observed_features": "偏自然暖橄榄绿调的人造草坪配纯白标线，与公园乔木林带柔和融合。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/06-足球场与五人制/court-football-03.jpg",
+      "image_sha256": "fd32800625315847b47849a9b24a034eb7af7281a10ff2f2af0ca61d82e8e88d",
+      "dimensions_px": [
+        2000,
+        1334
+      ],
+      "source_url": "https://i.mooool.com/img/2024/02/01-9-1-iuw.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/ordos-smart-sports-park-by-plat-asia.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-tabletennis-01",
+      "domain": "sports_courts",
+      "category": "table_tennis",
+      "subcategory": "red_pu_blue_tables",
+      "view_type": "eye_level",
+      "title": "室外铁红硅PU地坪配经典蓝色乒乓球台阵列",
+      "observed_features": "铁红塑胶地坪与深蓝球台形成经典冷暖对比，俯视中以深蓝矩形台面加纯白边线和中线表达球台。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/07-乒乓球场/court-tabletennis-01.jpg",
+      "image_sha256": "6a79227a6c88754cc61e8b2684a701a90a732233c1ca979ad1755df3fb46bfdd",
+      "dimensions_px": [
+        1024,
+        768
+      ],
+      "source_url": "https://tksp.tskjxy.edu.cn/__local/6/35/FB/B7C1712DB4ECEA419042A421E25_37FDA878_1E8B6.jpg",
+      "source_page": "https://tksp.tskjxy.edu.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-tabletennis-02",
+      "domain": "sports_courts",
+      "category": "table_tennis",
+      "subcategory": "gray_paving_blue_tables",
+      "view_type": "eye_level",
+      "title": "社区林荫石材地坪配蓝色室外乒乓球台",
+      "observed_features": "中性灰石/透水铺装承托深蓝球台及纯白台面标线，适合住宅与口袋公园乒乓球区。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/07-乒乓球场/court-tabletennis-02.jpg",
+      "image_sha256": "1f1bcba2cda451bad55584615c4dda12dbac836ae5e73be40aec8a620fb0fb64",
+      "dimensions_px": [
+        960,
+        720
+      ],
+      "source_url": "http://www.sports147.com/uploadfile/2015/0828/20150828034833621.jpg",
+      "source_page": "http://www.sports147.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-gateball-01",
+      "domain": "sports_courts",
+      "category": "gateball",
+      "subcategory": "turf_green_red_border",
+      "view_type": "bird_eye",
+      "title": "标准人造草坪门球场（草绿内场配砖红通道）",
+      "observed_features": "规范门球场色带由翡翠绿人造草比赛区、纯白边线、外圈砖红缓冲通道与深绿外框组成。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/08-门球场/court-gateball-01.jpg",
+      "image_sha256": "1e96158ca54ff44327ddac7b9441f6b4c0d883bc97eb914db1c74806257b41e3",
+      "dimensions_px": [
+        1600,
+        900
+      ],
+      "source_url": "http://www.ldcaoping.com/upload/ckimg/images/201908301705405289.jpg",
+      "source_page": "http://www.ldcaoping.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-gateball-02",
+      "domain": "sports_courts",
+      "category": "gateball",
+      "subcategory": "turf_green_red_border",
+      "view_type": "eye_level",
+      "title": "门球场白线与砖红限制区细节",
+      "observed_features": "近距展示人造草坪绿面、白色界线及转角砖红发球缓冲带的清晰界定。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/08-门球场/court-gateball-02.jpg",
+      "image_sha256": "4d3bd9ea3e2af4659cc6a713e17d65ee75f36703ee0495e90e5b0a45fa7178aa",
+      "dimensions_px": [
+        1000,
+        750
+      ],
+      "source_url": "http://www.mc1992.com/static/upload/image/20240516/1715826072213035.jpg",
+      "source_page": "http://www.mc1992.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-gateball-03",
+      "domain": "sports_courts",
+      "category": "gateball",
+      "subcategory": "park_aerial_gateball",
+      "view_type": "aerial_top_down",
+      "title": "公园林荫门球场正俯瞰航拍",
+      "observed_features": "高空垂直俯视可见翠绿草坪矩形场地、外圈砖红细边、纯白界线与周边乔木阴影关系。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/08-门球场/court-gateball-03.jpg",
+      "image_sha256": "d06c01de9e2e4a06af92d1d65dfc3d01875adf41251c44a5d2b220985fc6627c",
+      "dimensions_px": [
+        800,
+        533
+      ],
+      "source_url": "https://fz.fjsen.com/images/2025-12/09/32094026_a441c4de-4127-4258-9630-c6da9d018b4b.jpg",
+      "source_page": "https://fz.fjsen.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-multi-01",
+      "domain": "sports_courts",
+      "category": "multi_court",
+      "subcategory": "park_court_cluster",
+      "view_type": "aerial_top_down",
+      "title": "鄂尔多斯智慧体育公园综合球场群航拍1（PLAT ASIA）",
+      "observed_features": "足球草绿、蓝调篮羽球场与浅灰步道在林地间形成清晰功能色块层级。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/09-综合球场与彩平总图/court-multi-01.jpg",
+      "image_sha256": "45e6841037f37d8eca00d6a4d464c2a16f6e8cb87df69e69c882a62ca103b6aa",
+      "dimensions_px": [
+        2000,
+        1500
+      ],
+      "source_url": "https://i.mooool.com/img/2024/02/01-5-1zy.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/ordos-smart-sports-park-by-plat-asia.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-multi-02",
+      "domain": "sports_courts",
+      "category": "multi_court",
+      "subcategory": "park_court_cluster",
+      "view_type": "aerial_top_down",
+      "title": "鄂尔多斯智慧体育公园综合球场群航拍2（PLAT ASIA）",
+      "observed_features": "圆形足球草坪与相邻蓝色硬地球场通过白色标线与弧形树带统筹，层次丰富。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/09-综合球场与彩平总图/court-multi-02.jpg",
+      "image_sha256": "48fb501b204203ed165b2528c049eaadf3c9553fa5cc1cb811c50124c47ac2fe",
+      "dimensions_px": [
+        2000,
+        1500
+      ],
+      "source_url": "https://i.mooool.com/img/2024/02/01-8-1-tpo.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/ordos-smart-sports-park-by-plat-asia.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-multi-03",
+      "domain": "sports_courts",
+      "category": "multi_court",
+      "subcategory": "stadium_park_cluster",
+      "view_type": "aerial_top_down",
+      "title": "深圳体育中心四大球场群与红跑道鸟瞰（LOLA）",
+      "observed_features": "足球绿场、蓝绿网球场群、篮球场与红色跑道在同一场地内分色清晰，高识别度。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/09-综合球场与彩平总图/court-multi-03.jpg",
+      "image_sha256": "e23dbc49b6510227b99c439fa0a35505e84d6241815bfea060b083da249246d9",
+      "dimensions_px": [
+        2000,
+        1485
+      ],
+      "source_url": "https://i.mooool.com/img/2025/09/01-6-7ly.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/shenzhen-sports-center-by-lola-landscape-architects.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "court-plan-01",
+      "domain": "sports_courts",
+      "category": "multi_court",
+      "subcategory": "masterplan_drawing",
+      "view_type": "masterplan_drawing",
+      "title": "汤泉湖体育运动公园彩色总平面图（织地社）",
+      "observed_features": "实际彩平总图以沉稳绿地与水面为底，用白色收边细线勾勒慢跑环线与运动场边界。",
+      "image_file": "分析成果/球场与绿道意向图/01-球场固定配色/09-综合球场与彩平总图/court-plan-01.jpg",
+      "image_sha256": "d50d272ccb6f39fbbfd62c7f31b1eb3e496c2997378b0527a6215e3602187e44",
+      "dimensions_px": [
+        2000,
+        1414
+      ],
+      "source_url": "https://i.mooool.com/img/2022/05/001-38-zvv.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/tangquan-lake-sport-park-by-zds.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-blue-01",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "blue_track",
+      "subcategory": "sky_blue_waterfront",
+      "view_type": "bird_eye",
+      "title": "普宁星河明珠湾滨水蓝色慢跑道白色收边（希尔景观）",
+      "observed_features": "高辨识度湖蓝塑胶跑道两侧拉出连续纯白实线收边，外侧紧邻深灰车行道与翠绿绿化隔离带。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/01-蓝色跑道/track-blue-01.jpg",
+      "image_sha256": "993c80a068417fab0c6fdd1ff1bb3cb308892798635409c0e6395229f15ec6b5",
+      "dimensions_px": [
+        2000,
+        1333
+      ],
+      "source_url": "https://i.mooool.com/img/2024/01/45.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/puning-xinghe-mingzhu-bay-by-hill-landscape.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-blue-02",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "blue_track",
+      "subcategory": "slate_blue_woodland",
+      "view_type": "aerial_top_down",
+      "title": "鄂尔多斯智慧体育公园林荫蓝色跑道俯瞰（PLAT ASIA）",
+      "observed_features": "沉稳海蓝/雾霾蓝跑道穿行密林，两侧浅白石材与白色边线界定清晰，与林荫深绿协调。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/01-蓝色跑道/track-blue-02.jpg",
+      "image_sha256": "08b573f6c4fad1cce835478e940673a9aaa0af20e357765d14f9a9531269569f",
+      "dimensions_px": [
+        2000,
+        1500
+      ],
+      "source_url": "https://i.mooool.com/img/2024/02/01-7-1-lav.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/ordos-smart-sports-park-by-plat-asia.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-blue-03",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "blue_track",
+      "subcategory": "residential_lake_blue",
+      "view_type": "aerial_top_down",
+      "title": "长沙中海阅溪府住区蓝色慢跑道白色收边航拍（派澜设计）",
+      "observed_features": "典型住宅大区俯瞰，浅湖蓝双道慢跑道具备明确双侧纯白实线收边、白色中线及白色里程标识。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/01-蓝色跑道/track-blue-03.jpg",
+      "image_sha256": "2ce519cfc3e0f1578a1f272178a605ec59c585477e9f4bcfb2ff3bc10535d9ab",
+      "dimensions_px": [
+        1080,
+        810
+      ],
+      "source_url": "http://www.archina.com/uploadWX/20230831/64effd1fb22da169344950323763.jpeg",
+      "source_page": "http://www.archina.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-blue-04",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "blue_track",
+      "subcategory": "park_blue_dashed_center",
+      "view_type": "eye_level",
+      "title": "公园蓝色慢跑道双白收边与白色中虚线",
+      "observed_features": "蓝跑道与浅灰人行道并置，蓝色带两侧明确纯白实线收边，中间设白色虚线分道。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/01-蓝色跑道/track-blue-04.jpg",
+      "image_sha256": "25ed9a8ce8e452bb6d96dab7f76ce0ad0a71506935a67b4d95de8a2e6355da06",
+      "dimensions_px": [
+        848,
+        565
+      ],
+      "source_url": "http://5b0988e595225.cdn.sohucs.com/images/20190521/f8e9cd34a4534fa6a18c144eb88a63a6.jpeg",
+      "source_page": "https://www.sohu.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-blue-05",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "blue_track",
+      "subcategory": "deep_blue_permeable",
+      "view_type": "eye_level",
+      "title": "滨湖深蓝透水沥青绿道双白实线收边",
+      "observed_features": "低饱和深海蓝透水铺面颗粒细腻，两侧锐利纯白实线收边配白色落叶地标，旁接暖砂色步行道。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/01-蓝色跑道/track-blue-05.jpg",
+      "image_sha256": "ecd50890e621d970e291125b07c7ddee84c5cd7e0fa5c33b8b9afd3a3fcdc29d",
+      "dimensions_px": [
+        741,
+        526
+      ],
+      "source_url": "http://www.greenroad.net.cn/upload/2020/08/21/15979959798f8yot.jpg",
+      "source_page": "http://www.greenroad.net.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-purple-01",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "purple_track",
+      "subcategory": "paris_lavender_violet",
+      "view_type": "bird_eye",
+      "title": "巴黎2024法兰西体育场双调薰衣草紫跑道白线",
+      "observed_features": "标志性巴黎奥运双紫配色（薰衣草浅紫主道配深丁香紫辅助区），纯白收边与分道线对比极致清爽。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/02-紫色跑道/track-purple-01.jpg",
+      "image_sha256": "3946b77e1b26198da14f02acfe5c35c8c72ea09dd3b8e0e6e5e5f5cc5a1ee3e6",
+      "dimensions_px": [
+        2000,
+        1125
+      ],
+      "source_url": "https://www.popsci.com/wp-content/uploads/2024/07/purple-track.jpg?quality=85&w=2000",
+      "source_page": "https://www.popsci.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-purple-02",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "purple_track",
+      "subcategory": "hangzhou_lavender_track",
+      "view_type": "bird_eye",
+      "title": "杭州巴黎紫主题跑道白色边线与分道线",
+      "observed_features": "柔和薰衣草紫塑胶跑道配清晰纯白双侧收边及分道线，与周边草绿场地形成时尚紫绿互补。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/02-紫色跑道/track-purple-02.jpg",
+      "image_sha256": "8c24df8ec3eb2fda052a9eb0031f0f2a241f00dc81abe6542414a9d806bd323d",
+      "dimensions_px": [
+        1706,
+        1279
+      ],
+      "source_url": "https://ori.hangzhou.com.cn/ornews/images/2026-07/08/07bfdf73-70b8-4d5f-97d5-44ae5fd06f0f.jpg",
+      "source_page": "https://ori.hangzhou.com.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-purple-03",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "purple_track",
+      "subcategory": "hangzhou_lavender_track",
+      "view_type": "aerial_top_down",
+      "title": "杭州薰衣草紫跑道高空垂直俯视",
+      "observed_features": "近垂直视角直接呈现紫色底面明度与纯白平行收边线的线宽比例。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/02-紫色跑道/track-purple-03.jpg",
+      "image_sha256": "3c788a9d405f1ff376dd9f9bd0beff55c00e8a109efa11fab907e038b8d092ac",
+      "dimensions_px": [
+        1706,
+        1279
+      ],
+      "source_url": "https://ori.hangzhou.com.cn/ornews/images/2026-07/08/e5d2ed97-e6c2-4b5e-8983-76627bb891a3.jpg",
+      "source_page": "https://ori.hangzhou.com.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-purple-04",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "purple_track",
+      "subcategory": "plum_purple_greenway",
+      "view_type": "eye_level",
+      "title": "绍兴竹林梅紫色生态绿道双白实线收边",
+      "observed_features": "深梅紫/暗紫色彩色沥青绿道穿行翠竹林，两侧拉出宽幅纯白实线收边，沉稳耐看。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/02-紫色跑道/track-purple-04.jpg",
+      "image_sha256": "704cbfb7f8d2533c3d9ec3daa17fa5ed7ca75b5eff41c834b533872e0799f69f",
+      "dimensions_px": [
+        1440,
+        1920
+      ],
+      "source_url": "https://www.caiselumian.com/_uploadfile/image/20200320164718.jpg",
+      "source_page": "https://www.caiselumian.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-purple-05",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "purple_track",
+      "subcategory": "morandi_slate_purple",
+      "view_type": "eye_level",
+      "title": "广州紫泥堂灰紫环岛绿道白色标线",
+      "observed_features": "莫兰迪低饱和灰紫沥青环岛绿道配白色收边、虚线及骑行标线，高雅柔和。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/02-紫色跑道/track-purple-05.jpg",
+      "image_sha256": "394d54d6762daaee6afa41b5546596ef2d9fedc0b304937852d2d4305c5ce045",
+      "dimensions_px": [
+        1080,
+        810
+      ],
+      "source_url": "https://a.zdmimg.com/202601/15/6968857ba26a91272.jpg_e1080.jpg",
+      "source_page": "https://post.smzdm.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-red-01",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "red_track",
+      "subcategory": "terracotta_park_loop",
+      "view_type": "aerial_top_down",
+      "title": "鄂尔多斯智慧体育公园砖红主跑道环航拍（PLAT ASIA）",
+      "observed_features": "砖红/铁红主环跑道与浅灰慢行道并排蜿蜒，外缘以清晰白线与浅色平石收边，串联全场球场与草坪。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/03-红色跑道/track-red-01.jpg",
+      "image_sha256": "cd6e88342ef873223cf36c05231f800fae2ba35d60f9487561a89f84039c4e88",
+      "dimensions_px": [
+        2000,
+        1500
+      ],
+      "source_url": "https://i.mooool.com/img/2024/02/01-4-d2w.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/ordos-smart-sports-park-by-plat-asia.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-red-02",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "red_track",
+      "subcategory": "coral_red_park_loop",
+      "view_type": "aerial_top_down",
+      "title": "汤泉湖体育运动公园珊瑚红跑道环航拍（织地社）",
+      "observed_features": "鲜明暖红跑道环在大草坪中画出高辨识流线，两侧浅白石材路缘石明确收边。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/03-红色跑道/track-red-02.jpg",
+      "image_sha256": "0f6a41cb862914f778b1cf25cfad6e55bb655ce40b5b9b37cb701f7f9a682f0b",
+      "dimensions_px": [
+        2000,
+        1500
+      ],
+      "source_url": "https://i.mooool.com/img/2022/05/001-23-hqt.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/tangquan-lake-sport-park-by-zds.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-red-03",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "red_track",
+      "subcategory": "iron_red_double_white",
+      "view_type": "eye_level",
+      "title": "公园铁红透水绿道明确双侧纯白实线收边",
+      "observed_features": "经典铁红透水路面配两侧连续纯白实线收边、外侧浅灰花岗岩平石与白色跑道地标。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/03-红色跑道/track-red-03.jpg",
+      "image_sha256": "a762fdda986affae926bcad24151454aa2974b26e314b9956457d48bbb22faa1",
+      "dimensions_px": [
+        2041,
+        1282
+      ],
+      "source_url": "https://p2.itc.cn/q_70/images03/20231128/db84fe405582406a9ba7cc6125953363.jpeg",
+      "source_page": "https://www.sohu.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-red-04",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "red_track",
+      "subcategory": "brick_red_canopy_greenway",
+      "view_type": "eye_level",
+      "title": "林荫砖红绿道双侧纯白实线收边",
+      "observed_features": "砖红沥青绿道在林荫下依靠两侧加粗纯白实线收边清晰凸显边缘边界。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/03-红色跑道/track-red-04.jpg",
+      "image_sha256": "a4b07ea452136240ca32dd06b1b8a2c9d192456bb7a8adc54c45693f8c9e265e",
+      "dimensions_px": [
+        800,
+        600
+      ],
+      "source_url": "https://n.sinaimg.cn/sinakd20220928s/600/w800h600/20220928/4da8-8a32994d4ea3384751a3edffac12ef4d.jpg",
+      "source_page": "https://news.sina.com.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-red-05",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "red_track",
+      "subcategory": "classic_epdm_red_woodland",
+      "view_type": "eye_level",
+      "title": "疏林草地经典铁红塑胶慢跑道双白收边",
+      "observed_features": "铁红塑胶跑道两侧明确纯白实线收边，在树影斑驳的草坡中保持连续可读。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/03-红色跑道/track-red-05.jpg",
+      "image_sha256": "b55cd5cf370646fffc7de48f12d6cce7d380df860d98dcdd9a424a447f4f28ec",
+      "dimensions_px": [
+        960,
+        478
+      ],
+      "source_url": "http://5b0988e595225.cdn.sohucs.com/images/20190504/466b1abd3c684ffaa05f7231767c33e4.jpeg",
+      "source_page": "https://www.sohu.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-red-06",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "red_track",
+      "subcategory": "urban_terracotta_ribbon",
+      "view_type": "eye_level",
+      "title": "深圳体育中心城市广场铁红跑道白色收边（LOLA）",
+      "observed_features": "现代灰白广场中的砖红慢跑道，靠两侧纯白收边线与浅灰广场干净分界。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/03-红色跑道/track-red-06.jpg",
+      "image_sha256": "71dd0233c53093d7f947fe8bf36a21982b26909ff64586094bbf5838d8b8ac9a",
+      "dimensions_px": [
+        2000,
+        1333
+      ],
+      "source_url": "https://i.mooool.com/img/2025/09/01-18-gmk.jpg?x-oss-process=style%2Ffull",
+      "source_page": "https://mooool.com/shenzhen-sports-center-by-lola-landscape-architects.html",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-gray-01",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "gray_track",
+      "subcategory": "charcoal_asphalt_lakeside",
+      "view_type": "eye_level",
+      "title": "青岛滨水深炭灰沥青绿道双白收边与白虚中线",
+      "observed_features": "深炭灰细粒沥青绿道搭配极清晰的纯白双侧实线收边和白色中心虚线，现代极简公园标杆。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/04-灰色跑道/track-gray-01.jpg",
+      "image_sha256": "4dae9f9d1477360eb70e145753d27c388b79f40ad6676f8b4e0550c6f93848aa",
+      "dimensions_px": [
+        1024,
+        683
+      ],
+      "source_url": "http://mfs.bandao.cn/storage/mfs/67e375d12c76e9034dbab094.png",
+      "source_page": "https://news.bandao.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-gray-02",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "gray_track",
+      "subcategory": "mid_gray_smart_jogging",
+      "view_type": "eye_level",
+      "title": "深圳莲花山公园中灰智慧慢跑道双白收边与里程标",
+      "observed_features": "中灰沥青跑道依靠两侧连续纯白实线收边、白色奔跑图标与里程数，明确区别于普通园路。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/04-灰色跑道/track-gray-02.jpg",
+      "image_sha256": "733f7d6f1b56c94384e17a0bbff330e04fbc903c105da9beba2d7f7f7b487966",
+      "dimensions_px": [
+        750,
+        1000
+      ],
+      "source_url": "https://news.sznews.com/pic/2023-07/26/30360782_dd5ad110-b835-4cb7-b6c7-a4cdca647bd9.jpg",
+      "source_page": "https://news.sznews.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-gray-03",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "gray_track",
+      "subcategory": "charcoal_park_greenway",
+      "view_type": "eye_level",
+      "title": "北京朝阳深灰沥青慢行绿道双白实线收边",
+      "observed_features": "深灰沥青底配双侧明确纯白实线收边及步行地标，两侧绿篱饱满夹道。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/04-灰色跑道/track-gray-03.jpg",
+      "image_sha256": "10cd1269311a1d6fe8b2f5edc0ea65f1f1611db34b2073bb71142f8754c4784e",
+      "dimensions_px": [
+        1080,
+        810
+      ],
+      "source_url": "https://static.bjd.com.cn/dams-res/editing/image/202312/31/6590ac27d5de9bf2816ae7eb.jpeg",
+      "source_page": "https://www.bjd.com.cn/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-gray-04",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "gray_track",
+      "subcategory": "mid_gray_woodland_cycling",
+      "view_type": "eye_level",
+      "title": "林荫中灰沥青骑行慢跑绿道双白收边与白虚线",
+      "observed_features": "中灰沥青林荫绿道采用双侧连续纯白实线收边与白色虚线中线，适合生态与滨水彩平。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/04-灰色跑道/track-gray-04.jpg",
+      "image_sha256": "cfb414239cc95042c4a4d59bf1ffbe69eede36e0c96e0936f6a8f2eb18e6e7a4",
+      "dimensions_px": [
+        691,
+        1233
+      ],
+      "source_url": "https://qna.smzdm.com/202207/28/62e1ff00cadfd8089.png_e1080.jpg",
+      "source_page": "https://post.smzdm.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-gray-05",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "gray_track",
+      "subcategory": "warm_light_gray_greenway",
+      "view_type": "eye_level",
+      "title": "林间浅暖灰沥青绿道清晰双白实线收边",
+      "observed_features": "浅暖灰细粒沥青在林间草地中用加粗双侧纯白实线收边与白色中线强化路线感。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/04-灰色跑道/track-gray-05.jpg",
+      "image_sha256": "ec4159dc1621b024e12abf9fc3831cbd4080fd05baf1fd23f1c2377a8ced4ff6",
+      "dimensions_px": [
+        1900,
+        1425
+      ],
+      "source_url": "https://apac-al.com/wp-content/uploads/2025/04/Flint-River-Greenway-Bike-Walking-Path.jpg",
+      "source_page": "https://apac-al.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-dual-01",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "dual_lane_track",
+      "subcategory": "blue_gray_coastal_dual",
+      "view_type": "eye_level",
+      "title": "青岛滨海灰蓝双色分流绿道白色收边",
+      "observed_features": "灰沥青步行道与湖蓝骑行道并置，外缘与分道均用纯白实线、虚线及白色人车图标界定。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/05-双色分流绿道/track-dual-01.jpg",
+      "image_sha256": "8bd26f0d81eb0d66409b515b2d1e137d08df8fcaa89c409179fef97bf511dde0",
+      "dimensions_px": [
+        674,
+        287
+      ],
+      "source_url": "https://p6.itc.cn/q_70/images03/20220925/963ef06551fb44d8a59e565e1923312f.jpeg",
+      "source_page": "https://www.sohu.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    },
+    {
+      "id": "track-dual-02",
+      "domain": "greenways_and_jogging_tracks",
+      "category": "dual_lane_track",
+      "subcategory": "red_blue_park_dual",
+      "view_type": "eye_level",
+      "title": "公园红蓝双色慢跑骑行绿道纯白收边",
+      "observed_features": "砖红跑步道与海蓝骑行道并行，双侧与中缝全线使用纯白实线清晰收边。",
+      "image_file": "分析成果/球场与绿道意向图/02-绿道与慢跑道-白色收边/05-双色分流绿道/track-dual-02.jpg",
+      "image_sha256": "243dcd33ce2a0032c3be3d736bceec1583818d51ebd7d264f678bd4c53bdaa58",
+      "dimensions_px": [
+        665,
+        393
+      ],
+      "source_url": "http://www.catygz.com/upload/20200108/20200108174513.jpg",
+      "source_page": "http://www.catygz.com/",
+      "use_policy": "仅供球场配色分区与绿道白色收边视觉意向参考，不作为本地贴图或抠图素材来源。"
+    }
+  ]
+}

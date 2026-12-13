@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "as_of": "2026-12-10",
+  "source_methodology": "Fused from kangarooking/design-skills (halloween-poster-design v0.2 & blindbox-ip-sheet) into landscape-cad-psd.",
+  "decision_priority": [
+    "user_hard_constraints",
+    "delivery_goal_and_usage",
+    "three_axis_aesthetic_fit",
+    "text_density_and_readability",
+    "color_strategy_fit",
+    "general_aesthetic_defaults"
+  ],
+  "provenance_tags": [
+    "user_constraint",
+    "verified_case",
+    "recommended_preset",
+    "image_sampled"
+  ],
+  "contrast_rules": {
+    "body_text_min": 4.5,
+    "display_title_min": 3.0,
+    "linework_surface_min": 1.6,
+    "subject_ground_min_delta_luma": 0.08,
+    "subject_ground_preferred_delta_luma": 0.14,
+    "dark_ink_candidates": [
+      "1F332B",
+      "241718",
+      "293F38",
+      "18222B",
+      "11161A"
+    ],
+    "dark_muted_candidates": [
+      "4A5E54",
+      "52665C",
+      "45525C",
+      "3B4742"
+    ],
+    "light_ink_candidates": [
+      "F2F5F0",
+      "E8EDE6",
+      "FFFFFF",
+      "F7F3EA"
+    ],
+    "light_muted_candidates": [
+      "C6D5CF",
+      "B7C8C2",
+      "D5DFDC",
+      "DCE4E0"
+    ],
+    "remediation_order": [
+      "adjust_text_ink_color",
+      "add_clean_contrast_backing_card",
+      "relocate_text_to_quiet_zone",
+      "adjust_local_surface_value"
+    ]
+  },
+  "color_families": {
+    "red": [[345, 360], [0, 15]],
+    "orange": [[15, 42]],
+    "yellow": [[42, 68]],
+    "green": [[68, 165]],
+    "cyan": [[165, 200]],
+    "blue": [[200, 255]],
+    "purple": [[255, 315]],
+    "pink": [[315, 345]]
+  },
+  "color_family_aliases": {
+    "红": "red",
+    "红色": "red",
+    "红棕": "red",
+    "橙": "orange",
+    "橙色": "orange",
+    "橘色": "orange",
+    "南瓜橙": "orange",
+    "黄": "yellow",
+    "黄色": "yellow",
+    "明黄": "yellow",
+    "金黄": "yellow",
+    "绿": "green",
+    "绿色": "green",
+    "浓绿": "green",
+    "青": "cyan",
+    "青色": "cyan",
+    "蓝": "blue",
+    "蓝色": "blue",
+    "深蓝": "blue",
+    "紫": "purple",
+    "紫色": "purple",
+    "粉": "pink",
+    "粉色": "pink"
+  },
+  "strategies": {
+    "accent_driven": {
+      "code": "A",
+      "name": "强调色驱动",
+      "summary": "大面积低饱和中性纸面与浅灰绿底色承托结构，小面积稀缺点缀色锁定主景广场、标志设施或核心动线。",
+      "area_budget_pct": {
+        "paper_bg": 36,
+        "site_base": 20,
+        "paving": 22,
+        "planting": 10,
+        "water": 4,
+        "accent": 5,
+        "structure_ink": 3
+      },
+      "accent_max_pct": 8,
+      "high_chroma_role_cap": 1,
+      "high_chroma_saturation_threshold": 0.45,
+      "separation_mechanisms": [
+        "chroma_restraint",
+        "luminance_contrast",
+        "edge_and_breathing_room"
+      ],
+      "signal_phrases": [
+        "强调色",
+        "点缀色",
+        "极简",
+        "留白",
+        "克制",
+        "竞赛",
+        "浅底",
+        "白底",
+        "莫兰迪",
+        "编辑风",
+        "accent",
+        "minimal",
+        "editorial"
+      ],
+      "failure_modes": [
+        "点缀色面积扩张超过 10% 导致视觉焦点失效",
+        "图面缺乏灰阶过渡导致硬景与草地边界过硬",
+        "多个文字标签、道路和植物同时使用高饱和色争抢注意"
+      ]
+    },
+    "theme_driven": {
+      "code": "B",
+      "name": "主题色驱动",
+      "summary": "大面积连续同色系构建完整场地氛围，通过明度阶梯、阴影层次与少量浅色留白或铺装切开纵深。",
+      "area_budget_pct": {
+        "paper_bg": 18,
+        "site_base": 36,
+        "paving": 18,
+        "planting": 16,
+        "water": 4,
+        "accent": 5,
+        "structure_ink": 3
+      },
+      "accent_max_pct": 12,
+      "high_chroma_role_cap": 2,
+      "high_chroma_saturation_threshold": 0.50,
+      "separation_mechanisms": [
+        "luminance_contrast",
+        "controlled_shadow",
+        "edge_and_breathing_room"
+      ],
+      "signal_phrases": [
+        "主题色",
+        "统一色调",
+        "浓郁",
+        "公园",
+        "绿意",
+        "林荫",
+        "复古",
+        "温暖氛围",
+        "山地",
+        "theme",
+        "monochrome",
+        "cohesive"
+      ],
+      "failure_modes": [
+        "主景广场与周边绿化明度过于接近导致轮廓融合",
+        "大面积高饱和绿地叠加强烈肌理造成图面发闷",
+        "缺少浅色铺装或留白缓冲导致视线无法停驻"
+      ]
+    },
+    "analogous_driven": {
+      "code": "C",
+      "name": "相邻色驱动",
+      "summary": "以相邻色相建立主次分明的连续递进层次，三档色相保持不均等面积分配，以结构线与文字锚定秩序。",
+      "area_budget_pct": {
+        "paper_bg": 22,
+        "site_base": 32,
+        "paving": 16,
+        "planting": 15,
+        "water": 8,
+        "accent": 4,
+        "structure_ink": 3
+      },
+      "accent_max_pct": 14,
+      "high_chroma_role_cap": 2,
+      "high_chroma_saturation_threshold": 0.48,
+      "separation_mechanisms": [
+        "luminance_contrast",
+        "hue_progression",
+        "edge_and_breathing_room"
+      ],
+      "signal_phrases": [
+        "相邻色",
+        "渐变层次",
+        "四季",
+        "自然过渡",
+        "青绿",
+        "轻松活泼",
+        "analogous",
+        "fresh"
+      ],
+      "failure_modes": [
+        "相邻色面积平均分配导致画面失去主导色",
+        "浅黄或高明度草地上直接叠加白字或浅字导致对比度不足",
+        "装饰性树冠、小品和纹样堆叠过多掩盖主轴线"
+      ]
+    },
+    "complementary_driven": {
+      "code": "D",
+      "name": "互补色对比驱动",
+      "summary": "以不对称冷暖对比拉开主景与背景距离，搭配暖灰或暖米白中性缓冲面降低高饱和冲撞。",
+      "area_budget_pct": {
+        "paper_bg": 20,
+        "site_base": 26,
+        "paving": 22,
+        "planting": 11,
+        "water": 11,
+        "accent": 7,
+        "structure_ink": 3
+      },
+      "accent_max_pct": 15,
+      "high_chroma_role_cap": 2,
+      "high_chroma_saturation_threshold": 0.52,
+      "separation_mechanisms": [
+        "warm_cool_contrast",
+        "luminance_contrast",
+        "edge_and_breathing_room"
+      ],
+      "signal_phrases": [
+        "互补色",
+        "冷暖对比",
+        "撞色",
+        "滨水",
+        "夜景",
+        "灯光",
+        "焦点突出",
+        "蓝橙",
+        "冷暖",
+        "complementary",
+        "warm-cool",
+        "contrast"
+      ],
+      "failure_modes": [
+        "冷色与暖色同时大面积高饱和出现导致视觉冲撞过强",
+        "点景暖光或蓝色水体无序散落失去主次关系",
+        "缺少中性缓冲色导致画面发燥或暗部信息塌陷"
+      ]
+    },
+    "custom_constrained": {
+      "code": "CUSTOM",
+      "name": "自定义约束配色",
+      "summary": "锁定用户指定的品牌色、主色、禁用色或参考图硬约束，仅补齐缺失色彩角色并执行明度与文字可读性校核。",
+      "area_budget_pct": {
+        "paper_bg": 24,
+        "site_base": 28,
+        "paving": 20,
+        "planting": 13,
+        "water": 6,
+        "accent": 6,
+        "structure_ink": 3
+      },
+      "accent_max_pct": 15,
+      "high_chroma_role_cap": 2,
+      "high_chroma_saturation_threshold": 0.52,
+      "separation_mechanisms": [
+        "user_constraint_lock",
+        "luminance_contrast",
+        "edge_and_breathing_room"
+      ],
+      "signal_phrases": [
+        "品牌色",
+        "定制色",
+        "指定颜色",
+        "企业色",
+        "硬约束",
+        "必须保留",
+        "brand color",
+        "custom palette"
+      ],
+      "failure_modes": [
+        "为套用既有预设风格擅自替换用户指定的品牌主色",
+        "忽略用户禁用色要求导致违禁色相残留",
+        "未校核自定义背景色与默认图名图例文字的对比度"
+      ]
+    }
+  },
+  "profile_default_strategy": {
+    "p1_1": "analogous_driven",
+    "p1_2": "accent_driven",
+    "p1_3": "accent_driven",
+    "p2_1": "analogous_driven",
+    "p2_2": "theme_driven",
+    "p3_1": "accent_driven",
+    "p3_2": "theme_driven",
+    "p3_3": "accent_driven",
+    "p4_1": "theme_driven",
+    "p4_2": "complementary_driven",
+    "p4_3": "analogous_driven",
+    "modern_park": "theme_driven",
+    "dark_nightscape": "complementary_driven"
+  },
+  "reference_roles": {
+    "palette": {
+      "label": "配色参考",
+      "borrow": ["hue_relations", "value_saturation_tendency"],
+      "preserve": ["cad_geometry", "render_medium", "board_layout"],
+      "priority": 3
+    },
+    "composition": {
+      "label": "构图与层级参考",
+      "borrow": ["focal_hierarchy", "tonal_contrast_structure", "quiet_zone_ratio"],
+      "preserve": ["cad_geometry", "user_palette", "exact_text"],
+      "priority": 2
+    },
+    "subject": {
+      "label": "主体与节点意向参考",
+      "borrow": ["focal_node_character", "plant_or_plaza_atmosphere"],
+      "preserve": ["cad_geometry", "overall_board_layout", "context_background"],
+      "priority": 3
+    },
+    "style_material": {
+      "label": "风格与材质笔触参考",
+      "borrow": ["render_medium", "texture_character", "shadow_character", "brushwork_grain"],
+      "preserve": ["cad_geometry", "user_palette", "brand_colors"],
+      "priority": 3
+    },
+    "brand_asset": {
+      "label": "品牌与固定视觉资产",
+      "borrow": ["review_supplied_brand_spec"],
+      "preserve": ["exact_asset_fidelity"],
+      "priority": 1
+    }
+  },
+  "review_rubric": {
+    "pass_threshold": 80,
+    "dimensions": [
+      {
+        "id": "color_strategy_and_roles",
+        "name": "配色策略与角色分工",
+        "max_score": 25,
+        "checkpoints": "主策略与任务匹配，色相角色分工清晰，100% 面积预算与实测占比主次分明，高饱和竞争色受控"
+      },
+      {
+        "id": "layout_and_hierarchy",
+        "name": "构图层级与留白秩序",
+        "max_score": 20,
+        "checkpoints": "第一与第二焦点明确，路网与主景阅读顺序清晰，安静区与留白充足，版式无拥挤"
+      },
+      {
+        "id": "contrast_and_readability",
+        "name": "对比分离与文字可读性",
+        "max_score": 20,
+        "checkpoints": "主景与底面具备明度或冷暖分离，图名图例标注达到 WCAG 对比度参考线，线稿与面色层次分明"
+      },
+      {
+        "id": "landscape_semantics",
+        "name": "景观语义与场景识别度",
+        "max_score": 15,
+        "checkpoints": "铺装、草地、水体、球场、植物与四季氛围贴合场地语义，无无关装饰堆砌"
+      },
+      {
+        "id": "style_and_craft_consistency",
+        "name": "风格质感与视觉一致性",
+        "max_score": 10,
+        "checkpoints": "表现媒介、树冠透明度、投影方向、草坪肌理与线宽保持统一，局部无白边与补片接缝"
+      },
+      {
+        "id": "engineering_and_delivery",
+        "name": "工程合规与商业交付",
+        "max_score": 10,
+        "checkpoints": "像素幅面与比例尺精确，CAD 几何对位与覆盖率通过回读，PSD 分层可编辑且来源如实标注"
+      }
+    ],
+    "iteration_priority": [
+      "hard_constraints_and_cad_fidelity",
+      "subject_separation_and_hierarchy",
+      "color_strategy_and_area_budget",
+      "typography_and_linework_contrast",
+      "texture_brushwork_and_detail_polish"
+    ]
+  }
+}

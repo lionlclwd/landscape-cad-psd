@@ -1,0 +1,1041 @@
+{
+  "1000-2000/one": {
+    "palette": [
+      {
+        "site_base_hex": "ADCA74",
+        "planting_hex": "ADCA74",
+        "water_hex": "77ABBF",
+        "paving_hex": "EEEEEE",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            527,
+            1077
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-1000-2000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            527,
+            1077
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-1000-2000-one-water",
+          "role": "WATER",
+          "source_xy": [
+            505,
+            2040
+          ]
+        },
+        "paving_hex": {
+          "asset": "CASE-1000-2000-one-pave-general",
+          "role": "PAVE-general",
+          "source_xy": [
+            516,
+            1256
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "7CAE50",
+        "site_base_hex": "7CAE50"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-1000-2000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            514,
+            1047
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            514,
+            1047
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "80AE51",
+        "site_base_hex": "E7F0DF"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-1000-2000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            514,
+            1041
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            528,
+            1060
+          ]
+        }
+      }
+    ]
+  },
+  "1000-2000/two": {
+    "palette": [
+      {
+        "site_base_hex": "B3B75E",
+        "planting_hex": "95A24E",
+        "water_hex": "607E8C",
+        "paving_hex": "CBC4BA",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2222,
+            1001
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-1000-2000-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2191,
+            734
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-1000-2000-two-water",
+          "role": "WATER",
+          "source_xy": [
+            2114,
+            2064
+          ]
+        },
+        "paving_hex": {
+          "asset": "CASE-1000-2000-two-pave-general",
+          "role": "PAVE-general",
+          "source_xy": [
+            2170,
+            1268
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "7FC150",
+        "site_base_hex": "9FD95C"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-1000-2000-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2202,
+            748
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2202,
+            1017
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "7FC150",
+        "site_base_hex": "9FD95C"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-1000-2000-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2202,
+            748
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2202,
+            1017
+          ]
+        }
+      }
+    ]
+  },
+  "1000-2000/three": {
+    "palette": [
+      {
+        "site_base_hex": "A7B882",
+        "planting_hex": "A7B882",
+        "water_hex": "56646D",
+        "paving_hex": "F7F4EC",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3828,
+            1005
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-1000-2000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3828,
+            1005
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-1000-2000-three-water",
+          "role": "WATER",
+          "source_xy": [
+            3773,
+            2064
+          ]
+        },
+        "paving_hex": {
+          "asset": "CASE-1000-2000-three-pave-general",
+          "role": "PAVE-general",
+          "source_xy": [
+            3829,
+            1284
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "A7B882",
+        "site_base_hex": "A7B882"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-1000-2000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3860,
+            1037
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3860,
+            1037
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "A7B882",
+        "site_base_hex": "A7B882"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-1000-2000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3843,
+            1007
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-1000-2000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3876,
+            1066
+          ]
+        }
+      }
+    ]
+  },
+  "100-200/one": {
+    "palette": [
+      {
+        "site_base_hex": "C9D48C",
+        "planting_hex": "809419",
+        "water_hex": "429CDC",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-100-200-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            482,
+            1043
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-100-200-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            450,
+            783
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-100-200-one-water",
+          "role": "WATER",
+          "source_xy": [
+            435,
+            1546
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "78850E",
+        "site_base_hex": "CED88D"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-100-200-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            468,
+            795
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-100-200-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            463,
+            1063
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "78850E",
+        "site_base_hex": "CED88D"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-100-200-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            468,
+            795
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-100-200-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            463,
+            1063
+          ]
+        }
+      }
+    ]
+  },
+  "100-200/two": {
+    "palette": [
+      {
+        "site_base_hex": "AFBB7D",
+        "planting_hex": "AFBB7D",
+        "water_hex": "3A8791",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-100-200-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2371,
+            1281
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-100-200-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2371,
+            1281
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-100-200-two-water",
+          "role": "WATER",
+          "source_xy": [
+            2317,
+            1780
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "B3BC7E",
+        "site_base_hex": "B3BC7E"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-100-200-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2353,
+            1312
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-100-200-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2353,
+            1312
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "9FB07E",
+        "site_base_hex": "BFC180"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-100-200-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2371,
+            1301
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-100-200-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2341,
+            1316
+          ]
+        }
+      }
+    ]
+  },
+  "300-600/one": {
+    "palette": [
+      {
+        "site_base_hex": "BCC142",
+        "planting_hex": "7E9217",
+        "water_hex": "4C7A9A",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-300-600-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            654,
+            1033
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-300-600-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            676,
+            755
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-300-600-one-water",
+          "role": "WATER",
+          "source_xy": [
+            644,
+            1774
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "799118",
+        "site_base_hex": "C4C742"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-300-600-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            681,
+            787
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-300-600-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            684,
+            1063
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "799118",
+        "site_base_hex": "C4C742"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-300-600-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            681,
+            787
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-300-600-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            684,
+            1063
+          ]
+        }
+      }
+    ]
+  },
+  "300-600/two": {
+    "palette": [
+      {
+        "site_base_hex": "74AA4B",
+        "planting_hex": "278726",
+        "water_hex": "529AC0",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-300-600-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2194,
+            1040
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-300-600-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2395,
+            686
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-300-600-two-water",
+          "role": "WATER",
+          "source_xy": [
+            2220,
+            1766
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "268825",
+        "site_base_hex": "70A44A"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-300-600-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2365,
+            713
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-300-600-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2195,
+            1065
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "268825",
+        "site_base_hex": "70A44A"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-300-600-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2365,
+            713
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-300-600-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2195,
+            1065
+          ]
+        }
+      }
+    ]
+  },
+  "300-600/three": {
+    "palette": [
+      {
+        "site_base_hex": "B2BD74",
+        "planting_hex": "7F9217",
+        "water_hex": "607FA2",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-300-600-three-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            3701,
+            960
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-300-600-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3689,
+            714
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-300-600-three-water",
+          "role": "WATER",
+          "source_xy": [
+            3702,
+            1337
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "95A82D",
+        "site_base_hex": "B2BE74"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-300-600-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3715,
+            742
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-300-600-three-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            3722,
+            987
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "95A82D",
+        "site_base_hex": "B2BE74"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-300-600-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3715,
+            742
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-300-600-three-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            3722,
+            987
+          ]
+        }
+      }
+    ]
+  },
+  "600-1000/one": {
+    "palette": [
+      {
+        "site_base_hex": "B6C363",
+        "planting_hex": "85981B",
+        "water_hex": "6B8E9F",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-600-1000-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            673,
+            1044
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-600-1000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            643,
+            733
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-600-1000-one-water",
+          "role": "WATER",
+          "source_xy": [
+            649,
+            1868
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "85991B",
+        "site_base_hex": "C5D074"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-600-1000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            668,
+            765
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-600-1000-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            666,
+            1067
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "85991B",
+        "site_base_hex": "C5D074"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-600-1000-one-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            668,
+            765
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-600-1000-one-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            666,
+            1067
+          ]
+        }
+      }
+    ]
+  },
+  "600-1000/two": {
+    "palette": [
+      {
+        "site_base_hex": "A7D07C",
+        "planting_hex": "2A5525",
+        "water_hex": "648DD2",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-600-1000-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2153,
+            1040
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-600-1000-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2155,
+            786
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-600-1000-two-water",
+          "role": "WATER",
+          "source_xy": [
+            2221,
+            1836
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "325D2F",
+        "site_base_hex": "CBD085"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-600-1000-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2162,
+            811
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-600-1000-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2176,
+            1068
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "325D2F",
+        "site_base_hex": "CBD085"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-600-1000-two-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            2162,
+            811
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-600-1000-two-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            2176,
+            1068
+          ]
+        }
+      }
+    ]
+  },
+  "600-1000/three": {
+    "palette": [
+      {
+        "site_base_hex": "C8D690",
+        "planting_hex": "819519",
+        "water_hex": "496C80",
+        "paper_bg_hex": "FFFFFF"
+      },
+      {
+        "site_base_hex": {
+          "asset": "CASE-600-1000-three-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            3813,
+            1048
+          ]
+        },
+        "planting_hex": {
+          "asset": "CASE-600-1000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3812,
+            746
+          ]
+        },
+        "water_hex": {
+          "asset": "CASE-600-1000-three-water",
+          "role": "WATER",
+          "source_xy": [
+            3761,
+            1850
+          ]
+        },
+        "paper_bg_hex": {
+          "asset": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "role": "paper",
+          "source_xy": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "ground": [
+      {
+        "planting_hex": "748612",
+        "site_base_hex": "BFCD86"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-600-1000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3785,
+            767
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-600-1000-three-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            3808,
+            1063
+          ]
+        }
+      }
+    ],
+    "ground_separate": [
+      {
+        "planting_hex": "748612",
+        "site_base_hex": "BFCD86"
+      },
+      {
+        "planting_hex": {
+          "asset": "CASE-600-1000-three-shrub",
+          "role": "SHRUB",
+          "source_xy": [
+            3785,
+            767
+          ]
+        },
+        "site_base_hex": {
+          "asset": "CASE-600-1000-three-lawn",
+          "role": "LAWN",
+          "source_xy": [
+            3808,
+            1063
+          ]
+        }
+      }
+    ]
+  }
+}

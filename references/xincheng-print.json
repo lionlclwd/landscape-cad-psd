@@ -1,0 +1,1600 @@
+{
+  "title": "新城管委会临时绿地",
+  "sheet_title": "景观总平面图",
+  "sheet_code": "LP-01",
+  "date": "2026.12.10",
+  "dwg_sha256": "9b8fc0cf52a2002fed17f6d0640350738c8fba16321640771b05224439ba35b5",
+  "sheet_mm": [
+    420,
+    297
+  ],
+  "dpi": 300,
+  "scale": 1000,
+  "map_offset": [
+    92,
+    217
+  ],
+  "map_frame": [
+    132,
+    345,
+    4829,
+    2908
+  ],
+  "solid": "F9F9F5",
+  "sites": "DADAD1",
+  "planting": "748B35",
+  "landscape": "A8B396",
+  "patterns": {
+    "碎沙": "DFD8C8",
+    "DOTS": "BFBEB5",
+    "_USER": "BCBDB9",
+    "300X600": "B7B8B1",
+    "卵石砌体": "AEA995",
+    "CROSS": "748B35",
+    "ANSI31": "A4AD91"
+  },
+  "object_colors": {
+    "94283": "D7D5CB",
+    "818CA": "BD9175",
+    "81910": "BD9175",
+    "81912": "BD9175",
+    "81914": "BD9175",
+    "81915": "BD9175",
+    "81916": "BD9175",
+    "81917": "BD9175",
+    "81918": "BD9175",
+    "81919": "BD9175",
+    "8191A": "BD9175",
+    "8191B": "BD9175",
+    "8191C": "BD9175",
+    "8191F": "BD9175",
+    "81920": "BD9175",
+    "81921": "BD9175",
+    "81923": "BD9175",
+    "81925": "BD9175",
+    "81A79": "BD9175",
+    "81A7A": "BD9175"
+  },
+  "closed_entities": [
+    [
+      "942BA",
+      "YYY景观",
+      "羽毛球活动区",
+      "80A48B"
+    ],
+    [
+      "95432",
+      "YYY景观",
+      "羽毛球活动区",
+      "80A48B"
+    ],
+    [
+      "95435",
+      "YYY景观",
+      "羽毛球活动区",
+      "80A48B"
+    ],
+    [
+      "95CDE",
+      "YYY景观",
+      "设施基面",
+      "BCB9A9"
+    ],
+    [
+      "80255",
+      "植物",
+      "种植轮廓",
+      "758E3A"
+    ],
+    [
+      "80263",
+      "植物",
+      "种植轮廓",
+      "758E3A"
+    ]
+  ],
+  "faces": [
+    {
+      "id": "F01",
+      "seed_px": [
+        1191,
+        914
+      ],
+      "area_m2": 6332,
+      "name": "中央大草坪",
+      "color": "A5B165"
+    },
+    {
+      "id": "F02",
+      "seed_px": [
+        1712,
+        391
+      ],
+      "area_m2": 3221,
+      "name": "北侧林下草地",
+      "color": "839544"
+    },
+    {
+      "id": "F03",
+      "seed_px": [
+        810,
+        669
+      ],
+      "area_m2": 2727,
+      "name": "西北草地",
+      "color": "AEB977"
+    },
+    {
+      "id": "F04",
+      "seed_px": [
+        1856,
+        634
+      ],
+      "area_m2": 1268,
+      "name": "环路内侧林下草地",
+      "color": "839544"
+    },
+    {
+      "id": "F05",
+      "seed_px": [
+        583,
+        1035
+      ],
+      "area_m2": 870,
+      "name": "西侧草地",
+      "color": "AFBB7F"
+    },
+    {
+      "id": "F06",
+      "seed_px": [
+        1445,
+        1219
+      ],
+      "area_m2": 688,
+      "name": "南侧草地",
+      "color": "A8B776"
+    },
+    {
+      "id": "F07",
+      "seed_px": [
+        734,
+        1349
+      ],
+      "area_m2": 638,
+      "name": "西南节点草地",
+      "color": "82994D"
+    },
+    {
+      "id": "F08",
+      "seed_px": [
+        2885,
+        873
+      ],
+      "area_m2": 6195,
+      "name": "东区主草坪",
+      "color": "A8B66E"
+    },
+    {
+      "id": "F09",
+      "seed_px": [
+        2122,
+        795
+      ],
+      "area_m2": 3854,
+      "name": "中东区阳光草坪",
+      "color": "B0BC7B"
+    },
+    {
+      "id": "F10",
+      "seed_px": [
+        2052,
+        1168
+      ],
+      "area_m2": 4675,
+      "name": "停车场北侧林下草地",
+      "color": "8A9E52"
+    },
+    {
+      "id": "F11",
+      "seed_px": [
+        2722,
+        1433
+      ],
+      "area_m2": 2942,
+      "name": "东南角草地",
+      "color": "A6B56F"
+    },
+    {
+      "id": "F12",
+      "seed_px": [
+        525,
+        714
+      ],
+      "area_m2": 1480,
+      "name": "西侧入口林带",
+      "color": "8DA155"
+    },
+    {
+      "id": "F13",
+      "seed_px": [
+        2627,
+        938
+      ],
+      "area_m2": 1473,
+      "name": "南侧球场外硬地（参照北侧同类节点）",
+      "color": "C9CBC6"
+    },
+    {
+      "id": "F14",
+      "seed_px": [
+        1515,
+        1410
+      ],
+      "area_m2": 1123,
+      "name": "西停车南侧绿带",
+      "color": "A1B26D"
+    },
+    {
+      "id": "F15",
+      "seed_px": [
+        804,
+        303
+      ],
+      "area_m2": 697,
+      "name": "北侧沿路绿带",
+      "color": "99AB66"
+    },
+    {
+      "id": "F16",
+      "seed_px": [
+        2488,
+        1045
+      ],
+      "area_m2": 585,
+      "name": "花池东侧绿地",
+      "color": "A7B673"
+    },
+    {
+      "id": "F17",
+      "seed_px": [
+        2630,
+        141
+      ],
+      "area_m2": 407,
+      "name": "北侧边坡绿带",
+      "color": "A8B685"
+    },
+    {
+      "id": "F18",
+      "seed_px": [
+        262,
+        631
+      ],
+      "area_m2": 352,
+      "name": "西入口南绿带",
+      "color": "A8B776"
+    },
+    {
+      "id": "F19",
+      "seed_px": [
+        1151,
+        351
+      ],
+      "area_m2": 313,
+      "name": "西北口袋绿地",
+      "color": "A8B776"
+    },
+    {
+      "id": "F20",
+      "seed_px": [
+        2339,
+        1044
+      ],
+      "area_m2": 195,
+      "name": "东南椭圆花池",
+      "color": "748B35"
+    },
+    {
+      "id": "F21",
+      "seed_px": [
+        566,
+        1409
+      ],
+      "area_m2": 178,
+      "name": "西南内庭绿地",
+      "color": "92A65B"
+    },
+    {
+      "id": "F22",
+      "seed_px": [
+        765,
+        1057
+      ],
+      "area_m2": 162,
+      "name": "西侧岔口绿地",
+      "color": "899C50"
+    },
+    {
+      "id": "F23",
+      "seed_px": [
+        2788,
+        183
+      ],
+      "area_m2": 116,
+      "name": "东北路侧绿带",
+      "color": "A8B685"
+    },
+    {
+      "id": "F24",
+      "seed_px": [
+        2520,
+        211
+      ],
+      "area_m2": 24,
+      "name": "东北回环树池",
+      "color": "839544"
+    },
+    {
+      "id": "F25",
+      "seed_px": [
+        2796,
+        195
+      ],
+      "area_m2": 74,
+      "name": "东北内侧绿带",
+      "color": "99AB66"
+    },
+    {
+      "id": "F26",
+      "seed_px": [
+        1133,
+        202
+      ],
+      "area_m2": 53,
+      "name": "西北边坡绿带",
+      "color": "99AB66"
+    },
+    {
+      "id": "R01",
+      "seed_px": [
+        2836,
+        1043
+      ],
+      "area_m2": 977,
+      "name": "东南车行与游步道",
+      "color": "DFD8C8"
+    },
+    {
+      "id": "R02",
+      "seed_px": [
+        2497,
+        803
+      ],
+      "area_m2": 703,
+      "name": "东环游步道",
+      "color": "DFD8C8"
+    },
+    {
+      "id": "R03",
+      "seed_px": [
+        1329,
+        1386
+      ],
+      "area_m2": 1121,
+      "name": "停车区衔接车行道",
+      "color": "B4B7AF"
+    },
+    {
+      "id": "R04",
+      "seed_px": [
+        2363,
+        1131
+      ],
+      "area_m2": 46,
+      "name": "花池南侧支路",
+      "color": "DFD8C8"
+    },
+    {
+      "id": "R05",
+      "seed_px": [
+        2271,
+        963
+      ],
+      "area_m2": 20,
+      "name": "花池北侧支路",
+      "color": "DFD8C8"
+    },
+    {
+      "id": "R06",
+      "seed_px": [
+        1797,
+        740
+      ],
+      "area_m2": 3120,
+      "name": "主环游步道底面",
+      "color": "DFD8C8"
+    },
+    {
+      "id": "R07",
+      "seed_px": [
+        774,
+        343
+      ],
+      "area_m2": 1114,
+      "name": "北侧主园路底面",
+      "color": "DFD8C8"
+    },
+    {
+      "id": "R08",
+      "seed_px": [
+        1277,
+        272
+      ],
+      "area_m2": 568,
+      "name": "北侧铺装广场底面",
+      "color": "BFBEB5"
+    },
+    {
+      "id": "R09",
+      "seed_px": [
+        1649,
+        714
+      ],
+      "area_m2": 535,
+      "name": "中央东侧铺装底面",
+      "color": "BFBEB5"
+    },
+    {
+      "id": "R10",
+      "seed_px": [
+        502,
+        1422
+      ],
+      "area_m2": 359,
+      "name": "西南弧形铺装底面",
+      "color": "DFD8C8"
+    },
+    {
+      "id": "R11",
+      "seed_px": [
+        1684,
+        1413
+      ],
+      "area_m2": 576,
+      "name": "新建停车场入口衔接",
+      "color": "B4B7AF"
+    }
+  ],
+  "between_edges": [
+    [
+      "P01",
+      "93FFA",
+      "93FF4",
+      "车行通道",
+      "AAADA4"
+    ],
+    [
+      "P02",
+      "93FFC",
+      "93FFA",
+      "车位带",
+      "C0C2BA"
+    ],
+    [
+      "P03",
+      "93FF4",
+      "93FF9",
+      "车位带",
+      "C0C2BA"
+    ],
+    [
+      "P04",
+      "80314",
+      "80327",
+      "车行通道",
+      "AAADA4"
+    ],
+    [
+      "P05",
+      "8031E",
+      "80314",
+      "车位带",
+      "C0C2BA"
+    ],
+    [
+      "P06",
+      "80327",
+      "8032A",
+      "车位带",
+      "C0C2BA"
+    ]
+  ],
+  "control_dims": [
+    "7C3C2",
+    "7CCAD",
+    "7CCA2"
+  ],
+  "labels": [
+    {
+      "text": "新建停车场",
+      "handle": "8B31E",
+      "source_layer": "!! 02TZDT",
+      "point": [
+        1994,
+        1225
+      ]
+    }
+  ],
+  "insets": [
+    {
+      "letter": "A",
+      "title": "弧形铺装",
+      "center": [
+        872,
+        1335
+      ],
+      "marker": [
+        872,
+        1335
+      ],
+      "dest": [
+        148,
+        3113,
+        820,
+        239
+      ],
+      "zoom": 2
+    },
+    {
+      "letter": "B",
+      "title": "球场与树池",
+      "center": [
+        2610,
+        648
+      ],
+      "marker": [
+        2610,
+        648
+      ],
+      "dest": [
+        1085,
+        3113,
+        820,
+        239
+      ],
+      "zoom": 2
+    }
+  ],
+  "line_styles": {
+    "HYD": [
+      "#B9C4BA",
+      0.8
+    ],
+    "TER": [
+      "#B6BCB0",
+      0.8
+    ],
+    "YYY铺装": [
+      "#969993",
+      0.8
+    ],
+    "YYY景观": [
+      "#687369",
+      1.12
+    ],
+    "YYY小品": [
+      "#745F49",
+      1.65
+    ],
+    "YYY护栏": [
+      "#657463",
+      1.4
+    ]
+  },
+  "legend": [
+    {
+      "label": "阳光草坪",
+      "color": "A5B165"
+    },
+    {
+      "label": "林下草地",
+      "color": "839544"
+    },
+    {
+      "label": "CAD 种植面",
+      "color": "748B35"
+    },
+    {
+      "label": "慢行环路",
+      "color": "BD9175"
+    },
+    {
+      "label": "石材铺装",
+      "color": "B7B8B1"
+    },
+    {
+      "label": "停车与车行",
+      "color": "AAADA4"
+    },
+    {
+      "label": "羽毛球场",
+      "color": "548A78"
+    },
+    {
+      "label": "规划水域",
+      "color": "8CA8AF"
+    },
+    {
+      "label": "乔木",
+      "symbol": "tree"
+    }
+  ],
+  "context": "树位、铺装边界与球场标线按 CAD 定位。慢行环路、球场外硬地及树池收边采用表现色。",
+  "source_px_per_m": 8,
+  "source_origin_px": [
+    -2466456,
+    929592
+  ],
+  "training": {
+    "library_root": "../..",
+    "quality_index": "验证结果/彩平训练集质量排查/quality-audit.json",
+    "profile": "p4_1",
+    "references": [
+      {
+        "role": "总平",
+        "key": "psd:37498f40b59c8d08abab0586244560a185cf9040f7de17484c4164db2c1502f0",
+        "layers": [
+          44,
+          49,
+          71
+        ],
+        "detail_sha256": "6bcf6d61f2160d0cc35d132c33014e73195976ff598645e34c53fd7d5a35c643",
+        "sample_points": {
+          "深绿": [
+            844,
+            428
+          ],
+          "草地中间色": [
+            909,
+            686
+          ],
+          "石铺装": [
+            1040,
+            966
+          ],
+          "浅色园路": [
+            1100,
+            940
+          ]
+        }
+      },
+      {
+        "role": "局部",
+        "key": "psd:fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+        "layers": [
+          3,
+          4,
+          5,
+          28,
+          33,
+          35
+        ]
+      }
+    ],
+    "large_at_px": 84,
+    "small_crowns": [
+      "TREE-600-1000-18",
+      "PLANT-acef497386486e34",
+      "PLANT-10c0757bc1ced5ca",
+      "PLANT-c82d63f79f2543c3",
+      "PLANT-d7180113d3eaf6c1"
+    ],
+    "large_crowns": [
+      "TREE-600-1000-11",
+      "PLANT-c20a77ee6a0a7add",
+      "PLANT-10c0757bc1ced5ca",
+      "PLANT-acef497386486e34"
+    ],
+    "case_turf_deep_fields": {
+      "600-1000/one": ["F02", "F04", "F10", "F12", "F14"],
+      "default": ["F02", "F04", "F10", "F12", "F14"]
+    },
+    "surfaces": [
+      {
+        "name": "园心草地",
+        "asset": "MAT-0271",
+        "groups": [
+          "fields"
+        ],
+        "display_repeat_m": 7.5,
+        "opacity": 0.8,
+        "ids": [
+          "F01",
+          "F03",
+          "F05",
+          "F06",
+          "F08",
+          "F09",
+          "F11",
+          "F14",
+          "F15",
+          "F16",
+          "F17",
+          "F18",
+          "F19",
+          "F21",
+          "F23",
+          "F25",
+          "F26"
+        ],
+        "contrast": 0.65,
+        "cutouts": [
+          "parking",
+          "paving",
+          "landscape",
+          "planting",
+          "extra",
+          "court_base"
+        ],
+        "layout": "vegetation",
+        "tone": "89A85E",
+        "palette_role": "lawn"
+      },
+      {
+        "name": "林下草地",
+        "asset": "MAT-0272",
+        "groups": [
+          "fields"
+        ],
+        "display_repeat_m": 9,
+        "opacity": 0.83,
+        "ids": [
+          "F02",
+          "F04",
+          "F07",
+          "F10",
+          "F12",
+          "F22",
+          "F24"
+        ],
+        "tone": "6D9147",
+        "contrast": 0.8,
+        "cutouts": [
+          "parking",
+          "paving",
+          "landscape",
+          "planting",
+          "extra",
+          "court_base"
+        ],
+        "layout": "vegetation",
+        "palette_role": "shade"
+      },
+      {
+        "name": "种植地被",
+        "asset": "MAT-0289",
+        "groups": [
+          "planting",
+          "extra",
+          "fields"
+        ],
+        "display_repeat_m": 11,
+        "opacity": 0.84,
+        "ids": [
+          "94274",
+          "94279",
+          "9427D",
+          "94282",
+          "94288",
+          "94EBD",
+          "80255",
+          "80263",
+          "F20"
+        ],
+        "layout": "vegetation",
+        "tone": "526C2D",
+        "contrast": 1.15,
+        "palette_role": "planting"
+      },
+      {
+        "name": "砂色园路",
+        "asset": "MAT-0347",
+        "groups": [
+          "paving"
+        ],
+        "display_repeat_m": 3.2,
+        "opacity": 0.56,
+        "patterns": [
+          "碎沙"
+        ],
+        "tone": "E0D6C2",
+        "contrast": 0.86,
+        "ids": [
+          "7C2B9",
+          "7C2BA",
+          "7C2BB",
+          "7C2BC",
+          "7C2BD",
+          "8036B",
+          "80370",
+          "80378",
+          "80380",
+          "817EC",
+          "817ED",
+          "817EE",
+          "817EF",
+          "817F0",
+          "817F1",
+          "817F2",
+          "8248D"
+        ],
+        "palette_role": "sand"
+      },
+      {
+        "name": "东南衔接园路",
+        "asset": "MAT-0347",
+        "groups": [
+          "fields"
+        ],
+        "display_repeat_m": 3.2,
+        "opacity": 0.56,
+        "ids": [
+          "R01",
+          "R02",
+          "R04",
+          "R05",
+          "R06",
+          "R07",
+          "R10"
+        ],
+        "tone": "E0D6C2",
+        "contrast": 0.86,
+        "cutouts": [
+          "parking",
+          "paving",
+          "landscape",
+          "planting",
+          "extra",
+          "court_base"
+        ],
+        "palette_role": "sand"
+      },
+      {
+        "name": "点状铺装",
+        "asset": "MAT-0351",
+        "groups": [
+          "paving"
+        ],
+        "display_repeat_m": 3.6,
+        "opacity": 0.56,
+        "patterns": [
+          "DOTS"
+        ],
+        "tone": "C5C3B9",
+        "contrast": 1.12,
+        "palette_role": "stone"
+      },
+      {
+        "name": "铺装广场衔接",
+        "asset": "STONE-ashlar-strip",
+        "groups": [
+          "fields"
+        ],
+        "display_repeat_m": 4.5,
+        "opacity": 0.85,
+        "ids": [
+          "R08",
+          "R09"
+        ],
+        "tone": "BEC1BC",
+        "contrast": 0.52,
+        "cutouts": [
+          "parking",
+          "paving",
+          "landscape",
+          "planting",
+          "extra",
+          "court_base"
+        ],
+        "role": "stone_paving",
+        "mirror": false,
+        "palette_role": "stone"
+      },
+      {
+        "name": "石板错缝（表现）",
+        "asset": "STONE-ashlar-strip",
+        "groups": [
+          "paving"
+        ],
+        "display_repeat_m": 3.5,
+        "opacity": 0.81,
+        "patterns": [
+          "_USER"
+        ],
+        "tone": "C2C4C1",
+        "contrast": 1.12,
+        "role": "stone_paving",
+        "mirror": false,
+        "palette_role": "stone"
+      },
+      {
+        "name": "卵石面",
+        "asset": "MAT-0280",
+        "groups": [
+          "paving"
+        ],
+        "display_repeat_m": 3.2,
+        "opacity": 0.74,
+        "patterns": [
+          "卵石砌体"
+        ],
+        "tone": "A9A393",
+        "contrast": 1.12,
+        "palette_role": "stone"
+      },
+      {
+        "name": "场地边缘铺装",
+        "asset": "STONE-mineral-square",
+        "groups": [
+          "landscape"
+        ],
+        "display_repeat_m": 2.6,
+        "opacity": 0.88,
+        "ids": [
+          "94283"
+        ],
+        "tone": "CBCDC8",
+        "contrast": 1.12,
+        "cutouts": [
+          "planting",
+          "extra"
+        ],
+        "role": "stone_paving",
+        "mirror": false,
+        "palette_role": "stone"
+      },
+      {
+        "name": "停车表面",
+        "asset": "MAT-0270",
+        "groups": [
+          "parking"
+        ],
+        "display_repeat_m": 4.5,
+        "opacity": 0.44,
+        "tone": "ACAEA5",
+        "contrast": 0.9,
+        "palette_role": "parking"
+      },
+      {
+        "name": "停车衔接车行道",
+        "asset": "MAT-0270",
+        "groups": [
+          "fields"
+        ],
+        "display_repeat_m": 4.5,
+        "opacity": 0.44,
+        "ids": [
+          "R03",
+          "R11"
+        ],
+        "tone": "B2B5AD",
+        "contrast": 0.9,
+        "cutouts": [
+          "parking",
+          "paving",
+          "landscape",
+          "planting",
+          "extra",
+          "court_base"
+        ],
+        "palette_role": "parking"
+      },
+      {
+        "name": "球场细颗粒",
+        "asset": "MAT-0351",
+        "groups": [
+          "court_base"
+        ],
+        "display_repeat_m": 3.5,
+        "opacity": 0.25,
+        "ids": [
+          "942B0",
+          "942B1",
+          "95430",
+          "95431",
+          "95433",
+          "95434"
+        ],
+        "tone": "568B79",
+        "contrast": 0.82,
+        "palette_role": "court"
+      },
+      {
+        "name": "环路慢行色带",
+        "asset": "MAT-0347",
+        "groups": [
+          "paving"
+        ],
+        "ids": [
+          "818CA",
+          "81910",
+          "81912",
+          "81914",
+          "81915",
+          "81916",
+          "81917",
+          "81918",
+          "81919",
+          "8191A",
+          "8191B",
+          "8191C",
+          "8191F",
+          "81920",
+          "81921",
+          "81923",
+          "81925",
+          "81A79",
+          "81A7A"
+        ],
+        "display_repeat_m": 2.8,
+        "opacity": 0.75,
+        "tone": "BD9175",
+        "contrast": 0.8,
+        "palette_role": "track"
+      },
+      {
+        "name": "球场外方板硬地",
+        "asset": "STONE-mineral-square",
+        "role": "stone_paving",
+        "groups": [
+          "fields"
+        ],
+        "ids": [
+          "F13"
+        ],
+        "cutouts": [
+          "parking",
+          "paving",
+          "landscape",
+          "planting",
+          "extra",
+          "court_base"
+        ],
+        "display_repeat_m": 2.8,
+        "opacity": 0.89,
+        "tone": "BFC2BD",
+        "contrast": 1.18,
+        "mirror": false,
+        "palette_role": "stone"
+      },
+      {
+        "name": "弧形与带状铺地",
+        "asset": "MAT-0351",
+        "groups": [
+          "fields"
+        ],
+        "ids": [
+          "R12",
+          "R13"
+        ],
+        "display_repeat_m": 3.5,
+        "opacity": 0.85,
+        "tone": "BFC1BC",
+        "contrast": 0.65,
+        "mirror": false,
+        "palette_role": "stone"
+      },
+      {
+        "name": "树池浅色收边",
+        "asset": "STONE-light-coping",
+        "role": "planter_rim",
+        "groups": [
+          "planter_rims"
+        ],
+        "display_repeat_m": 1.4,
+        "opacity": 0.94,
+        "tone": "D6D8CF",
+        "contrast": 0.98,
+        "palette_role": "coping"
+      },
+      {
+        "name": "规划水域水纹",
+        "asset": "MAT-0273",
+        "groups": [
+          "water_context"
+        ],
+        "layout": "water_reflective",
+        "display_repeat_m": 13,
+        "opacity": 0.43,
+        "tone": "74939C",
+        "contrast": 0.33,
+        "cutouts": [
+          "site"
+        ],
+        "palette_role": "water"
+      },
+      {
+        "name": "CAD 分格铺地底纹",
+        "asset": "MAT-0351",
+        "groups": [
+          "paving"
+        ],
+        "patterns": [
+          "300X600"
+        ],
+        "display_repeat_m": 2.4,
+        "opacity": 0.82,
+        "tone": "C3C5C1",
+        "contrast": 0.58,
+        "palette_role": "stone"
+      }
+    ],
+    "reference_image": {
+      "file": "分析成果/参考风格/用户参考-灰石与分层树冠.png",
+      "sha256": "64cf132f7480aa445cf139bca363f8e4c1541c9640d6d035b03e4d79aa49aa29",
+      "samples": {
+        "stone": {
+          "xy": [
+            588,
+            240
+          ],
+          "rgb": [
+            196,
+            195,
+            193
+          ]
+        },
+        "grass": {
+          "xy": [
+            1202,
+            967
+          ],
+          "rgb": [
+            112,
+            140,
+            83
+          ]
+        },
+        "canopy": {
+          "xy": [
+            1190,
+            100
+          ],
+          "rgb": [
+            88,
+            110,
+            57
+          ]
+        },
+        "water": {
+          "xy": [
+            1014,
+            463
+          ],
+          "rgb": [
+            125,
+            154,
+            168
+          ]
+        }
+      }
+    },
+    "focal_crowns": [
+      "PLANT-9ca0fa449c05e142",
+      "PLANT-2028a8341c7174e5"
+    ],
+    "focal_tree_handles": [
+      "80202",
+      "80261",
+      "8028E",
+      "8025E",
+      "802D1",
+      "80B55",
+      "8A9C4",
+      "94EB0"
+    ],
+    "allow_focal_stylized_crowns": true,
+    "defringe_crowns": true,
+    "crown_treatment": {
+      "tint_hex": "678244",
+      "tint_strength": 0.24,
+      "saturation": 1.09,
+      "focal_opacity": 0.86
+    },
+    "shadow_preset": {
+      "cast_offset_ratio": [
+        -0.59,
+        0.71
+      ],
+      "contact_offset_ratio": [
+        -0.07,
+        0.11
+      ],
+      "cast_alpha": 146,
+      "contact_alpha": 72,
+      "cast_blur_px": 1.25,
+      "contact_blur_px": 2.0
+    },
+    "source_crown_appearance": true,
+    "correct_halo_ids": [
+      "PLANT-acef497386486e34",
+      "PLANT-10c0757bc1ced5ca",
+      "PLANT-c82d63f79f2543c3",
+      "PLANT-d7180113d3eaf6c1",
+      "PLANT-c20a77ee6a0a7add",
+      "PLANT-9ca0fa449c05e142",
+      "PLANT-2028a8341c7174e5",
+      "PLANT-1117e858d81d2be9",
+      "PLANT-af314a2c48a88a25",
+      "PLANT-9c5d174eb5b4ce31"
+    ]
+  },
+  "road_context": {
+    "edge_layer": "RB-镇海", "axis_layer": "RC-镇海", "survey_layer": "TRA",
+    "edges": ["7C2BE","7C2C4","7C2C5","7C2C6","7C2C8","7C2C9","7C2CA","7C2DD","7C2DE","7C2E1","7C2FA","7C2FB","7C2FC","7C314","7C315","7C318"],
+    "survey": ["79210","79213","7931D","7C0E7","7C136","7C13D"],
+    "max_axis_offset_m": 29, "color": "C1C7C7",
+    "roads": [
+      {"name":"西大河南路","name_layer":"道路名称","name_handles":["7C3D9","7C3DB","7C3DD","7C3DF","7C3E1"],"axes":["7C326"],"label_m":[308344.39,116066.12]},
+      {"name":"永昌西路","name_layer":"JZD","name_handles":["88DD1"],"axes":["7C31E","7C328"],"label_m":[308503.39,115992.12]},
+      {"name":"东邑南路","name_layer":"JZD","name_handles":["88DE3"],"axes":["7C31C","7C31F"],"label_m":[308661.39,115979.12]}
+    ]
+  },
+  "clipped_context": [
+    [
+      "7C2BF",
+      "YD-E1",
+      "北侧规划水域",
+      "8CA8AF"
+    ],
+    [
+      "7CC91",
+      "YD-E1",
+      "东侧规划水域",
+      "8CA8AF"
+    ]
+  ],
+  "court_occurrences": [
+    {
+      "insert": "942B0",
+      "frame": "942BA",
+      "sport": "羽毛球",
+      "marking_layer": "0-BCA",
+      "surface_layer": "YYY塑胶",
+      "marking_count": 13,
+      "surface_color": "548A78",
+      "line_color": "FAFCF2",
+      "graphic_width_m": 0.14
+    },
+    {
+      "insert": "942B1",
+      "frame": "942BA",
+      "sport": "羽毛球",
+      "marking_layer": "0-BCA",
+      "surface_layer": "YYY塑胶",
+      "marking_count": 13,
+      "surface_color": "548A78",
+      "line_color": "FAFCF2",
+      "graphic_width_m": 0.14
+    },
+    {
+      "insert": "95430",
+      "frame": "95432",
+      "sport": "羽毛球",
+      "marking_layer": "0-BCA",
+      "surface_layer": "YYY塑胶",
+      "marking_count": 13,
+      "surface_color": "548A78",
+      "line_color": "FAFCF2",
+      "graphic_width_m": 0.14
+    },
+    {
+      "insert": "95431",
+      "frame": "95432",
+      "sport": "羽毛球",
+      "marking_layer": "0-BCA",
+      "surface_layer": "YYY塑胶",
+      "marking_count": 13,
+      "surface_color": "548A78",
+      "line_color": "FAFCF2",
+      "graphic_width_m": 0.14
+    },
+    {
+      "insert": "95433",
+      "frame": "95435",
+      "sport": "羽毛球",
+      "marking_layer": "0-BCA",
+      "surface_layer": "YYY塑胶",
+      "marking_count": 13,
+      "surface_color": "548A78",
+      "line_color": "FAFCF2",
+      "graphic_width_m": 0.14
+    },
+    {
+      "insert": "95434",
+      "frame": "95435",
+      "sport": "羽毛球",
+      "marking_layer": "0-BCA",
+      "surface_layer": "YYY塑胶",
+      "marking_count": 13,
+      "surface_color": "548A78",
+      "line_color": "FAFCF2",
+      "graphic_width_m": 0.14
+    }
+  ],
+  "site_extension_entities": [
+    [
+      "955EF",
+      "RB-镇海",
+      "东南新建停车区地块",
+      "DADAD1"
+    ],
+    [
+      "955EE",
+      "RB-镇海",
+      "东南道路与球场延伸区",
+      "DADAD1"
+    ],
+    [
+      "88AC1",
+      "YYY景观",
+      "东侧沿河绿带",
+      "DADAD1"
+    ]
+  ],
+  "site_base_mode": "outer_union",
+  "site_union_close_px": 6.0,
+  "faces_boundary_mode": "outer_union",
+  "faces_union_close_px": 6.0,
+  "faces_snap_tol_px": 3.0,
+  "tree_pits": {
+    "edge_layer": "YYY景观",
+    "planting_layer": "YYY绿化",
+    "center_tolerance_m": 0.055,
+    "color": "DADDD6"
+  },
+  "reviewed_paving_gaps": [
+    {
+      "id": "R12",
+      "name": "北广场带状硬铺地",
+      "seed_px": [
+        1322.1625,
+        346.7294
+      ],
+      "area_m2": 611.6,
+      "min_paving_line_m": 1300,
+      "color": "BEBFBA"
+    },
+    {
+      "id": "R13",
+      "name": "西南弧形模块铺地",
+      "seed_px": [
+        682.9901,
+        1195.897
+      ],
+      "area_m2": 393,
+      "min_paving_line_m": 700,
+      "color": "B9B9B3"
+    }
+  ],
+  "detail_linework": [
+    {
+      "name": "设计地形线",
+      "layer": "YYY地形",
+      "clip_to_planting": true,
+      "field_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04",
+        "F05",
+        "F06",
+        "F07",
+        "F08",
+        "F09",
+        "F10",
+        "F11",
+        "F12",
+        "F14",
+        "F15",
+        "F16",
+        "F17",
+        "F18",
+        "F19",
+        "F20",
+        "F21",
+        "F22",
+        "F23",
+        "F24",
+        "F25",
+        "F26"
+      ],
+      "color": "#849363",
+      "width_px": 1.65
+    },
+    {
+      "name": "中央广场多臂设施",
+      "layer": "等高线",
+      "block": "A$C20716178",
+      "color": "#595D58",
+      "width_px": 0.72
+    },
+    {
+      "name": "沿路条形坐具",
+      "layer": "等高线",
+      "block": "A$C417D50C4",
+      "color": "#705D47",
+      "width_px": 0.8
+    },
+    {
+      "name": "300×600 铺装分格",
+      "layer": "YYY铺装",
+      "hatch_pattern": "300X600",
+      "color": "#9A9D97",
+      "width_px": 0.74
+    }
+  ],
+  "reference_planting": "xincheng-reference-planting.json",
+  "canopy_design": "xincheng-canopy.json",
+  "presentation": {
+    "surface_method": "native_brush",
+    "reference_crowns": {
+      "format": "reference_psd",
+      "source": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
+      "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+      "catalog": "modern-park-plants.json",
+      "catalog_sha256": "bd96c288f8e8a0c1ab183ad123828611c9d60e21389eda075b3f6bd1e4e96f3a",
+      "tile_width_m": 5.0,
+      "regular": ["PARK-GREEN", "PARK-LIGHT", "PARK-GREY", "PARK-GREEN", "PARK-LIGHT"],
+      "focal": ["PARK-FOCAL"],
+      "focal_handles": ["80202", "8028E", "8025E", "802D1", "80B55", "8A9C4", "94EB0"],
+      "preserve_orientation": true,
+      "surface_assets": {"planting": "PARK-GROUND-1", "lawn": "PARK-GROUND-3", "shade": "PARK-GROUND-2"},
+      "species_symbols": {"香樟":"PARK-GREEN","桂花":"PARK-GREEN","银杏":"PARK-LIGHT","鸡爪槭":"PARK-LIGHT","广玉兰":"PARK-GREY","紫薇":"PARK-LIGHT","雪松":"PARK-NEEDLE"},
+      "ground_colors": {"planting_hex":"7E9441", "site_base_hex":"91A55D"},
+      "ground_samples": {"planting_hex":["PARK-GROUND-2",106,51], "site_base_hex":["PARK-GROUND-3",127,138]}
+    },
+    "reference_details": {
+      "dapple_lawns": ["F01", "F02", "F03", "F04", "F05", "F06", "F08", "F09", "F10", "F11", "F12"],
+      "leaf_texture": "PARK-GROUND-1",
+      "dapple_opacity": 122,
+      "planting_faces": [],
+      "herb_assets": [],
+      "fixtures": {"沿路条形坐具": "bench", "中央广场多臂设施": "feature"},
+      "white_line_opacity": {"沿路条形坐具": 77, "中央广场多臂设施": 89},
+      "stone_edges": ["8033E", "815F3", "80EB7"],
+      "banks": ["7C2BF", "7CC91"],
+      "figures": {
+        "file": "PSD/01-湿地公园景观总平面图PSD/生态修复型湿地项目彩平.psd",
+        "source_sha256": "08080f0b000f7fd9caef208b960a2fcc342974175474e0818d25e7de6cea471e",
+        "layer_id": 174,
+        "crops": {
+          "行人": [6441,1613,6468,1643], "同行": [5098,1213,5144,1253],
+          "散步人群": [5136,1054,5204,1105], "漫步者": [4994,2388,5026,2413]
+        },
+        "placements": [
+          ["8033E", [1592.88,696.05], "散步人群", 3.42, 170],
+          ["8033E", [1620.67,647.41], "漫步者", 1.53, 195],
+          ["8033E", [1690.03,760.32], "行人", 1.57, 177],
+          ["F13", [2736.52,1242.74], "同行", 2.63, 185],
+          ["R02", [2393.64,619.11], "行人", 1.49, 173],
+          ["815F3", [1366.52,273.02], "同行", 2.65, 186],
+          ["80EB7", [656.19,1510.48], "散步人群", 3.24, 177],
+          ["7C2B9", [664.78,1316.34], "漫步者", 1.57, 190]
+        ]
+      },
+      "inset_views": {
+        "A": {"title": "中央活动广场", "center": [1590,696], "marker": [1705,774]},
+        "B": {"marker": [2643,657]}
+      },
+      "caption": "树位、场地边界、坐具与广场设施按 CAD 定位。地被叶簇、人物、岸光、设施饰面与局部铺装收边为表现示意。"
+    },
+    "lawn_overlay": {
+      "catalog": "lawn-textures.json",
+      "tile_width_m": 44,
+      "anchor_cad_m": [308307, 116199],
+      "exclude_fields": ["F24"]
+    },
+    "contour": "设计地形线",
+    "focus": {
+      "paving_ids": [
+        "8033E"
+      ],
+      "radius_m": 58,
+      "label": "中央活动广场与相邻主草坪",
+      "secondary": "东侧羽毛球场",
+      "primary_beds": [
+        "F01"
+      ],
+      "backdrop_beds": [
+        "F04"
+      ],
+      "secondary_group": "court_base"
+    },
+    "medium": "photorealistic_textured",
+    "palette": {
+      "paper_bg_hex": "F9F9F5",
+      "site_base_hex": "809B56",
+      "sunlit_lawn_hex": "B0BF89",
+      "planting_hex": "526C40",
+      "paving_hex": "B9BAB9",
+      "warm_paving_hex": "D7D0BF",
+      "water_hex": "819FAB",
+      "accent_hex": "A67D64"
+    },
+    "reference_texture": {
+      "scale": 0.62,
+      "water_grain_width_m": 5.5,
+      "boxes": {
+        "lawn": [
+          [
+            1540,
+            704,
+            1586,
+            733
+          ],
+          [
+            1675,
+            797,
+            1727,
+            832
+          ],
+          [
+            651,
+            851,
+            674,
+            879
+          ]
+        ],
+        "shade": [
+          [
+            1540,
+            704,
+            1586,
+            733
+          ],
+          [
+            1675,
+            797,
+            1727,
+            832
+          ]
+        ],
+        "water": [
+          [
+            1004,
+            428,
+            1092,
+            510
+          ],
+          [
+            926,
+            467,
+            986,
+            527
+          ],
+          [
+            1240,
+            584,
+            1312,
+            656
+          ]
+        ]
+      },
+      "glint": [
+        1391,
+        611,
+        1448,
+        668
+      ],
+      "scale_basis": "按图上冠幅核看，每个意向图像素对应约 0.62 个成图像素",
+      "comparison": {
+        "open_lawn": {"label": "开敞草坪", "reference_xy": [662, 865], "source_xy": [1232.75, 974.68], "measure_px": 14},
+        "quiet_lawn": {"label": "背景草坪", "reference_xy": [1701, 815], "source_xy": [2786.55, 390.14], "measure_px": 20},
+        "paving": {"label": "广场石材", "reference_xy": [588, 240], "source_xy": [1622.89, 683.43], "measure_px": 20},
+        "water": {"label": "规划水域", "reference_xy": [1048, 469], "source_xy": [1262.55, 69.77], "measure_px": 36},
+        "canopy": {"label": "乔木树冠", "reference_xy": [562, 915], "source_xy": [1403.7, 988.22], "measure_px": 22}
+      }
+    }
+  }
+}

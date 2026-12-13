@@ -1,0 +1,44 @@
+{
+  "basis": "浙江方案试排。面积比例、维持高度、中心距和候选顺序均为可调整的设计值。项目苗木表和实测立地优先。",
+  "scenes": {
+    "lawn_edge":    {"method":"edge",   "cover":0.48,"palette":["阔叶山麦冬","小叶栀子","毛鹃","茶梅","红花檵木","海桐"]},
+    "woodland":     {"method":"edge",   "cover":0.78,"palette":["麦冬","吉祥草","阔叶山麦冬","大吴风草","八角金盘","茶梅"]},
+    "entrance":     {"method":"edge",   "cover":0.50,"palette":["阔叶山麦冬","小叶栀子","毛鹃","金森女贞","茶梅"]},
+    "courtyard":    {"method":"island", "cover":0.52,"palette":["麦冬","阔叶山麦冬","小叶栀子","毛鹃","茶梅","海桐"]},
+    "street":       {"method":"ribbon", "cover":1.00,"palette":["阔叶山麦冬","小叶栀子","金森女贞","毛鹃","海桐"]},
+    "sports_park":  {"method":"edge",   "cover":0.43,"palette":["阔叶山麦冬","马蔺","狭叶马兰","金森女贞","细叶芒"]},
+    "flower_border":{"method":"drift",  "cover":1.00,"palette":["狭叶马兰","马蔺","大吴风草","毛鹃","小叶栀子","细叶芒"]},
+    "waterfront":   {"method":"drift",  "cover":1.00,"palette":["石菖蒲","灯心草","马蔺","水葱","细叶芒"]},
+    "rain_garden":  {"method":"drift",  "cover":1.00,"palette":["石菖蒲","马蔺","灯心草","水葱","细叶芒"]},
+    "open":         {"method":"open",   "cover":0.00,"palette":[]}
+  },
+  "phenology": {
+    "麦冬":{"summer":"细叶地被","winter":"常绿基底"}, "阔叶山麦冬":{"summer":"带状叶丛","winter":"常绿基底"},
+    "吉祥草":{"autumn":"林下花序","winter":"常绿基底"}, "大吴风草":{"summer":"宽叶","autumn":"黄色花序"},
+    "八角金盘":{"summer":"掌状阔叶","winter":"常绿骨架"}, "小叶栀子":{"summer":"白花","winter":"常绿低层"},
+    "毛鹃":{"spring":"成片花色"}, "茶梅":{"autumn":"起花","winter":"冬花与常绿枝叶"},
+    "红花檵木":{"spring":"花及新梢","summer":"彩叶"}, "金森女贞":{"spring":"亮色新梢","summer":"亮叶块面"},
+    "海桐":{"spring":"花香","winter":"常绿团块"}, "马蔺":{"spring":"花与直立新叶","summer":"线形叶丛"},
+    "细叶芒":{"autumn":"花穗","winter":"留茬条件下的枯穗"}, "狭叶马兰":{"autumn":"花序"},
+    "灯心草":{"summer":"细茎直立"}, "石菖蒲":{"summer":"水缘叶丛","winter":"常绿低层"}, "水葱":{"summer":"挺水茎丛"}
+  },
+  "stock": {
+    "麦冬":     {"light":["part","shade"],"water":["fresh"],"height_m":0.20,"spacing_m":0.26,"unit":"丛","color":"869b76"},
+    "阔叶山麦冬":{"light":["sun","part","shade"],"water":["fresh"],"height_m":0.32,"spacing_m":0.34,"unit":"丛","color":"91aa80"},
+    "吉祥草":   {"light":["part","shade"],"water":["fresh"],"height_m":0.23,"spacing_m":0.28,"unit":"丛","color":"aabb91"},
+    "大吴风草": {"light":["part","shade"],"water":["fresh"],"height_m":0.55,"spacing_m":0.55,"unit":"丛","color":"698c6e"},
+    "八角金盘": {"light":["part","shade"],"water":["fresh"],"height_m":1.50,"spacing_m":1.10,"unit":"株","color":"4b7358"},
+    "小叶栀子": {"light":["sun","part"],"water":["fresh"],"height_m":0.40,"spacing_m":0.45,"unit":"株","color":"77966b"},
+    "毛鹃":     {"light":["sun","part"],"water":["fresh"],"height_m":0.55,"spacing_m":0.50,"unit":"株","color":"ae9798"},
+    "茶梅":     {"light":["sun","part"],"water":["fresh"],"height_m":1.20,"spacing_m":0.85,"unit":"株","color":"55765e"},
+    "红花檵木": {"light":["sun","part"],"water":["fresh"],"height_m":0.85,"spacing_m":0.70,"unit":"株","color":"927d82"},
+    "金森女贞": {"light":["sun","part"],"water":["fresh"],"height_m":0.65,"spacing_m":0.55,"unit":"株","color":"afbb73"},
+    "海桐":     {"light":["sun","part"],"water":["fresh","dry"],"height_m":1.30,"spacing_m":1.05,"unit":"株","color":"658568"},
+    "马蔺":     {"light":["sun"],"water":["dry","fresh","alternating"],"height_m":0.55,"spacing_m":0.42,"unit":"丛","color":"a0aa89"},
+    "细叶芒":   {"light":["sun"],"water":["fresh","dry"],"height_m":1.35,"spacing_m":0.90,"unit":"丛","color":"b4aa80"},
+    "狭叶马兰": {"light":["sun"],"water":["fresh"],"height_m":0.48,"spacing_m":0.40,"unit":"丛","color":"a29eb2"},
+    "灯心草":   {"light":["sun","part"],"water":["wet","alternating"],"height_m":0.65,"spacing_m":0.45,"unit":"丛","color":"7b9580"},
+    "石菖蒲":   {"light":["part","shade"],"water":["wet"],"height_m":0.32,"spacing_m":0.32,"unit":"丛","color":"93ac90"},
+    "水葱":     {"light":["sun"],"water":["wet"],"height_m":1.40,"spacing_m":0.60,"unit":"丛","color":"678b83"}
+  }
+}

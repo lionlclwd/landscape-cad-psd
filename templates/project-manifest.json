@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "项目编号-版本",
+  "mode": "commercial",
+  "scope": "景观 CAD → 植物配置 → Photoshop 彩平",
+  "requirements": {
+    "planting_required": true,
+    "budget_required": true,
+    "coordinate_system": {"status": "verified", "source": "项目坐标说明/测量基准"},
+    "circulation_evidence": {"status": "verified", "source": "总平动线与消防/无障碍核查图"},
+    "vertical_evidence": {"status": "verified", "source": "竖向图/测量标高；无资料不得猜"},
+    "grass_mounds": {"status": "verified", "source": "分类结果/不适用结论与依据"},
+    "climate_site_data": {"status": "verified", "source": "城市、光照、水分、土壤与根域资料"},
+    "maintenance_basis": {"status": "verified", "source": "养护边界、修剪高度与灌溉条件"},
+    "output_scale": {"status": "verified", "source": "1:500"},
+    "dpi": {"status": "verified", "source": 300}
+  },
+  "artifacts": {
+    "source_dwg": "../CAD/source.dwg",
+    "source_dxf": "../CAD/source.dxf",
+    "mapping": "../CAD/项目映射.json",
+    "brief": "../项目简报.json",
+    "registered_job": "../工作/plan-job.json",
+    "cad_audit": "../工作/cad-audit.json",
+    "planting_design": "../工作/planting-plan.json",
+    "planting_report": "../工作/planting-report.json",
+    "budget_report": "../工作/budget-report.json",
+    "delivery_manifest": "../交付/delivery-manifest.json"
+  }
+}

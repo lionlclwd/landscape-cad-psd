@@ -1,0 +1,462 @@
+{
+  "name": "现代公园 · 云水白枝",
+  "source": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
+  "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+  "directory": "landscape-cad-psd/assets/plan-library/modern-park",
+  "plants": {
+    "PARK-GREEN": {
+      "id": "PARK-GREEN",
+      "layer_path": [
+        16,
+        1
+      ],
+      "layer_id": 44,
+      "layer_name": "树-绿",
+      "bbox_px": [
+        3928,
+        1916,
+        4480,
+        2452
+      ],
+      "size_px": [
+        552,
+        536
+      ],
+      "file": "PARK-GREEN.png",
+      "png_sha256": "68301113a217e460907206dff351adaf88aeecc5376ddcfc5031137a376fa3da",
+      "layer_opacity": 168,
+      "role": "crown",
+      "source_shadow": {
+        "angle": 37,
+        "distance": 124.0,
+        "opacity": 83.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      }
+    },
+    "PARK-GREY": {
+      "id": "PARK-GREY",
+      "layer_path": [
+        16,
+        2
+      ],
+      "layer_id": 51,
+      "layer_name": "树-灰",
+      "bbox_px": [
+        2312,
+        1683,
+        2876,
+        2247
+      ],
+      "size_px": [
+        564,
+        564
+      ],
+      "file": "PARK-GREY.png",
+      "png_sha256": "ac7781fe9a9f0a5eccf088466dfd2893bbcdd238ceb42dc7f4fef05ff404a8ef",
+      "layer_opacity": 179,
+      "role": "crown",
+      "source_shadow": {
+        "angle": 37,
+        "distance": 137.0,
+        "opacity": 100.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      }
+    },
+    "PARK-LIGHT": {
+      "id": "PARK-LIGHT",
+      "layer_path": [
+        16,
+        3
+      ],
+      "layer_id": 41,
+      "layer_name": "树-浅",
+      "bbox_px": [
+        6079,
+        2476,
+        6714,
+        3111
+      ],
+      "size_px": [
+        635,
+        635
+      ],
+      "file": "PARK-LIGHT.png",
+      "png_sha256": "254752c016d2911ae1c893dac7c019d969cbb0b46d3eb947d4c33bf9432bed74",
+      "layer_opacity": 161,
+      "role": "crown",
+      "source_shadow": {
+        "angle": 37,
+        "distance": 137.0,
+        "opacity": 100.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      }
+    },
+    "PARK-FOCAL": {
+      "id": "PARK-FOCAL",
+      "layer_path": [
+        16,
+        3
+      ],
+      "layer_id": 41,
+      "layer_name": "树-浅",
+      "bbox_px": [
+        3851,
+        600,
+        4526,
+        1275
+      ],
+      "size_px": [
+        675,
+        675
+      ],
+      "file": "PARK-FOCAL.png",
+      "png_sha256": "f5b3821cdd341a425adcb4c9dfaa24b83e29577e2935d5327daf1bc683b74522",
+      "layer_opacity": 161,
+      "role": "crown",
+      "source_shadow": {
+        "angle": 37,
+        "distance": 137.0,
+        "opacity": 100.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      },
+      "branch_id": "PARK-BRANCH"
+    },
+    "PARK-NEEDLE": {
+      "id": "PARK-NEEDLE",
+      "layer_path": [
+        16,
+        0
+      ],
+      "layer_id": 45,
+      "layer_name": "针叶树",
+      "bbox_px": [
+        4423,
+        1956,
+        4685,
+        2227
+      ],
+      "size_px": [
+        262,
+        271
+      ],
+      "file": "PARK-NEEDLE.png",
+      "png_sha256": "d697248823fec762bdd55bdb9b0c76d1e392edb7daf1915c91c942cc07d85c78",
+      "layer_opacity": 184,
+      "role": "crown",
+      "source_shadow": {
+        "angle": 37,
+        "distance": 46.0,
+        "opacity": 59.0,
+        "noise": 8.0,
+        "color": [
+          86,
+          86,
+          86
+        ],
+        "size": 0.0,
+        "choke": 0.0,
+        "blend": "mul"
+      }
+    },
+    "PARK-BRANCH": {
+      "id": "PARK-BRANCH",
+      "layer_path": [
+        16,
+        4
+      ],
+      "layer_id": 42,
+      "layer_name": "树-白",
+      "bbox_px": [
+        3851,
+        600,
+        4526,
+        1275
+      ],
+      "size_px": [
+        675,
+        675
+      ],
+      "file": "PARK-BRANCH.png",
+      "png_sha256": "40d09b1b904f723ed225240055e470450bcffe8afd3b4c36ff092d277ed7f79a",
+      "layer_opacity": 128,
+      "role": "branch"
+    }
+  },
+  "materials": {
+    "PARK-GROUND-1": {
+      "file": "PARK-TURF-1.png",
+      "sha256": "de96cc7176a9ac281c37334629446d0369d9b391defe7a06d17552729d585b29",
+      "layer_path": [
+        11,
+        0
+      ],
+      "layer_id": 5,
+      "layer_name": "绿地肌理-深",
+      "bbox_px": [
+        6239,
+        2759,
+        6399,
+        2919
+      ],
+      "sampling": "stored_pixels",
+      "median": "7AA530",
+      "case": "psd/1174578184",
+      "category": "PARK-GROUND-1"
+    },
+    "PARK-GROUND-2": {
+      "file": "PARK-GROUND-2.png",
+      "sha256": "fd84962b8ec5c0ff79c11f0c38e3b26f93a6c60ad305a58c6ed6e39d2be63f27",
+      "layer_path": [
+        11,
+        2
+      ],
+      "layer_id": 11,
+      "bbox_px": [
+        4668,
+        2417,
+        4828,
+        2577
+      ],
+      "median": "9EB659",
+      "case": "psd/1174578184",
+      "category": "PARK-GROUND-2",
+      "anchor_hex": "9EB659"
+    },
+    "PARK-GROUND-3": {
+      "file": "PARK-TURF-3.png",
+      "sha256": "56f06c4a75464581e5f4ee962939cf1b0b1b40e83312dd55bb023898f97bcedc",
+      "layer_path": [
+        11,
+        3
+      ],
+      "layer_id": 9,
+      "layer_name": "绿地肌理-浅",
+      "bbox_px": [
+        4702,
+        1908,
+        4918,
+        2124
+      ],
+      "sampling": "stored_pixels",
+      "median": "B4C781",
+      "case": "psd/1174578184",
+      "category": "PARK-GROUND-3",
+      "anchor_hex": "B4C781"
+    },
+    "PARK-WATER": {
+      "file": "PARK-WATER.png",
+      "sha256": "a55bda8b43ebac81222ae422b78b359b3d1f69eaa157353cc7be1c8fce52719d",
+      "layer_path": [
+        10,
+        0
+      ],
+      "layer_id": 7,
+      "layer_name": "水体-浅",
+      "bbox_px": [
+        5480,
+        1660,
+        5864,
+        2044
+      ],
+      "sampling": "stored_pixels",
+      "median": "6C8894",
+      "case": "psd/1174578184",
+      "category": "PARK-WATER"
+    },
+    "PARK-DEEP": {
+      "file": "PARK-DEEP.png",
+      "sha256": "1b37fa8631be17e24ca0965fcbdd5d7f4b43744986623eb027d233f55bd6614d",
+      "layer_path": [
+        10,
+        1
+      ],
+      "layer_id": 8,
+      "layer_name": "水体-深",
+      "bbox_px": [
+        2404,
+        951,
+        2654,
+        1201
+      ],
+      "sampling": "stored_pixels",
+      "median": "4D5C74",
+      "case": "psd/1174578184",
+      "category": "PARK-DEEP"
+    },
+    "PARK-MAX": {
+      "file": "PARK-MAX.png",
+      "sha256": "33a9be223fb38095062c87f1be92fa823193734ce4b0048766e7fc25e3890847",
+      "layer_path": [
+        10,
+        2
+      ],
+      "layer_id": 14,
+      "layer_name": "水体-max",
+      "bbox_px": [
+        2508,
+        814,
+        2536,
+        842
+      ],
+      "sampling": "stored_pixels",
+      "median": "284759",
+      "case": "psd/1174578184",
+      "category": "PARK-MAX"
+    },
+    "PARK-GLINT": {
+      "file": "PARK-GLINT.png",
+      "sha256": "83ffcd3526e146e5e665e56b846fd4edd41c3b8ddd650f70f491e9ad36a97223",
+      "layer_path": [
+        10,
+        3
+      ],
+      "layer_id": 53,
+      "layer_name": "细节",
+      "bbox_px": [
+        5240,
+        1980,
+        5760,
+        2216
+      ],
+      "sampling": "stored_pixels",
+      "median": "D7F5FA",
+      "case": "psd/1174578184",
+      "category": "PARK-GLINT"
+    },
+    "PARK-PLAZA": {
+      "file": "PARK-PLAZA.png",
+      "sha256": "0dd9a784518f56822a2e3128e820f2b6d8255a533fb1b57b60ef8d16390f1e4a",
+      "layer_path": [
+        5
+      ],
+      "layer_id": 13,
+      "layer_name": "广场铺装",
+      "bbox_px": [
+        2750,
+        676,
+        3190,
+        1090
+      ],
+      "sampling": "saved_composite",
+      "median": "C0BFBD",
+      "case": "psd/1174578184",
+      "category": "PARK-PLAZA"
+    },
+    "PARK-PATH": {
+      "file": "PARK-PATH.png",
+      "sha256": "0f31829f578317818aea92ebb908f6c74ac28836f7c8c31d2a40cadad8463d26",
+      "layer_path": [
+        4
+      ],
+      "layer_id": 16,
+      "layer_name": "园路铺装",
+      "bbox_px": [
+        5704,
+        2236,
+        5776,
+        2308
+      ],
+      "sampling": "saved_composite",
+      "median": "BCB7B1",
+      "case": "psd/1174578184",
+      "category": "PARK-PATH"
+    },
+    "PARK-ENTRY": {
+      "file": "PARK-ENTRY.png",
+      "sha256": "c77855abf80d516feddcaa21e78315009fb8ed3234ddf61cf3d2097a183c430f",
+      "layer_path": [
+        3
+      ],
+      "layer_id": 20,
+      "layer_name": "次入口铺装",
+      "bbox_px": [
+        6024,
+        1470,
+        6340,
+        1786
+      ],
+      "sampling": "saved_composite",
+      "median": "C7C7C1",
+      "case": "psd/1174578184",
+      "category": "PARK-ENTRY"
+    },
+    "PARK-WALK": {
+      "file": "PARK-WALK.png",
+      "sha256": "71068a2f734dc36a0afb9f4fdc12fc9669500caef2cc804ffab1bec7cff6d38f",
+      "layer_path": [
+        9
+      ],
+      "layer_id": 10,
+      "layer_name": "人行通道",
+      "bbox_px": [
+        4470,
+        3070,
+        4626,
+        3226
+      ],
+      "sampling": "stored_pixels",
+      "median": "D2D2CD",
+      "case": "psd/1174578184",
+      "category": "PARK-WALK"
+    }
+  },
+  "profiles": {},
+  "reference": [
+    "PARK-GROUND-2",
+    "PARK-GROUND-1"
+  ],
+  "reference_base": "PARK-GROUND-2",
+  "ground_samples": {
+    "planting_hex": [
+      "PARK-GROUND-2",
+      117,
+      11
+    ],
+    "site_base_hex": [
+      "PARK-GROUND-3",
+      77,
+      0
+    ]
+  },
+  "species_symbols": {
+    "香樟": "PARK-GREEN",
+    "桂花": "PARK-GREEN",
+    "银杏": "PARK-LIGHT",
+    "鸡爪槭": "PARK-LIGHT",
+    "广玉兰": "PARK-GREY",
+    "紫薇": "PARK-LIGHT",
+    "雪松": "PARK-NEEDLE"
+  }
+}

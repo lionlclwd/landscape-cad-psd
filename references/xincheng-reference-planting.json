@@ -1,0 +1,30 @@
+{
+  "use_project_tree_reference": true,
+  "cad_display": "keep",
+  "season": "summer",
+  "scene": "sports_park",
+  "tree_count": 72,
+  "tier_ratio": [3, 5, 2],
+  "beds": ["F02","F03","F04","F05","F06","F07","F10","F11","F12","F14","F15","F16","F18","F19","F21","F22","F23"],
+  "exclude_ids": ["R01","R02","R03","R04","R05","R06","R07","R08","R09","R10","R11","R12","R13"],
+  "bed_layout": {"F02":"woodland","F04":"woodland","F10":"woodland","F12":"entrance","F15":"street","F18":"entrance","F19":"courtyard","F23":"street"},
+  "crown_stage": "planting",
+  "species": {"雪松":{"tier":"high","weight":1,"stock_ref":"AK08"}},
+  "retained_mix": {
+    "large_diameter_m": 7.0,
+    "pit_species": "桂花",
+    "zones": [
+      {"beds":["F01","F03","F09"],"regular":"广玉兰","large":"银杏"},
+      {"beds":["F02","F04","F05","F22"],"regular":"香樟","large":"香樟"},
+      {"beds":["F06","F10","F14","F15","F17","F23","F24","F25","F26"],"regular":"银杏","large":"香樟"},
+      {"beds":["F07","F12","F18","F19","F21"],"regular":"桂花","large":"银杏"},
+      {"beds":["F08","F11"],"regular":"广玉兰","large":"香樟"},
+      {"beds":["F16","F20"],"regular":"鸡爪槭","large":"桂花"}
+    ]
+  },
+  "stock_schedule": {"香樟":[{"ref":"AK14","weight":2},{"ref":"AK07","weight":1}], "紫薇":[{"ref":"AK47","weight":2},{"ref":"AK52","weight":1}]},
+  "mix": {"high":{"香樟":5,"银杏":3,"雪松":1},"mid":{"桂花":3,"广玉兰":2},"low":{"鸡爪槭":2,"紫薇":3},"ground":{"麦冬":3,"苔草":2}},
+  "ground_cover": 0.16,
+  "ground_form": "turtleback",
+  "seed": 31
+}

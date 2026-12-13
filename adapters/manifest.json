@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.2.0",
+  "skill_id": "landscape-cad-psd",
+  "display_name": "景观 CAD 与 PSD 彩平（极速多模型多架构版）",
+  "summary": "从景观 CAD/DXF 并发生成可编辑 Adobe Photoshop 彩平 PSD、PNG 与 AI 视觉缩略图，内置极速/标准/商业全检三档渲染，支持 PowerShell/CMD/Bash CLI、JSON stdin/file、Python SDK、MCP 与主流 AI 代理架构同时接入。",
+  "entrypoints": {
+    "skill_doc": "../SKILL.md",
+    "universal_cli_python": "../scripts/landscape_cli.py",
+    "universal_cli_powershell": "../scripts/run_skill.ps1",
+    "universal_cli_cmd": "../scripts/run_skill.cmd",
+    "universal_cli_bash": "../scripts/run_skill.sh",
+    "mcp_stdio_server": "../scripts/mcp_server.py",
+    "mcp_config_json": "mcp-config.json",
+    "mcp_config_codex_toml": "codex/mcp-config.toml",
+    "mcp_config_vscode_json": "vscode/mcp.json",
+    "legacy_build_ps1": "../scripts/build_print_board.ps1",
+    "adapter_installer": "../scripts/install_adapters.py"
+  },
+  "supported_architectures": [
+    {
+      "id": "codex",
+      "name": "OpenAI Codex / Agent Skills",
+      "protocol": [
+        "SKILL.md",
+        "agents/openai.yaml",
+        "MCP TOML",
+        "CLI"
+      ],
+      "config": "codex/mcp-config.toml"
+    },
+    {
+      "id": "claude",
+      "name": "Anthropic Claude Code / Claude Desktop",
+      "protocol": [
+        "SKILL.md",
+        "CLAUDE.md",
+        "MCP",
+        "Anthropic Tool Schema"
+      ],
+      "config": "claude/CLAUDE.md"
+    },
+    {
+      "id": "gemini",
+      "name": "Google Gemini CLI / Antigravity",
+      "protocol": [
+        "SKILL.md",
+        "GEMINI.md",
+        "MCP",
+        "Gemini Function Declarations"
+      ],
+      "config": "gemini/GEMINI.md"
+    },
+    {
+      "id": "cursor",
+      "name": "Cursor",
+      "protocol": [
+        "Cursor Rule (.mdc)",
+        "SKILL.md",
+        "MCP",
+        "CLI"
+      ],
+      "config": "cursor/landscape-cad-psd.mdc"
+    },
+    {
+      "id": "windsurf",
+      "name": "Windsurf / Cascade",
+      "protocol": [
+        "Windsurf Rule (.md)",
+        "SKILL.md",
+        "MCP",
+        "CLI"
+      ],
+      "config": "windsurf/landscape-cad-psd.md"
+    },
+    {
+      "id": "copilot",
+      "name": "GitHub Copilot / VS Code Agent Mode",
+      "protocol": [
+        "copilot-instructions.md",
+        "VS Code MCP (servers)",
+        "SKILL.md",
+        "CLI"
+      ],
+      "config": "vscode/mcp.json"
+    },
+    {
+      "id": "open_agents",
+      "name": "OpenCode / OpenClaw / Cline / Roo Code / Trae / Hermes / SClaw / CC-Switch",
+      "protocol": [
+        "SKILL.md",
+        ".agents/skills",
+        "AGENTS.md",
+        "MCP stdio",
+        "run_skill.sh / .ps1 / .cmd"
+      ],
+      "config": "universal/AGENTS.md"
+    },
+    {
+      "id": "generic_agent_sdk",
+      "name": "OpenAI Agents (Chat / Responses / Strict) / Anthropic SDK / Google ADK / LangGraph / AutoGen / CrewAI / Dify / Qwen / DeepSeek",
+      "protocol": [
+        "MCP stdio",
+        "tool-schemas.json",
+        "Python call_tool()",
+        "CLI --input-json"
+      ],
+      "config": "tool-schemas.json"
+    }
+  ],
+  "tools": [
+    "landscape_doctor",
+    "landscape_list_styles",
+    "landscape_select_style",
+    "landscape_classify_cad",
+    "landscape_prepare_cad",
+    "landscape_inspect_psd",
+    "landscape_render_board",
+    "landscape_render_batch",
+    "landscape_verify_board",
+    "landscape_patch_board",
+    "landscape_reverse_plan",
+    "landscape_chamfer_plan"
+  ],
+  "speed_profiles": {
+    "fast": {
+      "recommended_for": "短超时或轻量 AI 模型、多轮风格迭代与快速预览",
+      "photoshop_native": true,
+      "reopen_in_photoshop": false,
+      "diagnostic_toggle_proofs": false
+    },
+    "balanced": {
+      "recommended_for": "日常正式交付，兼顾速度与几何/树冠/美学核验",
+      "photoshop_native": true,
+      "reopen_in_photoshop": true,
+      "diagnostic_toggle_proofs": false
+    },
+    "strict": {
+      "recommended_for": "商业终稿签发与全量开关对照回归审计",
+      "photoshop_native": true,
+      "reopen_in_photoshop": true,
+      "diagnostic_toggle_proofs": true
+    }
+  },
+  "ai_model_ergonomics": {
+    "zero_env_setup": true,
+    "auto_discovers": [
+      "venv_python",
+      "node",
+      "ag_psd_node_modules",
+      "icc_profile",
+      "shared_cad_cache",
+      "photoshop_com"
+    ],
+    "compact_json_default": true,
+    "ai_vision_preview_jpg": true,
+    "json_stdin_and_file_mode": true,
+    "python_sdk_in_process": true,
+    "posix_and_windows_shells": true
+  }
+}

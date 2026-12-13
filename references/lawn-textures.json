@@ -1,0 +1,464 @@
+{
+  "directory": "PSD/草地",
+  "reference_base": "43",
+  "reference": [
+    "25",
+    "23"
+  ],
+  "profiles": {
+    "pale_editorial": [
+      "8",
+      "4"
+    ],
+    "residential_gray_green": [
+      "23",
+      "25"
+    ],
+    "lush_realistic_park": [
+      "43",
+      "25"
+    ],
+    "urban_hardscape": [
+      "11",
+      "8"
+    ],
+    "waterfront_ecological": [
+      "25",
+      "43"
+    ],
+    "terrain_narrative": [
+      "1",
+      "2"
+    ],
+    "traditional_garden": [
+      "34",
+      "5"
+    ],
+    "watercolor_handdrawn": [
+      "7",
+      "21"
+    ],
+    "editorial_collage": [
+      "38",
+      "11"
+    ],
+    "flat_fresh_vector": [
+      "4",
+      "8"
+    ],
+    "dark_nightscape": [
+      "26",
+      "44"
+    ]
+  },
+  "materials": {
+    "0": {
+      "file": "草坪0.jpg",
+      "size": [
+        468,
+        525
+      ],
+      "sha256": "5956317a079e43e8ca8c965145db18fb1d75b2ce1694d1d1d90f3e651140842c",
+      "appearance": "水彩及纸纹"
+    },
+    "1": {
+      "file": "草坪1.jpg",
+      "size": [
+        1259,
+        1262
+      ],
+      "sha256": "809c0915680361107328f14729e494a1b8622613fbe8633d28b2696bb2ce9a98",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "2": {
+      "file": "草坪2.jpg",
+      "size": [
+        1140,
+        1140
+      ],
+      "sha256": "a6cd600106ccfb1596acf840c3ecb1b82cea80f761fbf878c33317589fe8bba9",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "3": {
+      "file": "草坪3.jpg",
+      "size": [
+        300,
+        224
+      ],
+      "sha256": "ad056d71e6ca932f90bb343f53a9cd87efcff9c8a23aeb957ee6db8336113e19",
+      "appearance": "细草与修剪草坪"
+    },
+    "4": {
+      "file": "草坪4.jpeg",
+      "size": [
+        600,
+        600
+      ],
+      "sha256": "a21f99b99f947614519a71152daf6cfe513591e8e73545d934c755895e274baf",
+      "appearance": "浅色细纹"
+    },
+    "5": {
+      "file": "草坪5.jpg",
+      "size": [
+        520,
+        780
+      ],
+      "sha256": "b9441679663e6d347d9c204887ca86fdefcf5cb3ec3fe9faea3b91e2c2d3052d",
+      "appearance": "水彩及纸纹"
+    },
+    "6": {
+      "file": "草坪6.jpg",
+      "size": [
+        800,
+        800
+      ],
+      "sha256": "ab99e020c2580234b978a45b44ce0f9666bf8ff16af34f9c114f042f70f8ec1f",
+      "appearance": "水彩及纸纹"
+    },
+    "7": {
+      "file": "草坪7.jpg",
+      "size": [
+        3600,
+        3600
+      ],
+      "sha256": "7e3685abf614fb492af6bcfc781fb80275edb094f2731b52002a16920186f448",
+      "appearance": "水彩及纸纹"
+    },
+    "8": {
+      "file": "草坪8.jpg",
+      "size": [
+        1140,
+        1140
+      ],
+      "sha256": "873c3830724e4713458f861edb22a5f6e52dc2c395f6f102039ca9ef48bbc836",
+      "appearance": "浅色细纹"
+    },
+    "9": {
+      "file": "草坪9.jpg",
+      "size": [
+        564,
+        564
+      ],
+      "sha256": "02ba290d5ca0d0605211e0e580acc18a7a60904fa0772782309bc22b5e9c2318",
+      "appearance": "水彩及纸纹"
+    },
+    "10": {
+      "file": "草坪10.jpg",
+      "size": [
+        1200,
+        1200
+      ],
+      "sha256": "bf14aa35bc4200aeb39341185424864df334b10b80f7f40d7cda0ee8d08015a9",
+      "appearance": "细草与修剪草坪"
+    },
+    "11": {
+      "file": "草坪11.jpg",
+      "size": [
+        1280,
+        1280
+      ],
+      "sha256": "394b1b8de52115aea7fde93fd79ef15b5262fd9948588fc643660a8c1a964a37",
+      "appearance": "浅色细纹"
+    },
+    "12": {
+      "file": "草坪12.jpg",
+      "size": [
+        567,
+        850
+      ],
+      "sha256": "80672005125678809e412f1fa56a7fb55ccea9a5999d504aee60e300f8d0733e",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "13": {
+      "file": "草坪13.jpg",
+      "size": [
+        800,
+        1200
+      ],
+      "sha256": "0d109603f0a83a35e0083a23a658fc5096cc58a045dac66bdaf07bd4269dd977",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "14": {
+      "file": "草坪14.jpg",
+      "size": [
+        564,
+        1002
+      ],
+      "sha256": "df0a7163f28e2dbfbc2a25b07797f761cd6543f6929d40ad89ef91013342f45d",
+      "appearance": "水彩及纸纹"
+    },
+    "15": {
+      "file": "草坪15.jpg",
+      "size": [
+        800,
+        1066
+      ],
+      "sha256": "9b6fb42f4d99091cd50f51b024eb1a431780a6eeeb8be4e4fc337c26593b4045",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "16": {
+      "file": "草坪16.jpg",
+      "size": [
+        960,
+        960
+      ],
+      "sha256": "c3c3bc77b127376e6bf82f06425b1dcab6458be19d1ad50eda9c56c36219fa5b",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "17": {
+      "file": "草坪17.jpg",
+      "size": [
+        960,
+        960
+      ],
+      "sha256": "741dda3c4d9b6b8c4182cc47f66489cb8beed893183a36acf144765627e409c5",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "18": {
+      "file": "草坪18.jpg",
+      "size": [
+        225,
+        225
+      ],
+      "sha256": "83705055929f065bf6d06ebfa69e9c70838ab59ad11922759f6c187a18302b0a",
+      "appearance": "开花草地及密植素材"
+    },
+    "19": {
+      "file": "草坪19.jpg",
+      "size": [
+        700,
+        700
+      ],
+      "sha256": "652d53e988fbd0fa93089931aa949905a034b7753facccbdb5d3b35c18e073d9",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "20": {
+      "file": "草坪20.jpg",
+      "size": [
+        600,
+        600
+      ],
+      "sha256": "e4f3a167e1683d150ba279a5f44267197331d17bcc4595cd343086aca16a3df0",
+      "appearance": "开花草地及密植素材"
+    },
+    "21": {
+      "file": "草坪21.jpg",
+      "size": [
+        1140,
+        1140
+      ],
+      "sha256": "ee532a335462ddb822fcb95bffac0e79d9647b28d0beef9a99dfc94f152fe2b8",
+      "appearance": "水彩及纸纹"
+    },
+    "22": {
+      "file": "草坪22.png",
+      "size": [
+        981,
+        934
+      ],
+      "sha256": "82f82c79543d0be511d5294f8e1bc748833970033eea7e7bedeac6b760cfada2",
+      "appearance": "水彩及纸纹"
+    },
+    "23": {
+      "file": "草坪23.jpg",
+      "size": [
+        1100,
+        1740
+      ],
+      "sha256": "36e57678042f1059971f5d05f0bfd8d830fb39f435eb25cdadcff4d7d8c4929b",
+      "appearance": "细草与修剪草坪"
+    },
+    "24": {
+      "file": "草坪24.jpg",
+      "size": [
+        463,
+        741
+      ],
+      "sha256": "a1e451c1bff64706a854f4f20a897eb1d778451626e20c36bea4d818e103ffd1",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "25": {
+      "file": "草坪25.jpg",
+      "size": [
+        555,
+        780
+      ],
+      "sha256": "a70f4f47a513d98d96f01d0cade393bbf82bec966a6520f5767a629f97b1aa7b",
+      "appearance": "细草与修剪草坪"
+    },
+    "26": {
+      "file": "草坪26.jpg",
+      "size": [
+        924,
+        1400
+      ],
+      "sha256": "6a45921977882572482313be1ce64fe019818950c1d9a026289d89029cc89af4",
+      "appearance": "细草与修剪草坪"
+    },
+    "27": {
+      "file": "草坪27.jpg",
+      "size": [
+        1600,
+        2400
+      ],
+      "sha256": "fe89d962d4ef8e23b358418925658067ed4364692055cb85cd4bde8171801227",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "28": {
+      "file": "草坪28.jpg",
+      "size": [
+        1100,
+        1740
+      ],
+      "sha256": "36e57678042f1059971f5d05f0bfd8d830fb39f435eb25cdadcff4d7d8c4929b",
+      "appearance": "细草与修剪草坪",
+      "duplicate_of": "23"
+    },
+    "29": {
+      "file": "草坪29.jpg",
+      "size": [
+        700,
+        700
+      ],
+      "sha256": "652d53e988fbd0fa93089931aa949905a034b7753facccbdb5d3b35c18e073d9",
+      "appearance": "林缘深浅及斑驳",
+      "duplicate_of": "19"
+    },
+    "30": {
+      "file": "草坪30.jpg",
+      "size": [
+        1200,
+        1200
+      ],
+      "sha256": "d43ace75b2b7cab029b1441ff4855302882054b06d353b8e938395bb8b20e14c",
+      "appearance": "开花草地及密植素材"
+    },
+    "31": {
+      "file": "草坪31.jpg",
+      "size": [
+        1228,
+        1219
+      ],
+      "sha256": "19dc1765b0e203b7574afda9985156ca4d0d7d80e94c797216b985770609ae0c",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "32": {
+      "file": "草坪32.jpg",
+      "size": [
+        494,
+        471
+      ],
+      "sha256": "613572c18f3ac91deef01d09e3acda58dc08e17588ce0f70a4bd909565a26f6a",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "33": {
+      "file": "草坪33.jpg",
+      "size": [
+        728,
+        728
+      ],
+      "sha256": "2edfb61a6a0ca50918b19fa5c890a36134d6815be0854b04b12f145eb3350698",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "34": {
+      "file": "草坪34.jpg",
+      "size": [
+        722,
+        712
+      ],
+      "sha256": "d0817550e5edc1596d0c4f92bde15a9166c9ea4708454e2d3d623b6456fa6ab9",
+      "appearance": "浅色细纹"
+    },
+    "35": {
+      "file": "草坪35.jpg",
+      "size": [
+        2000,
+        2000
+      ],
+      "sha256": "709031554ae8ee07b28e43a253495be457688e040c72155d34f2d16760819693",
+      "appearance": "水彩及纸纹"
+    },
+    "36": {
+      "file": "草坪36.jpg",
+      "size": [
+        986,
+        986
+      ],
+      "sha256": "dee8f55e5f9942408bb86df5896e651d1cf4339975c65767ecf67475bab6044a",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "37": {
+      "file": "草坪37.jpg",
+      "size": [
+        800,
+        1200
+      ],
+      "sha256": "0d109603f0a83a35e0083a23a658fc5096cc58a045dac66bdaf07bd4269dd977",
+      "appearance": "林缘深浅及斑驳",
+      "duplicate_of": "13"
+    },
+    "38": {
+      "file": "草坪38.jpg",
+      "size": [
+        957,
+        1417
+      ],
+      "sha256": "8bf7ae50299ffd0c8dcf562315be36d925f2c4df0d176d7882e2f6234309ac9e",
+      "appearance": "浅色细纹"
+    },
+    "39": {
+      "file": "草坪39.jpg",
+      "size": [
+        445,
+        445
+      ],
+      "sha256": "691a7735c99a6fa66833bb2c7949c9e7da93c5c551d3d282c5c00477f2bc977f",
+      "appearance": "浅色细纹"
+    },
+    "40": {
+      "file": "草坪40.jpg",
+      "size": [
+        1200,
+        1200
+      ],
+      "sha256": "d03fb5449481f5d9801791af2e081639d7e34ad07a960f43aa6f3e9be5cfd517",
+      "appearance": "细草与修剪草坪"
+    },
+    "41": {
+      "file": "草坪41.jpg",
+      "size": [
+        1200,
+        1200
+      ],
+      "sha256": "22ad2f19881108a7525cd848d59a5976d6ac0a03fc8ced1f888c1147cb102749",
+      "appearance": "细草与修剪草坪"
+    },
+    "42": {
+      "file": "草坪42.jpg",
+      "size": [
+        512,
+        512
+      ],
+      "sha256": "61d0d77574a2c5b3a901c42821c8b2f9511d1adbf9933157202da311244858a2",
+      "appearance": "林缘深浅及斑驳"
+    },
+    "43": {
+      "file": "草坪43.jpg",
+      "size": [
+        996,
+        968
+      ],
+      "sha256": "56667c894fd770aaf23511ec353458a22105262067b3f9ae6f22c8869fc49957",
+      "appearance": "细草与修剪草坪"
+    },
+    "44": {
+      "file": "草坪44.jpg",
+      "size": [
+        658,
+        624
+      ],
+      "sha256": "bc4acd931d7f79fc740dfad3205e7a2faf09dec3cef7dbfc64a54082afb885ae",
+      "appearance": "细草与修剪草坪"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "project_sha256":"9b8fc0cf52a2002fed17f6d0640350738c8fba16321640771b05224439ba35b5",
+  "dxf_sha256":"dd97c8d25dcfb0f8c04ad22732240ac2fb3cf720fad4702c1e3587999cfca636",
+  "description":"新城测量底图，宁波2000坐标系、1985国家高程基准。按实测点局部内插，配植为独立练习。",
+  "unit_note":"7C407","datum":"1985国家高程基准","crs":"宁波2000坐标系",
+  "layer":"TER","mark_block":"72010011","interval_m":0.2,"section":["789CE","78C84"],
+  "points":{"789CE":"7BE48","78D52":"7BE4F","78C3F":"7BE47","78C84":"7BD39"},
+  "triangles":[["789CE","78D52","78C3F"],["78C3F","78D52","78C84"]],
+  "avoid_line_layers":["TER","HYD","RES","TRA","VEG","PIP","NET"],
+  "exercise":{"style":"terrain_narrative","tree_count":3,"seed":31,"tier_ratio":[0,1,2],
+    "mix":{"mid":{"桂花":1},"low":{"紫薇":2},"ground":{"麦冬":1}},
+    "tree_ground_species":["麦冬"],"scene":"woodland","ground_cover":0.66,"ground_form":"turtleback",
+    "arch_variant":"double_shoulder","min_patch_m2":2,"setback_m":0.25,"gap_m":0.25}
+}

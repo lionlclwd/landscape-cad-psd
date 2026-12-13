@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.1",
+  "image": {
+    "path": "plan.png",
+    "width": 1000,
+    "height": 800,
+    "sha256": "替换为登记命令返回的源图哈希"
+  },
+  "calibration": null,
+  "recognition": {
+    "scope_px": [0,0,1000,800],
+    "layout": "混合输入语法示例，东侧一处铺装和树池、西侧岸线。使用前按实图重做全部判断。",
+    "excluded_graphics": "示例无重复详图；实际需排除图签、比例尺、标记和阴影。",
+    "cases": [
+      {"role":"similar","code":"L150","judgment":"辨别独立树岛与连续铺地，检查内孔归属。"},
+      {"role":"contrast","code":"M284605","judgment":"树可直接落草，不能靠树圈推断硬质池壁。"}
+    ],
+    "inventory": {
+      "site_boundary":{"state":"seen","evidence":"四边界可见。"},
+      "building":{"state":"absent","evidence":"示例无建筑。"},
+      "road":{"state":"absent","evidence":"无可确认车道。"},
+      "access":{"state":"absent","evidence":"无出入口符号。"},
+      "parking":{"state":"absent","evidence":"无车位标线。"},
+      "paving":{"state":"seen","evidence":"东侧铺地有一处孔洞。"},
+      "sport":{"state":"absent","evidence":"无运动标线。"},
+      "water":{"state":"seen","evidence":"西侧可见岸线。"},
+      "terrain":{"state":"absent","evidence":"无地形线。"},
+      "lawn":{"state":"absent","evidence":"无可见草面。"},
+      "planting":{"state":"absent","evidence":"未见成片种植带。"},
+      "structure":{"state":"uncertain","evidence":"桥面范围待核。"},
+      "pergola":{"state":"absent","evidence":"无屋盖柱网。"},
+      "bench":{"state":"absent","evidence":"无座面。"},
+      "steps":{"state":"absent","evidence":"未见踢面级线。"},
+      "stepping_stone":{"state":"absent","evidence":"未见独立踏石。"},
+      "tree_pit":{"state":"uncertain","evidence":"铺地内孔的独立池壁待查。"},
+      "shrub_ball":{"state":"absent","evidence":"未见灌木球图例。"},
+      "tree":{"state":"seen","evidence":"树位标记与图示冠幅分别可读。","expected_count":1}
+    }
+  },
+  "audit": {"minimum_confidence": 0.9},
+  "segmentation": {
+    "base_dir": "masks",
+    "source_image_sha256": "替换为登记命令返回的源图哈希",
+    "model": {"name": "替换为实际模型名称", "version": "替换为实际版本"},
+    "minimum_instance_area_px": 4,
+    "boundary_simplification_tolerance_px": 0.25,
+    "instances": [
+      {
+        "id": "MP01", "class": "paving", "status": "candidate",
+        "mask_path": "paving.png", "mask_sha256": "替换为铺装掩膜文件哈希",
+        "mask_value": 255, "confidence": 0.93,
+        "evidence": "东侧铺地候选。核对树池孔洞和铺装外边，排除材质内分缝。",
+        "review": {"source_pixels_checked": false, "approved_for_export": false}
+      },
+      {
+        "id": "MT01", "class": "tree_center", "status": "candidate",
+        "mask_role": "planting_center_marker",
+        "diameter_px": 48,
+        "mask_path": "marker.png", "mask_sha256": "替换为单株定位标记掩膜文件哈希",
+        "mask_value": 255, "confidence": 0.95,
+        "evidence": "示例用定位十字取心、另读图面冠径 48 px。不能以定位十字的宽度代替冠径。",
+        "review": {"source_pixels_checked": false, "approved_for_export": false}
+      }
+    ]
+  },
+  "objects": [
+    {
+      "id": "S01", "class": "site_boundary", "status": "candidate", "confidence": 0,
+      "evidence": "主图四边界候选，非核准用地红线。",
+      "loops_px": [[[20,20],[980,20],[980,780],[20,780]]]
+    },
+    {
+      "id": "W01", "class": "water", "status": "candidate", "confidence": 0,
+      "evidence": "桥边可见岸线，桥下走向未判定。",
+      "path_px": [[60,220],[175,220],[192,248]]
+    }
+  ]
+}

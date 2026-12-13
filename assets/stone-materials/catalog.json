@@ -1,0 +1,838 @@
+{
+  "materials": [
+    {
+      "id": "MAT-0487",
+      "asset_key": "sha256:20830cc40b04ef173e5ff176204711aa31d20f9503d9c04bed8758e9a1c90018",
+      "path": "MAT-0487.jpg",
+      "sha256": "20830cc40b04ef173e5ff176204711aa31d20f9503d9c04bed8758e9a1c90018",
+      "world_repeat_mm": null,
+      "seam_grade": "moderate_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "仅取色纹，CAD 另排板缝；不代表室外饰面或性能。",
+      "stone": {
+        "provider": "ambientCG",
+        "original": "https://ambientcg.com/a/Granite002A",
+        "license_url": "https://docs.ambientcg.com/license/",
+        "source_file": "https://ambientcg.com/get?file=Granite002A_2K-JPG.zip",
+        "author": [
+          "ambientCG"
+        ],
+        "channel": "Color",
+        "source_repeat_mm": null,
+        "source_id": "Granite002A",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "花岗岩",
+        "title": "银白细斑",
+        "keywords": [
+          "花岗岩",
+          "浅灰",
+          "浅色",
+          "银白",
+          "芝麻白",
+          "现代产业园",
+          "产业园",
+          "现代园区",
+          "产区配套",
+          "厂区",
+          "生物医药",
+          "科技园",
+          "办公园区",
+          "城市广场",
+          "校园",
+          "生命科学园",
+          "深圳湾一号"
+        ],
+        "joints": false,
+        "family_project_count": 25,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0488",
+      "asset_key": "sha256:39a19c22c82177ba7883d27ed4c810b089f679c36d88820c5aa65943f260f55c",
+      "path": "MAT-0488.jpg",
+      "sha256": "39a19c22c82177ba7883d27ed4c810b089f679c36d88820c5aa65943f260f55c",
+      "world_repeat_mm": null,
+      "seam_grade": "moderate_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "仅取色纹，CAD 另排板缝；不代表室外饰面或性能。",
+      "stone": {
+        "provider": "ambientCG",
+        "original": "https://ambientcg.com/a/Granite005A",
+        "license_url": "https://docs.ambientcg.com/license/",
+        "source_file": "https://ambientcg.com/get?file=Granite005A_2K-JPG.zip",
+        "author": [
+          "ambientCG"
+        ],
+        "channel": "Color",
+        "source_repeat_mm": null,
+        "source_id": "Granite005A",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "花岗岩",
+        "title": "冷灰细粒",
+        "keywords": [
+          "冷灰",
+          "中灰",
+          "芝麻灰",
+          "滨水",
+          "滨江",
+          "码头",
+          "总部园区",
+          "商业街",
+          "大板"
+        ],
+        "joints": false,
+        "family_project_count": 25,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0489",
+      "asset_key": "sha256:17b2243329840af9035f2e639854f5632d97f7c925dcbd90b1e31599eaa8c666",
+      "path": "MAT-0489.jpg",
+      "sha256": "17b2243329840af9035f2e639854f5632d97f7c925dcbd90b1e31599eaa8c666",
+      "world_repeat_mm": null,
+      "seam_grade": "moderate_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "仅取色纹，CAD 另排板缝；不代表室外饰面或性能。",
+      "stone": {
+        "provider": "ambientCG",
+        "original": "https://ambientcg.com/a/Granite001A",
+        "license_url": "https://docs.ambientcg.com/license/",
+        "source_file": "https://ambientcg.com/get?file=Granite001A_2K-JPG.zip",
+        "author": [
+          "ambientCG"
+        ],
+        "channel": "Color",
+        "source_repeat_mm": null,
+        "source_id": "Granite001A",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "花岗岩",
+        "title": "暖米斑粒",
+        "keywords": [
+          "暖灰",
+          "米灰",
+          "米色",
+          "花园住宅",
+          "住宅庭院"
+        ],
+        "joints": false,
+        "family_project_count": 25,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0490",
+      "asset_key": "sha256:2d858d976eec4221c6c5211133d23b84ec0841afd87b5a57280a5eaa4ffc4ddf",
+      "path": "MAT-0490.jpg",
+      "sha256": "2d858d976eec4221c6c5211133d23b84ec0841afd87b5a57280a5eaa4ffc4ddf",
+      "world_repeat_mm": null,
+      "seam_grade": "moderate_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "仅取色纹，CAD 另排板缝；不代表室外饰面或性能。",
+      "stone": {
+        "provider": "ambientCG",
+        "original": "https://ambientcg.com/a/Granite003A",
+        "license_url": "https://docs.ambientcg.com/license/",
+        "source_file": "https://ambientcg.com/get?file=Granite003A_2K-JPG.zip",
+        "author": [
+          "ambientCG"
+        ],
+        "channel": "Color",
+        "source_repeat_mm": null,
+        "source_id": "Granite003A",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "花岗岩",
+        "title": "蓝灰云斑",
+        "keywords": [
+          "蓝灰",
+          "云斑",
+          "蓝灰花岗岩"
+        ],
+        "joints": false,
+        "family_project_count": 25,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0491",
+      "asset_key": "sha256:2bb2b9af28a6fcef65108954b083cbe0f8fe6465568ba22a5b58b4219eb1cb41",
+      "path": "MAT-0491.jpg",
+      "sha256": "2bb2b9af28a6fcef65108954b083cbe0f8fe6465568ba22a5b58b4219eb1cb41",
+      "world_repeat_mm": null,
+      "seam_grade": "moderate_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "仅取色纹，CAD 另排板缝；不代表室外饰面或性能。",
+      "stone": {
+        "provider": "ambientCG",
+        "original": "https://ambientcg.com/a/Granite004A",
+        "license_url": "https://docs.ambientcg.com/license/",
+        "source_file": "https://ambientcg.com/get?file=Granite004A_2K-JPG.zip",
+        "author": [
+          "ambientCG"
+        ],
+        "channel": "Color",
+        "source_repeat_mm": null,
+        "source_id": "Granite004A",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "花岗岩",
+        "title": "棕褐斑纹",
+        "keywords": [
+          "棕褐",
+          "锈色",
+          "黄锈色"
+        ],
+        "joints": false,
+        "family_project_count": 25,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0492",
+      "asset_key": "sha256:6d3f99604c85a818277150db784ac66e67a4d91ddc255dabf61b3e956564090d",
+      "path": "MAT-0492.jpg",
+      "sha256": "6d3f99604c85a818277150db784ac66e67a4d91ddc255dabf61b3e956564090d",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "仅取色纹，CAD 另排板缝；不代表室外饰面或性能。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/sandstone_cracks",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_diff_2k.jpg",
+        "author": [
+          "Rob Tuytel"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2000,
+          2000
+        ],
+        "source_id": "sandstone_cracks",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "砂岩",
+        "title": "浅黄风化纹",
+        "keywords": [
+          "砂岩",
+          "浅黄",
+          "风化砂岩",
+          "黄砂岩"
+        ],
+        "joints": false,
+        "family_project_count": 3,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0493",
+      "asset_key": "sha256:758f9b1cdce11bc6f6a805cdea18fb789639befe40608020ab6087c5c1cba1e5",
+      "path": "MAT-0493.jpg",
+      "sha256": "758f9b1cdce11bc6f6a805cdea18fb789639befe40608020ab6087c5c1cba1e5",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/granite_tile",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile/granite_tile_diff_2k.jpg",
+        "author": [
+          "Charlotte Baglioni"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2300.0,
+          2300.0
+        ],
+        "source_id": "granite_tile",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "花岗岩",
+        "title": "深灰方板",
+        "keywords": [
+          "深灰",
+          "黑灰",
+          "深色",
+          "芝麻黑",
+          "深灰方板",
+          "花岗岩方板"
+        ],
+        "joints": true,
+        "family_project_count": 25,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0494",
+      "asset_key": "sha256:afb8a91d3f8d9a091698285025b50dfa46e4dd27c4f55645ed458dbf68ac302c",
+      "path": "MAT-0494.jpg",
+      "sha256": "afb8a91d3f8d9a091698285025b50dfa46e4dd27c4f55645ed458dbf68ac302c",
+      "world_repeat_mm": null,
+      "seam_grade": "moderate_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/granite_tile_03",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_diff_2k.jpg",
+        "author": [
+          "Charlotte Baglioni"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          1802.0,
+          1802.0
+        ],
+        "source_id": "granite_tile_03",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "花岗岩",
+        "title": "灰褐矩形对缝",
+        "keywords": [
+          "矩形对缝",
+          "灰褐",
+          "长方板"
+        ],
+        "joints": true,
+        "family_project_count": 25,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0495",
+      "asset_key": "sha256:e8fb34e086e1d2c2128dd4a8fbe38e1ffdb1658175de2e48cd6bbac7a0de362e",
+      "path": "MAT-0495.jpg",
+      "sha256": "e8fb34e086e1d2c2128dd4a8fbe38e1ffdb1658175de2e48cd6bbac7a0de362e",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/granite_tile_04",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_04/granite_tile_04_diff_2k.jpg",
+        "author": [
+          "Amal Kumar"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2000,
+          2000
+        ],
+        "source_id": "granite_tile_04",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "花岗岩",
+        "title": "暖灰方格",
+        "keywords": [
+          "暖灰方格",
+          "暖灰方板",
+          "正方形方格"
+        ],
+        "joints": true,
+        "family_project_count": 25,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0496",
+      "asset_key": "sha256:bc74b3f603aec9ef4dcd91e2ffee6d689ec69f12921f7c27b5565ed989b1e863",
+      "path": "MAT-0496.jpg",
+      "sha256": "bc74b3f603aec9ef4dcd91e2ffee6d689ec69f12921f7c27b5565ed989b1e863",
+      "world_repeat_mm": null,
+      "seam_grade": "moderate_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "ambientCG",
+        "original": "https://ambientcg.com/a/Tiles143",
+        "license_url": "https://docs.ambientcg.com/license/",
+        "source_file": "https://ambientcg.com/get?file=Tiles143_2K-JPG.zip",
+        "author": [
+          "ambientCG"
+        ],
+        "channel": "Color",
+        "source_repeat_mm": null,
+        "source_id": "Tiles143",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "石灰石",
+        "title": "米黄错缝",
+        "keywords": [
+          "石灰石",
+          "米黄",
+          "米黄错缝",
+          "度假酒店",
+          "酒店",
+          "石灰石错缝"
+        ],
+        "joints": true,
+        "family_project_count": 5,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0497",
+      "asset_key": "sha256:4c4309547ac3a6fdd5807ee8bddc68737a50d44f7358ae146a513432be86928c",
+      "path": "MAT-0497.jpg",
+      "sha256": "4c4309547ac3a6fdd5807ee8bddc68737a50d44f7358ae146a513432be86928c",
+      "world_repeat_mm": null,
+      "seam_grade": "high_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "ambientCG",
+        "original": "https://ambientcg.com/a/Tiles142",
+        "license_url": "https://docs.ambientcg.com/license/",
+        "source_file": "https://ambientcg.com/get?file=Tiles142_2K-JPG.zip",
+        "author": [
+          "ambientCG"
+        ],
+        "channel": "Color",
+        "source_repeat_mm": null,
+        "source_id": "Tiles142",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "石灰石",
+        "title": "奶油色正铺",
+        "keywords": [
+          "奶油色",
+          "石灰石正铺",
+          "石灰石方格"
+        ],
+        "joints": true,
+        "family_project_count": 5,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0498",
+      "asset_key": "sha256:a1a994528a25752e83fa373228ab709deb92ecee3a807e938589dfa99768ce2e",
+      "path": "MAT-0498.jpg",
+      "sha256": "a1a994528a25752e83fa373228ab709deb92ecee3a807e938589dfa99768ce2e",
+      "world_repeat_mm": null,
+      "seam_grade": "moderate_edge_diff_review",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "ambientCG",
+        "original": "https://ambientcg.com/a/Tiles144",
+        "license_url": "https://docs.ambientcg.com/license/",
+        "source_file": "https://ambientcg.com/get?file=Tiles144_2K-JPG.zip",
+        "author": [
+          "ambientCG"
+        ],
+        "channel": "Color",
+        "source_repeat_mm": null,
+        "source_id": "Tiles144",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "砂岩",
+        "title": "金黄错缝",
+        "keywords": [
+          "金黄",
+          "金色砂岩",
+          "金黄错缝",
+          "砂岩错缝"
+        ],
+        "joints": true,
+        "family_project_count": 3,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0499",
+      "asset_key": "sha256:2e6a5cda40785eb4a346673646ae603c4557feec3075d6b7023207952729d012",
+      "path": "MAT-0499.jpg",
+      "sha256": "2e6a5cda40785eb4a346673646ae603c4557feec3075d6b7023207952729d012",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/red_sandstone_pavement",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_sandstone_pavement/red_sandstone_pavement_diff_2k.jpg",
+        "author": [
+          "Amal Kumar"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2150.0,
+          2150.0
+        ],
+        "source_id": "red_sandstone_pavement",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "砂岩",
+        "title": "红棕条板",
+        "keywords": [
+          "红砂岩",
+          "红棕",
+          "红砂岩条板",
+          "红色砂岩"
+        ],
+        "joints": true,
+        "family_project_count": 3,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0500",
+      "asset_key": "sha256:a202e72855432e746b850213dd02ae3441c34917f1c8f1a8fbad608e303cd72f",
+      "path": "MAT-0500.jpg",
+      "sha256": "a202e72855432e746b850213dd02ae3441c34917f1c8f1a8fbad608e303cd72f",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/red_sandstone_tiles",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_sandstone_tiles/red_sandstone_tiles_diff_2k.jpg",
+        "author": [
+          "Amal Kumar"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2050.408,
+          2050.41
+        ],
+        "source_id": "red_sandstone_tiles",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "砂岩",
+        "title": "深红方板",
+        "keywords": [
+          "深红方板",
+          "深红砂岩",
+          "红砂岩方板"
+        ],
+        "joints": true,
+        "family_project_count": 3,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0501",
+      "asset_key": "sha256:02e056f5f5fbcbd90212bd4c7b8c1e979a10685a3291b6b25b19eeeb84f7d410",
+      "path": "MAT-0501.jpg",
+      "sha256": "02e056f5f5fbcbd90212bd4c7b8c1e979a10685a3291b6b25b19eeeb84f7d410",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/stone_tiles_02",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_tiles_02/stone_tiles_02_diff_2k.jpg",
+        "author": [
+          "Charlotte Baglioni"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2000,
+          2000
+        ],
+        "source_id": "stone_tiles_02",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "板岩",
+        "title": "灰绿碎拼",
+        "keywords": [
+          "板岩",
+          "碎拼",
+          "灰绿碎拼",
+          "不规则碎拼",
+          "自然式园路"
+        ],
+        "joints": true,
+        "family_project_count": null,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0502",
+      "asset_key": "sha256:c3c1ef569ee2ceaf7b34541a2beae072036259a8d80a21e6de477d13526d65e8",
+      "path": "MAT-0502.jpg",
+      "sha256": "c3c1ef569ee2ceaf7b34541a2beae072036259a8d80a21e6de477d13526d65e8",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/slate_driveway",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/slate_driveway/slate_driveway_diff_2k.jpg",
+        "author": [
+          "Dimitrios Savva"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2090.0,
+          2090.0
+        ],
+        "source_id": "slate_driveway",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "板岩",
+        "title": "青灰宽缝碎拼",
+        "keywords": [
+          "宽缝碎拼",
+          "青灰碎拼",
+          "深色碎拼"
+        ],
+        "joints": true,
+        "family_project_count": null,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0503",
+      "asset_key": "sha256:ac1976c29e63ffb59181e6da89e2b0c23fcf788b3888abaec98e946d0c121c33",
+      "path": "MAT-0503.jpg",
+      "sha256": "ac1976c29e63ffb59181e6da89e2b0c23fcf788b3888abaec98e946d0c121c33",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/patterned_slate_tiles",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/patterned_slate_tiles/patterned_slate_tiles_diff_2k.jpg",
+        "author": [
+          "Dimitrios Savva"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2200.0,
+          2200.0
+        ],
+        "source_id": "patterned_slate_tiles",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "板岩",
+        "title": "斜列小条",
+        "keywords": [
+          "斜列小条",
+          "斜排板岩",
+          "斜拼条石"
+        ],
+        "joints": true,
+        "family_project_count": null,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0504",
+      "asset_key": "sha256:b46b92682947b77ffe6816666fecfd72c6939f07606b41ed481efc47ae91b64a",
+      "path": "MAT-0504.jpg",
+      "sha256": "b46b92682947b77ffe6816666fecfd72c6939f07606b41ed481efc47ae91b64a",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/volcanic_herringbone_01",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/volcanic_herringbone_01/volcanic_herringbone_01_diff_2k.jpg",
+        "author": [
+          "Charlotte Baglioni"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          1800.0,
+          1800.0
+        ],
+        "source_id": "volcanic_herringbone_01",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "火山岩",
+        "title": "深色人字铺",
+        "keywords": [
+          "火山岩",
+          "人字铺",
+          "人字拼",
+          "鱼骨拼"
+        ],
+        "joints": true,
+        "family_project_count": 2,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0505",
+      "asset_key": "sha256:e4c9917cd32faecd56986e029c63d8662ab99075448e5b3f0d862493577b731a",
+      "path": "MAT-0505.jpg",
+      "sha256": "e4c9917cd32faecd56986e029c63d8662ab99075448e5b3f0d862493577b731a",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。石种不明，不作为花岗岩供货依据。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/cobblestone_pavement",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_pavement/cobblestone_pavement_diff_2k.jpg",
+        "author": [
+          "Charlotte Baglioni"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2500,
+          2500
+        ],
+        "source_id": "cobblestone_pavement",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "小料石",
+        "title": "灰棕错列",
+        "keywords": [
+          "小料石",
+          "历史更新",
+          "老街",
+          "旧城",
+          "古镇",
+          "灰棕错列"
+        ],
+        "joints": true,
+        "family_project_count": null,
+        "sample_projects": 53
+      }
+    },
+    {
+      "id": "MAT-0506",
+      "asset_key": "sha256:9aaf7db7f660f03d0c5c129c11e83caa828fb8bca63f8cd5154d450ffc4c340f",
+      "path": "MAT-0506.jpg",
+      "sha256": "9aaf7db7f660f03d0c5c129c11e83caa828fb8bca63f8cd5154d450ffc4c340f",
+      "world_repeat_mm": null,
+      "seam_grade": "low_edge_diff_candidate",
+      "avoid_for_large_fill": false,
+      "recommended_roles": [
+        "stone_paving"
+      ],
+      "visual_audited": true,
+      "visual_caution": "带缝图案参考，不能叠加 CAD 板缝。石种不明，不作为花岗岩供货依据。",
+      "stone": {
+        "provider": "Poly Haven",
+        "original": "https://polyhaven.com/a/cobblestone_floor_08",
+        "license_url": "https://polyhaven.com/license",
+        "source_file": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_08/cobblestone_floor_08_diff_2k.jpg",
+        "author": [
+          "Rob Tuytel"
+        ],
+        "channel": "Diffuse",
+        "source_repeat_mm": [
+          2000,
+          2000
+        ],
+        "source_id": "cobblestone_floor_08",
+        "license": "CC0-1.0",
+        "checked": "2026-12-12",
+        "family": "小料石",
+        "title": "杂色旧方石",
+        "keywords": [
+          "杂色旧方石",
+          "旧方石",
+          "圆角小料石",
+          "乡村石路"
+        ],
+        "joints": true,
+        "family_project_count": null,
+        "sample_projects": 53
+      }
+    }
+  ]
+}

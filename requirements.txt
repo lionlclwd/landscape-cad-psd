@@ -1,0 +1,7 @@
+beautifulsoup4>=4.12,<5
+ezdxf>=1.4.5,<2
+numpy>=1.26,<3
+Pillow>=10,<14
+psd-tools>=1.27,<2
+scipy>=1.12,<2
+shapely>=2,<3

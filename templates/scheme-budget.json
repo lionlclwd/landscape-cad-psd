@@ -1,0 +1,15 @@
+{
+  "basis": "演算用非市场价：100㎡示例片区，人民币含税全费用，已含基层、人工与措施，不含场外工程。实际项目改填城市、基期、计量边界和报价出处。",
+  "area_m2": 100,
+  "limit_cny": 30000,
+  "declared_cny": 27200,
+  "zones": {
+    "门前": {"limit_cny": 17000, "required": ["P01:铺装", "P01:收边"]},
+    "绿岛": {"limit_cny": 13000, "required": ["G01:绿化综合"]}
+  },
+  "items": [
+    {"id":"P01:铺装", "zone":"门前", "category":"硬景", "unit":"m²", "quantity":40, "unit_cny":350, "source":"演算 P01 净面，假设价 A"},
+    {"id":"P01:收边", "zone":"门前", "category":"硬景", "unit":"m", "quantity":15, "unit_cny":80, "source":"演算 P01 共边单计，假设价 B"},
+    {"id":"G01:绿化综合", "zone":"绿岛", "category":"绿化", "unit":"m²", "quantity":60, "unit_cny":200, "source":"演算 G01 综合包，含苗木、种植土、灌溉及养护，假设价 C"}
+  ]
+}

@@ -1,0 +1,1219 @@
+{
+  "trees": [
+    {
+      "id": "TREE-100-200-19",
+      "file": "trees/100-200-19.png",
+      "png_sha256": "61607fb6d0f2c2737f6fe486ffb14770a9633c0e87841cd5de7ac6a5c431f0b4",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        19
+      ],
+      "layer_name": "图层 4",
+      "bbox_px": [
+        648,
+        475,
+        797,
+        621
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "brush_olive",
+      "profiles": [
+        "p2_1"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "100-200/one"
+    },
+    {
+      "id": "TREE-100-200-22",
+      "file": "trees/100-200-22.png",
+      "png_sha256": "69c99c6c9678067c73806a04550c77a463556723a35ee65edd3705fbce34fbac",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        22
+      ],
+      "layer_name": "图层 6",
+      "bbox_px": [
+        794,
+        491,
+        921,
+        614
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "dense_leaf",
+      "profiles": [
+        "p2_1"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "100-200/one"
+    },
+    {
+      "id": "TREE-100-200-8",
+      "file": "trees/100-200-8.png",
+      "png_sha256": "387716ee6dd650e8cc8b0ea8148ed40d3fb0d56024e3d5fda810211a455a0b5b",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        8
+      ],
+      "layer_name": "tree4",
+      "bbox_px": [
+        2849,
+        523,
+        2920,
+        591
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "cut_paper_leaf",
+      "profiles": [
+        "p2_2"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "100-200/two"
+    },
+    {
+      "id": "TREE-300-600-2",
+      "file": "trees/300-600-2.png",
+      "png_sha256": "89e36c37dab9b6e051ef52b4255e1ec68414302997aa0cb1e78b97de6cba3286",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        2
+      ],
+      "layer_name": "tree-evergreen-copy 副本 31",
+      "bbox_px": [
+        3630,
+        445,
+        3796,
+        608
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "fine_leaf",
+      "profiles": [
+        "p3_3"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "300-600/three"
+    },
+    {
+      "id": "TREE-300-600-3",
+      "file": "trees/300-600-3.png",
+      "png_sha256": "5d09cdfcbb279afc09ad83b64285fe8b7ea6e1a377fa58aae76412605f6f68fd",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        3
+      ],
+      "layer_name": "tree-evergreen-copy 副本 152",
+      "bbox_px": [
+        3847,
+        433,
+        4044,
+        629
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "fine_leaf_autumn",
+      "profiles": [
+        "p3_3"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "300-600/three"
+    },
+    {
+      "id": "TREE-300-600-15",
+      "file": "trees/300-600-15.png",
+      "png_sha256": "e38889decc4f82f06944e986d68e90b5fa532a24f076de688ca486732761fe29",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        15
+      ],
+      "layer_name": "TREE1",
+      "bbox_px": [
+        592,
+        386,
+        809,
+        616
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "soft_leaf",
+      "profiles": [
+        "p3_1"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "edge_only",
+      "case": "300-600/one"
+    },
+    {
+      "id": "TREE-300-600-28",
+      "file": "trees/300-600-28.png",
+      "png_sha256": "eeb5a677181d79234e180c48bb1a4b134146eb86e578f009d634bb68cc2e6b2f",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        28
+      ],
+      "layer_name": "图层 14",
+      "bbox_px": [
+        2222,
+        417,
+        2421,
+        611
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "cut_paper_leaf",
+      "profiles": [
+        "p3_2"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "300-600/two"
+    },
+    {
+      "id": "TREE-600-1000-18",
+      "file": "trees/600-1000-18.png",
+      "png_sha256": "bb4785972c4c40ffb26aab883704764cdc492ae66a222f76b74eff19d9df398e",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        18
+      ],
+      "layer_name": "图层 17",
+      "bbox_px": [
+        576,
+        388,
+        805,
+        609
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "dense_leaf",
+      "profiles": [
+        "p4_1"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "600-1000/one"
+    },
+    {
+      "id": "TREE-600-1000-11",
+      "file": "trees/600-1000-11.png",
+      "png_sha256": "dce87ae90c37f7074b7617f40b84af67879facdc884dd833ec64e48f92f60dfc",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        11
+      ],
+      "layer_name": "图层 26",
+      "bbox_px": [
+        2346,
+        376,
+        2600,
+        638
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "open_leaf",
+      "profiles": [
+        "p4_2"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "edge_only",
+      "case": "600-1000/two"
+    },
+    {
+      "id": "TREE-600-1000-34-2",
+      "file": "trees/600-1000-34-2.png",
+      "png_sha256": "d92b1bf3569185cb864fb570fc1eca82a5d3764c0cf7e4b8948c611180079867",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        2
+      ],
+      "layer_name": "图层 33 副本",
+      "bbox_px": [
+        3681,
+        429,
+        3859,
+        605
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "graphic_crown",
+      "profiles": [
+        "p4_3"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "600-1000/three"
+    },
+    {
+      "id": "TREE-1000-2000-13",
+      "file": "trees/1000-2000-13.png",
+      "png_sha256": "14ea4ad6899f342f9f919fcc376da6cccb062b043cb5088e271a6f4e51bcc5e0",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        13
+      ],
+      "layer_name": "tree-green-sharp",
+      "bbox_px": [
+        451,
+        448,
+        597,
+        594
+      ],
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "visual_style": "fine_watercolor",
+      "profiles": [
+        "p1_1"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "edge_only",
+      "case": "1000-2000/one"
+    },
+    {
+      "id": "TREE-1000-2000-2",
+      "file": "trees/1000-2000-2.png",
+      "png_sha256": "271f05922373dd3d13f91815ffcf6e51672bb8ace09b60e07324099d394ebb8c",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        2
+      ],
+      "layer_name": "tree-green-fuzzy",
+      "bbox_px": [
+        445,
+        697,
+        597,
+        850
+      ],
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "visual_style": "soft_watercolor",
+      "profiles": [
+        "p1_1"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "edge_only",
+      "case": "1000-2000/one"
+    },
+    {
+      "id": "TREE-1000-2000-3",
+      "file": "trees/1000-2000-3.png",
+      "png_sha256": "de294ece1dc2783fc0493439c5bd7eaddf78b1d5505bf91931cf12d5258ff436",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        3
+      ],
+      "layer_name": "tree-case2 副本",
+      "bbox_px": [
+        3760,
+        422,
+        4000,
+        659
+      ],
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "visual_style": "graphic_crown",
+      "profiles": [
+        "p1_3"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "1000-2000/three"
+    },
+    {
+      "id": "TREE-1000-2000-11",
+      "file": "trees/1000-2000-11.png",
+      "png_sha256": "f7e06b734f31d10f47635d9c4cf5415e6faabfeda7fab8960ec857dfb276609a",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        11
+      ],
+      "layer_name": "tree-case2",
+      "bbox_px": [
+        2136,
+        449,
+        2312,
+        622
+      ],
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "visual_style": "graphic_crown",
+      "profiles": [
+        "p1_2"
+      ],
+      "single_tree_usable": true,
+      "defringe_mode": "white_matte",
+      "case": "1000-2000/two"
+    },
+    {
+      "id": "TREE-100-200-20",
+      "file": "trees/100-200-20.png",
+      "png_sha256": "030c4b05a8402ffb493f474154a2bea45cf3128aa9a07a9b879746867c387d8d",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        20
+      ],
+      "layer_name": "图层 3",
+      "bbox_px": [
+        386,
+        405,
+        628,
+        642
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "深浅橄榄绿庭园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "100-200/one",
+      "profiles": [
+        "p2_1"
+      ]
+    },
+    {
+      "id": "TREE-100-200-4",
+      "file": "trees/100-200-4.png",
+      "png_sha256": "dce42963f22c7660a1d05ee278eb4a9270b5a002a9bdeee85770731e63e387d2",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        4
+      ],
+      "layer_name": "x2",
+      "bbox_px": [
+        2223,
+        453,
+        2385,
+        613
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "柔边树冠与林下拼贴",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "100-200/two",
+      "profiles": [
+        "p2_2"
+      ]
+    },
+    {
+      "id": "TREE-100-200-5",
+      "file": "trees/100-200-5.png",
+      "png_sha256": "3d5e8f0f0cdc71f3c5f78763c3b64defc92085282b7fc7cc28ce6e03c7a79bb7",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        5
+      ],
+      "layer_name": "x5",
+      "bbox_px": [
+        2327,
+        430,
+        2459,
+        559
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "柔边树冠与林下拼贴",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "100-200/two",
+      "profiles": [
+        "p2_2"
+      ]
+    },
+    {
+      "id": "TREE-100-200-6",
+      "file": "trees/100-200-6.png",
+      "png_sha256": "130d9be99c9f0c90db13f62f8c461f39cc946881d390d5b5fecd5fc2f59f7818",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        6
+      ],
+      "layer_name": "图层 15",
+      "bbox_px": [
+        2297,
+        350,
+        2426,
+        476
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "柔边树冠与林下拼贴",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "100-200/two",
+      "profiles": [
+        "p2_2"
+      ]
+    },
+    {
+      "id": "TREE-300-600-14",
+      "file": "trees/300-600-14.png",
+      "png_sha256": "b9d90e0a583656d11017582bc8ef15544e4468d5c21cb8ed80fbe1ab9f499a58",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        14
+      ],
+      "layer_name": "TREE2",
+      "bbox_px": [
+        862,
+        424,
+        1030,
+        589
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "浅叶自然花境",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "300-600/one",
+      "profiles": [
+        "p3_1"
+      ]
+    },
+    {
+      "id": "TREE-300-600-12",
+      "file": "trees/300-600-12.png",
+      "png_sha256": "dc03e9e486c5952269cdd57dc6dcc4fd0b444c5e3f3648827e91c66dd26dcff3",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        12
+      ],
+      "layer_name": "TREE3",
+      "bbox_px": [
+        1098,
+        455,
+        1223,
+        575
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "浅叶自然花境",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "300-600/one",
+      "profiles": [
+        "p3_1"
+      ]
+    },
+    {
+      "id": "TREE-300-600-27",
+      "file": "trees/300-600-27.png",
+      "png_sha256": "f6d390883d901e69ecaf07be239384968bdfc0069fc38103c5f2d5c1937575a0",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        27
+      ],
+      "layer_name": "TREE1",
+      "bbox_px": [
+        1977,
+        399,
+        2202,
+        618
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "圆冠拼贴公园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "300-600/two",
+      "profiles": [
+        "p3_2"
+      ]
+    },
+    {
+      "id": "TREE-300-600-29",
+      "file": "trees/300-600-29.png",
+      "png_sha256": "47fe1eb8f95cb59f83d8d00c65264c659dca0e5e3b4a560d987a2fb112202ab0",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        29
+      ],
+      "layer_name": "图层 15",
+      "bbox_px": [
+        2441,
+        421,
+        2640,
+        615
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "圆冠拼贴公园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "300-600/two",
+      "profiles": [
+        "p3_2"
+      ]
+    },
+    {
+      "id": "TREE-300-600-30",
+      "file": "trees/300-600-30.png",
+      "png_sha256": "71b027c25b8e0f7842a77360bf5d2cf3535fe5147e34e4069a1f7611c9557237",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        30
+      ],
+      "layer_name": "图层 16",
+      "bbox_px": [
+        2662,
+        419,
+        2857,
+        614
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "圆冠拼贴公园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "300-600/two",
+      "profiles": [
+        "p3_2"
+      ]
+    },
+    {
+      "id": "TREE-300-600-31",
+      "file": "trees/300-600-31.png",
+      "png_sha256": "2870d64b78535e01aa561fd8a2188b7968dd269c16cea11331e257b9b8130884",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        31
+      ],
+      "layer_name": "图层 17",
+      "bbox_px": [
+        2867,
+        424,
+        3057,
+        613
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "圆冠拼贴公园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "300-600/two",
+      "profiles": [
+        "p3_2"
+      ]
+    },
+    {
+      "id": "TREE-600-1000-1",
+      "file": "trees/600-1000-1.png",
+      "png_sha256": "5840dbdc78909ff325593e80f68f4c364c816f9f2ce1c20d148bd7852663a163",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        1
+      ],
+      "layer_name": "图层 14",
+      "bbox_px": [
+        1066,
+        355,
+        1271,
+        555
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "浓绿团冠与暖色点景",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "600-1000/one",
+      "profiles": [
+        "p4_1"
+      ]
+    },
+    {
+      "id": "TREE-600-1000-15",
+      "file": "trees/600-1000-15.png",
+      "png_sha256": "fad03ac028febc36d91010000c6b5b4ec07437374eed02d8022f690d4dff8d50",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        15
+      ],
+      "layer_name": "图层 15",
+      "bbox_px": [
+        1217,
+        449,
+        1436,
+        651
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "浓绿团冠与暖色点景",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "600-1000/one",
+      "profiles": [
+        "p4_1"
+      ]
+    },
+    {
+      "id": "TREE-600-1000-16",
+      "file": "trees/600-1000-16.png",
+      "png_sha256": "749e6744d18728205b25b40ed75581c376d05f1dc614e0a61fe20e8130c56428",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        16
+      ],
+      "layer_name": "图层 16",
+      "bbox_px": [
+        951,
+        415,
+        1156,
+        616
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "浓绿团冠与暖色点景",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "600-1000/one",
+      "profiles": [
+        "p4_1"
+      ]
+    },
+    {
+      "id": "TREE-600-1000-6",
+      "file": "trees/600-1000-6.png",
+      "png_sha256": "1e9bd2c951b2e64c8d64adcac243b22b2ce75aa24af7dea017c4add0a1388bb8",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        6
+      ],
+      "layer_name": "图层 24",
+      "bbox_px": [
+        2099,
+        401,
+        2309,
+        619
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "通透写实滨水树冠",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "600-1000/two",
+      "profiles": [
+        "p4_2"
+      ]
+    },
+    {
+      "id": "TREE-600-1000-7",
+      "file": "trees/600-1000-7.png",
+      "png_sha256": "0246ae2f84676158482cd9a36d6b6b06292f28ddfcd0004e8f728c01a99a3e07",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        7
+      ],
+      "layer_name": "图层 25",
+      "bbox_px": [
+        2620,
+        426,
+        2808,
+        622
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "通透写实滨水树冠",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "600-1000/two",
+      "profiles": [
+        "p4_2"
+      ]
+    },
+    {
+      "id": "TREE-600-1000-34-1",
+      "file": "trees/600-1000-34-1.png",
+      "png_sha256": "6f15bf1f4b5934c7308838fb15f90d5696142bbc134d658c3bc3b93bde15b94f",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        1
+      ],
+      "layer_name": "图层 33",
+      "bbox_px": [
+        3905,
+        429,
+        4083,
+        605
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "图解圆冠与建筑留白",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "600-1000/three",
+      "profiles": [
+        "p4_3"
+      ]
+    },
+    {
+      "id": "TREE-600-1000-34-5",
+      "file": "trees/600-1000-34-5.png",
+      "png_sha256": "663602d1fe00cec3abc36b9f8f2bde81fb4856cb934b298e7bf11ff22df4fa1e",
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "layer_path": [
+        34,
+        5
+      ],
+      "layer_name": "图层 34",
+      "bbox_px": [
+        4115,
+        436,
+        4290,
+        605
+      ],
+      "scale_range": [
+        600,
+        1000
+      ],
+      "visual_style": "图解圆冠与建筑留白",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "600-1000/three",
+      "profiles": [
+        "p4_3"
+      ]
+    },
+    {
+      "id": "TREE-1000-2000-15",
+      "file": "trees/1000-2000-15.png",
+      "png_sha256": "34175910673ee8c140bdbbb61424a7de9bb4da4435f159b5d802e6855d583bb8",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        15
+      ],
+      "layer_name": "tree-red-sharp",
+      "bbox_px": [
+        614,
+        454,
+        760,
+        600
+      ],
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "visual_style": "同源水彩清晰与虚化冠",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "1000-2000/one",
+      "profiles": [
+        "p1_1"
+      ]
+    },
+    {
+      "id": "TREE-1000-2000-5",
+      "file": "trees/1000-2000-5.png",
+      "png_sha256": "5a1818e420209271872a341b4acbd5b34349bc3f86ac6303cdd982212939dcd1",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        5
+      ],
+      "layer_name": "tree-red-fuzzy",
+      "bbox_px": [
+        617,
+        699,
+        769,
+        853
+      ],
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "visual_style": "同源水彩清晰与虚化冠",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "1000-2000/one",
+      "profiles": [
+        "p1_1"
+      ]
+    },
+    {
+      "id": "TREE-1000-2000-4",
+      "file": "trees/1000-2000-4.png",
+      "png_sha256": "e9f5bec785b54d58dfdd22c447b07688bc4f0dafedae27be69745967253ee9ca",
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "layer_path": [
+        4
+      ],
+      "layer_name": "tree-case2 副本 2",
+      "bbox_px": [
+        3820,
+        728,
+        3942,
+        848
+      ],
+      "scale_range": [
+        1000,
+        2000
+      ],
+      "visual_style": "灰绿分级圆冠与米白硬地",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "1000-2000/three",
+      "profiles": [
+        "p1_3"
+      ]
+    },
+    {
+      "id": "TREE-100-200-21a",
+      "file": "trees/100-200-21a.png",
+      "png_sha256": "79ccca80e23168176388ba9c2627e7e84149f8ce59d56d045e4f19e1c2adaa57",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        21
+      ],
+      "layer_name": "图层 5",
+      "bbox_px": [
+        919,
+        506,
+        1023,
+        605
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "深浅橄榄绿庭园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "100-200/one",
+      "profiles": [
+        "p2_1"
+      ]
+    },
+    {
+      "id": "TREE-100-200-21b",
+      "file": "trees/100-200-21b.png",
+      "png_sha256": "e2b50d32ae08523d1e5f6c8d9f93a910e943e5e54900c3a6d757f849ffd75d3a",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        21
+      ],
+      "layer_name": "图层 5",
+      "bbox_px": [
+        1031,
+        517,
+        1110,
+        593
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "深浅橄榄绿庭园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "100-200/one",
+      "profiles": [
+        "p2_1"
+      ]
+    },
+    {
+      "id": "TREE-100-200-21c",
+      "file": "trees/100-200-21c.png",
+      "png_sha256": "188c40d9f45d25b13650ef723cf6ce05af2fb6f5a2105516abdffaffb75adaaf",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        21
+      ],
+      "layer_name": "图层 5",
+      "bbox_px": [
+        1119,
+        520,
+        1198,
+        598
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "深浅橄榄绿庭园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "100-200/one",
+      "profiles": [
+        "p2_1"
+      ]
+    },
+    {
+      "id": "TREE-100-200-21d",
+      "file": "trees/100-200-21d.png",
+      "png_sha256": "3f9a22cffb86862d33ced543827e61bc130968d0e9ed1c057869f26ae189f3e4",
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "layer_path": [
+        21
+      ],
+      "layer_name": "图层 5",
+      "bbox_px": [
+        1207,
+        531,
+        1264,
+        586
+      ],
+      "scale_range": [
+        100,
+        200
+      ],
+      "visual_style": "深浅橄榄绿庭园",
+      "single_tree_usable": true,
+      "defringe_mode": "none",
+      "case": "100-200/one",
+      "profiles": [
+        "p2_1"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "id": "STONE-mineral-square",
+      "file": "textures/mineral-square.jpg",
+      "label": "浅灰颗粒方板",
+      "roles": [
+        "stone_paving"
+      ],
+      "sha256": "7a5366cab1f01306b1074d80f9c14f4de4685c51c253a0012e35a3966b60ce33",
+      "source": "铺装材质/新增高级感材料/拼贴石材或混凝土/9064ea0f8fc8e0f038e08a88c681e6be.jpg",
+      "source_catalog_id": "MAT-0129",
+      "world_repeat_mm": null
+    },
+    {
+      "id": "STONE-ashlar-strip",
+      "file": "textures/ashlar-strip.jpg",
+      "label": "灰色错缝条石",
+      "roles": [
+        "stone_paving"
+      ],
+      "sha256": "c7d42c2fb13ba6d4cbeb2411a0aa06c68b19dd879a9b50ec154086fdf1bd4d7d",
+      "source": "铺装材质/新增高级感材料/拼贴石材或混凝土/c1598c9af38d3ba65c9c2a8a3d3cb088.jpg",
+      "source_catalog_id": "MAT-0161",
+      "world_repeat_mm": null
+    },
+    {
+      "id": "STONE-random-flagstone",
+      "file": "textures/random-flagstone.jpg",
+      "label": "不规则碎拼石",
+      "roles": [
+        "stone_paving"
+      ],
+      "sha256": "40437e3eaf3d18e2e2d7944443362f01c504ebe38565d1e13ccbfc6eefaae609",
+      "source": "铺装材质/新增高级感材料/拼贴石材或混凝土/a1c55cc719c9e405f162be6b2998ce7b.jpg",
+      "source_catalog_id": "MAT-0148",
+      "world_repeat_mm": null
+    },
+    {
+      "id": "STONE-light-coping",
+      "file": "textures/light-coping.jpg",
+      "label": "浅色细纹压顶",
+      "roles": [
+        "wall_top",
+        "planter_rim"
+      ],
+      "sha256": "49d7f753c9652970654ff1e09744c296ca55b75362b9e590a8d3c51b8cefee35",
+      "source": "铺装材质/新增高级感材料/石材或混凝土/_72__(1).jpg",
+      "source_catalog_id": "MAT-0343",
+      "world_repeat_mm": null
+    },
+    {
+      "id": "STONE-dark-coping",
+      "file": "textures/dark-coping.jpg",
+      "label": "深灰细纹压顶",
+      "roles": [
+        "wall_top",
+        "planter_rim"
+      ],
+      "sha256": "a9b6c06dea7dc63e4a8e71ff005c63c22cae98a605ff54e8752a16394ebcaf11",
+      "source": "铺装材质/新增高级感材料/石材或混凝土/11897c20557e2bf2f58c79f4e4298fd2(1).jpg",
+      "source_catalog_id": "MAT-0295",
+      "world_repeat_mm": null
+    },
+    {
+      "id": "STONE-small-stone-facing",
+      "file": "textures/small-stone-facing.jpg",
+      "label": "深灰层叠条石",
+      "roles": [
+        "wall_face"
+      ],
+      "sha256": "aee3f3e94ec1c9c8ccf60dbae9371cd2e5c673057d42893e9664e5e6e97d66b1",
+      "source": "铺装材质/新增高级感材料/拼贴石材或混凝土/7abbcf4f602f50cd205cd893c843eebc.jpg",
+      "source_catalog_id": "MAT-0115",
+      "world_repeat_mm": null
+    }
+  ],
+  "symbols": [
+    {
+      "id": "SYMBOL-300-600-24",
+      "file": "symbols/300-600-24.png",
+      "png_sha256": "e45fdc4e7f4edfbec34ce79225ee7d5450cb83fe882b2790ad1586d023c4ec3d",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        24
+      ],
+      "layer_name": "wall2",
+      "bbox_px": [
+        2122,
+        1581,
+        2524,
+        1603
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "wall_cap_symbol"
+    },
+    {
+      "id": "SYMBOL-300-600-70",
+      "file": "symbols/300-600-70.png",
+      "png_sha256": "8f91b2c9b0a086974c92b5877e52dffa393efb74514201e3f931133246932418",
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "layer_path": [
+        70
+      ],
+      "layer_name": "STONE2",
+      "bbox_px": [
+        2142,
+        2184,
+        2354,
+        2301
+      ],
+      "scale_range": [
+        300,
+        600
+      ],
+      "visual_style": "rock_cluster"
+    }
+  ],
+  "boards": [
+    {
+      "source": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+      "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+      "preview": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+      "preview_sha256": "9b5f9362d7e222c2b9d97f0f9a8c9f6a128fec6042510b66e414591126c4de20"
+    },
+    {
+      "source": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+      "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+      "preview": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+      "preview_sha256": "1b45f87a5fef7ecd6dc4a37eb9702276484b385e3f4d907a9ae625a7e6d260cc"
+    },
+    {
+      "source": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+      "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+      "preview": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+      "preview_sha256": "ab4b7730426159692e02087a8b7e0749e2ea21bb5c1866e2ebcd30084fc9f5a3"
+    },
+    {
+      "source": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+      "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+      "preview": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+      "preview_sha256": "ca6fc0d9eb3550ff1f74d8b17fd2e12097e36ee1b91c512ee529d9025ac01401"
+    }
+  ]
+}

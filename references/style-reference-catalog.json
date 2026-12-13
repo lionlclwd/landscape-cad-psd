@@ -1,0 +1,1697 @@
+{
+  "version": "2.0.0",
+  "source_basis": "四图原板 11 列、原夜景、现代公园独立 PSD。",
+  "selection_rule": "一列一套，出图比例不改变素材出处。现代公园与夜景单独调用。",
+  "source_sheets": {
+    "PSD/小清新彩色平面树/SCALE 100-200.psd": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+    "PSD/小清新彩色平面树/SCALE 300-600.psd": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+    "PSD/小清新彩色平面树/SCALE 600-1000.psd": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+    "PSD/小清新彩色平面树/SCALE 1000-2000.psd": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a"
+  },
+  "style_sets": [
+    {
+      "id": "p1_1",
+      "name": "图1-1 · 水彩虚实",
+      "observed_direction": "浅灰城市底、清晰与虚化两档树冠，透白黄绿笔触和静青水面。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "1000-2000/one",
+          "source_scale": "1000-2000",
+          "case": "one",
+          "name": "同源水彩清晰与虚化冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE-sharp",
+            "TREE-fuzzy",
+            "SHRUB",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-13",
+            "TREE-1000-2000-2",
+            "TREE-1000-2000-15",
+            "TREE-1000-2000-5"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-one-shrub",
+            "CASE-1000-2000-one-pave-general",
+            "CASE-1000-2000-one-pave-feature",
+            "CASE-1000-2000-one-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "1000-2000/one",
+          "source_scale": "1000-2000",
+          "case": "one",
+          "name": "同源水彩清晰与虚化冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE-sharp",
+            "TREE-fuzzy",
+            "SHRUB",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-13",
+            "TREE-1000-2000-2",
+            "TREE-1000-2000-15",
+            "TREE-1000-2000-5"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-one-shrub",
+            "CASE-1000-2000-one-pave-general",
+            "CASE-1000-2000-one-pave-feature",
+            "CASE-1000-2000-one-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "1000-2000/one",
+          "source_scale": "1000-2000",
+          "case": "one",
+          "name": "同源水彩清晰与虚化冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE-sharp",
+            "TREE-fuzzy",
+            "SHRUB",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-13",
+            "TREE-1000-2000-2",
+            "TREE-1000-2000-15",
+            "TREE-1000-2000-5"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-one-shrub",
+            "CASE-1000-2000-one-pave-general",
+            "CASE-1000-2000-one-pave-feature",
+            "CASE-1000-2000-one-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "1000-2000/one",
+          "source_scale": "1000-2000",
+          "case": "one",
+          "name": "同源水彩清晰与虚化冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE-sharp",
+            "TREE-fuzzy",
+            "SHRUB",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-13",
+            "TREE-1000-2000-2",
+            "TREE-1000-2000-15",
+            "TREE-1000-2000-5"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-one-shrub",
+            "CASE-1000-2000-one-pave-general",
+            "CASE-1000-2000-one-pave-feature",
+            "CASE-1000-2000-one-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1_2",
+      "name": "图1-2 · 柔冠灰铺",
+      "observed_direction": "柔边单冠、黄橄榄细粒草地、暖灰硬地和炭灰特色铺装。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "1000-2000/two",
+          "source_scale": "1000-2000",
+          "case": "two",
+          "name": "柔边单冠与灰调铺装",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-11"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-two-shrub",
+            "CASE-1000-2000-two-lawn",
+            "CASE-1000-2000-two-pave-general",
+            "CASE-1000-2000-two-pave-feature",
+            "CASE-1000-2000-two-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "1000-2000/two",
+          "source_scale": "1000-2000",
+          "case": "two",
+          "name": "柔边单冠与灰调铺装",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-11"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-two-shrub",
+            "CASE-1000-2000-two-lawn",
+            "CASE-1000-2000-two-pave-general",
+            "CASE-1000-2000-two-pave-feature",
+            "CASE-1000-2000-two-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "1000-2000/two",
+          "source_scale": "1000-2000",
+          "case": "two",
+          "name": "柔边单冠与灰调铺装",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-11"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-two-shrub",
+            "CASE-1000-2000-two-lawn",
+            "CASE-1000-2000-two-pave-general",
+            "CASE-1000-2000-two-pave-feature",
+            "CASE-1000-2000-two-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "1000-2000/two",
+          "source_scale": "1000-2000",
+          "case": "two",
+          "name": "柔边单冠与灰调铺装",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-11"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-two-shrub",
+            "CASE-1000-2000-two-lawn",
+            "CASE-1000-2000-two-pave-general",
+            "CASE-1000-2000-two-pave-feature",
+            "CASE-1000-2000-two-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p1_3",
+      "name": "图1-3 · 灰绿米白",
+      "observed_direction": "大小分级的灰绿圆冠，米白与浅米黄铺装，整块灰蓝静水。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "1000-2000/three",
+          "source_scale": "1000-2000",
+          "case": "three",
+          "name": "灰绿分级圆冠与米白硬地",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE-big",
+            "TREE-small",
+            "SHRUB",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-3",
+            "TREE-1000-2000-4"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-three-shrub",
+            "CASE-1000-2000-three-pave-general",
+            "CASE-1000-2000-three-pave-feature",
+            "CASE-1000-2000-three-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "1000-2000/three",
+          "source_scale": "1000-2000",
+          "case": "three",
+          "name": "灰绿分级圆冠与米白硬地",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE-big",
+            "TREE-small",
+            "SHRUB",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-3",
+            "TREE-1000-2000-4"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-three-shrub",
+            "CASE-1000-2000-three-pave-general",
+            "CASE-1000-2000-three-pave-feature",
+            "CASE-1000-2000-three-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "1000-2000/three",
+          "source_scale": "1000-2000",
+          "case": "three",
+          "name": "灰绿分级圆冠与米白硬地",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE-big",
+            "TREE-small",
+            "SHRUB",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-3",
+            "TREE-1000-2000-4"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-three-shrub",
+            "CASE-1000-2000-three-pave-general",
+            "CASE-1000-2000-three-pave-feature",
+            "CASE-1000-2000-three-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "1000-2000/three",
+          "source_scale": "1000-2000",
+          "case": "three",
+          "name": "灰绿分级圆冠与米白硬地",
+          "source_file": "PSD/小清新彩色平面树/SCALE 1000-2000.psd",
+          "source_sha256": "c8e3957a94fca6db0563d74d8b62747e5b40ce9a8587c43dde4006442abf891a",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 1000-2000.JPG",
+          "roles": [
+            "TREE-big",
+            "TREE-small",
+            "SHRUB",
+            "PAVE-general",
+            "PAVE-feature",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-1000-2000-3",
+            "TREE-1000-2000-4"
+          ],
+          "surface_samples": [
+            "CASE-1000-2000-three-shrub",
+            "CASE-1000-2000-three-pave-general",
+            "CASE-1000-2000-three-pave-feature",
+            "CASE-1000-2000-three-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2_1",
+      "name": "图2-1 · 橄榄庭园",
+      "observed_direction": "橄榄深浅单株与草毡分层，黄绿短草与亮蓝池水。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "100-200/one",
+          "source_scale": "100-200",
+          "case": "one",
+          "name": "深浅橄榄绿庭园",
+          "source_file": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+          "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "WALL",
+            "WATER",
+            "BENCH"
+          ],
+          "single_crowns": [
+            "TREE-100-200-19",
+            "TREE-100-200-22",
+            "TREE-100-200-20",
+            "TREE-100-200-21a",
+            "TREE-100-200-21b",
+            "TREE-100-200-21c",
+            "TREE-100-200-21d"
+          ],
+          "surface_samples": [
+            "CASE-100-200-one-shrub",
+            "CASE-100-200-one-lawn",
+            "CASE-100-200-one-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "100-200/one",
+          "source_scale": "100-200",
+          "case": "one",
+          "name": "深浅橄榄绿庭园",
+          "source_file": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+          "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "WALL",
+            "WATER",
+            "BENCH"
+          ],
+          "single_crowns": [
+            "TREE-100-200-19",
+            "TREE-100-200-22",
+            "TREE-100-200-20",
+            "TREE-100-200-21a",
+            "TREE-100-200-21b",
+            "TREE-100-200-21c",
+            "TREE-100-200-21d"
+          ],
+          "surface_samples": [
+            "CASE-100-200-one-shrub",
+            "CASE-100-200-one-lawn",
+            "CASE-100-200-one-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "100-200/one",
+          "source_scale": "100-200",
+          "case": "one",
+          "name": "深浅橄榄绿庭园",
+          "source_file": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+          "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "WALL",
+            "WATER",
+            "BENCH"
+          ],
+          "single_crowns": [
+            "TREE-100-200-19",
+            "TREE-100-200-22",
+            "TREE-100-200-20",
+            "TREE-100-200-21a",
+            "TREE-100-200-21b",
+            "TREE-100-200-21c",
+            "TREE-100-200-21d"
+          ],
+          "surface_samples": [
+            "CASE-100-200-one-shrub",
+            "CASE-100-200-one-lawn",
+            "CASE-100-200-one-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "100-200/one",
+          "source_scale": "100-200",
+          "case": "one",
+          "name": "深浅橄榄绿庭园",
+          "source_file": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+          "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "WALL",
+            "WATER",
+            "BENCH"
+          ],
+          "single_crowns": [
+            "TREE-100-200-19",
+            "TREE-100-200-22",
+            "TREE-100-200-20",
+            "TREE-100-200-21a",
+            "TREE-100-200-21b",
+            "TREE-100-200-21c",
+            "TREE-100-200-21d"
+          ],
+          "surface_samples": [
+            "CASE-100-200-one-shrub",
+            "CASE-100-200-one-lawn",
+            "CASE-100-200-one-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2_2",
+      "name": "图2-2 · 林下青潭",
+      "observed_direction": "柔边透叠树冠，青绿林底与蓝绿水光，竹丛只用于有依据的种植面。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "100-200/two",
+          "source_scale": "100-200",
+          "case": "two",
+          "name": "柔边树冠与林下拼贴",
+          "source_file": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+          "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "roles": [
+            "TREE",
+            "TREE (Background)",
+            "BAMBOO",
+            "SHRUB",
+            "WALL",
+            "WATER",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-100-200-8",
+            "TREE-100-200-4",
+            "TREE-100-200-5",
+            "TREE-100-200-6"
+          ],
+          "surface_samples": [
+            "CASE-100-200-two-tree-background",
+            "CASE-100-200-two-shrub",
+            "CASE-100-200-two-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "100-200/two",
+          "source_scale": "100-200",
+          "case": "two",
+          "name": "柔边树冠与林下拼贴",
+          "source_file": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+          "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "roles": [
+            "TREE",
+            "TREE (Background)",
+            "BAMBOO",
+            "SHRUB",
+            "WALL",
+            "WATER",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-100-200-8",
+            "TREE-100-200-4",
+            "TREE-100-200-5",
+            "TREE-100-200-6"
+          ],
+          "surface_samples": [
+            "CASE-100-200-two-tree-background",
+            "CASE-100-200-two-shrub",
+            "CASE-100-200-two-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "100-200/two",
+          "source_scale": "100-200",
+          "case": "two",
+          "name": "柔边树冠与林下拼贴",
+          "source_file": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+          "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "roles": [
+            "TREE",
+            "TREE (Background)",
+            "BAMBOO",
+            "SHRUB",
+            "WALL",
+            "WATER",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-100-200-8",
+            "TREE-100-200-4",
+            "TREE-100-200-5",
+            "TREE-100-200-6"
+          ],
+          "surface_samples": [
+            "CASE-100-200-two-tree-background",
+            "CASE-100-200-two-shrub",
+            "CASE-100-200-two-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "100-200/two",
+          "source_scale": "100-200",
+          "case": "two",
+          "name": "柔边树冠与林下拼贴",
+          "source_file": "PSD/小清新彩色平面树/SCALE 100-200.psd",
+          "source_sha256": "00641ab2868ab4b911baf224e51f0291981843cbd04fe0a6c22f72e7d733f4e8",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 100-200.JPG",
+          "roles": [
+            "TREE",
+            "TREE (Background)",
+            "BAMBOO",
+            "SHRUB",
+            "WALL",
+            "WATER",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-100-200-8",
+            "TREE-100-200-4",
+            "TREE-100-200-5",
+            "TREE-100-200-6"
+          ],
+          "surface_samples": [
+            "CASE-100-200-two-tree-background",
+            "CASE-100-200-two-shrub",
+            "CASE-100-200-two-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3_1",
+      "name": "图3-1 · 浅叶花境",
+      "observed_direction": "浅叶与暖叶穿插，黄绿花境草毡，深蓝静池与灰石材对比。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "300-600/one",
+          "source_scale": "300-600",
+          "case": "one",
+          "name": "浅叶自然花境",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-15",
+            "TREE-300-600-14",
+            "TREE-300-600-12"
+          ],
+          "surface_samples": [
+            "CASE-300-600-one-shrub",
+            "CASE-300-600-one-lawn",
+            "CASE-300-600-one-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "300-600/one",
+          "source_scale": "300-600",
+          "case": "one",
+          "name": "浅叶自然花境",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-15",
+            "TREE-300-600-14",
+            "TREE-300-600-12"
+          ],
+          "surface_samples": [
+            "CASE-300-600-one-shrub",
+            "CASE-300-600-one-lawn",
+            "CASE-300-600-one-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "300-600/one",
+          "source_scale": "300-600",
+          "case": "one",
+          "name": "浅叶自然花境",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-15",
+            "TREE-300-600-14",
+            "TREE-300-600-12"
+          ],
+          "surface_samples": [
+            "CASE-300-600-one-shrub",
+            "CASE-300-600-one-lawn",
+            "CASE-300-600-one-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "300-600/one",
+          "source_scale": "300-600",
+          "case": "one",
+          "name": "浅叶自然花境",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-15",
+            "TREE-300-600-14",
+            "TREE-300-600-12"
+          ],
+          "surface_samples": [
+            "CASE-300-600-one-shrub",
+            "CASE-300-600-one-lawn",
+            "CASE-300-600-one-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3_2",
+      "name": "图3-2 · 圆冠碧园",
+      "observed_direction": "叠色圆冠和多级绿色草坪，浅米石路衬托亮蓝碎波。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "300-600/two",
+          "source_scale": "300-600",
+          "case": "two",
+          "name": "圆冠拼贴公园",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "BENCH",
+            "STONE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-28",
+            "TREE-300-600-27",
+            "TREE-300-600-29",
+            "TREE-300-600-30",
+            "TREE-300-600-31"
+          ],
+          "surface_samples": [
+            "CASE-300-600-two-shrub",
+            "CASE-300-600-two-lawn",
+            "CASE-300-600-two-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "300-600/two",
+          "source_scale": "300-600",
+          "case": "two",
+          "name": "圆冠拼贴公园",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "BENCH",
+            "STONE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-28",
+            "TREE-300-600-27",
+            "TREE-300-600-29",
+            "TREE-300-600-30",
+            "TREE-300-600-31"
+          ],
+          "surface_samples": [
+            "CASE-300-600-two-shrub",
+            "CASE-300-600-two-lawn",
+            "CASE-300-600-two-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "300-600/two",
+          "source_scale": "300-600",
+          "case": "two",
+          "name": "圆冠拼贴公园",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "BENCH",
+            "STONE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-28",
+            "TREE-300-600-27",
+            "TREE-300-600-29",
+            "TREE-300-600-30",
+            "TREE-300-600-31"
+          ],
+          "surface_samples": [
+            "CASE-300-600-two-shrub",
+            "CASE-300-600-two-lawn",
+            "CASE-300-600-two-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "300-600/two",
+          "source_scale": "300-600",
+          "case": "two",
+          "name": "圆冠拼贴公园",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "BENCH",
+            "STONE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-28",
+            "TREE-300-600-27",
+            "TREE-300-600-29",
+            "TREE-300-600-30",
+            "TREE-300-600-31"
+          ],
+          "surface_samples": [
+            "CASE-300-600-two-shrub",
+            "CASE-300-600-two-lawn",
+            "CASE-300-600-two-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3_3",
+      "name": "图3-3 · 细叶条坪",
+      "observed_direction": "红褐暖冠和通透细叶并置，纵向修剪纹、灰铺与靛蓝镜水。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "300-600/three",
+          "source_scale": "300-600",
+          "case": "three",
+          "name": "细叶写实与斑驳暖冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "WALL",
+            "WATER",
+            "BENCH",
+            "UMBRELLA",
+            "POLE",
+            "PEOPLE",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-2",
+            "TREE-300-600-3"
+          ],
+          "surface_samples": [
+            "CASE-300-600-three-shrub",
+            "CASE-300-600-three-lawn",
+            "CASE-300-600-three-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "300-600/three",
+          "source_scale": "300-600",
+          "case": "three",
+          "name": "细叶写实与斑驳暖冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "WALL",
+            "WATER",
+            "BENCH",
+            "UMBRELLA",
+            "POLE",
+            "PEOPLE",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-2",
+            "TREE-300-600-3"
+          ],
+          "surface_samples": [
+            "CASE-300-600-three-shrub",
+            "CASE-300-600-three-lawn",
+            "CASE-300-600-three-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "300-600/three",
+          "source_scale": "300-600",
+          "case": "three",
+          "name": "细叶写实与斑驳暖冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "WALL",
+            "WATER",
+            "BENCH",
+            "UMBRELLA",
+            "POLE",
+            "PEOPLE",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-2",
+            "TREE-300-600-3"
+          ],
+          "surface_samples": [
+            "CASE-300-600-three-shrub",
+            "CASE-300-600-three-lawn",
+            "CASE-300-600-three-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "300-600/three",
+          "source_scale": "300-600",
+          "case": "three",
+          "name": "细叶写实与斑驳暖冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 300-600.psd",
+          "source_sha256": "7c87867c0a02727e9f217f85ffc81454f1af9d192a8b46a2d087d6e4350b201b",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 300-600.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "WALL",
+            "WATER",
+            "BENCH",
+            "UMBRELLA",
+            "POLE",
+            "PEOPLE",
+            "VEHICLE"
+          ],
+          "single_crowns": [
+            "TREE-300-600-2",
+            "TREE-300-600-3"
+          ],
+          "surface_samples": [
+            "CASE-300-600-three-shrub",
+            "CASE-300-600-three-lawn",
+            "CASE-300-600-three-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4_1",
+      "name": "图4-1 · 团冠暖庭",
+      "observed_direction": "亮绿、深绿、灰绿与金黄团冠，细粒绿地、暖米路面和灰蓝静水。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "600-1000/one",
+          "source_scale": "600-1000",
+          "case": "one",
+          "name": "浓绿团冠与暖色点景",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-18",
+            "TREE-600-1000-1",
+            "TREE-600-1000-15",
+            "TREE-600-1000-16"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-one-shrub",
+            "CASE-600-1000-one-lawn",
+            "CASE-600-1000-one-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "600-1000/one",
+          "source_scale": "600-1000",
+          "case": "one",
+          "name": "浓绿团冠与暖色点景",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-18",
+            "TREE-600-1000-1",
+            "TREE-600-1000-15",
+            "TREE-600-1000-16"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-one-shrub",
+            "CASE-600-1000-one-lawn",
+            "CASE-600-1000-one-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "600-1000/one",
+          "source_scale": "600-1000",
+          "case": "one",
+          "name": "浓绿团冠与暖色点景",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-18",
+            "TREE-600-1000-1",
+            "TREE-600-1000-15",
+            "TREE-600-1000-16"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-one-shrub",
+            "CASE-600-1000-one-lawn",
+            "CASE-600-1000-one-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "600-1000/one",
+          "source_scale": "600-1000",
+          "case": "one",
+          "name": "浓绿团冠与暖色点景",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-18",
+            "TREE-600-1000-1",
+            "TREE-600-1000-15",
+            "TREE-600-1000-16"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-one-shrub",
+            "CASE-600-1000-one-lawn",
+            "CASE-600-1000-one-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4_2",
+      "name": "图4-2 · 湖蓝涟漪",
+      "observed_direction": "疏透深冠和橙红点景，明亮短草、深色灌丛与钴蓝环波。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "600-1000/two",
+          "source_scale": "600-1000",
+          "case": "two",
+          "name": "通透写实滨水树冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-11",
+            "TREE-600-1000-6",
+            "TREE-600-1000-7"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-two-shrub",
+            "CASE-600-1000-two-lawn",
+            "CASE-600-1000-two-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "600-1000/two",
+          "source_scale": "600-1000",
+          "case": "two",
+          "name": "通透写实滨水树冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-11",
+            "TREE-600-1000-6",
+            "TREE-600-1000-7"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-two-shrub",
+            "CASE-600-1000-two-lawn",
+            "CASE-600-1000-two-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "600-1000/two",
+          "source_scale": "600-1000",
+          "case": "two",
+          "name": "通透写实滨水树冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-11",
+            "TREE-600-1000-6",
+            "TREE-600-1000-7"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-two-shrub",
+            "CASE-600-1000-two-lawn",
+            "CASE-600-1000-two-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "600-1000/two",
+          "source_scale": "600-1000",
+          "case": "two",
+          "name": "通透写实滨水树冠",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-11",
+            "TREE-600-1000-6",
+            "TREE-600-1000-7"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-two-shrub",
+            "CASE-600-1000-two-lawn",
+            "CASE-600-1000-two-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4_3",
+      "name": "图4-3 · 圆冠留白",
+      "observed_direction": "图解圆冠、柔黄绿草坪，白色曲线园路衬托暗青水面。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "source_id": "600-1000/three",
+          "source_scale": "600-1000",
+          "case": "three",
+          "name": "图解圆冠与建筑留白",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "VEHICLE",
+            "UMBRELLA"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-34-2",
+            "TREE-600-1000-34-1",
+            "TREE-600-1000-34-5"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-three-shrub",
+            "CASE-600-1000-three-lawn",
+            "CASE-600-1000-three-water"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "source_id": "600-1000/three",
+          "source_scale": "600-1000",
+          "case": "three",
+          "name": "图解圆冠与建筑留白",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "VEHICLE",
+            "UMBRELLA"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-34-2",
+            "TREE-600-1000-34-1",
+            "TREE-600-1000-34-5"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-three-shrub",
+            "CASE-600-1000-three-lawn",
+            "CASE-600-1000-three-water"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "source_id": "600-1000/three",
+          "source_scale": "600-1000",
+          "case": "three",
+          "name": "图解圆冠与建筑留白",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "VEHICLE",
+            "UMBRELLA"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-34-2",
+            "TREE-600-1000-34-1",
+            "TREE-600-1000-34-5"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-three-shrub",
+            "CASE-600-1000-three-lawn",
+            "CASE-600-1000-three-water"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "source_id": "600-1000/three",
+          "source_scale": "600-1000",
+          "case": "three",
+          "name": "图解圆冠与建筑留白",
+          "source_file": "PSD/小清新彩色平面树/SCALE 600-1000.psd",
+          "source_sha256": "aa4f257ef33e99a812e862614a89e5d22c6420cba5b098018e35125e29a9a7ba",
+          "preview_file": "PSD/小清新彩色平面树/SCALE 600-1000.JPG",
+          "roles": [
+            "TREE",
+            "SHRUB",
+            "LAWN",
+            "STRUCTURE",
+            "WALL",
+            "WATER",
+            "VEHICLE",
+            "UMBRELLA"
+          ],
+          "single_crowns": [
+            "TREE-600-1000-34-2",
+            "TREE-600-1000-34-1",
+            "TREE-600-1000-34-5"
+          ],
+          "surface_samples": [
+            "CASE-600-1000-three-shrub",
+            "CASE-600-1000-three-lawn",
+            "CASE-600-1000-three-water"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dark_nightscape",
+      "name": "暗底夜景灯光",
+      "observed_direction": "以深炭灰/藏青暗底衬托暖金与青蓝发光节点及游线，突出夜景照明分区、夜游动线与重点构筑物视觉焦点。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "case": "native",
+          "source_id": "native/night",
+          "name": "暗底夜景灯光"
+        },
+        {
+          "scale": "300-600",
+          "case": "native",
+          "source_id": "native/night",
+          "name": "暗底夜景灯光"
+        },
+        {
+          "scale": "600-1000",
+          "case": "native",
+          "source_id": "native/night",
+          "name": "暗底夜景灯光"
+        },
+        {
+          "scale": "1000-2000",
+          "case": "native",
+          "source_id": "native/night",
+          "name": "暗底夜景灯光"
+        }
+      ]
+    },
+    {
+      "id": "modern_park",
+      "name": "现代公园 · 云水白枝",
+      "observed_direction": "现代公园原图。三阶草坪、蓝灰云纹池水与白色枝脉，灰色错缝广场和碎石园路。",
+      "source_cases_by_scale": [
+        {
+          "scale": "100-200",
+          "case": "reference",
+          "source_id": "psd/1174578184",
+          "name": "现代公园 · 云水白枝",
+          "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
+          "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+          "single_crowns": [
+            "PARK-GREEN",
+            "PARK-GREY",
+            "PARK-LIGHT",
+            "PARK-FOCAL",
+            "PARK-NEEDLE"
+          ],
+          "surface_samples": [
+            "PARK-GROUND-1",
+            "PARK-GROUND-2",
+            "PARK-GROUND-3",
+            "PARK-WATER",
+            "PARK-DEEP",
+            "PARK-MAX",
+            "PARK-GLINT",
+            "PARK-PLAZA",
+            "PARK-PATH",
+            "PARK-ENTRY",
+            "PARK-WALK"
+          ]
+        },
+        {
+          "scale": "300-600",
+          "case": "reference",
+          "source_id": "psd/1174578184",
+          "name": "现代公园 · 云水白枝",
+          "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
+          "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+          "single_crowns": [
+            "PARK-GREEN",
+            "PARK-GREY",
+            "PARK-LIGHT",
+            "PARK-FOCAL",
+            "PARK-NEEDLE"
+          ],
+          "surface_samples": [
+            "PARK-GROUND-1",
+            "PARK-GROUND-2",
+            "PARK-GROUND-3",
+            "PARK-WATER",
+            "PARK-DEEP",
+            "PARK-MAX",
+            "PARK-GLINT",
+            "PARK-PLAZA",
+            "PARK-PATH",
+            "PARK-ENTRY",
+            "PARK-WALK"
+          ]
+        },
+        {
+          "scale": "600-1000",
+          "case": "reference",
+          "source_id": "psd/1174578184",
+          "name": "现代公园 · 云水白枝",
+          "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
+          "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+          "single_crowns": [
+            "PARK-GREEN",
+            "PARK-GREY",
+            "PARK-LIGHT",
+            "PARK-FOCAL",
+            "PARK-NEEDLE"
+          ],
+          "surface_samples": [
+            "PARK-GROUND-1",
+            "PARK-GROUND-2",
+            "PARK-GROUND-3",
+            "PARK-WATER",
+            "PARK-DEEP",
+            "PARK-MAX",
+            "PARK-GLINT",
+            "PARK-PLAZA",
+            "PARK-PATH",
+            "PARK-ENTRY",
+            "PARK-WALK"
+          ]
+        },
+        {
+          "scale": "1000-2000",
+          "case": "reference",
+          "source_id": "psd/1174578184",
+          "name": "现代公园 · 云水白枝",
+          "source_file": "PSD/现代彩平图_景观彩平图_公园彩平图ID_1174578184.psd",
+          "source_sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+          "single_crowns": [
+            "PARK-GREEN",
+            "PARK-GREY",
+            "PARK-LIGHT",
+            "PARK-FOCAL",
+            "PARK-NEEDLE"
+          ],
+          "surface_samples": [
+            "PARK-GROUND-1",
+            "PARK-GROUND-2",
+            "PARK-GROUND-3",
+            "PARK-WATER",
+            "PARK-DEEP",
+            "PARK-MAX",
+            "PARK-GLINT",
+            "PARK-PLAZA",
+            "PARK-PATH",
+            "PARK-ENTRY",
+            "PARK-WALK"
+          ]
+        }
+      ]
+    }
+  ],
+  "published_projects": [
+    {
+      "id": "SWA-baoan-1",
+      "project": "深圳宝安滨海文化公园 / SWA Group",
+      "caption": "▽总平面图 The total floor plan",
+      "studio": "SWA Group",
+      "article_url": "https://mooool.com/baoan-waterfront-culture-park-by-swa-group.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/SWA-baoan-1.webp",
+      "image_sha256": "930e375931b341e7e04c5d96921248c98253a99fbe7181fabb87f96ca7bc492a",
+      "dimensions_px": [
+        1160,
+        618
+      ],
+      "observed_features": "大面积滨水蓝灰与连续绿地并置，园路和岸线以细线划分，整体结构适合观察公园总图的水陆层次。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    },
+    {
+      "id": "SASAKI-riverwalk-1",
+      "project": "芝加哥滨河步道 Chicago Riverwalk Expansion / Sasaki",
+      "caption": "▼总平面图 Plan",
+      "studio": "Sasaki",
+      "article_url": "https://mooool.com/chicago-riverwalk-by-sasaki.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/SASAKI-riverwalk-1.jpg",
+      "image_sha256": "d45c53516cbe62961c5a942164b44d2cb98a0b178deacc417682c1b2c426f3ca",
+      "dimensions_px": [
+        1024,
+        369
+      ],
+      "observed_features": "狭长滨河场地以分段功能标注、蓝色水面和灰色城市底图组织阅读。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    },
+    {
+      "id": "SASAKI-riverwalk-2",
+      "project": "芝加哥滨河步道 Chicago Riverwalk Expansion / Sasaki",
+      "caption": "▼小河湾区域平面图 Cove Area Plan",
+      "studio": "Sasaki",
+      "article_url": "https://mooool.com/chicago-riverwalk-by-sasaki.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/SASAKI-riverwalk-2.webp",
+      "image_sha256": "66786a39168ac34962789c868ac5cdf3fd823ca834a49f5fe8afe239487ca2ae",
+      "dimensions_px": [
+        1160,
+        517
+      ],
+      "observed_features": "小范围滨河节点以较密集的铺装线、设施和岸线边缘表现硬质空间。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    },
+    {
+      "id": "SASAKI-lawn-1",
+      "project": "D街草坪 The Lawn on D / Sasaki",
+      "caption": "▼总平面图 Plan",
+      "studio": "Sasaki",
+      "article_url": "https://mooool.com/the-lawn-on-d-by-sasaki.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/SASAKI-lawn-1.webp",
+      "image_sha256": "65efce806db0ad491791efb0b5cbbe0f58e140e8d2d34fc3123139bfa260f682",
+      "dimensions_px": [
+        1160,
+        751
+      ],
+      "observed_features": "绿地被压缩为明确的草坪块面，周围建筑和道路保留浅灰工程底图。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    },
+    {
+      "id": "WTD-sanya-1",
+      "project": "三亚华润置地海棠悦府 | 被切片的度假时光 / WTD纬图设计",
+      "caption": "▽总平面图 General plan",
+      "studio": "WTD纬图设计",
+      "article_url": "https://mooool.com/china-resources-land-begonia-residences-sanya-by-wtd.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/WTD-sanya-1.webp",
+      "image_sha256": "dfb1c01c7a2abf25dfe87010bc8c2a2af2a1c09f764b505639d227ea588e37a1",
+      "dimensions_px": [
+        1857,
+        2560
+      ],
+      "observed_features": "大图以浅灰建筑和铺装承托少量绿地与园路，整体图面明度较高。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    },
+    {
+      "id": "SPI-song-1",
+      "project": "西安松·生活馆 / 山水比德",
+      "caption": "▼项目总平面图 Master Plan",
+      "studio": "山水比德",
+      "article_url": "https://mooool.com/song-life-hall-xian-by-guangzhou-spi-design-co-ltd.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/SPI-song-1.webp",
+      "image_sha256": "908e024cb50f10f306810fb2fa097fccbd53281b7fb05d282d28bbaf84e24df8",
+      "dimensions_px": [
+        923,
+        870
+      ],
+      "observed_features": "建筑、庭院与园路以浅底色和清晰边界呈现，植栽保持在建筑空间之间。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    },
+    {
+      "id": "SPI-jiuqu-1",
+      "project": "重庆金科九曲河大区景观 / 山水比德",
+      "caption": "▼总平面图 Plan",
+      "studio": "山水比德",
+      "article_url": "https://mooool.com/jinke-jiuqu-river-by-spi-landscape-group.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/SPI-jiuqu-1.jpg",
+      "image_sha256": "8000b8f3fab6237329d0408079e97943ccdfb24147164b7802d4d1728b3e7597",
+      "dimensions_px": [
+        1746,
+        648
+      ],
+      "observed_features": "住宅组团之间的绿地、水面和园路具有清楚的色彩分区，图上保留了建筑轮廓。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    },
+    {
+      "id": "LA-zhongjiang-1",
+      "project": "此心安处是吾乡 | 芜湖中江公园 / 奥雅股份",
+      "caption": "▽生态认知园平面图 Plan of the Eco Garden",
+      "studio": "奥雅股份",
+      "article_url": "https://mooool.com/zhongjiang-park-wuhu-by-la-group.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/LA-zhongjiang-1.webp",
+      "image_sha256": "f87f0073ad4b9e7feab665deb259fbb24f23aa5a4d007bd1833ffcc188b9be70",
+      "dimensions_px": [
+        1600,
+        1161
+      ],
+      "observed_features": "小尺度生态园以低对比底图衬托树木、活动空间和水面。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    },
+    {
+      "id": "LA-zhongjiang-2",
+      "project": "此心安处是吾乡 | 芜湖中江公园 / 奥雅股份",
+      "caption": "▽总平面图 Site Plan",
+      "studio": "奥雅股份",
+      "article_url": "https://mooool.com/zhongjiang-park-wuhu-by-la-group.html",
+      "image_file": "分析成果/成品彩平风格依据/研究/LA-zhongjiang-2.webp",
+      "image_sha256": "c0b90109f79dfa9d29d84ab1cc7d7cb1a11a958347a649dd349b1622f502e894",
+      "dimensions_px": [
+        2560,
+        905
+      ],
+      "observed_features": "长条形公园总图使用连续绿色带状空间连接多个节点，整体图例和道路边界易读。",
+      "use": "用于对照已发表彩平的图面层级与视觉处理；本图不作为本地素材库的材质或树冠来源。"
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "source": "用户提供的六张现场/效果与标注对照图，图中署名 yifangsheji。植物名依图签摘录。高度、面积份额和种植规格为本次设计参数。",
+  "plants": {
+    "金边六月雪": {
+      "tier": 1,
+      "height_m": 0.35,
+      "season": "暖季花叶"
+    },
+    "银叶仓鼠": {
+      "tier": 1,
+      "height_m": 0.35,
+      "season": "银叶；图签商品名"
+    },
+    "狐尾天门冬": {
+      "tier": 2,
+      "height_m": 0.45,
+      "season": "观姿"
+    },
+    "肾蕨": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "观叶"
+    },
+    "假蒿": {
+      "tier": 3,
+      "height_m": 1.0,
+      "season": "直立细叶；图签名"
+    },
+    "柳叶星河": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "细叶；图签名"
+    },
+    "蓝花鼠尾草": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "暖季花序"
+    },
+    "芙蓉菊": {
+      "tier": 1,
+      "height_m": 0.3,
+      "season": "银叶"
+    },
+    "迷迭香": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "芳香常绿"
+    },
+    "银毛野牡丹": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "宽叶"
+    },
+    "白花林荫鼠尾": {
+      "tier": 3,
+      "height_m": 0.6,
+      "season": "暖季白花；沿用图签"
+    },
+    "小叶黄杨": {
+      "tier": 2,
+      "height_m": 0.45,
+      "season": "常绿修剪"
+    },
+    "红花继木": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "彩叶；原图用名"
+    },
+    "金叶女贞": {
+      "tier": 3,
+      "height_m": 0.6,
+      "season": "彩叶"
+    },
+    "幻紫鼠尾草": {
+      "tier": 2,
+      "height_m": 0.45,
+      "season": "暖季花序"
+    },
+    "熊猫堇": {
+      "tier": 1,
+      "height_m": 0.12,
+      "season": "春夏花"
+    },
+    "一叶兰": {
+      "tier": 3,
+      "height_m": 0.6,
+      "season": "深绿宽叶"
+    },
+    "匍匐迷迭香": {
+      "tier": 1,
+      "height_m": 0.25,
+      "season": "芳香常绿"
+    },
+    "林荫鼠尾草": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "暖季花序"
+    },
+    "橙花糙苏": {
+      "tier": 3,
+      "height_m": 0.8,
+      "season": "暖季花序"
+    },
+    "罗马薄荷": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "观叶花"
+    },
+    "千叶蓍": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "暖季花序"
+    },
+    "齿叶薰衣草": {
+      "tier": 2,
+      "height_m": 0.5,
+      "season": "芳香花序"
+    },
+    "柳叶马鞭草": {
+      "tier": 3,
+      "height_m": 1.0,
+      "season": "暖季通透花序"
+    },
+    "荆芥": {
+      "tier": 1,
+      "height_m": 0.35,
+      "season": "暖季花序"
+    },
+    "青叶玉芙蓉": {
+      "tier": 2,
+      "height_m": 0.65,
+      "season": "观叶花"
+    },
+    "澳洲米花": {
+      "tier": 2,
+      "height_m": 0.65,
+      "season": "细碎花序"
+    },
+    "羽叶薰衣草": {
+      "tier": 1,
+      "height_m": 0.4,
+      "season": "芳香花序"
+    }
+  },
+  "middle_stock": {
+    "美洲龙舌兰": {
+      "height_m": 0.95,
+      "crown_m": 1.25,
+      "form": "shrub",
+      "habit": "rosette",
+      "edge_gap_m": 0.65,
+      "season": "剑形叶丛"
+    },
+    "银毛野牡丹": {
+      "height_m": 0.75,
+      "crown_m": 1.15,
+      "form": "shrub",
+      "season": "宽叶"
+    },
+    "亮晶女贞": {
+      "height_m": 1.1,
+      "crown_m": 1.2,
+      "form": "shrub",
+      "season": "观叶"
+    },
+    "蚊母树": {
+      "height_m": 1.6,
+      "crown_m": 1.7,
+      "form": "shrub",
+      "season": "常绿冠团"
+    },
+    "龙柏": {
+      "height_m": 2.6,
+      "crown_m": 0.8,
+      "form": "shrub",
+      "habit": "columnar",
+      "season": "柱形"
+    },
+    "罗汉松塔": {
+      "height_m": 2.8,
+      "crown_m": 1.1,
+      "form": "shrub",
+      "habit": "columnar",
+      "season": "塔形修剪"
+    },
+    "蓝冰柏": {
+      "height_m": 2.0,
+      "crown_m": 0.9,
+      "form": "shrub",
+      "habit": "columnar",
+      "season": "蓝灰色窄冠"
+    }
+  },
+  "scenes": {
+    "wall_silver": {
+      "outline": "pocket",
+      "title": "白墙入口与银绿树池",
+      "file": "797704bd7cca1a9df76f9425dfb1f117.jpg",
+      "sha256": "c918c4152d9691ea2fc5e61c8feb3009ebe2bea704d1189211b1fd0b7be7dda1",
+      "ball": "龟甲冬青球",
+      "shrubs": [
+        "美洲龙舌兰"
+      ],
+      "matrix": "金边六月雪",
+      "clusters": [
+        {
+          "position": [
+            0.38,
+            0.63,
+            0.61,
+            1.08,
+            -9
+          ],
+          "form": "double_shoulder",
+          "species": [
+            "银叶仓鼠",
+            "狐尾天门冬",
+            "假蒿"
+          ],
+          "weights": [
+            0.47,
+            0.24,
+            0.29
+          ]
+        },
+        {
+          "position": [
+            0.81,
+            0.34,
+            0.34,
+            0.8,
+            13
+          ],
+          "form": "returning",
+          "species": [
+            "银叶仓鼠",
+            "肾蕨"
+          ],
+          "weights": [
+            0.62,
+            0.38
+          ]
+        }
+      ]
+    },
+    "walk_blue": {
+      "outline": "scalloped",
+      "title": "步道旁的蓝花与银叶",
+      "file": "5a86f47f70e2124c7c2504e0aaeae46c.jpg",
+      "sha256": "8878bf5dcd034489e2145f92d0592db298221c2e564fc5d72c2100ca1faf59f2",
+      "ball": "龟甲冬青球",
+      "shrubs": [
+        "银毛野牡丹"
+      ],
+      "placement": "rhythm",
+      "matrix": "芙蓉菊",
+      "clusters": [
+        {
+          "position": [
+            0.38,
+            0.43,
+            0.64,
+            1.0,
+            8
+          ],
+          "form": "double_shoulder",
+          "species": [
+            "蓝花鼠尾草",
+            "银毛野牡丹",
+            "迷迭香"
+          ],
+          "weights": [
+            0.52,
+            0.21,
+            0.27
+          ]
+        },
+        {
+          "position": [
+            0.8,
+            0.62,
+            0.36,
+            0.86,
+            -15
+          ],
+          "form": "returning",
+          "species": [
+            "蓝花鼠尾草",
+            "白花林荫鼠尾"
+          ],
+          "weights": [
+            0.58,
+            0.42
+          ]
+        }
+      ]
+    },
+    "corner_hedge": {
+      "outline": "hook",
+      "title": "色篱转角与散植花团",
+      "file": "1911c7180569551440186ea9e296c5d0.jpg",
+      "sha256": "722a48afeccd99410e1cf3a6178a154aa4ffa57d090b8c43e63167b17830d296",
+      "ball": null,
+      "shrubs": [
+        "亮晶女贞"
+      ],
+      "matrix": "熊猫堇",
+      "clusters": [
+        {
+          "position": [
+            0.35,
+            0.51,
+            0.59,
+            1.06,
+            -11
+          ],
+          "form": "double_shoulder",
+          "species": [
+            "幻紫鼠尾草",
+            "假蒿"
+          ],
+          "weights": [
+            0.57,
+            0.43
+          ]
+        },
+        {
+          "position": [
+            0.79,
+            0.32,
+            0.34,
+            0.86,
+            14
+          ],
+          "form": "returning",
+          "species": [
+            "幻紫鼠尾草",
+            "狐尾天门冬"
+          ],
+          "weights": [
+            0.54,
+            0.46
+          ]
+        }
+      ],
+      "formal_edge": {
+        "share": 0.38,
+        "species": [
+          "小叶黄杨",
+          "红花继木",
+          "金叶女贞"
+        ],
+        "weights": [
+          0.3,
+          0.32,
+          0.38
+        ]
+      }
+    },
+    "terrace_scatter": {
+      "outline": "bank",
+      "title": "踏步与坐凳间的自然花境",
+      "file": "e4d6f7dac69344eaef0013de77791d1e.jpg",
+      "sha256": "a8143a37cf3f817ed533bc173ea36884eed93d6f88f38b5df4cec5b740af3edd",
+      "ball": "海桐球",
+      "shrubs": [
+        "蚊母树"
+      ],
+      "matrix": "匍匐迷迭香",
+      "clusters": [
+        {
+          "position": [
+            0.41,
+            0.6,
+            0.65,
+            1.06,
+            12
+          ],
+          "form": "double_shoulder",
+          "species": [
+            "橙花糙苏",
+            "林荫鼠尾草",
+            "千叶蓍"
+          ],
+          "weights": [
+            0.48,
+            0.32,
+            0.2
+          ]
+        },
+        {
+          "position": [
+            0.8,
+            0.36,
+            0.32,
+            0.8,
+            -12
+          ],
+          "form": "returning",
+          "species": [
+            "橙花糙苏",
+            "罗马薄荷"
+          ],
+          "weights": [
+            0.42,
+            0.58
+          ]
+        }
+      ]
+    },
+    "gravel_dry": {
+      "outline": "islets",
+      "title": "砾石旱景与竖向点景",
+      "file": "92c486733fab6015e6f4b56c17b4281a.jpg",
+      "sha256": "cf5713e19daf4a5f74b137bd32d375dd4abc550871c2315e1216170ad839e8d1",
+      "ball": null,
+      "shrubs": [
+        "龙柏",
+        "美洲龙舌兰"
+      ],
+      "placement": "rhythm",
+      "matrix": "荆芥",
+      "clusters": [
+        {
+          "position": [
+            0.35,
+            0.53,
+            0.59,
+            0.94,
+            -7
+          ],
+          "form": "double_shoulder",
+          "species": [
+            "齿叶薰衣草",
+            "柳叶马鞭草"
+          ],
+          "weights": [
+            0.64,
+            0.36
+          ]
+        },
+        {
+          "position": [
+            0.77,
+            0.36,
+            0.36,
+            0.85,
+            15
+          ],
+          "form": "returning",
+          "species": [
+            "齿叶薰衣草",
+            "林荫鼠尾草"
+          ],
+          "weights": [
+            0.43,
+            0.57
+          ]
+        }
+      ]
+    },
+    "avenue": {
+      "outline": "ripple",
+      "title": "塔形与球形交替的长街花境",
+      "file": "bbf51a7cf26b9156a98e7347782aa27d.jpg",
+      "sha256": "8aa078400696d086381d9f1268bcf886cd22b48b4d624e69262fc2e87012f654",
+      "ball": "海桐球",
+      "shrubs": [
+        "罗汉松塔",
+        "蓝冰柏"
+      ],
+      "placement": "rhythm",
+      "matrix": "青叶玉芙蓉",
+      "clusters": [
+        {
+          "position": [
+            0.36,
+            0.45,
+            0.62,
+            0.98,
+            4
+          ],
+          "form": "double_shoulder",
+          "species": [
+            "羽叶薰衣草",
+            "澳洲米花"
+          ],
+          "weights": [
+            0.46,
+            0.54
+          ]
+        },
+        {
+          "position": [
+            0.79,
+            0.65,
+            0.36,
+            0.92,
+            -9
+          ],
+          "form": "returning",
+          "species": [
+            "羽叶薰衣草",
+            "迷迭香"
+          ],
+          "weights": [
+            0.52,
+            0.48
+          ]
+        }
+      ]
+    }
+  }
+}

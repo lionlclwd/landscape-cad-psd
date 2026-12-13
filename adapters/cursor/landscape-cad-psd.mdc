@@ -1,0 +1,21 @@
+---
+description: 使用 landscape-cad-psd 从景观 CAD/DXF 高速生成可编辑 Adobe Photoshop 彩平 PSD，并完成几何与美学回读核验
+globs:
+  - "**/*.dxf"
+  - "**/*.psd"
+  - "**/plan-job.json"
+  - "**/*-print.json"
+alwaysApply: false
+---
+
+# landscape-cad-psd（Cursor / Windsurf / Cline 规则）
+
+执行景观彩平制作、风格切换、Photoshop 出图、CAD 预检或局部修图时，优先通过 MCP 服务 `scripts/mcp_server.py`（配置由 `scripts/install_adapters.py --sync-configs` 或 `--print-mcp-config standard` 生成）或 Skill 统一入口 `scripts/run_skill.ps1` / `scripts/run_skill.sh` 调用。
+
+## 执行原则
+
+1. 首次调用先执行 `doctor --warm-ps` 确认 Python、Node、`ag-psd` 与 Photoshop COM 就绪。
+2. 草图探索与多风格对比使用 `--profile fast`，标准交付使用 `--profile balanced`，商业终稿验收使用 `--profile strict`。
+3. 批量出多风格时使用 `render-batch`，让 Python/Node 备料与验收和 Photoshop 串行写入流水线重叠。
+4. 局部修改文字、色块、抠图或单区贴图时优先走结构化 `landscape_patch_board`（`cutout` / `patch-region` / `replace-region` / `retype-box`），无需整图重跑 Photoshop。
+5. 视觉审图读取交付目录自动生成的 `*-ai-preview.jpg`，避免直接加载 30MB 以上原尺寸 PNG。

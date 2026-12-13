@@ -1,0 +1,374 @@
+{
+  "schema_version": "3.1.0",
+  "description": "融合园林地被线手法运用体系与三套真实绿化施工图（ZW植物施工图、安康运动公园、划船社区09）实测规律的最外层灌木/地被线规则与光顺算法参数",
+  "groundcover_theory": {
+    "source": "景观小助理《景观中的地被线手法运用》，图 2–7",
+    "url": "https://xhslink.com/o/33ekRsk06Rf",
+    "scope": "原文用于场地与手法选择。宽腹植乔、局部嵌色等为读图应用。cad_measurements 为样本统计；对比度与 profiles 数值为本技能设计和复核目标，不是原文、地方规范或机械通行保证。",
+    "functions": [
+      "作用于植物组团画面的整体结构和主体形象的总的姿态。",
+      "通过对建筑物、构筑物、小品等围合、收边、划分，造成不同的质感、量感和空间感。",
+      "在同一场景的旋律、节奏和意境方面营造，起着很重要的作用。"
+    ],
+    "style_taxonomy": {
+      "naturalistic": {
+        "large_arc": {
+          "label": "自然式·大弧度曲线",
+          "summary": "弧长较长、弧度较缓、弧线流畅，有引导性和指向性，多为了强调画面的纵深感和动感。",
+          "mapped_profiles": ["major_road", "large_lawn", "park"]
+        },
+        "free_curve": {
+          "label": "自然式·自由曲线",
+          "summary": "在一定长度范围内变化较多的曲线，引导观者视线不断改变，或动感或柔美；随着曲线的收紧与扩张，形成完整有韵律的节奏空间。",
+          "mapped_profiles": ["garden_path", "building_edge", "natural", "residential"]
+        }
+      },
+      "formal": {
+        "linear": {
+          "label": "规则式·线条式",
+          "summary": "配合场景与空间营造需要，地被线条在构图上呈几何图形，营造仪式感和庄重感，多与整体园林平面布局及台地轴线联动。",
+          "mapped_profiles": ["formal_linear"]
+        },
+        "block": {
+          "label": "规则式·块状式",
+          "summary": "大面积、几何式的种植呈现地被植物的整体色彩效果与质感对比，保留清晰几何分区与硬角。",
+          "mapped_profiles": ["formal_block"]
+        }
+      }
+    },
+    "placement_scenes": {
+      "major_road": {
+        "label": "主要景观道路两侧",
+        "style": "naturalistic.large_arc",
+        "method": "地被线采用大气、顺滑的长弧曲线，地被植物采用带状色块大面积栽植。"
+      },
+      "large_lawn": {
+        "label": "大草地空间",
+        "style": "naturalistic.large_arc",
+        "method": "采用大手笔、大色块大面积栽植形成群落，曲线顺滑，着力突出地被群体美并烘托草坪与其他景观。"
+      },
+      "building_edge": {
+        "label": "建筑旁",
+        "style": "naturalistic.free_curve",
+        "method": "根据建筑物形式、地被具体位置和氛围营造需要灵活选型；贴墙严密收边保硬角，外缘柔化棱角并与园路留出过渡带。"
+      },
+      "garden_path": {
+        "label": "小区内园路旁",
+        "style": "naturalistic.free_curve",
+        "method": "利用弧线凹凸作出空间进退，引导视线收放；特别注意不可平均，注意弧线的对比，线形弯转流畅活泼富有动态。"
+      },
+      "key_node": {
+        "label": "重要节点",
+        "style": "node_echo",
+        "method": "地被线放线与节点构筑物形式相呼应，着力突出重要节点处构筑物的线条，吸引视线、提示重点。"
+      }
+    },
+    "arc_contrast_rules": {
+      "principle": "自由曲线与小区园路旁严禁等距等幅均分波浪，须保证大弧配小弧、长浅凹湾配饱满凸肩的弧线对比。",
+      "min_free_arcs_for_check": 4,
+      "min_radius_contrast_ratio": 1.55,
+      "min_length_contrast_ratio": 1.35,
+      "max_radius_cap_for_contrast_m": 45.0
+    }
+  },
+  "lawn_edge": {
+    "reference": "lawn-edge-design.md",
+    "scope": "新作草坪按林下覆盖、草坪留白和实际接边决定伸退、长留与断开，不预设肩湾对数。按自由边的同向整笔判断节奏。参数为技能试算值，非案例实测或规范。",
+    "default_tension": 0.65,
+    "default_hold_m": 0.20,
+    "repeat_length_ratio": 1.25,
+    "repeat_turn_ratio": 1.25
+  },
+  "cad_measurements": {
+    "zw": {
+      "source": "ZW-03~16植物施工图2014.12.14.dwg",
+      "layer": "灌木线",
+      "curved_outer_count": 267,
+      "arc_count": 4301,
+      "arc_radius_m": {"p10": 1.50, "p25": 2.96, "p50": 6.84, "p75": 27.45, "p90": 85.25},
+      "convex_radius_m": {"p10": 1.53, "p50": 6.53},
+      "concave_radius_m": {"p10": 1.44, "p50": 7.52},
+      "arc_length_m": {"p10": 1.00, "p50": 3.87, "p90": 17.31},
+      "arc_sweep_deg": {"p25": 12.0, "p50": 31.3, "p75": 63.0, "p90": 90.0},
+      "arcs_per_10m": {"p25": 1.05, "p50": 2.24, "p75": 3.82},
+      "inflections_per_10m": {"p25": 0.26, "p50": 0.57, "p75": 1.00},
+      "g1_smooth_pct_lt15deg": 84.9,
+      "line_to_arc_tie_in_pct": {"tangent_0_15": 27.6, "near_perp_75_105": 27.9, "sharp_spike_gt135": 5.9},
+      "exemplars": {
+        "85B9C_west_lawn": "85.75 m 自由草坪边仅 15 段相切圆弧（1.75 弧/10m），最小半径 2.13 m，全部 0.0° 切向连续；与路缘相交处 88.4°/90.9°/80.5° 近直角饱满收头",
+        "87B1D_long_island": "55 m 独立绿岛仅 11 段圆弧，长背 R75.10 m 顺接圆头 R5.20 m"
+      }
+    },
+    "ankang": {
+      "source": "202311 安康某运动公园绿化景观/LS-02~05 绿化配置平面图.dwg",
+      "layer": "05 草灌线",
+      "curved_outer_count": 54,
+      "arc_count": 541,
+      "arc_radius_m": {"p10": 2.91, "p25": 3.92, "p50": 7.04, "p75": 16.00, "p90": 32.11},
+      "convex_radius_m": {"p10": 2.68, "p50": 6.14},
+      "concave_radius_m": {"p10": 3.49, "p50": 9.71},
+      "arc_length_m": {"p10": 4.12, "p50": 8.85, "p90": 22.09},
+      "arc_sweep_deg": {"p25": 38.4, "p50": 73.8, "p75": 115.7},
+      "arcs_per_10m": {"p25": 0.76, "p50": 0.97, "p75": 1.36},
+      "inflections_per_10m": {"p25": 0.00, "p50": 0.30, "p75": 0.67},
+      "g1_smooth_pct_lt15deg": 92.7,
+      "line_to_arc_tie_in_pct": {"tangent_0_15": 62.3, "near_perp_75_105": 22.6, "sharp_spike_gt135": 2.1},
+      "exemplars": {
+        "6DCD_island": "280 m² 独立岛周长 86.6 m，8 段圆弧，实测最大切向偏折约 2.28°",
+        "72A4_three_lobe": "272 m² 三叶组团周长 93.7 m，12 段圆弧，实测最大切向偏折约 4.84°"
+      }
+    },
+    "huachuan09": {
+      "source": "09地块绿化施工图.dwg",
+      "layers": ["01-地被", "01-花境"],
+      "curved_outer_count": 76,
+      "arc_count": 374,
+      "arc_radius_m": {"p10": 0.50, "p25": 1.10, "p50": 2.00, "p75": 4.31, "p90": 11.93},
+      "convex_radius_m": {"p10": 0.50, "p50": 1.66},
+      "concave_radius_m": {"p10": 1.00, "p50": 2.21},
+      "arc_length_m": {"p10": 0.74, "p50": 2.24, "p90": 7.79},
+      "arc_sweep_deg": {"p25": 39.7, "p50": 64.7, "p75": 90.1},
+      "arcs_per_10m": {"p25": 2.08, "p50": 3.01, "p75": 4.75},
+      "inflections_per_10m": {"p25": 0.00, "p50": 0.44, "p75": 0.90},
+      "g1_smooth_pct_lt15deg": 89.8,
+      "line_to_arc_tie_in_pct": {"tangent_0_15": 90.4, "near_perp_75_105": 3.1, "sharp_spike_gt135": 1.4},
+      "exemplars": {
+        "11AD77_courtyard_bay": "417 m² 庭院绿地 10 段圆弧 + 3 段贴硬边直线，保留 90° 硬墙角，大弧 R60.2 m 接 R12.1/R11.9 m 与内湾 R5.1 m"
+      }
+    }
+  },
+  "landscape_design_laws": [
+    "自然式自由边优先少量相切圆弧。分种接点按原半径拆弧，设计段与 CAD 实际段分开报告。",
+    "同一组团同时有凹凸弧时，优先宽缓凹湾与紧凑凸肩。另核草坪净宽、机具回转和成熟冠幅。",
+    "贴硬边先保实测折角，收头可用饱满回弧或顺切；非顺切交角小于 58° 或更严的场景目标时标记复核。",
+    "弧线对比忌平均法则：小区园路旁与自由曲线地被线利用凹凸作出空间进退与视线收放，严禁画成等半径、等弧长的机械平均波，须保留大弧与小弧、收紧与扩张的清晰对比。",
+    "场景构筑物呼应法则：主路与大草地采用舒展长弧与大手笔色块，重要节点地被线与大门/景墙/亭廊/广场形式相呼应以突出构筑物线条，规则式线条/块状场景严禁强行自然曲化。",
+    "内偏时优先沿原弧同心收缩、按有效空间处理回头。局部消失、分裂或无法解析求交时按可种面重算，不为凑层数保留碎面。"
+  ],
+  "profiles": {
+    "park": {
+      "label": "公园舒展（安康/ZW 大草坪林缘）",
+      "groundcover_class": "large_arc",
+      "scene": "large_lawn",
+      "min_convex_radius_m": 1.85,
+      "min_concave_radius_m": 2.85,
+      "concave_to_convex_ratio": 1.55,
+      "min_curb_angle_deg": 62.0,
+      "target_return_angle_deg": 88.0,
+      "default_end_style": "return",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.65,
+      "bake_arc_tol_m": 0.075,
+      "min_arc_length_m": 2.4,
+      "min_inflection_span_m": 3.8,
+      "max_drift_ratio": 0.24,
+      "max_drift_cap_m": 1.65,
+      "target_arcs_per_10m": [0.7, 2.5],
+      "target_inflections_per_10m_max": 1.2
+    },
+    "major_road": {
+      "label": "主要景观道路两侧（大气顺滑长弧带状色块）",
+      "groundcover_class": "large_arc",
+      "scene": "major_road",
+      "min_convex_radius_m": 2.20,
+      "min_concave_radius_m": 3.40,
+      "concave_to_convex_ratio": 1.55,
+      "min_curb_angle_deg": 62.0,
+      "target_return_angle_deg": 88.0,
+      "default_end_style": "auto",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.72,
+      "bake_arc_tol_m": 0.085,
+      "min_arc_length_m": 3.2,
+      "min_inflection_span_m": 5.0,
+      "max_drift_ratio": 0.24,
+      "max_drift_cap_m": 1.80,
+      "target_arcs_per_10m": [0.6, 2.2],
+      "target_inflections_per_10m_max": 0.8
+    },
+    "large_lawn": {
+      "label": "大草地空间（大手笔顺滑大弧群落）",
+      "groundcover_class": "large_arc",
+      "scene": "large_lawn",
+      "min_convex_radius_m": 1.85,
+      "min_concave_radius_m": 2.85,
+      "concave_to_convex_ratio": 1.55,
+      "min_curb_angle_deg": 62.0,
+      "target_return_angle_deg": 88.0,
+      "default_end_style": "return",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.65,
+      "bake_arc_tol_m": 0.075,
+      "min_arc_length_m": 2.4,
+      "min_inflection_span_m": 3.8,
+      "max_drift_ratio": 0.24,
+      "max_drift_cap_m": 1.65,
+      "target_arcs_per_10m": [0.7, 2.5],
+      "target_inflections_per_10m_max": 1.0
+    },
+    "natural": {
+      "label": "自然林缘（通用平衡，推荐默认）",
+      "groundcover_class": "free_curve",
+      "scene": "general",
+      "min_convex_radius_m": 1.50,
+      "min_concave_radius_m": 2.25,
+      "concave_to_convex_ratio": 1.50,
+      "min_curb_angle_deg": 58.0,
+      "target_return_angle_deg": 86.0,
+      "default_end_style": "auto",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.55,
+      "bake_arc_tol_m": 0.06,
+      "min_arc_length_m": 1.6,
+      "min_inflection_span_m": 3.0,
+      "max_drift_ratio": 0.20,
+      "max_drift_cap_m": 1.35,
+      "target_arcs_per_10m": [0.9, 3.2],
+      "target_inflections_per_10m_max": 1.2
+    },
+    "building_edge": {
+      "label": "建筑旁（贴墙保硬角 + 外缘柔和围合）",
+      "groundcover_class": "free_curve",
+      "scene": "building_edge",
+      "min_convex_radius_m": 1.35,
+      "min_concave_radius_m": 2.00,
+      "concave_to_convex_ratio": 1.48,
+      "min_curb_angle_deg": 58.0,
+      "target_return_angle_deg": 86.0,
+      "default_end_style": "auto",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.50,
+      "bake_arc_tol_m": 0.055,
+      "min_arc_length_m": 1.4,
+      "min_inflection_span_m": 2.6,
+      "max_drift_ratio": 0.18,
+      "max_drift_cap_m": 1.15,
+      "target_arcs_per_10m": [1.0, 3.6],
+      "target_inflections_per_10m_max": 1.3
+    },
+    "garden_path": {
+      "label": "小区内园路旁（凹凸进退自由曲线 + 强弧线对比防平均）",
+      "groundcover_class": "free_curve",
+      "scene": "garden_path",
+      "min_convex_radius_m": 1.15,
+      "min_concave_radius_m": 1.70,
+      "concave_to_convex_ratio": 1.45,
+      "min_curb_angle_deg": 56.0,
+      "target_return_angle_deg": 85.0,
+      "default_end_style": "auto",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.46,
+      "bake_arc_tol_m": 0.05,
+      "min_arc_length_m": 1.2,
+      "min_inflection_span_m": 2.4,
+      "max_drift_ratio": 0.17,
+      "max_drift_cap_m": 0.95,
+      "require_arc_contrast": true,
+      "target_arcs_per_10m": [1.1, 4.0],
+      "target_inflections_per_10m_max": 1.4
+    },
+    "key_node": {
+      "label": "重要节点（呼应构筑物线条 + 简洁聚焦收边）",
+      "groundcover_class": "node_echo",
+      "scene": "key_node",
+      "min_convex_radius_m": 1.60,
+      "min_concave_radius_m": 2.40,
+      "concave_to_convex_ratio": 1.50,
+      "min_curb_angle_deg": 60.0,
+      "target_return_angle_deg": 88.0,
+      "default_end_style": "return",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.60,
+      "bake_arc_tol_m": 0.06,
+      "min_arc_length_m": 1.8,
+      "min_inflection_span_m": 3.4,
+      "max_drift_ratio": 0.16,
+      "max_drift_cap_m": 1.00,
+      "target_arcs_per_10m": [0.8, 3.0],
+      "target_inflections_per_10m_max": 1.0
+    },
+    "residential": {
+      "label": "精致宅间（划船社区 09 尺度）",
+      "groundcover_class": "free_curve",
+      "scene": "garden_path",
+      "min_convex_radius_m": 1.05,
+      "min_concave_radius_m": 1.55,
+      "concave_to_convex_ratio": 1.45,
+      "min_curb_angle_deg": 55.0,
+      "target_return_angle_deg": 85.0,
+      "default_end_style": "auto",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.48,
+      "bake_arc_tol_m": 0.048,
+      "min_arc_length_m": 1.0,
+      "min_inflection_span_m": 2.2,
+      "max_drift_ratio": 0.18,
+      "max_drift_cap_m": 0.95,
+      "require_arc_contrast": true,
+      "target_arcs_per_10m": [1.1, 4.2],
+      "target_inflections_per_10m_max": 1.4
+    },
+    "formal_linear": {
+      "label": "规则式·线条式（直折几何条带，仪式感与台地轴线）",
+      "groundcover_class": "formal_linear",
+      "scene": "formal",
+      "preserve_straight_geometry": true,
+      "min_convex_radius_m": 0.0,
+      "min_concave_radius_m": 0.0,
+      "concave_to_convex_ratio": 1.0,
+      "min_curb_angle_deg": 0.0,
+      "target_return_angle_deg": 90.0,
+      "default_end_style": "preserve",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.0,
+      "bake_arc_tol_m": 0.005,
+      "min_arc_length_m": 0.0,
+      "min_inflection_span_m": 0.0,
+      "max_drift_ratio": 0.0,
+      "max_drift_cap_m": 0.0,
+      "target_arcs_per_10m": [0.0, 2.0],
+      "target_inflections_per_10m_max": 0.5
+    },
+    "formal_block": {
+      "label": "规则式·块状式（大面积几何块面与色彩质感对比）",
+      "groundcover_class": "formal_block",
+      "scene": "formal",
+      "preserve_straight_geometry": true,
+      "min_convex_radius_m": 0.0,
+      "min_concave_radius_m": 0.0,
+      "concave_to_convex_ratio": 1.0,
+      "min_curb_angle_deg": 0.0,
+      "target_return_angle_deg": 90.0,
+      "default_end_style": "preserve",
+      "default_curb_join": "crisp",
+      "fairing_strength": 0.0,
+      "bake_arc_tol_m": 0.005,
+      "min_arc_length_m": 0.0,
+      "min_inflection_span_m": 0.0,
+      "max_drift_ratio": 0.0,
+      "max_drift_cap_m": 0.0,
+      "target_arcs_per_10m": [0.0, 2.5],
+      "target_inflections_per_10m_max": 0.5
+    },
+    "preserve": {
+      "label": "保原形（未经裁切的等比原生圆弧保留 bulge）",
+      "groundcover_class": "preserve",
+      "scene": "preserve",
+      "min_convex_radius_m": 0.0,
+      "min_concave_radius_m": 0.0,
+      "concave_to_convex_ratio": 1.0,
+      "min_curb_angle_deg": 0.0,
+      "target_return_angle_deg": 85.0,
+      "default_end_style": "preserve",
+      "default_curb_join": "smooth",
+      "fairing_strength": 0.0,
+      "bake_arc_tol_m": 0.003,
+      "min_arc_length_m": 0.0,
+      "min_inflection_span_m": 0.0,
+      "max_drift_ratio": 0.0,
+      "max_drift_cap_m": 0.0,
+      "target_arcs_per_10m": [0.8, 6.0],
+      "target_inflections_per_10m_max": 3.0
+    }
+  }
+}

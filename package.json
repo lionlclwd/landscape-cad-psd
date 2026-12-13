@@ -1,0 +1,11 @@
+{
+  "name": "landscape-cad-psd",
+  "version": "2.1.0",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/test_landscape_search.js" },
+  "dependencies": {
+    "ag-psd": "34.2.5",
+    "pngjs": "7.0.0"
+  }
+}

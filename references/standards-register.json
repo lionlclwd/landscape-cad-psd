@@ -1,0 +1,592 @@
+{
+  "as_of": "2026-12-09",
+  "scope": "浙江省通用起始登记表，按项目城市、类型、用地与基准日逐项筛选；不声称覆盖全省所有现行文件",
+  "precedence": [
+    "适用强制性工程建设规范",
+    "适用国家/行业标准及公告中的局部修订",
+    "浙江省工程建设标准",
+    "项目城市现行规划条件和技术规定"
+  ],
+  "status_note": "发布状态依公告原文和页面核查记录整理。未核对每一份 PDF 的所有被替代条文，具体工程必须查替代、废止及过渡条款。",
+  "records": [
+    {
+      "number": "DBJ33/T1298-2023",
+      "title": "公共建筑无障碍设计标准",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/zygg/art/2023/art_0ef58dc244f84de8bcd638dc4b455a8d.html",
+      "publication_date": "2023-09-01",
+      "implementation_date": "2024-01-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/公共建筑无障碍设计标准-DBJ33_T1298-2023.pdf",
+        "sha256": "a1d5aa89873049a8aa159da2bbd01aa8f6f635505e426af08f7759ef082747a6",
+        "bytes": 1905857
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB51192-2016",
+      "title": "公园设计规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2017/art_17339_230801.html",
+      "publication_date": "2016-08-26",
+      "implementation_date": "2017-01-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/公园设计规范-GB51192-2016.pdf",
+        "sha256": "0062bfed21c6db7b256633f5d64089569a25e1459a979d86786f2b46acda0b27",
+        "bytes": 6014995
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "CJJ/T287-2018",
+      "title": "园林绿化养护标准",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2019/art_17339_239604.html",
+      "publication_date": "2018-11-07",
+      "implementation_date": "2019-04-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/园林绿化养护标准-CJJ_T287-2018.pdf",
+        "sha256": "cae51c1d1b73704c971442f6e22b7b779418fb0565a9c863be6202c9ce40cbac",
+        "bytes": 4589258
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB/T50858-2024",
+      "title": "园林绿化工程工程量计算标准",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2024/art_a9c91b1c7f0e4aa8ac5f95ff0a5dcaa9.html",
+      "publication_date": "2024-11-12",
+      "implementation_date": "2025-09-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态及条文适用性按工程复核",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": "替代 GB50858-2013",
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/园林绿化工程工程量计算标准-GB_T50858-2024.pdf",
+        "sha256": "d5709c0945855db90c7bd22273bdfd44efe3184a9b0f1835616ca318c5ea8e2a",
+        "bytes": 16301935
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB55014-2021",
+      "title": "园林绿化工程项目规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761193.html",
+      "publication_date": "2021-04-09",
+      "implementation_date": "2022-01-01",
+      "current_status_on_checked_at": "现行强制性工程建设规范",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/园林绿化工程项目规范-GB55014-2021.pdf",
+        "sha256": "03a03e335a40c88b7c922bdc5d34a2195965a63baeb1a187231c8eeef29d9793",
+        "bytes": 3352540
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "DBJ33/T1267-2022",
+      "title": "城市居住区无障碍设施设计标准",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/zygg/art/2022/art_4519aa6c58594b7297c7016c7e43227c.html",
+      "publication_date": "2022-02-16",
+      "implementation_date": "2022-06-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/城市居住区无障碍设施设计标准-DBJ33_T1267-2022.pdf",
+        "sha256": "d3108b42d85a140245e003e4b85020345441d5ce8f98a1f013ced9aa5655c5a2",
+        "bytes": 14099000
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "DBJ33/T1021-2023",
+      "title": "城市建筑工程停车场（库）设置规则和配建指标标准",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/zygg/art/2023/art_ac4794a89b874701a3cc96b3e183fead.html",
+      "publication_date": "2023-09-28",
+      "implementation_date": "2024-03-01",
+      "current_status_on_checked_at": "现行待项目复核",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": "替代 DB33/1021-2013",
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/城市建筑工程停车场（库）设置规则和配建指标标准-DBJ33_T1021-2023.pdf",
+        "sha256": "c94ccb2692e33873c17d89cdd8f791e43b80f234cb3ab1b0f5606fcda9181e42",
+        "bytes": 7743580
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "CJJ/T75-2023",
+      "title": "城市道路绿化设计标准",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_774935.html",
+      "publication_date": "2023-09-22",
+      "implementation_date": "2024-01-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/城市道路绿化设计标准-CJJ_T75-2023.pdf",
+        "sha256": "3fb8a6c3410a83e5983d4a6037cd6f36311c767a42147a5a6807f890e16c2b01",
+        "bytes": 2880533
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB55019-2021",
+      "title": "建筑与市政工程无障碍通用规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_762461.html",
+      "publication_date": "2021-09-08",
+      "implementation_date": "2022-04-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/建筑与市政工程无障碍通用规范-GB55019-2021.pdf",
+        "sha256": "ee78b16e1dec13b83f2361fb4a1bd6a07eb6320b6f82d9082fdbcb9f8c7416bb",
+        "bytes": 2930814
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB55037-2022",
+      "title": "建筑防火通用规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_770016.html",
+      "publication_date": "2022-12-27",
+      "implementation_date": "2023-06-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/建筑防火通用规范-GB55037-2022.pdf",
+        "sha256": "90b92701fe6988a1c1c7659cd96a68fef92523ae3a2b04168aed937f03c247d0",
+        "bytes": 66260920
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "DBJ33/T1356-2025",
+      "title": "无障碍设施施工质量验收标准",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/col/col1229165377/art/2026/art_e2f27b7f742549d9a49228c202b08e70.html",
+      "publication_date": "2025-11-17",
+      "implementation_date": "2026-05-01",
+      "current_status_on_checked_at": "现行待项目复核",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/无障碍设施施工质量验收标准-DB]33_T1356-2025.pdf",
+        "sha256": "3d23a500f48b5e49d64758e5a72a6b525499351d14aae38c6cf921fc573cd8bc",
+        "bytes": 22294221
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "DBJ33/T1281-2022",
+      "title": "既有建筑无障碍改造设计标准",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/zygg/art/2022/art_94932df1028a4facbb9b3e47063a0cb7.html",
+      "publication_date": "2022-07-11",
+      "implementation_date": "2022-10-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/既有建筑无障碍改造设计标准-DBJ33_T1281-2022.pdf",
+        "sha256": "432f3d69b51bac90e13a415873cdf033179e35bb720e87aaa7e592fc4d5611e6",
+        "bytes": 10685642
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB55005-2021",
+      "title": "木结构通用规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761187.html",
+      "publication_date": "2021-04-12",
+      "implementation_date": "2022-01-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/木结构通用规范-GB55005-2021.pdf",
+        "sha256": "45b9d40f6f268098b46889386476e3c36f326abbcd74bc0d6436e7b264c83df2",
+        "bytes": 2815142
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB55031-2022",
+      "title": "民用建筑通用规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2022/art_17339_767703.html",
+      "publication_date": "2022-07-15",
+      "implementation_date": "2023-03-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/民用建筑通用规范-GB55031-2022.pdf",
+        "sha256": "0c792fac5b2524f0326dcb750d89ed90c23cd2768f49dcbdfbd3679ca911bf8e",
+        "bytes": 3551142
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "DBJ33/T1287-2022",
+      "title": "海绵城市建设区域评估标准",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/col/col1229129246/art/2022/art_44c2f95879724d99f248e61dc65c13f4.html",
+      "publication_date": "2022-09-30",
+      "implementation_date": "2023-01-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/海绵城市建设区域评估标准-DBJ33_T1287-2022.pdf",
+        "sha256": "c1682d383a11b96c36076770fd5b546c981166342aa476adff035c0dc3b59744",
+        "bytes": 6594093
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB55036-2022",
+      "title": "消防设施通用规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2022/art_17339_767704.html",
+      "publication_date": "2022-07-15",
+      "implementation_date": "2023-03-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/消防设施通用规范-GB55036-2022.pdf",
+        "sha256": "2d54318955e35b4a81049f755505381c542a215ecc8cacd76eb2d9a91c6ff701",
+        "bytes": 16178039
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "CJJ/T308-2021",
+      "title": "湿地公园设计标准",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2022/art_17339_765993.html",
+      "publication_date": "2021-12-13",
+      "implementation_date": "2022-03-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/湿地公园设计标准-CJJ_T308-2021.pdf",
+        "sha256": "5e831b34ca46ce0386464d49fb278cd7cdd888317758f4d6e4b803d6413fac7f",
+        "bytes": 3023898
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "DB33/T1130-2016",
+      "title": "绿道设计与施工技术规程",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/col/col1229129246/art/2016/art_078a5fcaa6ca639c8808374f20e43590.html",
+      "publication_date": "2016-12-05",
+      "implementation_date": "2017-05-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/绿道设计与施工技术规程-DB33_T1130-2016.pdf",
+        "sha256": "e884faa9c4f388af68c00eba4ca1e946698cfe13236670810d86bfbe03a051c3",
+        "bytes": 1906240
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "JGJ100-2015",
+      "title": "车库建筑设计规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2015/art_17339_224048.html",
+      "publication_date": "2015-03-30",
+      "implementation_date": "2015-12-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/车库建筑设计规范-JGJ100-2015.pdf",
+        "sha256": "fb68d0d07026c9c859653926b01c73141a208aab1e8e3f6d0d81e32395db6a33",
+        "bytes": 4968651
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "CJJ/T135-2009（2023年局部修订）",
+      "title": "透水水泥混凝土路面技术规程",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2023/art_17339_773859.html",
+      "publication_date": "2023-07-30",
+      "implementation_date": "2023-11-01",
+      "current_status_on_checked_at": "现行版本含2023局部修订，项目复核",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/透水水泥混凝土路面技术规程-局部修订.pdf",
+        "sha256": "ec82e9ce4113e9985a58bf2ab83cd17f894666a0a017189514fba2f03ad21122",
+        "bytes": 5892541
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "DB33/T1153-2018",
+      "title": "透水混凝土路面应用技术规程",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/col/col1229129246/art/2018/art_b4f14c0e9c712e5c63f6130958c71b29.html",
+      "publication_date": "2018-06-26",
+      "implementation_date": "2018-12-01",
+      "current_status_on_checked_at": "已废止",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": "2026-09-01 起由 DBJ33/T1153-2026 替代",
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/透水混凝土路面应用技术规程-DB33_T1153-2018.pdf",
+        "sha256": "a3627e4724cbca18cdd57236c84f9836f26284e764885651be4ed5c43291705b",
+        "bytes": 935072
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "DBJ33/T1153-2026",
+      "title": "透水混凝土路面应用技术规程",
+      "jurisdiction": "浙江省",
+      "publication_url": "https://jst.zj.gov.cn/col/col1229165377/art/2026/art_57e883e300fb4894b025212ee9db645e.html",
+      "publication_date": "2026-03-18",
+      "implementation_date": "2026-09-01",
+      "current_status_on_checked_at": "现行",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": "替代 DB33/T1153-2018",
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/透水混凝土路面应用技术规程-DBJ33_T1153一2026.pdf",
+        "sha256": "9320cbe3153ad778a2aef0d2be7d37760da64aae96fbc81049145daa9cc9eb87",
+        "bytes": 2776297
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB55006-2021",
+      "title": "钢结构通用规范",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2021/art_17339_761191.html",
+      "publication_date": "2021-04-09",
+      "implementation_date": "2022-01-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/钢结构通用规范-GB55006-2021.pdf",
+        "sha256": "1621e8c131e051ab6d7368e60297eb9dd912ebd12b2b3177e001e7e03d776439",
+        "bytes": 3682686
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "CJJ/T67-2015",
+      "title": "风景园林制图标准",
+      "jurisdiction": "国家/行业",
+      "publication_url": "https://www.mohurd.gov.cn/gongkai/zc/wjk/art/2015/art_17339_223957.html",
+      "publication_date": "2015-01-09",
+      "implementation_date": "2015-09-01",
+      "current_status_on_checked_at": "已核发布信息，现行状态需工程当期核实",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "官方发布页面及公告字段已核，具体项目适用仍按工程日期和主管部门复核",
+      "pdf_evidence": {
+        "path": "规范依据/官方原文/风景园林制图标准-CJJ_T67-2015.pdf",
+        "sha256": "636b7a69ab5d9bc51012c4b910569570793a5990a5304f1a6093dc03f2c60769",
+        "bytes": 5086079
+      },
+      "full_text_review": "需逐条核验原文才可用于数值合规判定",
+      "rule_inputs_missing": "请提供城市、项目类型与用地、设计阶段和项目基准日期后按适用范围筛选"
+    },
+    {
+      "number": "GB34272-2025",
+      "title": "小型游乐设施安全规范",
+      "jurisdiction": "国家",
+      "publication_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7805FEA37A786855A3B9F9E72934183B",
+      "publication_date": "2025-10-31",
+      "implementation_date": "2026-05-01",
+      "current_status_on_checked_at": "现行，国家标准信息公共服务平台记录",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "国家标准信息公共服务平台标准号、中文名称、状态、发布日期与实施日期字段已核对",
+      "pdf_evidence": null,
+      "full_text_review": "官方在线预览在当前环境无法查看全文，条款及设备几何要求需从正式文本与产品资料核验",
+      "rule_inputs_missing": "需核验设施型号、年龄段、安装高度、冲击吸收地面、跌落空间与产品认证资料"
+    },
+    {
+      "number": "GB/T27689-2025",
+      "title": "小型游乐设施 滑梯",
+      "jurisdiction": "国家",
+      "publication_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=47A22D743E0D30A1ADA8335F76F63338",
+      "publication_date": "2025-08-29",
+      "implementation_date": "2026-03-01",
+      "current_status_on_checked_at": "现行，国家标准信息公共服务平台记录",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "国家标准信息公共服务平台标准号、中文名称、状态、发布日期与实施日期字段已核对",
+      "pdf_evidence": null,
+      "full_text_review": "官方在线预览在当前环境无法查看全文，条款及设备几何要求需从正式文本与产品资料核验",
+      "rule_inputs_missing": "需核验设施型号、年龄段、安装高度、冲击吸收地面、跌落空间与产品认证资料"
+    },
+    {
+      "number": "GB/T41855-2022",
+      "title": "小型游乐设施 转椅",
+      "jurisdiction": "国家",
+      "publication_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=6C8742C6BBAC823855A440DFFC9CCCEB",
+      "publication_date": "2022-10-14",
+      "implementation_date": "2023-02-01",
+      "current_status_on_checked_at": "现行，国家标准信息公共服务平台记录",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "国家标准信息公共服务平台标准号、中文名称、状态、发布日期与实施日期字段已核对",
+      "pdf_evidence": null,
+      "full_text_review": "官方在线预览在当前环境无法查看全文，条款及设备几何要求需从正式文本与产品资料核验",
+      "rule_inputs_missing": "需核验设施型号、年龄段、安装高度、冲击吸收地面、跌落空间与产品认证资料"
+    },
+    {
+      "number": "GB/T34021-2017",
+      "title": "小型游乐设施 摇马和跷跷板",
+      "jurisdiction": "国家",
+      "publication_url": "https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=7F1EA8882E19DF5740B7B65C92DE1C88",
+      "publication_date": "2017-09-29",
+      "implementation_date": "2018-04-01",
+      "current_status_on_checked_at": "现行，国家标准信息公共服务平台记录",
+      "checked_at": "2026-12-09",
+      "replacement_or_transition": null,
+      "publication_evidence": "国家标准信息公共服务平台标准号、中文名称、状态、发布日期与实施日期字段已核对",
+      "pdf_evidence": null,
+      "full_text_review": "官方在线预览在当前环境无法查看全文，条款及设备几何要求需从正式文本与产品资料核验",
+      "rule_inputs_missing": "需核验设施型号、年龄段、安装高度、冲击吸收地面、跌落空间与产品认证资料"
+    }
+  ],
+  "reviewed_excerpts": [
+    {
+      "number": "GB 55014-2021",
+      "clause": "3.2.4",
+      "topic": "场地与园路排水坡度",
+      "verified_source": "规范依据/官方原文/园林绿化工程项目规范-GB55014-2021.pdf",
+      "verified_page": 10,
+      "applicability": "适用的园林场地和园路排水设计；复核实际标高与排水出路",
+      "strength": "规范原文用语需查具体对象和条款层级，不能将示意彩图作为验算证据"
+    },
+    {
+      "number": "GB 55014-2021",
+      "clause": "3.3.3、3.5.3",
+      "topic": "植物和儿童活动空间安全",
+      "verified_source": "规范依据/官方原文/园林绿化工程项目规范-GB55014-2021.pdf",
+      "verified_pages": [
+        11,
+        12
+      ],
+      "applicability": "儿童活动场地和设施周边的植物毒性、尖刺与构件锐角检查",
+      "strength": "按规范原文语气和适用对象分别判断"
+    },
+    {
+      "number": "GB 51192-2016",
+      "clause": "8.6.3-8.6.5、8.6.7(2)",
+      "topic": "儿童活动设施与戏水池",
+      "verified_source": "规范依据/官方原文/公园设计规范-GB51192-2016.pdf",
+      "verified_pages": [
+        38,
+        39
+      ],
+      "applicability": "公园儿童活动区及戏水设施设计，区分学龄年龄设施要求",
+      "strength": "宜和应分别作为建议和要求。水深最大值仅用于适用的儿童戏水池条文"
+    },
+    {
+      "number": "GB 55019-2021",
+      "clause": "2.9.5",
+      "topic": "公共空间无障碍停车位",
+      "verified_source": "规范依据/官方原文/建筑与市政工程无障碍通用规范-GB55019-2021.pdf",
+      "verified_page": 10,
+      "applicability": "条文所列城市广场、公共绿地、街道等公共场所，按其总停车位计算",
+      "strength": "强制性工程建设规范的适用范围和计算基数依原文执行"
+    },
+    {
+      "number": "DBJ33/T1021-2023",
+      "clause": "1.0.2、4.4.14",
+      "topic": "浙江配建范围与车库无障碍车位",
+      "verified_source": "规范依据/官方原文/城市建筑工程停车场（库）设置规则和配建指标标准-DBJ33_T1021-2023.pdf",
+      "verified_pages": [
+        1,
+        17
+      ],
+      "applicability": "1.0.2 排除适用情形仅针对配建指标；建筑工程停车场库按现行无障碍标准设置",
+      "strength": "原文条款已由页面图像复核；配建数量依城市、用途和项目条件判定"
+    }
+  ],
+  "unreviewed_inputs": [
+    "各项目停车配建的城市、用途、地类、共享停车、公共交通区位等表格条件",
+    "材料产品、防滑、冻融、荷载与结构参数",
+    "建筑防火道路和消防登高场地条件",
+    "无障碍通路实测坡度、净宽、高差与连续性",
+    "海绵设施设计重现期、土壤、地下水、排水和溢流标高"
+  ]
+}

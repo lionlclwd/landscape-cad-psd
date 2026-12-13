@@ -1,0 +1,31 @@
+{
+  "styles": {
+    "pale_editorial":          {"trees_per_ha": 26, "tier_ratio": [2, 4, 4], "grove_strength": 0.58, "ground_cover": 0.22},
+    "residential_gray_green":  {"trees_per_ha": 46, "tier_ratio": [3, 5, 2], "grove_strength": 0.70, "ground_cover": 0.40},
+    "lush_realistic_park":     {"trees_per_ha": 70, "tier_ratio": [4, 4, 2], "grove_strength": 0.82, "ground_cover": 0.50},
+    "urban_hardscape":         {"trees_per_ha": 30, "tier_ratio": [4, 4, 2], "grove_strength": 0.40, "ground_cover": 0.25},
+    "waterfront_ecological":   {"trees_per_ha": 55, "tier_ratio": [3, 4, 3], "grove_strength": 0.86, "ground_cover": 0.62},
+    "terrain_narrative":       {"trees_per_ha": 45, "tier_ratio": [4, 3, 3], "grove_strength": 0.78, "ground_cover": 0.38},
+    "traditional_garden":      {"trees_per_ha": 38, "tier_ratio": [2, 4, 4], "grove_strength": 0.82, "ground_cover": 0.36},
+    "watercolor_handdrawn":    {"trees_per_ha": 33, "tier_ratio": [2, 5, 3], "grove_strength": 0.68, "ground_cover": 0.30},
+    "editorial_collage":       {"trees_per_ha": 29, "tier_ratio": [3, 4, 3], "grove_strength": 0.73, "ground_cover": 0.32},
+    "flat_fresh_vector":       {"trees_per_ha": 32, "tier_ratio": [2, 4, 4], "grove_strength": 0.56, "ground_cover": 0.28},
+    "dark_nightscape":         {"trees_per_ha": 24, "tier_ratio": [4, 4, 2], "grove_strength": 0.72, "ground_cover": 0.24}
+  },
+  "tiers": {
+    "high": {"height_m": 13, "crown_m": 7.0},
+    "mid":  {"height_m": 7.5, "crown_m": 5.0},
+    "low":  {"height_m": 3.8, "crown_m": 3.2}
+  },
+  "species": {
+    "香樟":   {"tier": "high",   "weight": 3, "stock_ref":"AK14"},
+    "银杏":   {"tier": "high",   "weight": 2, "stock_ref":"AK12", "autumn_accent": true},
+    "广玉兰": {"tier": "mid",    "weight": 2, "stock_ref":"AK16"},
+    "榉树":   {"tier": "mid",    "weight": 0, "autumn_accent": true},
+    "桂花":   {"tier": "mid",    "weight": 3, "stock_ref":"AK35"},
+    "鸡爪槭": {"tier": "low",    "weight": 2, "stock_ref":"AK41", "autumn_accent": true},
+    "紫薇":   {"tier": "low",    "weight": 3, "stock_ref":"AK47"},
+    "麦冬":   {"tier": "ground", "weight": 3, "ground_role": "planting_hex"},
+    "苔草":   {"tier": "ground", "weight": 2, "ground_role": "site_base_hex"}
+  }
+}

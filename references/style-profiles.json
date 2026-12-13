@@ -1,0 +1,1327 @@
+{
+  "version": 5,
+  "as_of": "2026-12-12",
+  "scope": "四张原板逐列锁定，另含原夜景与独立现代公园 PSD。打印比例不换列。",
+  "matching": {
+    "minimum_score": 2,
+    "return_top": 4,
+    "dual_axis": false,
+    "score_method": "按原板图号与列号、名称或图面特征匹配，禁止跨列混用。",
+    "no_match_action": "Ask for one or two reference traits or provide a reference image (--image) so palette, contrast and material roles can be diagnosed."
+  },
+  "material_catalog": "../../分析成果/材质库/materials.json",
+  "plant_catalog": "../../分析成果/植物素材/assets.json",
+  "profiles": [
+    {
+      "id": "p1_1",
+      "name": "图1-1 · 水彩虚实",
+      "aliases": [
+        "图1第1列",
+        "图1 CASE ONE",
+        "图1-1",
+        "水彩虚实",
+        "图一第一列",
+        "1000-2000/one",
+        "同源水彩清晰与虚化冠",
+        "p1_1"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "水彩",
+        "淡彩",
+        "留白",
+        "低饱和",
+        "浅底",
+        "虚化冠",
+        "竞赛"
+      ],
+      "visual_direction": "浅灰城市底、清晰与虚化两档树冠，透白黄绿笔触和静青水面。",
+      "prompt": "浅灰城市底、清晰与虚化两档树冠，透白黄绿笔触和静青水面。",
+      "prompt_cues": [
+        "浅灰城市底、清晰与虚化两档树冠，透白黄绿笔触和静青水面。"
+      ],
+      "source_id": "1000-2000/one",
+      "source_board": 1,
+      "source_column": 1,
+      "lawn_role": "SHRUB",
+      "image_signature": {
+        "mean_saturation": 0.0449,
+        "mean_brightness": 0.8491,
+        "brightness_p10": 0.6941,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.117,
+        "edge_density": 0.3243,
+        "texture_energy": 0.1416,
+        "neutral_pixel_ratio": 0.8907,
+        "white_pixel_ratio": 0.161,
+        "total_green_ratio": 0.1274,
+        "total_blue_ratio": 0.0,
+        "dark_pixel_ratio": 0.0002,
+        "warm_earth_ratio": 0.0
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-1000-2000-2"
+        ],
+        "large_crowns": [
+          "TREE-1000-2000-13"
+        ],
+        "accent_crowns": [
+          "TREE-1000-2000-15",
+          "TREE-1000-2000-5"
+        ]
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "ADCA75",
+        "planting_hex": "ADCA75",
+        "water_hex": "77ABBF",
+        "paving_hex": "EEEEEE",
+        "warm_paving_hex": "EEEEEE",
+        "accent_hex": "AC793C",
+        "texture_mode": "watercolor_soft_wash",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.26,
+        "shadow_blur_px": 3.2,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "浅灰城市底、清晰与虚化两档树冠，透白黄绿笔触和静青水面。"
+        ]
+      }
+    },
+    {
+      "id": "p1_2",
+      "name": "图1-2 · 柔冠灰铺",
+      "aliases": [
+        "图1第2列",
+        "图1 CASE TWO",
+        "图1-2",
+        "柔冠灰铺",
+        "图一第二列",
+        "1000-2000/two",
+        "柔边单冠与灰调铺装",
+        "p1_2"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "柔冠",
+        "暖灰",
+        "灰铺",
+        "街道",
+        "硬景",
+        "城市广场"
+      ],
+      "visual_direction": "柔边单冠、黄橄榄细粒草地、暖灰硬地和炭灰特色铺装。",
+      "prompt": "柔边单冠、黄橄榄细粒草地、暖灰硬地和炭灰特色铺装。",
+      "prompt_cues": [
+        "柔边单冠、黄橄榄细粒草地、暖灰硬地和炭灰特色铺装。"
+      ],
+      "source_id": "1000-2000/two",
+      "source_board": 1,
+      "source_column": 2,
+      "lawn_role": "LAWN",
+      "image_signature": {
+        "mean_saturation": 0.0875,
+        "mean_brightness": 0.7922,
+        "brightness_p10": 0.431,
+        "brightness_p90": 0.9882,
+        "chromatic_coverage": 0.155,
+        "edge_density": 0.2497,
+        "texture_energy": 0.1461,
+        "neutral_pixel_ratio": 0.8562,
+        "white_pixel_ratio": 0.1146,
+        "total_green_ratio": 0.1304,
+        "total_blue_ratio": 0.0342,
+        "dark_pixel_ratio": 0.0346,
+        "warm_earth_ratio": 0.0003
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-1000-2000-11"
+        ],
+        "large_crowns": [
+          "TREE-1000-2000-11"
+        ],
+        "accent_crowns": []
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "B3B75C",
+        "planting_hex": "94A34E",
+        "water_hex": "607E8C",
+        "paving_hex": "CBC4BA",
+        "warm_paving_hex": "CBC4BA",
+        "accent_hex": "817C35",
+        "texture_mode": "modular_stone_textured",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.55,
+        "shadow_blur_px": 2.2,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "柔边单冠、黄橄榄细粒草地、暖灰硬地和炭灰特色铺装。"
+        ]
+      }
+    },
+    {
+      "id": "p1_3",
+      "name": "图1-3 · 灰绿米白",
+      "aliases": [
+        "图1第3列",
+        "图1 CASE THREE",
+        "图1-3",
+        "灰绿米白",
+        "图一第三列",
+        "1000-2000/three",
+        "灰绿分级圆冠与米白硬地",
+        "p1_3"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "米白",
+        "灰绿",
+        "圆冠",
+        "建筑",
+        "浅底",
+        "简约",
+        "扁平"
+      ],
+      "visual_direction": "大小分级的灰绿圆冠，米白与浅米黄铺装，整块灰蓝静水。",
+      "prompt": "大小分级的灰绿圆冠，米白与浅米黄铺装，整块灰蓝静水。",
+      "prompt_cues": [
+        "大小分级的灰绿圆冠，米白与浅米黄铺装，整块灰蓝静水。"
+      ],
+      "source_id": "1000-2000/three",
+      "source_board": 1,
+      "source_column": 3,
+      "lawn_role": "SHRUB",
+      "image_signature": {
+        "mean_saturation": 0.1122,
+        "mean_brightness": 0.7345,
+        "brightness_p10": 0.2706,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.3805,
+        "edge_density": 0.329,
+        "texture_energy": 0.2072,
+        "neutral_pixel_ratio": 0.6488,
+        "white_pixel_ratio": 0.2437,
+        "total_green_ratio": 0.2665,
+        "total_blue_ratio": 0.1519,
+        "dark_pixel_ratio": 0.0289,
+        "warm_earth_ratio": 0.0023
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-1000-2000-4"
+        ],
+        "large_crowns": [
+          "TREE-1000-2000-3"
+        ],
+        "accent_crowns": []
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "A7B882",
+        "planting_hex": "A7B882",
+        "water_hex": "56646D",
+        "paving_hex": "F7F4EC",
+        "warm_paving_hex": "F7F4EC",
+        "accent_hex": "718454",
+        "texture_mode": "flat_vector_clean",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.44,
+        "shadow_blur_px": 1.8,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "大小分级的灰绿圆冠，米白与浅米黄铺装，整块灰蓝静水。"
+        ]
+      }
+    },
+    {
+      "id": "p2_1",
+      "name": "图2-1 · 橄榄庭园",
+      "aliases": [
+        "图2第1列",
+        "图2 CASE ONE",
+        "图2-1",
+        "橄榄庭园",
+        "图二第一列",
+        "100-200/one",
+        "深浅橄榄绿庭园",
+        "p2_1"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "庭园",
+        "庭院",
+        "橄榄",
+        "花园",
+        "细部",
+        "小尺度",
+        "写实"
+      ],
+      "visual_direction": "橄榄深浅单株与草毡分层，黄绿短草与亮蓝池水。",
+      "prompt": "橄榄深浅单株与草毡分层，黄绿短草与亮蓝池水。",
+      "prompt_cues": [
+        "橄榄深浅单株与草毡分层，黄绿短草与亮蓝池水。"
+      ],
+      "source_id": "100-200/one",
+      "source_board": 2,
+      "source_column": 1,
+      "lawn_role": "LAWN",
+      "image_signature": {
+        "mean_saturation": 0.2121,
+        "mean_brightness": 0.8132,
+        "brightness_p10": 0.4118,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.3639,
+        "edge_density": 0.2065,
+        "texture_energy": 0.0969,
+        "neutral_pixel_ratio": 0.6446,
+        "white_pixel_ratio": 0.408,
+        "total_green_ratio": 0.3328,
+        "total_blue_ratio": 0.002,
+        "dark_pixel_ratio": 0.0015,
+        "warm_earth_ratio": 0.0381
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-100-200-19",
+          "TREE-100-200-22",
+          "TREE-100-200-20",
+          "TREE-100-200-21b",
+          "TREE-100-200-21c",
+          "TREE-100-200-21d"
+        ],
+        "large_crowns": [
+          "TREE-100-200-19",
+          "TREE-100-200-22",
+          "TREE-100-200-20",
+          "TREE-100-200-21b",
+          "TREE-100-200-21c",
+          "TREE-100-200-21d"
+        ],
+        "accent_crowns": [
+          "TREE-100-200-21a"
+        ]
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "C9D48C",
+        "planting_hex": "809419",
+        "water_hex": "429CDC",
+        "paving_hex": "EDE9E2",
+        "warm_paving_hex": "EDE9E2",
+        "accent_hex": "B58D37",
+        "texture_mode": "photorealistic_textured",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.58,
+        "shadow_blur_px": 2.7,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "橄榄深浅单株与草毡分层，黄绿短草与亮蓝池水。"
+        ]
+      }
+    },
+    {
+      "id": "p2_2",
+      "name": "图2-2 · 林下青潭",
+      "aliases": [
+        "图2第2列",
+        "图2 CASE TWO",
+        "图2-2",
+        "林下青潭",
+        "图二第二列",
+        "100-200/two",
+        "柔边树冠与林下拼贴",
+        "p2_2"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "林下",
+        "青潭",
+        "山林",
+        "竹林",
+        "山地",
+        "拼贴",
+        "山水"
+      ],
+      "visual_direction": "柔边透叠树冠，青绿林底与蓝绿水光，竹丛只用于有依据的种植面。",
+      "prompt": "柔边透叠树冠，青绿林底与蓝绿水光，竹丛只用于有依据的种植面。",
+      "prompt_cues": [
+        "柔边透叠树冠，青绿林底与蓝绿水光，竹丛只用于有依据的种植面。"
+      ],
+      "source_id": "100-200/two",
+      "source_board": 2,
+      "source_column": 2,
+      "lawn_role": "SHRUB",
+      "image_signature": {
+        "mean_saturation": 0.3055,
+        "mean_brightness": 0.6369,
+        "brightness_p10": 0.4078,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.646,
+        "edge_density": 0.2864,
+        "texture_energy": 0.1479,
+        "neutral_pixel_ratio": 0.3643,
+        "white_pixel_ratio": 0.2011,
+        "total_green_ratio": 0.6446,
+        "total_blue_ratio": 0.0145,
+        "dark_pixel_ratio": 0.0012,
+        "warm_earth_ratio": 0.0001
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-100-200-4",
+          "TREE-100-200-6",
+          "TREE-100-200-5",
+          "TREE-100-200-8"
+        ],
+        "large_crowns": [
+          "TREE-100-200-4",
+          "TREE-100-200-6",
+          "TREE-100-200-5",
+          "TREE-100-200-8"
+        ],
+        "accent_crowns": []
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "AFBB7D",
+        "planting_hex": "AFBB7D",
+        "water_hex": "3A8791",
+        "paving_hex": "DCDBD5",
+        "warm_paving_hex": "DCDBD5",
+        "accent_hex": "4A765C",
+        "texture_mode": "watercolor_soft_wash",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.34,
+        "shadow_blur_px": 5.5,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "柔边透叠树冠，青绿林底与蓝绿水光，竹丛只用于有依据的种植面。"
+        ]
+      }
+    },
+    {
+      "id": "p3_1",
+      "name": "图3-1 · 浅叶花境",
+      "aliases": [
+        "图3第1列",
+        "图3 CASE ONE",
+        "图3-1",
+        "浅叶花境",
+        "图三第一列",
+        "300-600/one",
+        "浅叶自然花境",
+        "p3_1"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "浅叶",
+        "花境",
+        "暖叶",
+        "花带",
+        "黄绿",
+        "花坛"
+      ],
+      "visual_direction": "浅叶与暖叶穿插，黄绿花境草毡，深蓝静池与灰石材对比。",
+      "prompt": "浅叶与暖叶穿插，黄绿花境草毡，深蓝静池与灰石材对比。",
+      "prompt_cues": [
+        "浅叶与暖叶穿插，黄绿花境草毡，深蓝静池与灰石材对比。"
+      ],
+      "source_id": "300-600/one",
+      "source_board": 3,
+      "source_column": 1,
+      "lawn_role": "LAWN",
+      "image_signature": {
+        "mean_saturation": 0.2509,
+        "mean_brightness": 0.6721,
+        "brightness_p10": 0.4353,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.5277,
+        "edge_density": 0.377,
+        "texture_energy": 0.202,
+        "neutral_pixel_ratio": 0.4908,
+        "white_pixel_ratio": 0.1716,
+        "total_green_ratio": 0.4431,
+        "total_blue_ratio": 0.066,
+        "dark_pixel_ratio": 0.0062,
+        "warm_earth_ratio": 0.0627
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-300-600-15",
+          "TREE-300-600-12"
+        ],
+        "large_crowns": [
+          "TREE-300-600-15",
+          "TREE-300-600-12"
+        ],
+        "accent_crowns": [
+          "TREE-300-600-14"
+        ]
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "BCC142",
+        "planting_hex": "7E9217",
+        "water_hex": "4C7A9A",
+        "paving_hex": "C4C1B9",
+        "warm_paving_hex": "C4C1B9",
+        "accent_hex": "AA4759",
+        "texture_mode": "photorealistic_textured",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.41,
+        "shadow_blur_px": 2.6,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "浅叶与暖叶穿插，黄绿花境草毡，深蓝静池与灰石材对比。"
+        ]
+      }
+    },
+    {
+      "id": "p3_2",
+      "name": "图3-2 · 圆冠碧园",
+      "aliases": [
+        "图3第2列",
+        "图3 CASE TWO",
+        "图3-2",
+        "圆冠碧园",
+        "图三第二列",
+        "300-600/two",
+        "圆冠拼贴公园",
+        "p3_2"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "圆冠",
+        "拼贴",
+        "碧园",
+        "公园",
+        "园林",
+        "喷泉",
+        "鲜绿"
+      ],
+      "visual_direction": "叠色圆冠和多级绿色草坪，浅米石路衬托亮蓝碎波。",
+      "prompt": "叠色圆冠和多级绿色草坪，浅米石路衬托亮蓝碎波。",
+      "prompt_cues": [
+        "叠色圆冠和多级绿色草坪，浅米石路衬托亮蓝碎波。"
+      ],
+      "source_id": "300-600/two",
+      "source_board": 3,
+      "source_column": 2,
+      "lawn_role": "LAWN",
+      "image_signature": {
+        "mean_saturation": 0.2636,
+        "mean_brightness": 0.7734,
+        "brightness_p10": 0.5098,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.5821,
+        "edge_density": 0.3152,
+        "texture_energy": 0.1534,
+        "neutral_pixel_ratio": 0.4458,
+        "white_pixel_ratio": 0.2709,
+        "total_green_ratio": 0.4587,
+        "total_blue_ratio": 0.033,
+        "dark_pixel_ratio": 0.0,
+        "warm_earth_ratio": 0.1397
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-300-600-28",
+          "TREE-300-600-30",
+          "TREE-300-600-27",
+          "TREE-300-600-29",
+          "TREE-300-600-31"
+        ],
+        "large_crowns": [
+          "TREE-300-600-28",
+          "TREE-300-600-30",
+          "TREE-300-600-27",
+          "TREE-300-600-29",
+          "TREE-300-600-31"
+        ],
+        "accent_crowns": []
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "74AA4B",
+        "planting_hex": "278726",
+        "water_hex": "529AC0",
+        "paving_hex": "DFD3B5",
+        "warm_paving_hex": "DFD3B5",
+        "accent_hex": "927744",
+        "texture_mode": "collage_graphic",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.36,
+        "shadow_blur_px": 2.4,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "叠色圆冠和多级绿色草坪，浅米石路衬托亮蓝碎波。"
+        ]
+      }
+    },
+    {
+      "id": "p3_3",
+      "name": "图3-3 · 细叶条坪",
+      "aliases": [
+        "图3第3列",
+        "图3 CASE THREE",
+        "图3-3",
+        "细叶条坪",
+        "图三第三列",
+        "300-600/three",
+        "细叶写实与斑驳暖冠",
+        "p3_3"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "细叶",
+        "红叶",
+        "条纹",
+        "条坪",
+        "入口",
+        "建筑",
+        "广场"
+      ],
+      "visual_direction": "红褐暖冠和通透细叶并置，纵向修剪纹、灰铺与靛蓝镜水。",
+      "prompt": "红褐暖冠和通透细叶并置，纵向修剪纹、灰铺与靛蓝镜水。",
+      "prompt_cues": [
+        "红褐暖冠和通透细叶并置，纵向修剪纹、灰铺与靛蓝镜水。"
+      ],
+      "source_id": "300-600/three",
+      "source_board": 3,
+      "source_column": 3,
+      "lawn_role": "LAWN",
+      "image_signature": {
+        "mean_saturation": 0.0907,
+        "mean_brightness": 0.7787,
+        "brightness_p10": 0.4863,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.2869,
+        "edge_density": 0.2994,
+        "texture_energy": 0.1557,
+        "neutral_pixel_ratio": 0.7363,
+        "white_pixel_ratio": 0.3327,
+        "total_green_ratio": 0.2568,
+        "total_blue_ratio": 0.0095,
+        "dark_pixel_ratio": 0.0019,
+        "warm_earth_ratio": 0.0548
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-300-600-2"
+        ],
+        "large_crowns": [
+          "TREE-300-600-2"
+        ],
+        "accent_crowns": [
+          "TREE-300-600-3"
+        ]
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "B2BD74",
+        "planting_hex": "7F9217",
+        "water_hex": "607FA2",
+        "paving_hex": "D4D3CF",
+        "warm_paving_hex": "D4D3CF",
+        "accent_hex": "8A5346",
+        "texture_mode": "minimalist_matte_paper",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.32,
+        "shadow_blur_px": 1.7,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "红褐暖冠和通透细叶并置，纵向修剪纹、灰铺与靛蓝镜水。"
+        ]
+      }
+    },
+    {
+      "id": "p4_1",
+      "name": "图4-1 · 团冠暖庭",
+      "aliases": [
+        "图4第1列",
+        "图4 CASE ONE",
+        "图4-1",
+        "团冠暖庭",
+        "图四第一列",
+        "600-1000/one",
+        "浓绿团冠与暖色点景",
+        "p4_1"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "住宅",
+        "浓绿",
+        "团冠",
+        "暖庭",
+        "小区",
+        "灰绿",
+        "实景",
+        "公园"
+      ],
+      "visual_direction": "亮绿、深绿、灰绿与金黄团冠，细粒绿地、暖米路面和灰蓝静水。",
+      "prompt": "亮绿、深绿、灰绿与金黄团冠，细粒绿地、暖米路面和灰蓝静水。",
+      "prompt_cues": [
+        "亮绿、深绿、灰绿与金黄团冠，细粒绿地、暖米路面和灰蓝静水。"
+      ],
+      "source_id": "600-1000/one",
+      "source_board": 4,
+      "source_column": 1,
+      "lawn_role": "LAWN",
+      "image_signature": {
+        "mean_saturation": 0.3837,
+        "mean_brightness": 0.7215,
+        "brightness_p10": 0.498,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.8053,
+        "edge_density": 0.3359,
+        "texture_energy": 0.1625,
+        "neutral_pixel_ratio": 0.219,
+        "white_pixel_ratio": 0.1223,
+        "total_green_ratio": 0.7687,
+        "total_blue_ratio": 0.0,
+        "dark_pixel_ratio": 0.0,
+        "warm_earth_ratio": 0.0514
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-600-1000-18",
+          "TREE-600-1000-1",
+          "TREE-600-1000-15"
+        ],
+        "large_crowns": [
+          "TREE-600-1000-18",
+          "TREE-600-1000-1",
+          "TREE-600-1000-15"
+        ],
+        "accent_crowns": [
+          "TREE-600-1000-16"
+        ]
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "B6C363",
+        "planting_hex": "85981B",
+        "water_hex": "6B8E9F",
+        "paving_hex": "E1D6B3",
+        "warm_paving_hex": "E1D6B3",
+        "accent_hex": "997338",
+        "texture_mode": "photorealistic_textured",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.43,
+        "shadow_blur_px": 2.0,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "亮绿、深绿、灰绿与金黄团冠，细粒绿地、暖米路面和灰蓝静水。"
+        ]
+      }
+    },
+    {
+      "id": "p4_2",
+      "name": "图4-2 · 湖蓝涟漪",
+      "aliases": [
+        "图4第2列",
+        "图4 CASE TWO",
+        "图4-2",
+        "湖蓝涟漪",
+        "图四第二列",
+        "600-1000/two",
+        "通透写实滨水树冠",
+        "p4_2"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "滨水",
+        "生态",
+        "湖蓝",
+        "涟漪",
+        "湖景",
+        "写实",
+        "水岸",
+        "湖畔"
+      ],
+      "visual_direction": "疏透深冠和橙红点景，明亮短草、深色灌丛与钴蓝环波。",
+      "prompt": "疏透深冠和橙红点景，明亮短草、深色灌丛与钴蓝环波。",
+      "prompt_cues": [
+        "疏透深冠和橙红点景，明亮短草、深色灌丛与钴蓝环波。"
+      ],
+      "source_id": "600-1000/two",
+      "source_board": 4,
+      "source_column": 2,
+      "lawn_role": "LAWN",
+      "image_signature": {
+        "mean_saturation": 0.2845,
+        "mean_brightness": 0.6575,
+        "brightness_p10": 0.2706,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.6551,
+        "edge_density": 0.3229,
+        "texture_energy": 0.2009,
+        "neutral_pixel_ratio": 0.3743,
+        "white_pixel_ratio": 0.181,
+        "total_green_ratio": 0.2946,
+        "total_blue_ratio": 0.3207,
+        "dark_pixel_ratio": 0.0624,
+        "warm_earth_ratio": 0.0267
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-600-1000-6",
+          "TREE-600-1000-11"
+        ],
+        "large_crowns": [
+          "TREE-600-1000-6",
+          "TREE-600-1000-11"
+        ],
+        "accent_crowns": [
+          "TREE-600-1000-7"
+        ]
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "A6D17A",
+        "planting_hex": "2A5526",
+        "water_hex": "648DD2",
+        "paving_hex": "D4CAC4",
+        "warm_paving_hex": "D4CAC4",
+        "accent_hex": "BE542A",
+        "texture_mode": "photorealistic_textured",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.57,
+        "shadow_blur_px": 2.5,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "疏透深冠和橙红点景，明亮短草、深色灌丛与钴蓝环波。"
+        ]
+      }
+    },
+    {
+      "id": "p4_3",
+      "name": "图4-3 · 圆冠留白",
+      "aliases": [
+        "图4第3列",
+        "图4 CASE THREE",
+        "图4-3",
+        "圆冠留白",
+        "图四第三列",
+        "600-1000/three",
+        "图解圆冠与建筑留白",
+        "p4_3"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "图解",
+        "留白",
+        "小清新",
+        "矢量",
+        "扁平",
+        "曲线",
+        "建筑"
+      ],
+      "visual_direction": "图解圆冠、柔黄绿草坪，白色曲线园路衬托暗青水面。",
+      "prompt": "图解圆冠、柔黄绿草坪，白色曲线园路衬托暗青水面。",
+      "prompt_cues": [
+        "图解圆冠、柔黄绿草坪，白色曲线园路衬托暗青水面。"
+      ],
+      "source_id": "600-1000/three",
+      "source_board": 4,
+      "source_column": 3,
+      "lawn_role": "LAWN",
+      "image_signature": {
+        "mean_saturation": 0.2516,
+        "mean_brightness": 0.7782,
+        "brightness_p10": 0.498,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.5129,
+        "edge_density": 0.3492,
+        "texture_energy": 0.2025,
+        "neutral_pixel_ratio": 0.5175,
+        "white_pixel_ratio": 0.2554,
+        "total_green_ratio": 0.57,
+        "total_blue_ratio": 0.0227,
+        "dark_pixel_ratio": 0.0008,
+        "warm_earth_ratio": 0.0221
+      },
+      "material_roles": {
+        "primary_paving": [
+          "MAT-0351",
+          "MAT-0347"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "TREE-600-1000-34-2",
+          "TREE-600-1000-34-1"
+        ],
+        "large_crowns": [
+          "TREE-600-1000-34-2",
+          "TREE-600-1000-34-1"
+        ],
+        "accent_crowns": [
+          "TREE-600-1000-34-5"
+        ]
+      },
+      "render_preset": {
+        "paper_bg_hex": "FFFFFF",
+        "site_base_hex": "C8D690",
+        "planting_hex": "819519",
+        "water_hex": "496C80",
+        "paving_hex": "E5E2D6",
+        "warm_paving_hex": "E5E2D6",
+        "accent_hex": "C66E36",
+        "texture_mode": "flat_vector_clean",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.48,
+        "shadow_blur_px": 1.6,
+        "shadow_offset_ratio": [
+          0.27,
+          -0.32
+        ],
+        "surface_opacity_range": [
+          0.96,
+          1
+        ],
+        "saturation_target_band": [
+          0.02,
+          0.5
+        ],
+        "photoshop_steps": [
+          "图解圆冠、柔黄绿草坪，白色曲线园路衬托暗青水面。"
+        ]
+      }
+    },
+    {
+      "id": "dark_nightscape",
+      "name": "暗底夜景灯光",
+      "axis": "render_medium",
+      "evidence_status": "industry_template_pending_live_case",
+      "aliases": [
+        "暗底彩平",
+        "夜景彩平",
+        "夜景灯光总平",
+        "黑底发光",
+        "黑底彩平",
+        "夜间照明平面",
+        "夜游总平",
+        "深蓝底彩平",
+        "科技感暗底",
+        "发光流线彩平",
+        "dark nightscape plan",
+        "night lighting masterplan",
+        "dark theme plan",
+        "glowing night plan"
+      ],
+      "match_phrases": [
+        "暗底",
+        "黑底",
+        "夜景",
+        "灯光",
+        "夜游",
+        "发光",
+        "暖光",
+        "流线光",
+        "照明",
+        "夜间",
+        "深蓝底",
+        "炭黑底",
+        "nightscape",
+        "night",
+        "dark",
+        "glow",
+        "lighting",
+        "luminous"
+      ],
+      "prompt_cues": [
+        "深炭灰或深藏青压暗基底，突出高亮度暖黄(2700K-3000K)与青蓝发光节点",
+        "沿 CAD 主园路、水岸线与广场边界施加柔和外发光流线表现夜间游线",
+        "建筑与绿化压暗为深蓝灰/深墨绿体块，确保光晕层级与图例文字反白清晰可读",
+        "严格区分野景规划与低可读暗灰图，必须保持清晰高光对比与边界线稿"
+      ],
+      "visual_direction": "以深炭灰/藏青暗底衬托暖金与青蓝发光节点及游线，突出夜景照明分区、夜游动线与重点构筑物视觉焦点。",
+      "mooool_reference_cases": [
+        "MOO-5b758d4974ac"
+      ],
+      "material_roles": {
+        "dark_paving": [
+          "MAT-0270",
+          "MAT-0097",
+          "MAT-0098"
+        ],
+        "seamless_plaza": [
+          "MAT-0351",
+          "MAT-0347"
+        ],
+        "vegetation_night": [
+          "MAT-0271",
+          "MAT-0289"
+        ],
+        "water": [
+          "MAT-0273"
+        ]
+      },
+      "plant_roles": {
+        "preferred_visual_style": "realistic_single_crown",
+        "small_crowns": [
+          "PLANT-1117e858d81d2be9",
+          "PLANT-9c5d174eb5b4ce31",
+          "PLANT-c82d63f79f2543c3"
+        ],
+        "large_crowns": [
+          "PLANT-10c0757bc1ced5ca",
+          "PLANT-c82d63f79f2543c3",
+          "PLANT-af314a2c48a88a25"
+        ],
+        "accent_crowns": [
+          "PLANT-3bf4fc5030296a1d"
+        ]
+      },
+      "material_visual_notes": {
+        "MAT-0270": "深灰细密沥青/暗色铺装无缝基底",
+        "MAT-0097": "深灰石材暗调铺地",
+        "MAT-0098": "炭灰石材硬景",
+        "MAT-0351": "暗调压低亮度后的广场细颗粒面层",
+        "MAT-0347": "暗化后承托暖光晕的铺装肌理",
+        "MAT-0271": "深墨绿草坪基底",
+        "MAT-0289": "暗夜林下均匀地被",
+        "MAT-0273": "深蓝夜色水体反光底纹"
+      },
+      "render_preset": {
+        "texture_mode": "nightscape_luminous",
+        "paper_bg_hex": "0D151D",
+        "site_base_hex": "1A2926",
+        "paving_hex": "2D3947",
+        "planting_hex": "152420",
+        "water_hex": "142A3B",
+        "accent_hex": "F5C76B",
+        "linework_tint_hex": "8EA0B5",
+        "linework_weight_scale": 1.0,
+        "shadow_opacity": 0.52,
+        "shadow_blur_px": 3.2,
+        "shadow_offset_ratio": [
+          -0.36,
+          0.5
+        ],
+        "saturation_target_band": [
+          0.1,
+          0.28
+        ],
+        "surface_opacity_range": [
+          0.35,
+          0.65
+        ],
+        "photoshop_steps": [
+          "画布与周边用地压暗至深炭蓝灰(#1A2029)，绿化与水体转入深墨绿/深藏青色阶",
+          "沿 CAD 主园路、入口广场、水岸与球场边界叠加暖金(#F5C76B)滤色外发光图层",
+          "保留浅灰蓝 CAD 线稿与高对比反白图名、比例尺与灯光图例确保清晰可读",
+          "所有光带与点光源位置严格依据 CAD 路径与设施边界布置，不虚构建筑与道路"
+        ],
+        "warm_paving_hex": "3F484F"
+      },
+      "prompt": "生成暗底夜景灯光风格景观彩平。采用深炭灰/深藏青基底，沿 CAD 道路、广场、水岸与节点构筑物施加清晰的暖黄与青蓝发光层次，压暗周边现状并反白图例标注，确保夜景主题醒目且全部 CAD 几何严格一致。",
+      "source_id": "native/night"
+    },
+    {
+      "id": "modern_park",
+      "name": "现代公园 · 云水白枝",
+      "aliases": [
+        "现代公园",
+        "云水白枝",
+        "1174578184",
+        "现代公园原板",
+        "公园PSD",
+        "modern_park"
+      ],
+      "axis": "render_medium",
+      "match_phrases": [
+        "现代公园",
+        "白枝",
+        "白色枝脉",
+        "云纹池水",
+        "现代彩平图"
+      ],
+      "visual_direction": "现代公园原图。三阶草坪、蓝灰云纹池水与白色枝脉，灰色错缝广场和碎石园路。",
+      "prompt": "现代公园原图。三阶草坪、蓝灰云纹池水与白色枝脉，灰色错缝广场和碎石园路。",
+      "prompt_cues": [
+        "现代公园原图。三阶草坪、蓝灰云纹池水与白色枝脉，灰色错缝广场和碎石园路。"
+      ],
+      "source_id": "psd/1174578184",
+      "catalog": "modern-park-preset.json",
+      "catalog_sha256": "14e294ff91ecb0e75c03ee770a506af83758dbd40d4d3c6da95b5c0713c08746",
+      "image_signature": {
+        "mean_saturation": 0.1106,
+        "mean_brightness": 0.7116,
+        "brightness_p10": 0.5176,
+        "brightness_p90": 1.0,
+        "chromatic_coverage": 0.255,
+        "edge_density": 0.2652,
+        "texture_energy": 0.1321,
+        "neutral_pixel_ratio": 0.7715,
+        "white_pixel_ratio": 0.1631,
+        "total_green_ratio": 0.2124,
+        "total_blue_ratio": 0.0688,
+        "dark_pixel_ratio": 0.0001,
+        "warm_earth_ratio": 0.0176
+      },
+      "material_roles": {
+        "lawn": [
+          "PARK-GROUND-3",
+          "PARK-GROUND-2",
+          "PARK-GROUND-1"
+        ],
+        "water": [
+          "PARK-WATER",
+          "PARK-DEEP",
+          "PARK-MAX",
+          "PARK-GLINT"
+        ],
+        "paving": [
+          "PARK-PLAZA",
+          "PARK-PATH",
+          "PARK-ENTRY",
+          "PARK-WALK"
+        ]
+      },
+      "plant_roles": {
+        "small_crowns": [
+          "PARK-GREEN",
+          "PARK-LIGHT",
+          "PARK-GREY"
+        ],
+        "large_crowns": [
+          "PARK-GREEN",
+          "PARK-LIGHT",
+          "PARK-GREY"
+        ],
+        "accent_crowns": [
+          "PARK-FOCAL",
+          "PARK-NEEDLE"
+        ]
+      },
+      "render_preset": {
+        "site_base_hex": "B4C781",
+        "planting_hex": "9EB659",
+        "water_hex": "6C8894",
+        "paving_hex": "C0BFBD",
+        "warm_paving_hex": "BCB7B1",
+        "paper_bg_hex": "FFFFFF",
+        "accent_hex": "C6A254",
+        "texture_mode": "photorealistic_textured",
+        "linework_tint_hex": "FFFFFF",
+        "linework_weight_scale": 1,
+        "shadow_opacity": 0.83,
+        "shadow_blur_px": 0,
+        "shadow_offset_ratio": [
+          -0.34,
+          0.26
+        ],
+        "surface_opacity_range": [
+          0.94,
+          1
+        ],
+        "saturation_target_band": [
+          0.04,
+          0.45
+        ],
+        "photoshop_steps": [
+          "现代公园原图。三阶草坪、蓝灰云纹池水与白色枝脉，灰色错缝广场和碎石园路。",
+          "按树冠原层恢复 37° 可编辑投影。"
+        ]
+      }
+    }
+  ],
+  "material_use_limits": [
+    "MAT identifiers point to the current material-catalog snapshot. Use the full SHA-256 asset_key when binding a file.",
+    "Materials flagged avoid_for_large_fill in materials.json (such as MAT-0284 gradient hedge or MAT-0283 color swatches) must not be bound to large paving or planting fills.",
+    "Map material by CAD object role and confirmed specification. If the drawing has no paving finish schedule, leave the material assignment as a candidate for review.",
+    "Plant PNG motifs must satisfy single_tree_usable=true in assets.json before binding to individual CAD tree circles. Their names do not establish species, planting quantity, crown diameter or surveyed tree centers."
+  ],
+  "image_reference_limits": [
+    "Image matching uses hue relationships, value and saturation, warm-earth ratio, edge density and semantic color statistics to rank existing presets.",
+    "Compare the selected preset and its assets with the reference at a similar scale. Draw from preset sources and preserve verified CAD geometry.",
+    "Material notes describe visible thumbnail texture and color only. They do not establish a product, construction, scale, performance or compliance."
+  ],
+  "updated_at": "2026-12-12"
+}

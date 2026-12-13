@@ -1,0 +1,314 @@
+{
+  "schema_version": "1.0.0",
+  "specification": "基于 ZW 植物施工图、安康运动公园绿化配置、划船社区 09 地块绿化施工图三套真实 CAD 实测归纳的多层灌木线与高/中/低乔木搭配及灌木球开关规则。项目有实测苗木表、竖向或养护条件时优先以项目依据覆盖。",
+  "cad_evidence": {
+    "zw": {
+      "source_dwg": "CAD/绿化施工图/ZW-03~16植物施工图2014.12.14.dwg",
+      "shrub_ball_mode": false,
+      "transition_mechanism": "多层嵌套灌木线（外低→中中→内高）+ 少量自由株型点缀灌木（0-pt-点缀灌木）",
+      "counts": {
+        "high": 4937,
+        "mid": 602,
+        "low": 604,
+        "accent_shrub": 879,
+        "ball": 0
+      },
+      "shrub_band_nesting": {
+        "closed_shrub_polylines": 405,
+        "depth_0_outer": 324,
+        "depth_1_inner": 70,
+        "depth_2_core": 11
+      },
+      "depth_inside_outer_shrub_m": {
+        "high": { "p25": 0.95, "median": 1.83, "p75": 3.76 },
+        "mid": { "p25": 0.63, "median": 1.05, "p75": 1.82 },
+        "low": { "p25": 0.71, "median": 1.11, "p75": 1.86 },
+        "accent_shrub": { "p25": 0.58, "median": 1.01, "p75": 1.78 }
+      },
+      "zone1_dist_to_central_lawn_m": {
+        "high_median": 5.98,
+        "mid_median": 5.56,
+        "low_p25": 2.21,
+        "low_median": 6.72
+      },
+      "pairwise_nn_ratio_median": {
+        "high_high": 1.20,
+        "mid_mid": 1.17,
+        "low_low": 1.12,
+        "accent_to_high": 1.02
+      }
+    },
+    "ankang": {
+      "source_dwg": "CAD/绿化施工图/202311 安康某运动公园绿化景观/LS-02~05 绿化配置平面图.dwg",
+      "shrub_ball_mode": false,
+      "transition_mechanism": "显式三层乔木图层（01 大乔 / 02 乔木 / 03 亚乔）+ 04 丛生自然花灌 + 05 草灌线（图例 FE0/FE1 球未入平面）",
+      "counts": {
+        "high": 500,
+        "mid": 822,
+        "low": 1002,
+        "clump_shrub": 488,
+        "ball": 0
+      },
+      "tier_ratio_high_mid_low": [1.0, 1.64, 2.00],
+      "height_m": {
+        "high": { "p10": 7.25, "median": 8.25, "p90": 10.50, "max": 12.50 },
+        "mid": { "p10": 4.75, "median": 7.50, "p90": 9.50, "max": 9.50 },
+        "low": { "p10": 3.25, "median": 3.75, "p90": 4.25, "max": 5.50 },
+        "clump_shrub": { "p10": 1.25, "median": 1.60, "p90": 2.35, "max": 2.65 }
+      },
+      "crown_m": {
+        "high": { "p10": 4.25, "median": 4.75, "p90": 5.50, "max": 7.50 },
+        "mid": { "p10": 2.75, "median": 3.25, "p90": 4.25, "max": 5.25 },
+        "low": { "p10": 1.19, "median": 3.25, "p90": 3.75, "max": 4.75 },
+        "clump_shrub": { "p10": 1.35, "median": 1.65, "p90": 2.65, "max": 2.90 }
+      },
+      "pairwise_nn_ratio_median": {
+        "high_high": 1.13,
+        "mid_mid": 0.91,
+        "low_low": 0.88,
+        "clump_clump": 0.85,
+        "clump_to_low": 1.62
+      }
+    },
+    "huachuan09": {
+      "source_dwg": "<项目素材>",
+      "shrub_ball_mode": true,
+      "transition_mechanism": "高/中/低乔木 + 11 档 244 株修剪灌木球（前缘、转角、入口两翼与小乔株间）+ 分种地被与花境",
+      "counts": {
+        "high": 180,
+        "mid": 116,
+        "low": 139,
+        "ball": 244
+      },
+      "tier_ratio_high_mid_low": [1.55, 1.00, 1.20],
+      "height_m": {
+        "high": { "min": 6.5, "max": 8.0 },
+        "mid": { "min": 4.0, "max": 5.5 },
+        "low": { "min": 2.5, "max": 3.5 },
+        "ball": { "min": 0.8, "max": 1.4 }
+      },
+      "crown_m": {
+        "high": { "min": 4.0, "max": 5.0 },
+        "mid": { "min": 3.5, "max": 4.0 },
+        "low": { "min": 2.0, "max": 3.0 },
+        "ball": { "min": 1.01, "max": 1.80 }
+      },
+      "depth_inside_bed_m": {
+        "high": { "p25": 0.92, "median": 1.45, "p75": 1.95 },
+        "mid": { "p25": 1.28, "median": 1.56, "p75": 1.76 },
+        "low": { "p25": 1.10, "median": 1.49, "p75": 1.71 },
+        "ball": { "p25": 0.61, "median": 0.79, "p75": 1.43 }
+      },
+      "pairwise_nn_ratio_median": {
+        "high_high": 1.32,
+        "low_to_ball": 1.30,
+        "ball_ball": 1.30,
+        "ball_to_high": 1.78
+      }
+    }
+  },
+  "tiers": {
+    "high": {
+      "label": "高乔木",
+      "aliases": ["upper"],
+      "height_range_m": [6.5, 13.0],
+      "crown_range_m": [4.0, 7.5],
+      "preferred_bands": ["core", "inner_band", "mid_band"],
+      "depth_fraction": 0.78,
+      "default_soil_radius_m": 0.65,
+      "dxf_layer_groups": "TREE-HIGH",
+      "dxf_layer_residential": "高乔木",
+      "aci_color": 3,
+      "role_summary": "上层主骨架、天际线重心与大尺度遮荫，树心稳落于宽肩内芯或深内带。"
+    },
+    "mid": {
+      "label": "中乔木",
+      "aliases": [],
+      "height_range_m": [4.0, 6.5],
+      "crown_range_m": [3.0, 4.2],
+      "preferred_bands": ["inner_band", "mid_band", "core"],
+      "depth_fraction": 0.58,
+      "default_soil_radius_m": 0.55,
+      "dxf_layer_groups": "TREE-MID",
+      "dxf_layer_residential": "中乔木",
+      "aci_color": 82,
+      "role_summary": "承接高乔与低乔的林冠过渡与季相主旋律，侧翼错位成群，形成高低起伏天际线。"
+    },
+    "low": {
+      "label": "低乔木",
+      "aliases": ["small"],
+      "height_range_m": [2.2, 4.0],
+      "crown_range_m": [2.0, 3.2],
+      "preferred_bands": ["mid_band", "outer_band", "inner_band"],
+      "depth_fraction": 0.40,
+      "default_soil_radius_m": 0.45,
+      "dxf_layer_groups": "TREE-LOW",
+      "dxf_layer_residential": "低乔木",
+      "aci_color": 72,
+      "role_summary": "近人尺度观花观叶与轻盈枝干姿态，贴近中前带肩部探出，填补高乔枝下空间。"
+    },
+    "ball": {
+      "label": "灌木球",
+      "aliases": [],
+      "optional": true,
+      "height_range_m": [0.8, 1.5],
+      "crown_range_m": [1.0, 1.8],
+      "preferred_bands": ["outer_band", "mid_band"],
+      "depth_fraction": 0.24,
+      "default_soil_radius_m": 0.30,
+      "dxf_layer_groups": "SHRUB-BALL",
+      "dxf_layer_residential": "灌木球",
+      "aci_color": 96,
+      "role_summary": "可选中下层修剪体量；开启时压住灌木分种缝、强化转角与入口两翼收边，关闭时由多层阶梯灌木带与低乔替代。"
+    }
+  },
+  "shrub_band_height_gradient": {
+    "outer_band": {
+      "label": "外带（临草坪/园路前景带）",
+      "height_m": [0.15, 0.40],
+      "typical_width_m": [0.90, 1.45],
+      "canopy_affinity": ["ball", "low"],
+      "notes": "紧贴开放草坪或园路边缘，保持低矮干净轮廓；开启灌木球时优先在此带内侧压短弧分种缝，关闭灌木球时以自然波状低灌收边。"
+    },
+    "mid_band": {
+      "label": "中带（中层过渡环带）",
+      "height_m": [0.40, 0.75],
+      "typical_width_m": [0.85, 1.25],
+      "canopy_affinity": ["low", "mid", "ball"],
+      "notes": "用错位短圆弧分段换种拉出肌理与叶色韵律；承接低乔与中乔翼侧落位。"
+    },
+    "core": {
+      "label": "内芯/深内带（主肩与背景基底）",
+      "height_m": [0.65, 1.20],
+      "typical_width_m": [1.60, 8.00],
+      "canopy_affinity": ["high", "mid"],
+      "notes": "保持完整不碎切；无灌木球模式下用较高耐荫灌木（H0.65–1.20 m）形成饱满下层体积，稳固承载高乔树心。"
+    }
+  },
+  "width_stratification_matrix": [
+    {
+      "width_band": "<1.8m",
+      "max_inscribed_width_m": [0.0, 1.8],
+      "shrub_bands": 1,
+      "recommended_tree_tiers": ["low_or_none"],
+      "with_shrub_balls": "仅在端部或非视线遮挡处放单株低档小灌木球（P1.0–1.2m）或纯低植留白",
+      "without_shrub_balls": "单层低矮地被/宿根连续收边，不强行塞球或大乔"
+    },
+    {
+      "width_band": "1.8-3.5m",
+      "max_inscribed_width_m": [1.8, 3.5],
+      "shrub_bands": 2,
+      "recommended_tree_tiers": ["low", "mid"],
+      "with_shrub_balls": "1–2 层地被 + 宅前低乔短列，株间或带端疏点 1–2 株灌木球",
+      "without_shrub_balls": "外低内中 2 层灌木带 + 错落低乔/中乔，靠内带中灌自然收口"
+    },
+    {
+      "width_band": "3.5-6.5m",
+      "max_inscribed_width_m": [3.5, 6.5],
+      "shrub_bands": 2,
+      "recommended_tree_tiers": ["high", "mid", "low"],
+      "with_shrub_balls": "外圈 + 1–2 道内偏圈 + 短弧分种；宽肩 1–2 高乔 + 1–3 中乔 + 2–3 低乔 + 宽肩前缘 2–3 球不等边三角丛",
+      "without_shrub_balls": "外低→中中→内高 2–3 层阶梯灌木带 + 高/中/低三级乔木（适当增加 1 株前缘低乔或自然丛生花灌）"
+    },
+    {
+      "width_band": ">=6.5m",
+      "max_inscribed_width_m": [6.5, 999.0],
+      "shrub_bands": 3,
+      "recommended_tree_tiers": ["high", "mid", "low"],
+      "with_shrub_balls": "完整 3 层灌木线（外带+中带+大芯部）+ 高/中/低复层树群（约 1 : 1.0–1.5 : 1.2–1.8）+ 前缘/转角/入口分组灌木球",
+      "without_shrub_balls": "完整 3 层阶梯灌木线（芯部中高灌 H0.7–1.2m）+ 高/中/低复层树群（约 1 : 1.2–1.6 : 1.5–2.0），窄腰保留连续低灌与草坪开口"
+    }
+  ],
+  "spacing_ratios": {
+    "high_high": { "grove_island": 1.02, "general": 1.14, "min_stem_gap_m": 3.2 },
+    "mid_mid": { "grove_island": 0.92, "general": 1.04, "min_stem_gap_m": 2.4 },
+    "low_low": { "grove_island": 0.90, "general": 1.02, "min_stem_gap_m": 1.9 },
+    "high_mid": { "grove_island": 0.84, "general": 0.92, "min_stem_gap_m": 2.4 },
+    "high_low": { "grove_island": 0.78, "general": 0.86, "min_stem_gap_m": 2.1 },
+    "mid_low": { "grove_island": 0.84, "general": 0.92, "min_stem_gap_m": 1.9 },
+    "ball_ball": { "grove_island": 1.12, "general": 1.24, "min_stem_gap_m": 1.25 },
+    "ball_low": { "grove_island": 0.92, "general": 1.05, "min_stem_gap_m": 1.45 },
+    "ball_mid": { "grove_island": 0.88, "general": 0.98, "min_stem_gap_m": 1.65 },
+    "ball_high": { "grove_island": 0.82, "general": 0.92, "min_stem_gap_m": 1.90 }
+  },
+  "shrub_ball_option": {
+    "key": "include_shrub_balls",
+    "default": true,
+    "cli_flags": ["--shrub-balls", "--no-shrub-balls"],
+    "precedence": ["cli_flag", "site.include_shrub_balls", "residential.include_shrub_balls / canopy.include_shrub_balls", "brief.include_shrub_balls", "default(true)"],
+    "modes": {
+      "true": {
+        "name": "配置灌木球（精细住宅/入口门庭式）",
+        "cad_reference": "划船社区 09 地块（244 株 11 档）",
+        "placement_rules": [
+          "优先落于外带内缘、外带与中带分种短弧缝处、宽肩前缘、园路转角与入口两翼",
+          "球心距土边控制约 0.6–1.4 m（实测中位 0.79 m），显著浅于乔木进深（1.45–1.83 m）",
+          "自然岛与宽肩采用 2–3 株不等边三角球丛（球心距约 1.35–2.50 m），长路带按 5.0–6.3 m 节奏疏点",
+          "灌木球仅作中下层过渡，不得替代乔木或小乔完成上层树冠配置"
+        ]
+      },
+      "false": {
+        "name": "不配置灌木球（自然式多层灌木带/疏林花灌式）",
+        "cad_reference": "ZW 植物施工图 / 安康运动公园（平面 0 修剪球）",
+        "placement_rules": [
+          "全程关闭 role=ball 落位，图纸零灌木球实体，报告显式记录 shrub_balls_enabled=false 与略过配额",
+          "用外低（0.15–0.40 m）→ 中中（0.40–0.75 m）→ 内高（0.65–1.20 m）多层阶梯灌木带承接体量过渡",
+          "估排模式下在宽肩（≥120 m²）适度增强低乔/小乔前缘衔接，避免高乔枝下与低地被之间断层",
+          "公园大尺度场景可叠加自然株型丛生花灌（非修剪球）丰富近人季相"
+        ]
+      }
+    }
+  },
+  "adjustable_shrub_linework": {
+    "description": "多层次灌木线按项目与用户需要自由调整，支持全局或按组团独立控制总层数、逐层带宽、比例缩放、自动/混合短圆弧分种与末圈收尽阈值，且严格保留原画法拓扑不变量。",
+    "precedence": [
+      "CLI 按组团覆写（--group-layers / --group-widths / group_overrides）",
+      "CLI 全局覆写（--shrub-layers / --shrub-widths / --band-scale / --auto-dividers / --divider-mode）",
+      "单组团或单地块行内配置（groups[i] / sites[i]）",
+      "简报级组团覆写（brief.shrub_linework.group_overrides[id]）",
+      "简报级全局默认（brief.shrub_linework）",
+      "原简报 widths_m 或按最大内切宽 W 自动推荐层数"
+    ],
+    "width_to_layers_recommendation": [
+      { "max_inscribed_width_m": "< 1.8", "recommended_layers": 1, "offsets": 0 },
+      { "max_inscribed_width_m": "1.8 - 3.5", "recommended_layers": 2, "offsets": 1 },
+      { "max_inscribed_width_m": "3.5 - 8.5", "recommended_layers": 3, "offsets": 2 },
+      { "max_inscribed_width_m": ">= 8.5", "recommended_layers": 4, "offsets": 3 }
+    ],
+    "default_band_widths_m": [1.20, 0.95, 0.85, 0.80, 0.75],
+    "controls": {
+      "shrub_layers": "总层数（含芯部），支持正整数（如 1/2/3/4/5）或 'auto'",
+      "widths_m": "从外到内逐层内偏带宽列表（米），如 [1.25, 0.95, 0.80]；命令行用 --shrub-widths 1.25,0.95,0.80",
+      "band_scale": "正实数比例缩放系数，整体收紧（如 0.85）或加宽（如 1.15）各层带宽",
+      "group_overrides": "按组团/地块编号独立调整，CLI 可直接传 --group-layers G1=4,G2=3,G3=2 与 --group-widths G1=1.10/0.95/0.80;G3=1.05",
+      "divider_mode": "manual（仅手动）/ auto（全自动错位短圆弧）/ hybrid（保留原手动弧并对新增环带自动补弧）",
+      "divider_spacing_m": "自动分种短圆弧目标间距（米）",
+      "dividers_per_band": "按环带指定自动分种短圆弧段数（整数或列表）",
+      "divider_sagitta_ratio": "自动短圆弧弓高与带宽比值，默认 0.13（须在 (0, 0.48) 内）",
+      "outer_radius_m": "自由外缘圆角半径（米）",
+      "return_radii_m": "各层内偏回头半径列表（米）；缩窄带宽时自动限幅避免过倒圆",
+      "min_component_area_m2": "内偏后独立闭圈最小保留面积（m²），小于此值并回外层",
+      "min_component_width_m": "内偏后独立闭圈最小可容纳直径（米），不足时收尽并回外层"
+    },
+    "preserved_invariants": [
+      "外圈 SHRUB-EDGE 100% 闭合且仅贴墙段继承原硬角",
+      "内偏圈 SHRUB-OFFSET-* 独立倒圆，狭小残片自动并回上一层，不留碎角",
+      "每条 SHRUB-DIVIDER 原生短圆弧仅跨相邻两圈，两端点精确吸附为圈线顶点",
+      "分种填面 FILL-BAND-* 与 FILL-CORE 互斥且总面积严格等于灌木外圈净面积"
+    ]
+  },
+  "default_zhejiang_stock": {
+    "香樟": { "role": "high", "height_m": 8.0, "crown_m": 4.5, "soil_radius_m": 0.65, "source": "技能库默认（参照安康 AK14 / 划船社区 A997C）" },
+    "朴树": { "role": "high", "height_m": 8.5, "crown_m": 4.8, "soil_radius_m": 0.68, "source": "技能库默认（参照 ZW 点景表 / 划船社区 A997C）" },
+    "银杏": { "role": "high", "height_m": 9.0, "crown_m": 4.8, "soil_radius_m": 0.65, "source": "技能库默认（参照安康 AK12）" },
+    "金桂": { "role": "mid", "height_m": 4.8, "crown_m": 3.5, "soil_radius_m": 0.55, "source": "技能库默认（参照划船社区 A997C / 安康 AK35）" },
+    "染井吉野樱": { "role": "mid", "height_m": 4.8, "crown_m": 3.6, "soil_radius_m": 0.55, "source": "技能库默认（参照划船社区 A990C / 安康 AK40）" },
+    "广玉兰": { "role": "mid", "height_m": 5.0, "crown_m": 3.2, "soil_radius_m": 0.55, "source": "技能库默认（参照安康 AK16）" },
+    "鸡爪槭": { "role": "low", "height_m": 3.4, "crown_m": 2.8, "soil_radius_m": 0.45, "source": "技能库默认（参照划船社区 A990C / 安康 AK41）" },
+    "紫薇": { "role": "low", "height_m": 3.2, "crown_m": 2.6, "soil_radius_m": 0.45, "source": "技能库默认（参照安康 AK47 / 划船社区 A990C）" },
+    "红梅": { "role": "low", "height_m": 3.2, "crown_m": 2.8, "soil_radius_m": 0.45, "source": "技能库默认（参照安康 AK42 / 划船社区 A990C）" },
+    "海桐球": { "role": "ball", "height_m": 1.3, "crown_m": 1.5, "soil_radius_m": 0.30, "source": "技能库默认（参照划船社区 A990C）" },
+    "茶梅球": { "role": "ball", "height_m": 1.0, "crown_m": 1.3, "soil_radius_m": 0.30, "source": "技能库默认（参照划船社区 A990C）" },
+    "龟甲冬青球": { "role": "ball", "height_m": 0.9, "crown_m": 1.2, "soil_radius_m": 0.28, "source": "技能库默认（参照划船社区 A990C）" }
+  }
+}
