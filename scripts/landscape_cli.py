@@ -135,6 +135,8 @@ def cmd_styles(args: argparse.Namespace) -> dict[str, Any]:
     source_catalog = json.loads((SKILL_ROOT / "references" / "style-reference-catalog.json").read_text("utf-8"))
     preset_assets_path = "assets/plan-library/preset-assets.json"
     preset_assets = json.loads((SKILL_ROOT / preset_assets_path).read_text("utf-8"))["presets"]
+    sample_paths = {key: asset["preview"]["file"] for key, asset in preset_assets.items()}
+    preview_paths = {key: Path(path).with_suffix(".webp").as_posix() for key, path in sample_paths.items()}
     family_summaries = []
     source_styles = {row["id"]: row for row in source_catalog["style_sets"]}
     for style in source_catalog["style_sets"]:
@@ -142,7 +144,8 @@ def cmd_styles(args: argparse.Namespace) -> dict[str, Any]:
         family_summaries.append({
             "id": style["id"],
             "name": style["name"],
-            "preview_image": preset_assets[style["id"]]["preview"]["file"],
+            "preview_image": preview_paths[style["id"]],
+            "sample_image": sample_paths[style["id"]],
             "north_arrow": preset_info(style["id"]),
             "surface_finish": finish_info(style["id"]),
             "member_profiles": [style["id"]],
@@ -161,7 +164,8 @@ def cmd_styles(args: argparse.Namespace) -> dict[str, Any]:
         items.append({
             "id": row["id"],
             "name": row["name"],
-            "preview_image": preset_assets[row["id"]]["preview"]["file"],
+            "preview_image": preview_paths[row["id"]],
+            "sample_image": sample_paths[row["id"]],
             "bundled_assets": {"crowns": len(preset_assets[row["id"]]["crowns"]),
                                "materials": len(preset_assets[row["id"]]["materials"])},
             "style_family": {"id": row["id"], "name": row["name"]},

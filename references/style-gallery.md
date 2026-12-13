@@ -1,37 +1,39 @@
 # 景观彩平选样图册
 
-每列显示预设名称、ID 和 648 × 388 像素的彩平小样。按名称或 ID 选择，例如 `python scripts/landscape_cli.py select-style woodland-pond --json`。
+每列顶部显示 CASE，下方按行展示该预设的素材，底部是 648 × 388 像素彩平小样。点击预览可看原尺寸。
+
+按名称或 ID 选择预设，例如 `python scripts/landscape_cli.py select-style woodland-pond --json`。
 
 ## 图 1
 
-| CASE ONE<br>**水彩虚实** · `watercolor-depth` | CASE TWO<br>**柔冠灰铺** · `soft-canopy` | CASE THREE<br>**灰绿米白** · `muted-green-ivory` |
+| **水彩虚实**<br>`watercolor-depth` | **柔冠灰铺**<br>`soft-canopy` | **灰绿米白**<br>`muted-green-ivory` |
 | --- | --- | --- |
-| ![水彩虚实彩平小样](../assets/style-previews/watercolor-depth.png)<br>[分类图例](../assets/style-previews/watercolor-depth.webp) | ![柔冠灰铺彩平小样](../assets/style-previews/soft-canopy.png)<br>[分类图例](../assets/style-previews/soft-canopy.webp) | ![灰绿米白彩平小样](../assets/style-previews/muted-green-ivory.png)<br>[分类图例](../assets/style-previews/muted-green-ivory.webp) |
+| [![水彩虚实素材与彩平小样](../assets/style-previews/watercolor-depth.webp)](../assets/style-previews/watercolor-depth.webp) | [![柔冠灰铺素材与彩平小样](../assets/style-previews/soft-canopy.webp)](../assets/style-previews/soft-canopy.webp) | [![灰绿米白素材与彩平小样](../assets/style-previews/muted-green-ivory.webp)](../assets/style-previews/muted-green-ivory.webp) |
 
 ## 图 2
 
-| CASE ONE<br>**橄榄庭园** · `olive-courtyard` | CASE TWO<br>**林下青潭** · `woodland-pond` |  |
+| **橄榄庭园**<br>`olive-courtyard` | **林下青潭**<br>`woodland-pond` |  |
 | --- | --- | --- |
-| ![橄榄庭园彩平小样](../assets/style-previews/olive-courtyard.png)<br>[分类图例](../assets/style-previews/olive-courtyard.webp) | ![林下青潭彩平小样](../assets/style-previews/woodland-pond.png)<br>[分类图例](../assets/style-previews/woodland-pond.webp) |  |
+| [![橄榄庭园素材与彩平小样](../assets/style-previews/olive-courtyard.webp)](../assets/style-previews/olive-courtyard.webp) | [![林下青潭素材与彩平小样](../assets/style-previews/woodland-pond.webp)](../assets/style-previews/woodland-pond.webp) |  |
 
 ## 图 3
 
-| CASE ONE<br>**浅叶花境** · `light-leaf-border` | CASE TWO<br>**圆冠碧园** · `round-canopy-garden` | CASE THREE<br>**细叶条坪** · `fine-leaf-lawn` |
+| **浅叶花境**<br>`light-leaf-border` | **圆冠碧园**<br>`round-canopy-garden` | **细叶条坪**<br>`fine-leaf-lawn` |
 | --- | --- | --- |
-| ![浅叶花境彩平小样](../assets/style-previews/light-leaf-border.png)<br>[分类图例](../assets/style-previews/light-leaf-border.webp) | ![圆冠碧园彩平小样](../assets/style-previews/round-canopy-garden.png)<br>[分类图例](../assets/style-previews/round-canopy-garden.webp) | ![细叶条坪彩平小样](../assets/style-previews/fine-leaf-lawn.png)<br>[分类图例](../assets/style-previews/fine-leaf-lawn.webp) |
+| [![浅叶花境素材与彩平小样](../assets/style-previews/light-leaf-border.webp)](../assets/style-previews/light-leaf-border.webp) | [![圆冠碧园素材与彩平小样](../assets/style-previews/round-canopy-garden.webp)](../assets/style-previews/round-canopy-garden.webp) | [![细叶条坪素材与彩平小样](../assets/style-previews/fine-leaf-lawn.webp)](../assets/style-previews/fine-leaf-lawn.webp) |
 
 ## 图 4
 
-| CASE ONE<br>**团冠暖庭** · `warm-canopy-court` | CASE TWO<br>**湖蓝涟漪** · `blue-lake-ripples` | CASE THREE<br>**圆冠留白** · `round-canopy-minimal` |
+| **团冠暖庭**<br>`warm-canopy-court` | **湖蓝涟漪**<br>`blue-lake-ripples` | **圆冠留白**<br>`round-canopy-minimal` |
 | --- | --- | --- |
-| ![团冠暖庭彩平小样](../assets/style-previews/warm-canopy-court.png)<br>[分类图例](../assets/style-previews/warm-canopy-court.webp) | ![湖蓝涟漪彩平小样](../assets/style-previews/blue-lake-ripples.png)<br>[分类图例](../assets/style-previews/blue-lake-ripples.webp) | ![圆冠留白彩平小样](../assets/style-previews/round-canopy-minimal.png)<br>[分类图例](../assets/style-previews/round-canopy-minimal.webp) |
+| [![团冠暖庭素材与彩平小样](../assets/style-previews/warm-canopy-court.webp)](../assets/style-previews/warm-canopy-court.webp) | [![湖蓝涟漪素材与彩平小样](../assets/style-previews/blue-lake-ripples.webp)](../assets/style-previews/blue-lake-ripples.webp) | [![圆冠留白素材与彩平小样](../assets/style-previews/round-canopy-minimal.webp)](../assets/style-previews/round-canopy-minimal.webp) |
 
 ## 独立预设
 
-| **暗底夜景** · `luminous-nightscape` | **云水白枝** · `cloudwater-park` |  |
+| **暗底夜景**<br>`luminous-nightscape` | **云水白枝**<br>`cloudwater-park` |  |
 | --- | --- | --- |
-| ![暗底夜景彩平小样](../assets/style-previews/luminous-nightscape.png)<br>[分类图例](../assets/style-previews/luminous-nightscape.webp) | ![云水白枝彩平小样](../assets/style-previews/cloudwater-park.png)<br>[分类图例](../assets/style-previews/cloudwater-park.webp) |  |
+| [![暗底夜景素材与彩平小样](../assets/style-previews/luminous-nightscape.webp)](../assets/style-previews/luminous-nightscape.webp) | [![云水白枝素材与彩平小样](../assets/style-previews/cloudwater-park.webp)](../assets/style-previews/cloudwater-park.webp) |  |
 
-下载树冠、地表与水纹切片时，可按预设 ID 查询 [素材清单](../assets/plan-library/preset-assets.json)。
+下载各套预设的树冠、地表和水纹切片。[素材清单](../assets/plan-library/preset-assets.json)
 
-用户可以保存自己的色板、投影和线宽参数。[自定义预设](custom-style-presets.md)
+保存自己的色板、投影和线宽参数。[自定义预设](custom-style-presets.md)

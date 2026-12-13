@@ -2,7 +2,7 @@
 
 本目录提供 13 套内置预设的树冠、枝条、地表、水面和铺装切片。公开切片保留素材 ID、文件哈希和可用的原图层参数，采用仓库的 [MIT 许可](../LICENSE)。
 
-- `style-previews/` 的 PNG 是 648 × 388 像素彩平小样。选样图册还可打开相应的分类图例。[选样图册](../references/style-gallery.md)
+- `style-previews/` 的 WebP 上方展示分类素材，下方嵌入 648 × 388 像素彩平小样。同名 PNG 可单独下载彩平小样。[选样图册](../references/style-gallery.md)
 - `plan-library/preset-assets.json` 按预设 ID 列出素材文件与预览。清单内的材质和树冠路径相对于 `plan-library/`，小样路径相对于仓库根目录。[素材清单](plan-library/preset-assets.json)
 - `stone-materials/` 包含来自 ambientCG 和 Poly Haven 的 20 张 CC0-1.0 石材贴图。每张对应的来源、授权页和哈希保存在 `catalog.json`。使用另一个已核石材目录时可设置 `LANDSCAPE_STONE_CATALOG`。
 - `assets/shimao-yuntu.zip` 和 `assets/huachuan-09/symbols-and-fills.dxf` 是专用施工图样式预设的外部资源位置。请使用经授权的原版，并通过脚本的指纹校验。
