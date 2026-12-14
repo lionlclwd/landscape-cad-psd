@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -200,6 +201,21 @@ def _bucket_median_hex(rgb_flat, mask_flat, min_count):
     }
 
 
+def _color_grid(image):
+    return image.convert("RGB").resize((8, 8), Image.Resampling.BOX).tobytes()
+
+
+@lru_cache(maxsize=32)
+def _gallery_grid(profile_id):
+    if not re.fullmatch(r"[A-Za-z0-9_-]+", profile_id):
+        return None
+    sample = Path(__file__).resolve().parents[1] / "assets" / "style-previews" / f"{profile_id}.png"
+    if sample.is_file():
+        with Image.open(sample) as image:
+            return np.frombuffer(_color_grid(image), dtype=np.uint8)
+    return None
+
+
 def image_features(image_path):
     with Image.open(image_path) as source:
         image = ImageOps.exif_transpose(source)
@@ -210,6 +226,7 @@ def image_features(image_path):
         else:
             image = image.convert("RGB")
         original_width, original_height = image.size
+        color_grid = _color_grid(image).hex()
         image.thumbnail((200, 200), Image.Resampling.LANCZOS)
         rgb = np.asarray(image, dtype=np.uint8)
         hsv = np.asarray(image.convert("HSV"), dtype=np.uint8)
@@ -342,6 +359,7 @@ def image_features(image_path):
         "height": image.height,
         "original_width": original_width,
         "original_height": original_height,
+        "color_grid_rgb": color_grid,
         "mean_saturation": round(float(s.mean()) / 255.0, 4),
         "mean_brightness": round(float(val_norm.mean()), 4),
         "brightness_p10": round(brightness_p10, 4),
@@ -680,6 +698,16 @@ def match_image_styles(features, data):
             distance=float(np.mean([abs(features.get(key,0)-value) for key,value in reference.items()]))
             score,cues=evaluations.get(profile_id,(0,[]))
             evaluations[profile_id]=(score*.35+5.5*np.exp(-distance*14), [*cues,'source_plan_similarity'])
+    # The published crop and its full source board have very different coverage.
+    # Use the spatial signature only for close reproductions of a gallery crop.
+    if features.get("color_grid_rgb"):
+        grid = np.frombuffer(bytes.fromhex(features["color_grid_rgb"]), dtype=np.uint8).astype(np.int16)
+        for profile_id in profile_by_id:
+            reference = _gallery_grid(profile_id)
+            if reference is not None:
+                error = float(np.mean(np.abs(grid - reference)))
+                if error <= 4:
+                    evaluations[profile_id] = (10 - error / 2, ["gallery_sample_layout"])
     matches = []
     for profile_id, (score, cues) in evaluations.items():
         if score < 2.6 or profile_id not in profile_by_id:

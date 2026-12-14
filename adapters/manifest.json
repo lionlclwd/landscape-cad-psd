@@ -114,6 +114,7 @@
     "landscape_validate_preset",
     "landscape_classify_cad",
     "landscape_prepare_cad",
+    "landscape_replicate_plan",
     "landscape_inspect_psd",
     "landscape_render_board",
     "landscape_render_batch",

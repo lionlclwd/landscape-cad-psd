@@ -75,7 +75,8 @@ class MultiAiAdaptersTest(unittest.TestCase):
 
         canonical = landscape_cli.get_canonical_tools()
         canonical_names = [t["name"] for t in canonical]
-        self.assertEqual(len(canonical_names), 12)
+        self.assertEqual(len(canonical_names), 13)
+        self.assertIn("landscape_replicate_plan", canonical_names)
 
         manifest = json.loads((SKILL / "adapters" / "manifest.json").read_text("utf-8"))
         self.assertEqual(manifest.get("tools"), canonical_names)
@@ -361,7 +362,7 @@ class MultiAiAdaptersTest(unittest.TestCase):
         self.assertEqual(len(replies), 13)  # notification produced no response
         self.assertEqual(by_id[1]["result"]["protocolVersion"], "2025-03-26")
         self.assertEqual(by_id[2]["result"], {})
-        self.assertEqual(len(by_id[3]["result"]["tools"]), 12)
+        self.assertEqual(len(by_id[3]["result"]["tools"]), 13)
         self.assertFalse(by_id[4]["result"]["isError"])
         self.assertTrue(by_id[4]["result"]["structuredContent"]["toolchain_ready"])
         self.assertEqual(by_id[5]["result"]["structuredContent"]["count"], 13)

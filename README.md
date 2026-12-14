@@ -12,6 +12,17 @@ An open Agent Skill for landscape CAD and Photoshop workflows. Use the same repo
 
 可将自己的色板、投影和线宽保存成项目 JSON，在其他项目复用。[自定义预设](references/custom-style-presets.md)
 
+## 识别与复刻彩平 / Replicate a plan
+
+```bash
+python scripts/landscape_cli.py replicate-plan --source assets/style-previews/woodland-pond.png --output plan-copy --json
+python scripts/landscape_cli.py replicate-plan --source reference.jpg --target site.png --output site-restyled --json
+```
+
+也可通过 MCP 或 Python 调用 `landscape_replicate_plan`。PNG、JPEG、WebP 可拆成独立的 Photoshop 像素层，分层 PSD/PSB 会保留原生结构并建立素材索引。打开 `replica.psd` 或 `replica.psb` 编辑，对照 `review.png` 检查分类候选。命中风格时还会输出复用配方。[识别依据与核图](references/psd-analysis.md#快速复刻)
+
+提供 `target` 时，以另一张已有彩平为底，按对应区域迁移色阶、细部纹理和可识别的白色水岸线，输出分层工作稿。`appearance.json` 可核对各类取样位置、迁移前后颜色与明暗范围。
+
 ## 安装 / Install
 
 ```bash

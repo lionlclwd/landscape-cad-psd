@@ -1,12 +1,26 @@
 # PSD 案例分析
 
+## 快速复刻
+
+```bash
+python scripts/landscape_cli.py replicate-plan --source plan.png --output plan-copy --json
+```
+
+MCP 和 Python 工具名为 `landscape_replicate_plan`，传 `source`、`output` 两个路径，跨图复刻时另传 `target`。支持 PNG、JPEG、WebP、PSD 或 PSB。输出目录须为新路径。
+
+- `pixel_layers` 按原画布拆出可单独开关的像素层。颜色、局部明暗、纹理、连通关系和形状提供候选类别，冠层按局部峰值尝试分开。`visible_rgba_exact` 表示从保存后的独立层按坐标重组，透明度及可见 RGB 与解码后的输入一致。被遮挡的地面仍需补绘。移树时检查阴影、残片和树下留空。
+- `native_copy` 直接保留 PSD/PSB 源文件的图层、蒙版、文字、混合方式和智能对象，并比对文件 SHA-256。通过 `source_layers.inventory` 和 `source_layers.assets` 找图层与切片。按 `role_basis` 分辨层名、父组名、像素候选和未分类项。`neutral_fill` 与 `dark_detail` 仅描述明暗。隐藏层另看 `source_visible`，剪贴与调整层回到原文件检查。
+- `style_transfer` 在命令后加 `--target 另一张彩平.png`，从两图可见合成取样，按目标画布生成新的像素分层稿。对照 `reference.png`、`before.png`、`preview.png` 和 `appearance.json`。`matched` 记录同类区域 RGB 中位数、亮度分位数、细部纹理和采样范围。`shoreline` 记录有连续白线依据的绿地水岸收边，宽度随画布长边换算。`preserved` 列出保留目标表现的类别。`rendered_rgba_exact` 只验证出图像素与分层回读一致。原作者笔刷、光照方向、构图意图和整体审美仍需目视核对。
+- `preview.png` 对照 `review.png`。`roles.png` 为单通道分类图，0 表示全透明。按 `recognition.json` 的 `regions[].id` 读取各类像素、代表色、范围。左上为原点，右、下边界不包含在内。源文件预览坐标按 `role_map_size` 到 `size_px` 的宽高比分别换算，切片 `pixel_bbox` 和工作稿 `layers[].bbox` 已是原尺寸。缺少合成预览时在 Photoshop 打开副本核对。
+- 重点看蓝色球场与水体、屋顶与广场、花树与彩色活动面、树冠和投影是否串层。核对单层开关和局部放大图，密林重叠、无标注材质和同色区域标记待核，图层数不能用于苗木计量。命中风格时可用 `style-recipe.json` 作为 `render --style-recipe` 的输入，先核对色板和目标场地。无合适候选时保留原图分层及代表色。
+
 ## 读取与证据
 
 先清点 PSD/PSB 的尺寸、位深、颜色模式、文件大小和 SHA-256。逐个处理大文件，每个文件完成后保存结果，重跑使用同一哈希结果。源文件发生变化时重新提取。
 
 `inspect_psd.py` 输出全部图层元数据、源文件保存的合成图、预览、图层目录、选定图层缩略图及色彩统计。完整图层范围与缩略图抽样范围分别列出。大型工程合成图优先使用源文件保存结果，以保留 Photoshop 的组混合、调整层和效果。
 
-用户提供 PSD/PSB 原始素材文件时，制作前直接运行 `inspect-psd --source <文件> --output <本项目分析目录>`。CLI 和 MCP 默认提取原尺寸 RGBA PNG，索引写入各文件分析目录的 `asset-index.json`。PNG 用于复用源图层的图像内容，图层定位和不透明度另见索引。常用对象按图层名初分，只有透明边缘可供判断的图层标为 `unclassified`。按对象核读轮廓、尺寸、锚点与效果后再用于项目。找不到相应素材时按预设选用原生库。
+用户提供 PSD/PSB 原始素材文件时，制作前直接运行 `inspect-psd --source <文件> --output <本项目分析目录>`。CLI 和 MCP 默认提取原尺寸 RGBA PNG，索引写入各文件分析目录的 `asset-index.json`。PNG 用于复用源图层的图像内容，图层定位和不透明度另见索引。按图层名、父组和像素特征初分，依据不足的图层标为 `unclassified`。按对象核读轮廓、尺寸、锚点与效果后再用于项目。找不到相应素材时按预设选用原生库。
 
 以 PSD/PSB 作意向图时，传入 `--visual-reference` 或 MCP 的 `visual_reference: true`，使用输出的 `overview.jpg` 匹配色调、画法和层次。此入口仅保留合成预览与分析元数据。对于仅有合成像素的源文件，索引的素材数为零。
 

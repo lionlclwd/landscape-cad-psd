@@ -288,7 +288,7 @@ def cmd_select_style(args: argparse.Namespace) -> dict[str, Any]:
     stdout, elapsed = _run_checked(cmd, env=env, step="select_landscape_style")
     data = _parse_last_json(stdout)
     if args.compact and isinstance(data, dict):
-        matched = data.get("matched_profiles") or data.get("matches") or []
+        matched = data.get("matched_profiles") or data.get("matches") or data.get("reference_image_suggestions") or []
         top = matched[0] if matched and isinstance(matched[0], dict) else {}
         recipe = data.get("replication_recipe") or {}
         aesthetic = recipe.get("aesthetic_system") or {}
@@ -912,6 +912,11 @@ def cmd_prepare_cad(args: argparse.Namespace) -> dict[str, Any]:
     return summary
 
 
+def cmd_replicate_plan(args: argparse.Namespace) -> dict[str, Any]:
+    from replicate_plan import replicate
+    return replicate(args.source, args.output, getattr(args, "target", None))
+
+
 def cmd_inspect_psd(args: argparse.Namespace) -> dict[str, Any]:
     py = discover_python(args.python)
     env = build_subprocess_env()
@@ -1136,6 +1141,20 @@ def get_canonical_tools() -> list[dict[str, Any]]:
                     "dxf": {"type": "string", "description": "Path to source DXF file."},
                     "mapping": {"type": "string", "description": "Path to reviewed project mapping JSON."},
                     "output": {"type": "string", "description": "Fresh directory to write plan-job.json and inventory.json."},
+                },
+                "additionalProperties": False,
+            },
+        },
+        {
+            "name": "landscape_replicate_plan",
+            "description": "Recognize a colored landscape plan. Split a flat image into editable Photoshop layers or retain the native PSD/PSB stack with indexed assets. Inspect review.png and recognition.json for visual candidates.",
+            "parameters": {
+                "type": "object",
+                "required": ["source", "output"],
+                "properties": {
+                    "source": {"type": "string", "description": "One PNG, JPEG, WebP, PSD or PSB plan."},
+                    "target": {"type": "string", "description": "Optional second colored plan. Apply the reference tones and texture to its matching regions, producing new pixel layers."},
+                    "output": {"type": "string", "description": "New directory for the replica and recognition report."},
                 },
                 "additionalProperties": False,
             },
@@ -1561,6 +1580,8 @@ def _dispatch_tool_call(tool_name: str, arguments: dict[str, Any]) -> dict[str, 
                 python=None,
             )
         )
+    if tool_name == "landscape_replicate_plan":
+        return cmd_replicate_plan(argparse.Namespace(**arguments))
     if tool_name == "landscape_inspect_psd":
         return cmd_inspect_psd(
             argparse.Namespace(
@@ -1706,6 +1727,12 @@ def build_parser() -> argparse.ArgumentParser:
     pc.add_argument("--output", required=True)
     pc.add_argument("--python")
     pc.set_defaults(func=cmd_prepare_cad)
+
+    rp = sub.add_parser("replicate-plan", help="Recognize and reproduce a colored plan as editable Photoshop layers.", parents=[common])
+    rp.add_argument("--source", required=True)
+    rp.add_argument("--target", help="Apply reference tones and textures to this second colored plan.")
+    rp.add_argument("--output", required=True)
+    rp.set_defaults(func=cmd_replicate_plan)
 
     ip = sub.add_parser("inspect-psd", help="Inventory a PSD/PSB file or folder without modifying it.", parents=[common])
     ip.add_argument("--source", required=True)

@@ -17,17 +17,44 @@ from _io_utils import configure_utf8_stdio
 from landscape_elements import ELEMENTS, element_hint
 
 
-SCHEMA_VERSION = 5
+SCHEMA_VERSION = 6
 ASSET_ROLES = {
     "shadow": r"阴影|投影|shadow",
-    "tree": r"乔木|树冠|冠幅|树|银杏|香樟|桂花|\btree\b|\bcrown\b",
+    "linework": r"\b(?:base |all )?lines?\b|线框|轮廓线",
+    "fountain": r"喷泉|喷雾|涌泉|\b(?:spray|fountain)\b",
+    "tree_pit": r"树池|树穴|tree pit|tree grate",
+    "building": r"建筑|屋面|屋顶|楼栋|房屋|building|roof",
+    "structure": r"亭子|凉亭|构筑物|雨棚|shelter|pavilion",
+    "parking": r"停车|车位|parking",
+    "court": r"球场|运动场|篮球|网球|羽毛球|court|playground",
+    "path": r"园路|车道|人行道|道路|步道|绿道|跑道|栈道|\b(?:road|path|walkway|track|boardwalk)s?\b",
+    "tree": r"乔木|树冠|冠幅|树|银杏|香樟|桂花|\btrees?\b|\bcrowns?\b|canopy",
     "groundcover": r"灌木|地被|花境|植被|竹|shrub|groundcover|planting|foliage|bamboo",
     "lawn": r"草坪|草地|草纹|lawn|grass|turf",
-    "water": r"水面|水体|水纹|池底|water|pond",
+    "water": r"水面|水体|水纹|池底|水池|泳池|湖面|河道|溪流|water|pond|lake|pool|river",
     "paving": r"铺装|铺地|石材|地砖|pav(e|ing)|stone|concrete",
-    "furniture": r"座椅|雕塑|人物|车辆|灯具|构架|bench|furniture|vehicle|sculpture",
+    "furniture": r"座椅|雕塑|人物|车辆|灯具|构架|bench|furniture|vehicle|sculpture|people",
     "texture": r"材质|纹理|肌理|贴图|texture|pattern",
 }
+
+
+def layer_role(record):
+    if record.get("element_hint"):
+        return record["element_hint"], "layer_name"
+    for depth, name in enumerate(reversed(record["path"])):
+        text = name.replace("_", " ").replace("-", " ")
+        if NON_ASSET.search(text):
+            break
+        roles = [key for key, pattern in ASSET_ROLES.items() if re.search(pattern, text, re.I)]
+        if roles:
+            if len(roles) > 1 and roles[0] not in ("shadow", "tree_pit", "path", "parking"):
+                roles = [role for role in roles if role != "texture"]
+                if len(roles) != 1:
+                    break
+            return roles[0], "parent_group" if depth else "layer_name"
+    return None, "unclassified"
+
+
 NON_ASSET = re.compile(
     r"总平|合成|效果图|意向图|参考图|线稿|标注|图例|标题|图框|底图|背景|边界|"
     r"\b(?:cad|linework|label|legend|annotation|composite|background|reference)\b", re.I
@@ -120,12 +147,10 @@ def export_assets(all_layers, case_dir, digest, document_size):
             continue
         if NON_ASSET.search(record["name"]):
             continue
-        role = record.get('element_hint') or next((key for key, pattern in ASSET_ROLES.items() if re.search(pattern, record["name"], re.I)), None)
+        role, basis = layer_role(record)
         bbox = record["bbox"]
         width, height = bbox[2] - bbox[0], bbox[3] - bbox[1]
         if width <= 0 or height <= 0:
-            continue
-        if role is None and width >= document_size[0] and height >= document_size[1]:
             continue
         if width * height > 90_000_000:
             issues.append({"layer_index": record["index"], "reason": "layer exceeds 90 million pixels"})
@@ -138,10 +163,20 @@ def export_assets(all_layers, case_dir, digest, document_size):
                 raise ValueError("layer has no decoded image")
             with bitmap, bitmap.convert("RGBA") as rgba:
                 alpha_min, alpha_max = rgba.getchannel("A").getextrema()
-                if alpha_max == 0 or (role is None and alpha_min == 255):
+                if alpha_max == 0:
+                    continue
+                if role is None and alpha_min == 255 and width >= document_size[0] and height >= document_size[1]:
                     continue
                 if rgba.size != (width, height):
                     raise ValueError("decoded image does not match the layer bounds")
+                fraction = None
+                if role is None:
+                    from plan_pixel_roles import pixel_role
+                    role, fraction = pixel_role(rgba)
+                    if role:
+                        basis = "pixel_candidate"
+                    elif alpha_min == 255:
+                        continue
                 filename = f'{record["index"]:05d}.png'
                 path = directory / filename
                 temp_path = None
@@ -163,12 +198,13 @@ def export_assets(all_layers, case_dir, digest, document_size):
             "file": f"assets/{filename}", "png_sha256": png_hash,
             "source_sha256": digest, "layer_index": record["index"], "layer_id": record["layer_id"],
             "layer_path": record["path"], "role": role or "unclassified",
+            "role_basis": basis, "pixel_role_fraction": fraction,
             "pixel_bbox": bbox, "size_px": [width, height], "anchor_px": [width / 2, height / 2],
             "alpha": alpha_min < 255, "source_layer_opacity": record["opacity"],
             "layer_opacity_baked": masked,
             "source_blend_mode": record["blend_mode"], "source_visible": record["effective_visible"],
             "render_mode": "isolated_composite" if masked else "stored_pixels",
-            "requires_native_review": bool(masked or record["effects"] or record.get("effects_read_error")),
+            "requires_native_review": bool(basis != "layer_name" or masked or record["effects"] or record.get("effects_read_error")),
             "usage_scope": "project",
         })
     return {"assets": assets, "issues": issues}

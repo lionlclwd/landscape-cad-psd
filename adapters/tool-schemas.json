@@ -209,6 +209,32 @@
       }
     },
     {
+      "name": "landscape_replicate_plan",
+      "description": "Recognize a colored landscape plan. Split a flat image into editable Photoshop layers or retain the native PSD/PSB stack with indexed assets. Inspect review.png and recognition.json for visual candidates.",
+      "inputSchema": {
+        "type": "object",
+        "required": [
+          "source",
+          "output"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "One PNG, JPEG, WebP, PSD or PSB plan."
+          },
+          "target": {
+            "type": "string",
+            "description": "Optional second colored plan. Apply the reference tones and texture to its matching regions, producing new pixel layers."
+          },
+          "output": {
+            "type": "string",
+            "description": "New directory for the replica and recognition report."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
       "name": "landscape_inspect_psd",
       "description": "Inventory a PSD/PSB and export reusable full-size layer assets with provenance. Set visual_reference for a composite-only style reference.",
       "inputSchema": {
@@ -908,6 +934,35 @@
             "output": {
               "type": "string",
               "description": "Fresh directory to write plan-job.json and inventory.json."
+            }
+          },
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "landscape_replicate_plan",
+        "description": "Recognize a colored landscape plan. Split a flat image into editable Photoshop layers or retain the native PSD/PSB stack with indexed assets. Inspect review.png and recognition.json for visual candidates.",
+        "parameters": {
+          "type": "object",
+          "required": [
+            "source",
+            "output"
+          ],
+          "properties": {
+            "source": {
+              "type": "string",
+              "description": "One PNG, JPEG, WebP, PSD or PSB plan."
+            },
+            "target": {
+              "type": "string",
+              "description": "Optional second colored plan. Apply the reference tones and texture to its matching regions, producing new pixel layers."
+            },
+            "output": {
+              "type": "string",
+              "description": "New directory for the replica and recognition report."
             }
           },
           "additionalProperties": false
@@ -1621,6 +1676,33 @@
           "output": {
             "type": "string",
             "description": "Fresh directory to write plan-job.json and inventory.json."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_replicate_plan",
+      "description": "Recognize a colored landscape plan. Split a flat image into editable Photoshop layers or retain the native PSD/PSB stack with indexed assets. Inspect review.png and recognition.json for visual candidates.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "source",
+          "output"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "One PNG, JPEG, WebP, PSD or PSB plan."
+          },
+          "target": {
+            "type": "string",
+            "description": "Optional second colored plan. Apply the reference tones and texture to its matching regions, producing new pixel layers."
+          },
+          "output": {
+            "type": "string",
+            "description": "New directory for the replica and recognition report."
           }
         },
         "additionalProperties": false
@@ -2412,6 +2494,38 @@
         "required": [
           "dxf",
           "mapping",
+          "output"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "type": "function",
+      "name": "landscape_replicate_plan",
+      "description": "Recognize a colored landscape plan. Split a flat image into editable Photoshop layers or retain the native PSD/PSB stack with indexed assets. Inspect review.png and recognition.json for visual candidates.",
+      "strict": true,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "One PNG, JPEG, WebP, PSD or PSB plan."
+          },
+          "target": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Optional second colored plan. Apply the reference tones and texture to its matching regions, producing new pixel layers."
+          },
+          "output": {
+            "type": "string",
+            "description": "New directory for the replica and recognition report."
+          }
+        },
+        "required": [
+          "source",
+          "target",
           "output"
         ],
         "additionalProperties": false
@@ -3360,6 +3474,32 @@
       }
     },
     {
+      "name": "landscape_replicate_plan",
+      "description": "Recognize a colored landscape plan. Split a flat image into editable Photoshop layers or retain the native PSD/PSB stack with indexed assets. Inspect review.png and recognition.json for visual candidates.",
+      "input_schema": {
+        "type": "object",
+        "required": [
+          "source",
+          "output"
+        ],
+        "properties": {
+          "source": {
+            "type": "string",
+            "description": "One PNG, JPEG, WebP, PSD or PSB plan."
+          },
+          "target": {
+            "type": "string",
+            "description": "Optional second colored plan. Apply the reference tones and texture to its matching regions, producing new pixel layers."
+          },
+          "output": {
+            "type": "string",
+            "description": "New directory for the replica and recognition report."
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    {
       "name": "landscape_inspect_psd",
       "description": "Inventory a PSD/PSB and export reusable full-size layer assets with provenance. Set visual_reference for a composite-only style reference.",
       "input_schema": {
@@ -4031,6 +4171,31 @@
               "output": {
                 "type": "string",
                 "description": "Fresh directory to write plan-job.json and inventory.json."
+              }
+            }
+          }
+        },
+        {
+          "name": "landscape_replicate_plan",
+          "description": "Recognize a colored landscape plan. Split a flat image into editable Photoshop layers or retain the native PSD/PSB stack with indexed assets. Inspect review.png and recognition.json for visual candidates.",
+          "parameters": {
+            "type": "object",
+            "required": [
+              "source",
+              "output"
+            ],
+            "properties": {
+              "source": {
+                "type": "string",
+                "description": "One PNG, JPEG, WebP, PSD or PSB plan."
+              },
+              "target": {
+                "type": "string",
+                "description": "Optional second colored plan. Apply the reference tones and texture to its matching regions, producing new pixel layers."
+              },
+              "output": {
+                "type": "string",
+                "description": "New directory for the replica and recognition report."
               }
             }
           }
