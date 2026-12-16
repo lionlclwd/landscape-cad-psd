@@ -1,0 +1,60 @@
+{
+  "default": "blue-coral",
+  "presets": {
+    "blue-coral": {
+      "name": "海蓝珊瑚",
+      "sports": {"primary": "477EAE", "secondary": "A3BDC9", "accent": "DB7659"},
+      "playground": {"primary": "5AA7B5", "secondary": "F1C66E", "accent": "E77D6C"}
+    },
+    "terracotta-honey": {
+      "name": "陶红蜜黄",
+      "sports": {"primary": "AC5946", "secondary": "DBAE88", "accent": "E2B85E"},
+      "playground": {"primary": "CF7258", "secondary": "E8AD62", "accent": "78ABA4"}
+    },
+    "fern-ochre": {
+      "name": "蕨绿赭黄",
+      "sports": {"primary": "3D7468", "secondary": "99AA88", "accent": "C3924D"},
+      "playground": {"primary": "7CA58A", "secondary": "DEBB69", "accent": "C9785F"}
+    },
+    "lilac-peach": {
+      "name": "丁香蜜桃",
+      "sports": {"primary": "73679F", "secondary": "B3AED0", "accent": "DC9A78"},
+      "playground": {"primary": "A390C8", "secondary": "F2BB9F", "accent": "73B8A7"}
+    },
+    "aqua-citrus": {
+      "name": "湖蓝柑橘",
+      "sports": {"primary": "2A7D99", "secondary": "75AEB0", "accent": "E7A650"},
+      "playground": {"primary": "59B8B0", "secondary": "F1D369", "accent": "E69158"}
+    },
+    "night-amber": {
+      "name": "靛蓝琥珀",
+      "sports": {"primary": "3B608F", "secondary": "345D64", "accent": "CA9655"},
+      "playground": {"primary": "596BA0", "secondary": "397D82", "accent": "E4A55F"}
+    },
+    "blue-gold-energy": {
+      "name": "蓝金活力",
+      "sports": {"primary": "2878B8", "secondary": "F0C84B", "accent": "E66F51"},
+      "playground": {"primary": "3AAFC1", "secondary": "F0C84B", "accent": "E87591"}
+    },
+    "rainbow-garden": {
+      "name": "彩虹花园",
+      "sports": {"primary": "2878B8", "secondary": "65B987", "accent": "E85D62"},
+      "playground": {"primary": "4DB6AC", "secondary": "F3CE4E", "accent": "D96C9B"}
+    }
+  },
+  "by_source": {
+    "1000-2000/one": "lilac-peach",
+    "1000-2000/two": "blue-gold-energy",
+    "1000-2000/three": "lilac-peach",
+    "100-200/one": "terracotta-honey",
+    "100-200/two": "fern-ochre",
+    "300-600/one": "lilac-peach",
+    "300-600/two": "fern-ochre",
+    "300-600/three": "rainbow-garden",
+    "600-1000/one": "terracotta-honey",
+    "600-1000/two": "aqua-citrus",
+    "600-1000/three": "blue-coral",
+    "native/night": "night-amber",
+    "psd/1174578184": "aqua-citrus"
+  }
+}

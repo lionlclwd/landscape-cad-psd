@@ -36,6 +36,7 @@ from runtime_env import (
     recommended_workers,
 )
 from landscape_cost_system import estimate_from_json
+from activity_palettes import activity_catalog, activity_default
 from north_arrow import preset_info
 from surface_profiles import finish_info
 
@@ -170,6 +171,7 @@ def cmd_styles(args: argparse.Namespace) -> dict[str, Any]:
                                "materials": len(preset_assets[row["id"]]["materials"])},
             "style_family": {"id": row["id"], "name": row["name"]},
             "source_id": row['source_id'],
+            "activity_palette": activity_default(row["id"]),
             "north_arrow": preset_info(row["id"]),
             "surface_finish": finish_info(row["id"]),
             "axis": row.get("axis", ""),
@@ -195,6 +197,7 @@ def cmd_styles(args: argparse.Namespace) -> dict[str, Any]:
         "preset_asset_catalog": preset_assets_path,
         "style_families": family_summaries,
         "styles": items,
+        "activity_palettes": activity_catalog()["presets"],
         "published_plan_precedents": source_catalog["published_projects"],
         "style_source_basis": source_catalog["selection_rule"],
         "color_strategies": list(strategy_map.keys()),

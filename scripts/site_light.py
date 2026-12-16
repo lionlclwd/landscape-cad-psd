@@ -35,7 +35,7 @@ def effect_domains(cfg, geom):
     contour = next((c for c in cfg.get('detail_linework',[]) if c['name']==pres.get('contour')), {})
     lawn_ids = set(contour.get('field_ids', ()))
     lawns = [o for o in geom.get('fields',[]) if o['name'].split()[0] in lawn_ids]
-    excluded = [o for k in ('parking','paving','landscape','extra','court_base','walls','wall_tops',
+    excluded = [o for k in ('parking','paving','landscape','extra','activities','court_base','walls','wall_tops',
                              'hardscape_paving','rocks','planter_rims',*GROUND_OBSTACLES) for o in geom.get(k,[])]
     if cfg.get('paint', {}).get('source_case') or cfg.get('surface_finish'):
         excluded.extend(o for key in ('planting', 'management_building', 'restroom', 'pergola', 'sculpture')
@@ -55,7 +55,7 @@ def effect_domains(cfg, geom):
         water = [*water, *pools]
         water_holes = [*(() if pools else water_holes), *[obj for obj in excluded if obj not in pools], *lawns]
     focus_ids = set(pres.get('focus', {}).get('paving_ids', ()))
-    plaza = [o for o in geom.get('paving',[]) if o['name'].split()[0] in focus_ids]
+    plaza = [o for key in ('paving','activities') for o in geom.get(key,[]) if o['name'].split()[0] in focus_ids]
     return {'lawn':(lawns,excluded), 'water':(water,water_holes),
             'plaza':(plaza,[o for k in ('planting','extra','walls','wall_tops','planter_rims') for o in geom.get(k,[])])}
 

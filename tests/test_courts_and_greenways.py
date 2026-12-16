@@ -17,11 +17,69 @@ from board_style import (
     resolve_court_palette,
     resolve_track_palette,
 )
+from activity_palettes import activity_catalog, activity_default
 from prepare_print_board import GROUP, compose, composite_region
 from recognize_sports_courts import recognize
 
 
 class CourtsAndGreenwaysTests(unittest.TestCase):
+    def test_activity_palettes_follow_all_styles_and_render_independent_faces(self):
+        profiles = json.loads((SKILL / 'references/style-profiles.json').read_text('utf-8'))['profiles']
+        catalog = activity_catalog()
+        self.assertEqual({activity_default(row['id']) for row in profiles}, set(catalog['presets']))
+        from copy import deepcopy
+        from prepare_print_board import apply_style_recipe, named_recipe
+
+        def face(name, bounds, *holes, **attrs):
+            x, y, right, bottom = bounds
+            return dict(name=name, color='BBBBBB',
+                        loops=[[(x, y), (right, y), (right, bottom), (x, bottom)], *holes], **attrs)
+
+        base = json.loads((SKILL / 'references/xincheng-print.json').read_text('utf-8'))
+        base.update(map_frame=[0, 0, 280, 160], insets=[], labels=[], legend=[
+            {'label': '儿童活动区', 'color': 'BBBBBB'}, {'label': '运动活动区', 'color': 'BBBBBB'},
+        ])
+        base.pop('court_occurrences', None)
+        source = {
+            'paving': [face('10 SOLID', (20, 20, 120, 130), source_layer='运动活动区'),
+                       face('11 运动活动区外圈', (20, 110, 120, 130)),
+                       face('12 运动活动区跳色', (65, 45, 80, 65))],
+            'extra': [face('20 儿童活动区', (145, 20, 260, 130),
+                           [(155, 40), (175, 40), (175, 60), (155, 60)]),
+                      face('21 儿童活动区图案', (205, 45, 230, 70)),
+                      face('22 儿童活动区设备投影', (210, 100, 230, 110))],
+            'court_base': [face('30 篮球场', (25, 35, 57, 66), sport='basketball')],
+            'court_lines': [face('30 篮球标线', (25, 40, 57, 42))],
+        }
+        for profile in profiles:
+            with self.subTest(style=profile['id']):
+                cfg, _ = apply_style_recipe(deepcopy(base), named_recipe(None, profile['id']))
+                geom = deepcopy(source)
+                color_geometry(cfg, geom, {})
+                applied = cfg['paint']['activity_palettes']
+                expected = catalog['presets'][activity_default(profile['id'])]
+                self.assertEqual(applied['sports']['used_roles'], {'primary': 1, 'secondary': 1, 'accent': 1})
+                self.assertEqual(applied['playground']['used_roles'], {'primary': 1, 'accent': 1})
+                self.assertEqual(geom['extra'][0]['name'], source['extra'][2]['name'])
+                self.assertEqual(geom['court_lines'][0]['color'], 'FFFFFF')
+                self.assertEqual(cfg['legend'][0]['color'], expected['playground']['primary'])
+                job = {'size': [280, 160], 'caption': 'Test'}
+                compose(job, cfg, geom, [], {}, lambda p: p, Path('.'))
+                output = composite_region(job['layers'], (0, 0, 280, 160), 1).convert('RGB')
+                self.assertEqual(output.getpixel((91, 75)), tuple(bytes.fromhex(expected['sports']['primary'])))
+                self.assertEqual(output.getpixel((70, 55)), tuple(bytes.fromhex(expected['sports']['accent'])))
+                self.assertEqual(output.getpixel((220, 55)), tuple(bytes.fromhex(expected['playground']['accent'])))
+                self.assertEqual(output.getpixel((97, 119)), tuple(bytes.fromhex(expected['sports']['secondary'])))
+                self.assertEqual(output.getpixel((162, 49)), tuple(bytes.fromhex(cfg['solid'])))
+                self.assertEqual(output.getpixel((37, 41)), (255, 255, 255))
+
+        base['presentation']['activity_palettes'] = {'sports': 'night-amber', 'playground': 'off'}
+        geom = deepcopy(source)
+        color_geometry(base, geom, {})
+        self.assertEqual(base['paint']['activity_palettes']['sports']['preset'], 'night-amber')
+        self.assertTrue(all(face['activity_kind'] == 'sports' for face in geom['activities']))
+        self.assertEqual(len(geom['extra']), 3)
+
     def test_catalog_hashes_files_and_style_ids_are_valid(self):
         ref_path = SKILL / 'references' / 'courts-and-greenways.json'
         self.assertTrue(ref_path.is_file())

@@ -38,6 +38,7 @@ from style_atmosphere import build_style_atmosphere
 from site_details import bind_stone_finishes, collect_site_details, fill_reviewed_gaps, line_parts, prepare_facilities
 from road_context import build_road_context, read_road_sources
 from board_style import color_geometry, linework_color, mix, paint_settings, resolve_court_palette
+from activity_palettes import activity_kind
 from site_light import build_global_lawn_lighting, effect_domains, focus_point, focus_weight, resolve_global_light
 from cad_tree_composition import bind_species_symbols, describe_proposals, prepare_stems, scale_feature_trees, write_stem_schedule
 from native_brush import print_brushes
@@ -55,6 +56,7 @@ GROUP = dict(paper='纸面', context='测绘参照', water_context='规划水域
              planting='种植 · CAD 填充', extra='设施与种植 · CAD 闭合线', zones='分区框 · 核查用',
              surface='地表材质 · 项目图库', lines='总平线稿 · 轮廓与设施', court_base='球场面层 · 嵌套 CAD 填充', court_lines='球场标线 · 按场可编辑', shade='树冠投影', trees='乔木 · 原素材单株编辑',
              track_edging='绿道跑道 · 白色收边',
+             activities='运动与儿童活动区 · 按分区编辑',
              ground='方案地被 · 可编辑色块', high='方案乔木 · 高层', mid='方案乔木 · 中层', low='方案乔木 · 低层',
              walls='景墙与挡墙 · 平面轮廓', wall_tops='墙顶与压顶', hardscape_paving='石材铺地',
              rocks='置石 · 平面轮廓', sign_graphics='标识 · CAD 图形', planter_rims='树池 · 池缘',
@@ -67,7 +69,7 @@ GROUP['branches']='意向树冠 · 原板白枝'
 GROUP.update(road_context='周边道路 · 规划红线范围',road_survey='周边道路 · 测绘交通线')
 
 FACE_ORDER = ('water_context','underlay','road_context','road_survey','site','fields','parking','paving','landscape','planting',
-              'extra','court_base','hardscape_paving','walls','wall_tops','rocks','planter_rims')
+              'extra','activities','court_base','hardscape_paving','walls','wall_tops','rocks','planter_rims')
 OUTLINE_LAYER = '地类与构筑物轮廓'
 
 
@@ -447,11 +449,17 @@ def geometry(cfg, source, dxf, *, include_details=False):
         group=obj['group']; key=obj['handle']; pattern=obj.get('pattern','')
         fallback={'site':cfg['sites'],'zones':'BD7874','planting':cfg['planting'],'landscape':cfg['landscape'],'paving':'D6C9AC'}[group]
         add(group,key+' '+(pattern or obj['source_layer']),obj['loops'],cfg['object_colors'].get(key,cfg['patterns'].get(pattern,fallback)),key)
+        geom[group][-1]['source_layer'] = obj['source_layer']
     for group,entities in [('extra',cfg.get('closed_entities',[])),('underlay',cfg.get('underlay_entities',[]))]:
         for key,layer,name,tint in entities:
             e=doc.entitydb[key]
             if e.dxftype()!='LWPOLYLINE' or not e.closed or e.dxf.layer!=layer: raise ValueError('Unverified closed entity '+key)
+            layer_state = doc.layers.get(layer)
+            if (group == 'extra' and activity_kind(name + ' ' + layer)
+                    and (layer_state.is_off() or layer_state.is_frozen() or e.dxf.get('invisible', 0))):
+                continue
             add(group,key+' '+name,[coords(e)[:-1]],tint,key)
+            geom[group][-1]['source_layer'] = layer
     site_extension_polys=[]
     for key,layer,name,tint in cfg.get('site_extension_entities',[]):
         e=doc.entitydb[key]
@@ -875,7 +883,7 @@ def _flatten_polygons(geom_obj):
     return result
 
 
-FILL_GROUPS = ('fields','parking','paving','landscape','planting','extra','court_base',
+FILL_GROUPS = ('fields','parking','paving','landscape','planting','extra','activities','court_base',
                'walls','wall_tops','hardscape_paving','rocks','planter_rims',*GROUND_OBSTACLES)
 
 
@@ -1153,6 +1161,10 @@ def main():
     finish=configure_finish(cfg,library) if not brush_surfaces else None
     case_lighting=bool(case_lighting or finish)
     color_geometry(cfg,geom,detail_specs)
+    activity_names = {item['name'] for item in geom.get('activities', [])}
+    for row in ledger:
+        if row['name'] in activity_names:
+            row['group'] = 'activities'
     if geom.get('road_context'):
         paint=cfg.get('paint',{})
         if paint.get('palette_active') and paint.get('colors',{}).get('parking'):
@@ -1462,6 +1474,8 @@ def main():
             locked_roles=paint_meta.get('locked_roles'),
             aesthetic_strategy=paint_meta.get('aesthetic_strategy'),
         )
+        if paint_meta.get('activity_palettes'):
+            paint_summary['activity_palettes'] = paint_meta['activity_palettes']
         if paint_meta.get('track_style'):
             ts=paint_meta['track_style']
             paint_summary['track_style']=dict(

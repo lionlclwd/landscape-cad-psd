@@ -9,6 +9,7 @@ from shapely.geometry import Polygon
 from shapely.ops import unary_union
 from shapely.validation import make_valid
 
+from activity_palettes import activity_legend_color, color_activity_faces
 from landscape_elements import GROUND_ELEMENTS
 from aesthetic_system import (
     audit_palette_contrast,
@@ -542,7 +543,24 @@ def color_geometry(cfg, geom, detail_specs):
         cfg['line_styles'][key] = ['#' + ink, width]
     for name, specs in detail_specs.items():
         detail_specs[name] = [('#' + ink, width, lines) for _, width, lines in specs]
+    scale = cfg.get('presentation', {})
     paint = cfg.get('paint')
+    forbidden_specs = parse_forbidden_colors((paint or {}).get('forbidden_colors') or [])
+    sports_catalog = _courts_and_greenways_data().get('sports_courts') or {}
+    court_frames = {occ['frame'] for occ in cfg.get('court_occurrences', []) if occ.get('frame')}
+    activity_report = color_activity_faces(
+        geom, style_id=(paint or {}).get('style_id') or scale.get('style_id') or cfg.get('training', {}).get('profile'),
+        setting=scale.get('activity_palettes'), forbidden_specs=forbidden_specs,
+        is_court=lambda face, name: face['name'].partition(' ')[0] in court_frames
+        or _match_catalog_key(sports_catalog, name) is not None,
+    )
+    if activity_report:
+        if not paint:
+            paint = cfg['paint'] = dict(palette_active=False, colors={}, ink='293F38', muted='52665C')
+        paint['activity_palettes'] = activity_report
+        for entry in cfg.get('legend', []):
+            if color := activity_legend_color(entry['label'], activity_report):
+                entry['color'] = color
     has_named_track = any(
         _TRACK_NAME_RE.search(item.get('name', ''))
         for grp in ('paving', 'fields', 'extra')
@@ -570,8 +588,6 @@ def color_geometry(cfg, geom, detail_specs):
     colors = paint.get('colors') or {}
     source_case = bool(paint.get('source_case'))
     locked_roles = set(paint.get('locked_roles') or [])
-    forbidden_specs = parse_forbidden_colors(paint.get('forbidden_colors') or [])
-    scale = cfg.get('presentation', {})
     # Late-bind track/court palettes when geometry auto-recognized courts or named tracks after paint_settings().
     if (has_named_track and not paint.get('track_style') and not _is_disabled(scale.get('track_style'))) or (
         has_geom_courts and not paint.get('court_palettes') and not _is_disabled(scale.get('court_palettes'))
@@ -600,14 +616,13 @@ def color_geometry(cfg, geom, detail_specs):
     main_paving=set(focus.get('paving_ids',[]))
     court_palettes = paint.get('court_palettes') or {}
     track_edging = paint.get('track_edging')
-    sports_catalog = _courts_and_greenways_data().get('sports_courts') or {}
     court_frame_sports = {}
     if court_palettes:
         for occ in cfg.get('court_occurrences', []):
             matched_key = _match_catalog_key(sports_catalog, occ.get('sport', ''))
             if occ.get('frame') and matched_key and matched_key in court_palettes:
                 court_frame_sports[occ['frame']] = matched_key
-    rules = cfg['training']['surfaces']
+    rules = cfg.get('training', {}).get('surfaces', [])
     fallback = dict(planting='planting', site='site', fields='lawn', parking='parking', paving='stone',
                     landscape='stone', hardscape_paving='stone', planter_rims='coping', water_context='water',
                     extra='stone', court_base='court', underlay='site')
@@ -688,5 +703,5 @@ def color_geometry(cfg, geom, detail_specs):
                 'loops': edge_rings,
             }]
     for entry in cfg.get('legend', []):
-        if entry.get('color') in legend_map:
+        if entry.get('color') in legend_map and not activity_legend_color(entry['label'], activity_report):
             entry['color'] = legend_map[entry['color']]

@@ -11,6 +11,7 @@ from ezdxf import bbox, path
 from PIL import Image, ImageDraw
 
 from _io_utils import configure_utf8_stdio
+from activity_palettes import activity_kind
 from board_style import linework_color
 from cad_scope import plan_boundary, tree_scope
 from classify_landscape_cad import verify_project_mapping
@@ -92,6 +93,8 @@ def main():
 
     objects, trees, line_objects, exclusions = [], [], [], collections.Counter()
     rules = cfg['geometry_layers']; stroke_styles = cfg['stroke_layers']
+    activity_layers = {layer for layer, role in rules.items()
+                       if role in ('paving', 'landscape') and activity_kind(layer)}
     scoped_trees = None
     tree_layers = calibration['tree_layers']
     if cfg.get('scope_to_frame') and tree_layers:
@@ -154,7 +157,8 @@ def main():
                                 'color':cfg['colors'].get(name,cfg['colors'][group]),'loops':contours,
                                 'source_hatch_style':e.dxf.hatch_style,'source_loop_count':len(e.paths)})
             continue
-        if typ in ('LWPOLYLINE','POLYLINE') and e.is_closed and group in ('site','zones'):
+        if (typ in ('LWPOLYLINE','POLYLINE') and e.is_closed
+                and (group in ('site','zones') or layer in activity_layers)):
             if group == 'site' and cfg.get('scope_to_frame') and handle not in calibration['frame_handles']:
                 continue
             if group == 'site' and cfg.get('scope_to_frame'):

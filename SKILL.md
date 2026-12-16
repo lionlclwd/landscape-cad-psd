@@ -105,6 +105,7 @@ description: 识别并复刻景观彩平意向图、PNG/JPG、PSD/PSB 源文件�
 - 使用“小清新彩色平面树”时，一张图绑定一套单株。按原 PSD 的 RGB、像素透明度和图层不透明度绘树，树冠实际直径由苗木规格决定。回读保存后的树层与原始切片，并到对应原板核对草坪、水体和地被颜色。[逐 CASE 的图层及色样坐标](assets/plan-library/cases/index.json) · [单株与石材切片](assets/plan-library/catalog.json)
 - [材质及周期核查](references/materials.md)以原生 `分析成果/材质库/materials.json` 的文件哈希绑定，石材铺地按上文优先规则，植物、水体及其他原板素材不变。
 - 儿童活动区及构架识别时读 [构架与儿童活动设施](references/structures-and-play.md)。
+- **运动与儿童活动区优先采用分区配色。** 按总图预设自动选八套活动色板之一，从 CAD 已核闭合面登记主区、外圈和图案，同组使用主色、次色和点缀色。运动区强调大面和边线识别，儿童区以较明亮的地面色形成节点。两套新增明快色板参考四个公开项目的图面观察，按项目计数的探索性小样本，不代表行业频率。[案例、判读口径与局限](references/activity-palette-cases.md)。项目可用 `presentation.activity_palettes` 覆盖。球场按球种和标线配置。已有 PSD 按原分组套用同一色板，位图先核读边界和用途。[色板、选色入口与登记方法](references/structures-and-play.md#活动区彩平配色)
 - 搜索 mooool 案例时读 [网站案例索引](references/web-cases.md) 并回查文章来源。用 `scripts/select_landscape_style.py "浅底低饱和小区彩平"` 匹配预设或追加 `--image <reference.png>` 对图面作初筛。指定打印比例后，配方记录对应 CASE 或原生素材。整理训练集或排查图面质量时运行 `scripts/screen_landscape_training.py`，按来源、图注和目视标签核读样本用途。
 - 做 CAD 快速分类时运行 `scripts/classify_landscape_cad.py <input.dxf> --output <report.json>` 并读 [CAD 图纸预检与分类说明](references/cad-classification.md)。短对象式标注作为类别候选，规划说明中的类别词进入上下文提及，图层与块名作为独立提示，纯几何特征保持人工核读状态。此预检不替代逐对象拓扑审计或规范校核。
 - 浙江项目读 [规范适用与检查](references/zhejiang-standards.md) 与 [标准来源登记表](references/standards-register.json)。按基准日期、城市、用途和项目类型筛选后再逐条核原文。
