@@ -186,6 +186,9 @@ def _render_night_lighting(frame: list[int], geom: dict, trees: list[dict], cent
     # Soft-compress highlights smoothly so light cores stay warm and creamy
     rgb = np.clip(255.0 * (1.0 - np.exp(-canvas / 195.0)), 0, 255).astype(np.uint8)
     glow_img = Image.fromarray(rgb, "RGB").resize((width, height), Image.Resampling.BICUBIC).convert("RGBA")
+    locked = [face for face in geom.get('activities', []) if 'locked_color' in face]
+    if locked:
+        glow_img.paste((0, 0, 0, 255), (0, 0, width, height), mask_for(locked, [], frame))
     path = out / "style-atmosphere-night-lighting.png"
     glow_img.save(path, compress_level=1)
     return [{

@@ -30,6 +30,8 @@ def raw_closed_dxf_rings(entity) -> list[list[list[float]]]:
             cadpath.from_hatch_boundary_path(boundary, entity.ocs(), elevation=entity.dxf.elevation.z)
             for boundary in entity.paths.rendering_paths(entity.dxf.hatch_style)
         ]
+    elif kind == "CIRCLE":
+        parts = [cadpath.make_path(entity)]
     elif kind in ("LWPOLYLINE", "POLYLINE") and entity.is_closed:
         points, _ = plan_boundary(entity, .002)
         return [[list(point) for point in points]]

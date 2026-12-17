@@ -1229,7 +1229,7 @@
       ],
       "source_id": "psd/1174578184",
       "catalog": "modern-park-preset.json",
-      "catalog_sha256": "14e294ff91ecb0e75c03ee770a506af83758dbd40d4d3c6da95b5c0713c08746",
+      "catalog_sha256": "f90ba578cd13da77afa2ee33a07c1c9bc5cb9ff56a863662af7be38732fc0186",
       "image_signature": {
         "mean_saturation": 0.1106,
         "mean_brightness": 0.7116,

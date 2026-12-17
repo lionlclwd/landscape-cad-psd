@@ -18,6 +18,21 @@ EXCLUDE = re.compile(r"器械|设备|设施|标注|图例|标题|边线|边界�
 SECONDARY = re.compile(r"次区|次色|外圈|外围|环带|缓冲|收边|过渡|\b(?:secondary|apron|border|buffer)\b", re.I)
 ACCENT = re.compile(r"重点|点缀|强调|跳色|图案|\b(?:accent|motif|highlight)\b", re.I)
 KINDS = ("sports", "playground")
+PLAY_SURFACES = {
+    'sandpit': ('游戏沙坑', r'[沙砂](?:坑|池)|(?:戏|玩|挖)[沙砂](?:区|场|地)?|\bsand ?(?:pit|box|play)(?: area)?\b'),
+    'wading_pool': ('儿童戏水池', r'(?:嬉|戏|玩|涉)水池|儿童(?:浅水池|浅池)|\b(?:wading|paddling) pool\b'),
+    'splash_pad': ('喷泉戏水地坪', r'旱喷(?:泉)?|喷泉戏水区|喷[淋水]戏水区|\b(?:splash pad|spray ground)\b'),
+}
+NON_PLAY = re.compile(r'跳远|跳高|田径|高尔夫|消防|沉[沙砂]|集[沙砂]|滤[沙砂]|蓄水|排水|沙坑球|池壁|池岸|池沿|压顶|栏杆|'
+                      r'收边|边框|围边|挡边|管道|喷头|尺寸|投影|\b(?:long jump|golf|bunker|border|edge|drain)\b', re.I)
+
+
+def play_surface(name):
+    name = name.replace('_', ' ').replace('-', ' ')
+    if EXCLUDE.search(name) or NON_PLAY.search(name):
+        return None
+    matches = [key for key, (_, pattern) in PLAY_SURFACES.items() if re.search(pattern, name, re.I)]
+    return matches[0] if len(matches) == 1 else None
 
 
 @lru_cache(maxsize=1)
@@ -34,6 +49,10 @@ def _profile_sources():
 def activity_kind(name):
     name = name.replace("_", " ")
     if EXCLUDE.search(name):
+        return None
+    if play_surface(name):
+        return 'playground'
+    if any(re.search(pattern, name, re.I) for _, pattern in PLAY_SURFACES.values()):
         return None
     play, sports = PLAY.search(name), SPORTS.search(name)
     if bool(play) != bool(sports):
@@ -78,34 +97,48 @@ def _select(style_id, setting, forbidden_specs):
     return selected
 
 
-def color_activity_faces(geom, *, style_id, setting, forbidden_specs, is_court):
+def color_activity_faces(geom, *, style_id, setting, forbidden_specs, is_court, palette=None):
     choices = _select(style_id, setting, forbidden_specs)
     report = {}
     activity_faces = []
     for group in ("paving", "landscape", "extra"):
         ordinary = []
         for face in geom.get(group, []):
-            name = (face["name"] + " " + face.get("source_layer", "")).replace("_", " ")
+            name = face_evidence(face)
             kind = activity_kind(name)
             if kind not in choices or not face.get("loops") or is_court(face, name):
                 ordinary.append(face)
                 continue
             preset, colors = choices[kind]
-            role = _activity_role(name)
-            record = report.setdefault(kind, {"preset": preset, "colors": colors, "used_roles": Counter()})
+            surface = play_surface(name) if kind == 'playground' else None
+            role = surface or _activity_role(name)
+            if surface:
+                water = (palette or {}).get('water') or '78BDCC'
+                colors = dict(colors, sandpit='E8CCA0', wading_pool=water, splash_pad=colors['secondary'])
+            record = report.setdefault(kind, {"preset": preset, "colors": dict(colors), "used_roles": Counter()})
             record["used_roles"][role] += 1
-            activity_faces.append(dict(face, color=colors[role], activity_kind=kind, activity_role=role))
+            color = face.get('locked_color', colors[role])
+            if record['used_roles'][role] == 1 or color == colors[role]:
+                record['colors'][role] = color
+            item = dict(face, color=color, activity_kind=kind, activity_role=role)
+            if kind == 'playground':
+                item['play_surface'] = surface or 'elastic'
+            activity_faces.append(item)
         if group in geom:
             geom[group] = ordinary
     if activity_faces:
         order = {"primary": 0, "secondary": 1, "accent": 2}
-        geom["activities"] = sorted(activity_faces, key=lambda face: order[face["activity_role"]])
+        geom["activities"] = sorted(activity_faces, key=lambda face: order.get(face["activity_role"], 3))
     return report
+
+
+def face_evidence(face):
+    return ' '.join((face['name'], face.get('source_layer', ''), face.get('play_label', ''))).replace('_', ' ')
 
 
 def activity_legend_color(label, report):
     entry = report.get(activity_kind(label))
     if entry:
-        role = _activity_role(label)
+        role = play_surface(label) or _activity_role(label)
         return entry["colors"][role] if role in entry["used_roles"] else None
     return None

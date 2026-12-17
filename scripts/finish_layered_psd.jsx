@@ -273,6 +273,30 @@
             }
             ranProofs = true;
         }
+        if (job.native_shadow_proof) {
+            stage = 'proof of native crown layer effects';
+            var effectHandles = job.native_shadow_proof.handles;
+            var effectsToHide = {};
+            for (var i = 0; effectHandles && i < effectHandles.length; i++) effectsToHide[effectHandles[i]] = true;
+            function hideCrownEffects() {
+                for (var key in groupsToTest) if (groupsToTest.hasOwnProperty(key)) {
+                    var crowns = group(key).artLayers;
+                    for (var j = tones.length; j < crowns.length; j++) {
+                        if (effectHandles && !effectsToHide[crowns[j].name.split(' ')[0]]) continue;
+                        doc.activeLayer = crowns[j];
+                        executeAction(stringIDToTypeID('disableLayerStyle'), undefined, DialogModes.NO);
+                    }
+                }
+            }
+            var previousState = doc.activeHistoryState;
+            try {
+                doc.suspendHistory('Check crown shadows', 'hideCrownEffects()');
+                saveProof(job.native_shadow_proof.file);
+            } finally {
+                doc.activeHistoryState = previousState;
+            }
+            ranProofs = true;
+        }
         if (ranProofs) mark('proofs');
         if (!doEditProbe) {
             return 'Reopened PSD, native layer count and typography verified (balanced profile). '+timings.join(', ');
@@ -283,11 +307,12 @@
         if (trees) {
             var tree = trees.artLayers[tones.length];
             doc.activeLayer = tree;
+            // Photoshop trims transparent padding on the first move. Measure from the trimmed bounds.
+            tree.translate(UnitValue(-1,'px'),UnitValue(0,'px'));
             var initialBounds = tree.bounds;
             var cx = (initialBounds[0].as('px') + initialBounds[2].as('px'))/2;
             var cy = (initialBounds[1].as('px') + initialBounds[3].as('px'))/2;
             tree.translate(UnitValue(7,'px'),UnitValue(0,'px'));
-            // Photoshop can trim a nearly transparent outer pixel on the first move.
             var moved = tree.bounds;
             var dx = (moved[0].as('px') + moved[2].as('px'))/2 - cx;
             var dy = (moved[1].as('px') + moved[3].as('px'))/2 - cy;

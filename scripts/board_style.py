@@ -536,6 +536,19 @@ def lawn_faces(fields, rules, excluded_ids=()):
 
 
 def color_geometry(cfg, geom, detail_specs):
+    overrides = cfg.get('object_colors', {})
+    for group in ('site', 'paving', 'planting', 'landscape', 'extra'):
+        for face in geom.get(group, []):
+            handle = face['name'].partition(' ')[0]
+            if handle in overrides:
+                color = str(overrides[handle]).removeprefix('#').upper()
+                if not re.fullmatch('[0-9A-F]{6}', color):
+                    raise ValueError('Invalid object color: ' + handle)
+                face.update(color=color, locked_color=color)
+
+    def is_track(face):
+        return _TRACK_NAME_RE.search(face.get('name', '') + ' ' + face.get('source_layer', ''))
+
     ink = linework_color(cfg)
     for item in geom.get('court_lines', []):
         item['color'] = ink
@@ -550,8 +563,8 @@ def color_geometry(cfg, geom, detail_specs):
     court_frames = {occ['frame'] for occ in cfg.get('court_occurrences', []) if occ.get('frame')}
     activity_report = color_activity_faces(
         geom, style_id=(paint or {}).get('style_id') or scale.get('style_id') or cfg.get('training', {}).get('profile'),
-        setting=scale.get('activity_palettes'), forbidden_specs=forbidden_specs,
-        is_court=lambda face, name: face['name'].partition(' ')[0] in court_frames
+        setting=scale.get('activity_palettes'), forbidden_specs=forbidden_specs, palette=(paint or {}).get('colors'),
+        is_court=lambda face, name: is_track(face) or face['name'].partition(' ')[0] in court_frames
         or _match_catalog_key(sports_catalog, name) is not None,
     )
     if activity_report:
@@ -562,7 +575,7 @@ def color_geometry(cfg, geom, detail_specs):
             if color := activity_legend_color(entry['label'], activity_report):
                 entry['color'] = color
     has_named_track = any(
-        _TRACK_NAME_RE.search(item.get('name', ''))
+        is_track(item)
         for grp in ('paving', 'fields', 'extra')
         for item in geom.get(grp, [])
     )
@@ -643,7 +656,7 @@ def color_geometry(cfg, geom, detail_specs):
                 if 'palette_role' in rule and group in rule['groups'] and surface_selection(rule,item):
                     role = rule['palette_role']
                     matched_rule = rule
-            if role != 'track' and group in ('paving', 'fields', 'extra') and _TRACK_NAME_RE.search(item.get('name', '')):
+            if role != 'track' and group in ('paving', 'fields', 'extra') and is_track(item):
                 role = 'track'
             old = item['color']
             if (group == 'fields' and matched_rule and matched_rule.get('original_turf_tile')
@@ -686,7 +699,12 @@ def color_geometry(cfg, geom, detail_specs):
                 color = _safe_mix(colors['court'], colors['stone'], .35, forbidden_specs)
             if palette_active and group == 'parking' and '车位' in item['name']:
                 color = colors['parking_bay']
-            if matched_rule and 'finish_base' in matched_rule and role == matched_rule['palette_role']:
+            if role == 'track' and paint.get('track_style'):
+                item.pop('locked_color', None)
+                color = colors['track']
+            elif 'locked_color' in item:
+                color = item['locked_color']
+            elif matched_rule and 'finish_base' in matched_rule and role == matched_rule['palette_role']:
                 color = matched_rule['finish_base']
                 item['finish_target'] = matched_rule['finish_target']
             item['color'] = color

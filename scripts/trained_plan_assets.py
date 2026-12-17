@@ -67,7 +67,8 @@ def resolve_bundled_library(spec, style_ids):
     if any(not crown["single_tree_usable"] for crown in crowns.values()):
         raise ValueError("Bundled crown inventory contains a non-tree motif")
     branches = {key: cutout(key) for key in preset["branches"]}
-    read_source_layers([*crowns.values(), *branches.values()])
+    read_source_layers(crowns.values(), case=selection['id'])
+    read_source_layers(branches.values())
     materials = {
         key: dict(catalog["materials"][key], path=str(PLAN_LIBRARY / catalog["materials"][key]["file"]))
         for key in preset["materials"]
@@ -76,6 +77,19 @@ def resolve_bundled_library(spec, style_ids):
     selected = verified_materials(materials, surfaces, extra=preset["materials"] if profile == "cloudwater-park" else ())
     if selection.get("format") == "reference_psd":
         selection["catalog_file"] = str(PLAN_LIBRARY.parents[1] / "references" / selection["catalog"])
+        catalog_text = Path(selection['catalog_file']).read_text('utf8')
+        if hashlib.sha256(catalog_text.encode('utf8')).hexdigest() != selection['catalog_sha256']:
+            raise ValueError('Reference material catalog changed')
+        samples = json.loads(catalog_text)['materials']
+    else:
+        samples = read(INDEX)['tiles']
+    for key, material in selected.items():
+        if key in samples:
+            sample = samples[key]
+            if (sample['case'] != selection['id'] or sample['sha256'] != material['sha256'] or
+                    sample['category'] != material['category'] or sample['bbox_px'] != material['bbox_px']):
+                raise ValueError('Cross-case or changed material sample: ' + key)
+            material['case'] = sample['case']
 
     return dict(profile=profile, profile_name=preset["name"], references=[], crowns=crowns, materials=selected,
                 understory={}, branch_art=branches, asset_selection=selection, render_recipe=spec["surfaces"],
@@ -239,7 +253,7 @@ def resolve_library(brief_file, cfg, style_ids=()):
         source_boards[r['source']]=r['source_sha256']
     for path,digest in source_boards.items():
         if file_hash(path)!=digest:raise ValueError('Source plant PSD changed: '+path)
-    for key, value in read_source_layers([trees[key] for key in tree_ids]).items():
+    for key, value in read_source_layers([trees[key] for key in tree_ids], case=family.get('id')).items():
         trees[key]['source_layer_opacity']=value
     surfaces=[r for r in spec['surfaces'] if not r.get('case_flat_fill')]
     selected = verified_materials(materials, surfaces, extra=manifest["materials"] if family.get("format") == "reference_psd" else ())
@@ -517,16 +531,24 @@ def bind_crowns(trees, cfg, library, out):
         if allowed is not None and key not in allowed:
             raise ValueError(f"Crown {key} is outside the selected CASE {spec['asset_selection']['id']}")
         meta=library['crowns'][key]; master=meta['file']
+        tree.pop('native_shadow', None)
+        tree['source_layer_id'] = meta.get('layer_id')
+        override = spec.get('custom_shadow') or {}
+        tree['shadow_mode'] = 'source_pixels' if meta.get('source_case_id') and not override else 'generic'
         if meta.get('source_shadow'):
             shadow=meta['source_shadow']
+            tree['shadow_mode'] = 'custom_fx' if override else 'native_fx'
             rgba=shadow['color']
             scale=diameter/max(meta['size_px'])
             tree['native_shadow']=dict(enabled=True,present=True,showInDialog=True,antialiased=False,
                 contour=dict(name='线性',curve=[dict(x=0,y=0),dict(x=255,y=255)]),
                 blendMode='multiply',color=dict(zip(('r','g','b'),rgba)),
-                opacity=shadow['opacity']/100,angle=shadow['angle'],useGlobalLight=False,
+                opacity=override.get('opacity', shadow['opacity']/100),angle=shadow['angle'],
+                useGlobalLight=bool(meta.get('source_case_id')),
                 distance=dict(value=round(shadow['distance']*scale,3),units='Pixels'),
-                size=dict(value=shadow['size']*scale,units='Pixels'),choke=dict(value=shadow['choke'],units='Pixels'),
+                # Photoshop caps Drop Shadow Size at 250 px on native save.
+                size=dict(value=min(250,round(override.get('blur_px',shadow['size']*scale),3)),units='Pixels'),
+                choke=dict(value=shadow['choke'],units='Pixels'),
                 noise=shadow['noise']/100,layerConceals=True)
         if spec.get('source_crown_appearance'):
             t_op,t_desat,t_tint,t_tstr,t_sat,t_bri=1.,0.,None,0.,1.,1.
@@ -814,16 +836,20 @@ def material_tasks(cfg, geom, library, out, *, domains=None):
         selected=[]
         for key in rule['groups']:
             for item in geom.get(key,[]):
-                if surface_selection(rule,item):
+                if ('locked_color' not in item and surface_selection(rule,item)
+                        and (not rule.get('play_surface') or rule['play_surface'] == item.get('play_surface'))):
                     selected.append(item)
         if not selected:continue
         cutouts = list(rule.get('cutouts', []))
-        overlays = ('hardscape_paving','walls','wall_tops','rocks','planter_rims')
+        overlays = ('activities','court_base','hardscape_paving','walls','wall_tops','rocks','planter_rims')
         priority = max((overlays.index(g) for g in rule['groups'] if g in overlays), default=-1)
         for group in overlays[priority+1:]:
             if group not in cutouts:
                 cutouts.append(group)
         exclusions=[obj for key in cutouts for obj in geom.get(key,[])]
+        if rule.get('play_surface'):
+            exclusions.extend(obj for obj in geom.get('activities', []) if obj.get('play_surface') in ('sandpit','splash_pad'))
+        exclusions.extend(obj for key in rule['groups'] for obj in geom.get(key, []) if 'locked_color' in obj)
         if domains and 'finish_opacity' in rule:
             domain = 'water' if rule['palette_role']=='water' else 'lawn'
             faces, barriers = domains[domain]

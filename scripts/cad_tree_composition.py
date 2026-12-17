@@ -367,13 +367,19 @@ def write_stem_schedule(path, trees, matrix):
     with Path(path).open("w",encoding="utf-8-sig",newline="") as stream:
         writer=csv.writer(stream)
         writer.writerow(["CAD句柄","CAD X/m","CAD Y/m","邻接分区","场景","组团","种植形式","局部形式","树种","树种依据","叶性","秋色","图示季节",
-                         "规格","规格宽度范围/m","设计冠幅/m","原CAD示意直径/m","图面角色","树圈倍率","图示等效冠幅/m","成图直径/px","树冠素材","季相原色替代","选择理由","规格依据","最近冠缘净距/m","相邻句柄"])
+                         "规格","规格宽度范围/m","设计冠幅/m","原CAD示意直径/m","图面角色","树圈倍率","图示等效冠幅/m","成图直径/px","树冠素材","季相原色替代","选择理由","规格依据","最近冠缘净距/m","相邻句柄",
+                         "树影来源","原图层ID","光源角度/°","投影距离/px","大小/px","扩展/%","投影不透明度/%"])
         ppm=matrix[0][0]
         for row in trees:
             x,y=row["center"]
+            shadow = row.get('native_shadow', {})
+            modes = {'native_fx':'原生投影', 'source_pixels':'原像素', 'custom_fx':'自定义投影', 'generic':'合并投影'}
             writer.writerow([row["handle"],round((x-matrix[0][2])/ppm,3),round((y-matrix[1][2])/matrix[1][1],3),
                              row["design_zone"],row["planting_scene"],row["planting_group"],row["planting_form"],row["local_form"],row["species"],
                              row["species_origin"],row["leaf_habit"],{"gold":"秋黄","red":"秋红"}.get(row["seasonal_leaf"],""),row["foliage_season"],
                              row["stock_label"],"–".join(map(str,row["stock_range_m"])),row["crown_m"],round(2*row["cad_radius_px"]/ppm,3),
                              row["graphic_role"],row["symbol_scale"],round(row["crown_m"]*row["symbol_scale"],3),row["diameter"],
-                             row["asset_id"],"是" if row.get("foliage_fallback") else "",row["planting_purpose"],row["species_basis"],row["near_gap_m"],row["near_handle"]])
+                             row["asset_id"],"是" if row.get("foliage_fallback") else "",row["planting_purpose"],row["species_basis"],row["near_gap_m"],row["near_handle"],
+                             modes.get(row.get('shadow_mode')), row.get('source_layer_id'), shadow.get('angle'),
+                             shadow.get('distance', {}).get('value'), shadow.get('size', {}).get('value'),
+                             shadow.get('choke', {}).get('value'), round(shadow['opacity'] * 100, 3) if shadow else None])

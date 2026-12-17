@@ -39,6 +39,7 @@ from site_details import bind_stone_finishes, collect_site_details, fill_reviewe
 from road_context import build_road_context, read_road_sources
 from board_style import color_geometry, linework_color, mix, paint_settings, resolve_court_palette
 from activity_palettes import activity_kind
+from play_surfaces import add_pool_sample, play_texture_layers
 from site_light import build_global_lawn_lighting, effect_domains, focus_point, focus_weight, resolve_global_light
 from cad_tree_composition import bind_species_symbols, describe_proposals, prepare_stems, scale_feature_trees, write_stem_schedule
 from native_brush import print_brushes
@@ -66,6 +67,7 @@ GROUP.update(focus='视觉焦点 · 主景与陪景', shrubs='灌丛明暗 · �
 GROUP.update({role: style[0] + ' · CAD 原轮廓' for role, style in {**FACILITIES, **GROUND_ELEMENTS}.items()})
 GROUP['facility_shadows']='建构筑物 · 可编辑投影'
 GROUP['branches']='意向树冠 · 原板白枝'
+GROUP['play_textures']='儿童场地 · 肌理'
 GROUP.update(road_context='周边道路 · 规划红线范围',road_survey='周边道路 · 测绘交通线')
 
 FACE_ORDER = ('water_context','underlay','road_context','road_survey','site','fields','parking','paving','landscape','planting',
@@ -179,6 +181,7 @@ def apply_style_recipe(cfg, recipe_path):
     if custom:
         apply_custom_overrides(recipe, custom)
         training["custom_surface_palette"] = custom["palette"]
+        training['custom_shadow'] = custom['shadow']
     palette=recipe.get('target_palette') or {}
     for rec_key,cfg_key in [('paper_bg_hex','solid'),('site_base_hex','sites'),('planting_hex','planting')]:
         entry=palette.get(rec_key)
@@ -450,6 +453,8 @@ def geometry(cfg, source, dxf, *, include_details=False):
         fallback={'site':cfg['sites'],'zones':'BD7874','planting':cfg['planting'],'landscape':cfg['landscape'],'paving':'D6C9AC'}[group]
         add(group,key+' '+(pattern or obj['source_layer']),obj['loops'],cfg['object_colors'].get(key,cfg['patterns'].get(pattern,fallback)),key)
         geom[group][-1]['source_layer'] = obj['source_layer']
+        if 'play_label' in obj:
+            geom[group][-1]['play_label'] = obj['play_label']
     for group,entities in [('extra',cfg.get('closed_entities',[])),('underlay',cfg.get('underlay_entities',[]))]:
         for key,layer,name,tint in entities:
             e=doc.entitydb[key]
@@ -458,13 +463,13 @@ def geometry(cfg, source, dxf, *, include_details=False):
             if (group == 'extra' and activity_kind(name + ' ' + layer)
                     and (layer_state.is_off() or layer_state.is_frozen() or e.dxf.get('invisible', 0))):
                 continue
-            add(group,key+' '+name,[coords(e)[:-1]],tint,key)
+            add(group,key+' '+name,[coords(e, .002)[:-1]],tint,key)
             geom[group][-1]['source_layer'] = layer
     site_extension_polys=[]
     for key,layer,name,tint in cfg.get('site_extension_entities',[]):
         e=doc.entitydb[key]
         if e.dxftype()!='LWPOLYLINE' or not e.closed or e.dxf.layer!=layer: raise ValueError('Unverified site extension entity '+key)
-        ring=coords(e)[:-1]
+        ring=coords(e, .002)[:-1]
         site_extension_polys.append(Polygon(ring))
         add('site',key+' '+name,[ring],tint or cfg['sites'],key)
     site_src_polys=[Polygon(ring) for obj in source['objects'] if obj['group']=='site' for ring in obj['loops'] if len(ring)>=3]+site_extension_polys
@@ -707,6 +712,7 @@ def compose(job,cfg,geom,trees,assets,sheet,out,plan=None,workers=4,*,cad_matrix
     if any(case_items):
         layers.append(dict(name='案例素材 · 原版色样',children=[item for item in case_items if item]))
     group('finish',assets.get('finish',[]))
+    group('play_textures', assets.get('play_textures', []))
     hierarchy=assets.get('hierarchy',[])
     focus=[row for row in hierarchy if row['role'] in ('primary','backdrop')]
     if focus:
@@ -745,7 +751,7 @@ def compose(job,cfg,geom,trees,assets,sheet,out,plan=None,workers=4,*,cad_matrix
         items=[dict(name=' '.join(filter(None,(t['handle'],t.get('species','乔木'),t.get('planting_form'),
                     f"冠幅{t['crown_m']:g}m" if 'cad_radius_px' in t else None,
                     f"{t['graphic_role']}×{t['symbol_scale']:g}" if t.get('symbol_scale',1)!=1 else None,t['asset_id']))),file=t['stamp'],
-                    **{k:t[k] for k in ('left','top','master','turn','diameter','layer_opacity','native_shadow',*CROWN_OPTIONS) if k in t}) for t in rows]
+                    **{k:t[k] for k in ('left','top','master','turn','diameter','layer_opacity','native_shadow','shadow_mode',*CROWN_OPTIONS) if k in t}) for t in rows]
         group(key,items)
         if items and curves:
             layers[-1].update(blend_mode='normal',crown_curves=curves)
@@ -833,10 +839,12 @@ def compose(job,cfg,geom,trees,assets,sheet,out,plan=None,workers=4,*,cad_matrix
             bar('图例 '+label,x,y-24,swatch_w,25,color)
         text(label,x+text_dx,y,font_pt,'NotoSansSC-Regular',ink,name='图例文字 '+label)
     text('制图比例',3460,2949+footer,11,'NotoSerifSC-Medium');text('1∶'+str(cfg['scale'])+'  /  A3',3460,3065+footer,11,'NotoSansSC-Medium');
-    pixels_per_m=cfg['dpi']/25.4*1000/cfg['scale']; x=3460;y=3132+footer;seg=pixels_per_m*10
+    pixels_per_m=cfg['dpi']/25.4*1000/cfg['scale']; x=3460;y=3132+footer
+    step_m = next((step for step in (10, 5, 2, 1, .5, .2) if step*pixels_per_m*5 <= 1350), .1)
+    seg = pixels_per_m * step_m
     scale_alt='3B4B52' if (cfg.get('paint') and cfg['paint'].get('dark')) else 'AFBAA8'
     for i in range(5):bar('图示尺 '+str(i),x+seg*i,y,seg,13,ink if i%2==0 else scale_alt)
-    for i,label in [(0,'0'),(2,'20'),(5,'50 m')]:text(label,x+i*seg,y+67,7.8,'NotoSansSC-Regular',muted,align='center')
+    for i,label in [(0,'0'),(2,f'{2*step_m:g}'),(5,f'{5*step_m:g} m')]:text(label,x+i*seg,y+67,7.8,'NotoSansSC-Regular',muted,align='center')
     text(job.get('caption',cfg['context']),145,3433,7.4,'NotoSansSC-Regular',muted);text('A3   /   '+cfg['sheet_code'],4819,3433,7.7,'NotoSansSC-Medium',muted,align='right',tracking=100)
     names=[item.get('name',item['text']) for item in texts]
     repeated=[name for name,count in Counter(names).items() if count>1]
@@ -1157,7 +1165,11 @@ def main():
         allow_photo_lawn=spec_surface.get('use_photo_lawn',True)
         cfg['presentation']['use_lawn_overlay']=bool(brush_surfaces and cfg['presentation'].get('lawn_overlay') and allow_photo_lawn)
     preset_crowns = source_case_bound or selected_case.get('case') == 'native'
-    library=resolve_library(args.brief,cfg,palette_crowns(settings) if settings else selected_case.get('accent_crowns', []))
+    style_ids = set(palette_crowns(settings) if settings else selected_case.get('accent_crowns', []))
+    if preset_crowns or selected_case.get('id') == 'psd/1174578184':
+        style_ids.update(selected_case['allowed'])
+    add_pool_sample(cfg, geom, selected_case)
+    library=resolve_library(args.brief,cfg,style_ids)
     finish=configure_finish(cfg,library) if not brush_surfaces else None
     case_lighting=bool(case_lighting or finish)
     color_geometry(cfg,geom,detail_specs)
@@ -1205,7 +1217,7 @@ def main():
                 tree['style_asset_id']=bindings[name]
             elif name in species and species[name]=='PARK-NEEDLE':
                 tree['style_asset_id']='PARK-NEEDLE'
-            elif tree.get('is_focal_tree') or tree.get('graphic_role')=='主景' or tree['handle'] in cfg['training']['focal_tree_handles']:
+            elif tree.get('is_focal_tree') or tree.get('graphic_role') in ('主景','主景树') or tree['handle'] in cfg['training']['focal_tree_handles']:
                 tree['style_asset_id']='PARK-FOCAL'
             elif name in species:
                 tree['style_asset_id']=species[name]
@@ -1222,7 +1234,10 @@ def main():
     ppm=cfg['dpi']/25.4*1000/cfg['scale']
     specs=bind_crowns(visible,cfg,library,out);perf=dict(workers=args.workers,canopy_assets=len(specs),cad_and_sources_seconds=cad_seconds,cad_cache_hit=cache_hit)
     perf['coverage_cache_hit'] = coverage_hit
-    generic_shadow_trees = [tree for tree in visible if not tree.get('native_shadow')]
+    generic_shadow_trees = [tree for tree in visible if tree['shadow_mode'] == 'generic']
+    angles = {t['native_shadow']['angle'] for t in visible if t.get('native_shadow', {}).get('useGlobalLight')}
+    if len(angles) > 1:
+        raise ValueError('Conflicting source PSD global angles in one tree preset')
     presentation=cfg.get('presentation') or {}
     radius=presentation.get('focus',{}).get('radius_m',58)*ppm
     global_light=resolve_global_light(cfg, visible)
@@ -1345,6 +1360,7 @@ def main():
         for task in branch_tasks.values():
             _branch_worker(task)
     assets['branches']=branch_records
+    assets['play_textures'] = play_texture_layers(geom, ppm, out)
     assets['case_lighting'] = case_lighting
     assets['facility_shadows'] = prepare_facilities(cfg, geom, details, visible, _loops_to_polygon,
                                                     global_light=global_light)
@@ -1395,6 +1411,8 @@ def main():
     compose(job,cfg,geom,trees,assets,sheet,out,plan,workers=args.workers,cad_matrix=matrix)
     job['paths'].extend(details.get('road_context',{}).get('paths',[]))
     job['crown_shadow_handles'] = [tree['handle'] for tree in generic_shadow_trees]
+    if angles:
+        job['crown_global_angle'] = next(iter(angles))
     if is_strict:
         if job.get('crown_tones'):
             job['crown_tone_proof']=dict(file=str(out/'crown-tones-off.png'),frame=frame)
@@ -1405,6 +1423,9 @@ def main():
             job['finish_proof']=dict(group=GROUP['finish'],file=str(out/'surface-finish-off.png'),frame=frame)
         if assets.get('树冠阴影'):
             job['crown_shadow_proof'] = dict(group=GROUP['shade'], file=str(out/'crown-shadow-off.png'))
+        effect_handles = [t['handle'] for t in visible if t.get('native_shadow', {}).get('opacity', 0) > 0]
+        if effect_handles:
+            job['native_shadow_proof'] = dict(file=str(out/'native-shadow-off.png'), handles=effect_handles)
         proof_targets=[GROUP['context'],GROUP['lines'],GROUP['detail_lines'],GROUP['court_lines']]
         if geom.get('track_edging') and all(i.get('color','').upper()==linework_color(cfg) for i in geom['track_edging']):
             proof_targets.append(GROUP['track_edging'])
@@ -1440,6 +1461,10 @@ def main():
     if plan:
         reg['planting_design']=dict(plan_sha256=sha(out/'planting-plan.json'),trees=plan['trees'],frame=frame)
     reg['site_details'] = details
+    if activity_names:
+        reg['play_surfaces'] = [dict(handle=face['name'].split()[0], surface=face['play_surface'],
+            source_layer=face.get('source_layer'), label=face.get('play_label'), color=face['color'],
+            locked='locked_color' in face) for face in geom['activities'] if face.get('play_surface')]
     if detail_sources:
         reg['detail_sources'] = detail_sources
     if details_job:

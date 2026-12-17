@@ -14,10 +14,11 @@ from PIL import Image, ImageDraw, ImageFont
 from psd_tools import PSDImage
 
 from _io_utils import configure_utf8_stdio
+from activity_palettes import play_surface
 from landscape_elements import ELEMENTS, element_hint
 
 
-SCHEMA_VERSION = 6
+SCHEMA_VERSION = 7
 ASSET_ROLES = {
     "shadow": r"阴影|投影|shadow",
     "linework": r"\b(?:base |all )?lines?\b|线框|轮廓线",
@@ -26,7 +27,8 @@ ASSET_ROLES = {
     "building": r"建筑|屋面|屋顶|楼栋|房屋|building|roof",
     "structure": r"亭子|凉亭|构筑物|雨棚|shelter|pavilion",
     "parking": r"停车|车位|parking",
-    "court": r"球场|运动场|篮球|网球|羽毛球|court|playground",
+    "court": r"球场|运动场|篮球|网球|羽毛球|court",
+    "playground": r"儿童活动|儿童游乐|playground",
     "path": r"园路|车道|人行道|道路|步道|绿道|跑道|栈道|\b(?:road|path|walkway|track|boardwalk)s?\b",
     "tree": r"乔木|树冠|冠幅|树|银杏|香樟|桂花|\btrees?\b|\bcrowns?\b|canopy",
     "groundcover": r"灌木|地被|花境|植被|竹|shrub|groundcover|planting|foliage|bamboo",
@@ -45,6 +47,8 @@ def layer_role(record):
         text = name.replace("_", " ").replace("-", " ")
         if NON_ASSET.search(text):
             break
+        if surface := play_surface(text):
+            return surface, "parent_group" if depth else "layer_name"
         roles = [key for key, pattern in ASSET_ROLES.items() if re.search(pattern, text, re.I)]
         if roles:
             if len(roles) > 1 and roles[0] not in ("shadow", "tree_pit", "path", "parking"):

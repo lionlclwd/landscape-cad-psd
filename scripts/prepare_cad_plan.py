@@ -4,20 +4,45 @@ import collections
 import hashlib
 import json
 import math
+import re
 from pathlib import Path
 
 import ezdxf
 from ezdxf import bbox, path
 from PIL import Image, ImageDraw
+from shapely import Point, Polygon, STRtree
 
 from _io_utils import configure_utf8_stdio
-from activity_palettes import activity_kind
+from activity_palettes import activity_kind, play_surface
 from board_style import linework_color
 from cad_scope import plan_boundary, tree_scope
-from classify_landscape_cad import verify_project_mapping
+from classify_landscape_cad import is_object_label, verify_project_mapping
 from grass_mounds import drawing_mounds, mound_record
 from recognize_sports_courts import metric_scale
 from north_arrow import direction
+
+
+def bind_play_labels(objects, labels):
+    """Use a short label only inside one registered activity or unclassified surface."""
+    candidates = [obj for obj in objects if obj['group'] in ('paving', 'landscape')
+                  and activity_kind(obj['source_layer']) != 'sports']
+    owners = [obj['handle'] for obj in candidates for _ in obj['loops']]
+    rings = [Polygon(ring) for obj in candidates for ring in obj['loops']]
+    index = STRtree(rings)
+    matches = collections.defaultdict(list)
+    for label, position in labels:
+        point = Point(position)
+        hits = index.query(point, predicate='intersects')
+        if any(rings[i].touches(point) for i in hits):
+            continue
+        counts = collections.Counter(owners[i] for i in hits)
+        faces = [handle for handle, count in counts.items() if count % 2]
+        if len(faces) == 1:
+            matches[faces[0]].append(label)
+    for obj in candidates:
+        evidence = matches[obj['handle']]
+        if evidence and len({play_surface(label) for label in evidence}) == 1 and not play_surface(obj['source_layer']):
+            obj['play_label'] = evidence[0]
 
 
 def write_json(file, value):
@@ -71,7 +96,9 @@ def main():
 
     def vertices(p, closed=False):
         points = []
-        for v in p.flattening(0.075/s, segments=4):
+        # Registered fills are enlarged again for the print sheet.
+        tolerance = min(0.075/s, .002) if closed else 0.075/s
+        for v in p.flattening(tolerance, segments=6 if closed else 4):
             pt = to_px(v)
             if not points or points[-1] != pt:
                 points.append(pt)
@@ -95,6 +122,7 @@ def main():
     rules = cfg['geometry_layers']; stroke_styles = cfg['stroke_layers']
     activity_layers = {layer for layer, role in rules.items()
                        if role in ('paving', 'landscape') and activity_kind(layer)}
+    play_labels = []
     scoped_trees = None
     tree_layers = calibration['tree_layers']
     if cfg.get('scope_to_frame') and tree_layers:
@@ -121,6 +149,12 @@ def main():
         layer = e.dxf.layer; typ = e.dxftype(); handle = e.dxf.handle
         seen[(layer,typ)] += 1
         group = rules.get(layer); style = stroke_styles.get(layer)
+        if typ in ('TEXT', 'MTEXT') and not e.dxf.get('invisible', 0):
+            label = e.plain_text().strip()
+            state = doc.layers.get(layer) if layer in doc.layers else None
+            if (state is not None and not state.is_off() and not state.is_frozen()
+                    and not re.search('图例|legend', layer, re.I) and is_object_label(label) and play_surface(label)):
+                play_labels.append((label, to_px(e.dxf.insert)))
         if not group and not style:
             continue
         visible = not (doc.layers.get(layer).is_off() or doc.layers.get(layer).is_frozen() or e.dxf.get('invisible',0))
@@ -157,12 +191,12 @@ def main():
                                 'color':cfg['colors'].get(name,cfg['colors'][group]),'loops':contours,
                                 'source_hatch_style':e.dxf.hatch_style,'source_loop_count':len(e.paths)})
             continue
-        if (typ in ('LWPOLYLINE','POLYLINE') and e.is_closed
-                and (group in ('site','zones') or layer in activity_layers)):
+        if (typ in ('LWPOLYLINE','POLYLINE') and e.is_closed and (group in ('site','zones') or layer in activity_layers)
+                or typ == 'CIRCLE' and layer in activity_layers and e.dxf.extrusion.isclose((0,0,1))):
             if group == 'site' and cfg.get('scope_to_frame') and handle not in calibration['frame_handles']:
                 continue
             if group == 'site' and cfg.get('scope_to_frame'):
-                pts = [to_px(point) for point in plan_boundary(e, .075 / s)[0]]
+                pts = [to_px(point) for point in plan_boundary(e, min(.075 / s, .002))[0]]
             else:
                 pts = vertices(path.make_path(e),True)
             if len(pts)>=3 and intersects(pts):
@@ -193,6 +227,8 @@ def main():
             drawn_layers[layer] += 1
             line_objects.append({'handle':handle,'source_layer':layer,'type':typ})
     plates = [crop_save(lines['context'],'context.png','测绘参照线'),crop_save(lines['design'],'design.png','CAD 铺装、园路与设施线'),crop_save(crown,'plants.png','冠形表现 · 原 CAD 圆心')]
+    if play_labels:
+        bind_play_labels(objects, play_labels)
     controls = []
     for handle in cfg['dimension_handles']:
         dim = doc.entitydb[handle]

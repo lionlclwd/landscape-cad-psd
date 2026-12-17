@@ -15,6 +15,7 @@ from shapely.geometry import Point, box
 from shapely.strtree import STRtree
 
 from _io_utils import configure_utf8_stdio
+from activity_palettes import PLAY_SURFACES, play_surface
 from cad_scope import frame_regions, tree_scope
 from grass_mounds import drawing_mounds, mound_record
 from hardscape import FACILITIES, element_report, placed_details
@@ -79,6 +80,9 @@ LAYER_TERMS = {
     "地形": r"等高|地形|高程|坡顶|坡脚|contour|elevation",
 }
 
+PLAY_LABELS = dict(PLAY_SURFACES.values())
+CATEGORIES.update(PLAY_LABELS)
+LAYER_TERMS.update(PLAY_LABELS)
 for label, pattern, _, _ in FACILITIES.values():
     CATEGORIES[label] = pattern
     LAYER_TERMS[label] = pattern
@@ -116,8 +120,12 @@ def is_object_label(value):
 def matching_categories(evidence, text):
     match_text = normalized(text).replace('_', ' ')
     hint = element_hint(match_text)
+    surface = play_surface(match_text)
     for category, pattern in evidence.items():
-        if category in ELEMENT_LABELS:
+        if category in PLAY_LABELS:
+            if surface and category == PLAY_SURFACES[surface][0]:
+                yield category
+        elif category in ELEMENT_LABELS:
             if hint and hint[0] in ELEMENTS and category == ELEMENTS[hint[0]][0]:
                 yield category
         elif re.search(pattern, match_text, re.I):

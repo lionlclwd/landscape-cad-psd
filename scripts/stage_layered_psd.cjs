@@ -334,6 +334,7 @@ function build(job, base, assets) {
       knots:curve.knots.map(k=>({linked:false,points:k}))};
   }) }));
   return { width, height, children: job.layers.map(layer), imageResources: {
+    ...(job.crown_global_angle !== undefined ? { globalAngle: job.crown_global_angle } : {}),
     resolutionInfo: resolution, iccProfile: fs.readFileSync(path.resolve(base, job.icc)),
     ...(paths.length ? { savedPaths: paths } : {}) } };
 }

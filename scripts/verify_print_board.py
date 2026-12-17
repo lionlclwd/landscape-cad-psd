@@ -22,7 +22,7 @@ from hardscape import footprint
 from site_details import facility_shadow_shape, ring_points
 from ezdxf.render.hatching import hatch_entity
 from trained_plan_assets import crown_image, rendered_crown, texture_window
-from crown_sources import native_shadow, read_source_layers
+from crown_sources import bind_source_effect, native_shadow, read_source_layers
 from site_light import mask_for
 from board_style import lawn_faces
 from lawn_overlay import lawn_tile
@@ -148,11 +148,59 @@ BLEND_MODE_CODE = {
 }
 
 
+def audit_source_shadows(job, registration, groups):
+    library = registration['library']
+    case = (library.get('asset_selection') or {}).get('id')
+    custom = (registration.get('applied_style_recipe') or {}).get('custom_preset', {}).get('shadow', {})
+    rows = registration['trees'] + registration.get('planting_design', {}).get('trees', [])
+    by_handle = {row['handle']: row for row in rows if 'shadow_mode' in row}
+    counts = Counter()
+    for name in job['tree_groups']:
+        for layer in groups[name]:
+            if layer.kind != 'pixel':
+                continue
+            handle = layer.name.split()[0]
+            row = by_handle.pop(handle)
+            meta = library['crowns'][row['asset_id']]
+            bind_source_effect(meta, case)
+            require(layer.is_visible() and layer.name.endswith(' ' + row['asset_id']) and
+                    row.get('source_layer_id') == meta.get('layer_id') and
+                    layer.opacity == meta.get('source_layer_opacity', 255), 'Detached source crown ' + handle)
+            if not meta.get('source_shadow'):
+                mode = 'source_pixels' if meta.get('source_case_id') and not custom else 'generic'
+                require(row['shadow_mode'] == mode and not layer.has_effects(), 'Unexpected tree effect ' + handle)
+                counts[mode] += 1
+                continue
+            expected = dict(meta['source_shadow'])
+            scale = row['diameter'] / max(meta['size_px'])
+            expected['distance'] *= scale
+            expected['size'] = min(250, custom.get('blur_px', expected['size'] * scale))
+            if 'opacity' in custom:
+                expected['opacity'] = round(custom['opacity'] * 100)
+            actual = native_shadow(layer)
+            mode = 'custom_fx' if custom else 'native_fx'
+            require(row['shadow_mode'] == mode and
+                    (not meta.get('source_case_id') or job.get('crown_global_angle') == actual['angle']) and
+                    next(iter(layer.effects)).use_global_light == bool(meta.get('source_case_id')) and
+                    all(abs(actual[k]-v) < .03 if isinstance(v,(float,int)) else actual[k]==v for k,v in expected.items()),
+                    'Reopened Photoshop shadow differs from its source ' + handle)
+            counts[mode] += 1
+    require(not by_handle, 'Missing source shadow bindings')
+    result = dict(modes=dict(counts), verified_stems=sum(counts.values()), global_angle=job.get('crown_global_angle'))
+    if proof := job.get('native_shadow_proof'):
+        with Image.open(job['preview']) as on, Image.open(proof['file']) as off:
+            delta = ImageChops.difference(on.convert('RGB'), off.convert('RGB'))
+            result['native_shadow_changed_pixels'] = int(np.count_nonzero(np.asarray(delta).any(axis=2)))
+            require(result['native_shadow_changed_pixels'] > 0, 'Native tree effects did not change the proof')
+    return result
+
+
 def audit_crown_shadow(job, psd, groups, shade_name):
     handles = job['crown_shadow_handles']
     tree_groups = job['tree_groups']
     tree_items = [tree for group in job['layers'] if group['name'] in tree_groups for tree in group['children']]
-    expected = {tree['name'].split()[0] for tree in tree_items if not tree.get('native_shadow')}
+    expected = {tree['name'].split()[0] for tree in tree_items
+                if not tree.get('native_shadow') and tree.get('shadow_mode') != 'source_pixels'}
     require(set(handles) == expected and len(handles) == len(expected), 'Incorrect crown shadow tree coverage')
     if not handles:
         require(shade_name not in groups, 'Unexpected generic crown shadow layer')
@@ -1075,6 +1123,8 @@ def main():
     require(counts==job['expected'],'Reopened layer counts changed');
     crown_shadow = (audit_crown_shadow(job, psd, group, group_names['shade'])
                     if 'crown_shadow_handles' in job else None)
+    if crown_shadow is not None and any('shadow_mode' in t for t in registration['trees'] + registration.get('planting_design', {}).get('trees', [])):
+        crown_shadow.update(audit_source_shadows(job, registration, group))
     if job['review_group']:require(not group[job['review_group']].visible,'Review frames visible')
     texts={l.name:l for l in group[job['type_group']]};boxes=[]
     require(len(texts)==len(job['texts']),'Text layer names must be unique for reliable lookup')
@@ -1132,9 +1182,14 @@ def main():
     dxf_load_s = time.perf_counter() - dxf_t0
     dxf_cache_hit = bool(dxf_ref and dxf_ref.cache_hit)
     shapes={(group_names[r['group']],r['name']):r['handle'] for r in registration['geometry']}
+    fills = {(g['name'], i['name']): i['color'] for g in job['layers'] for i in g['children'] if 'loops' in i}
     errors=[];holes=0;qualified=0
     for (g,name),handle in shapes.items():
         layer=next(l for l in group[g] if l.name==name);require(layer.kind=='shape' and layer.vector_mask is not None,'Rasterized geometry '+handle)
+        rgb = layer.tagged_blocks.get_data(Tag.SOLID_COLOR_SHEET_SETTING)[b'Clr ']
+        color = bytes(round(float(rgb[c])) for c in (b'Rd  ',b'Grn ',b'Bl  ')).hex().upper()
+        require(color == fills[g, name].lstrip('#').upper(), 'Changed CAD fill color ' + handle)
+        require(not layer.vector_mask.inverted and not layer.vector_mask.disabled, 'Changed CAD fill mask ' + handle)
         expected_rings = dxf_ref.closed_rings(handle, project) if dxf_ref is not None else closed_dxf_rings(dx.entitydb[handle], project)
         expected=region(expected_rings);actual=region(native_rings(layer,w,h));dist=actual.boundary.hausdorff_distance(expected.boundary)
         require(math.isfinite(dist) and dist<=a.max_boundary_px,'CAD boundary mismatch '+handle+f' ({dist:.3f}px)')
@@ -1380,6 +1435,20 @@ def main():
                 asset_guardrails=style.get('guardrail_checks'),
                 applied_style_recipe=registration.get('applied_style_recipe'),
                 source_dwg_sha256=registration['source_dwg_sha256'],source_dxf_sha256=registration['source_dxf_sha256'])
+    if registration.get('play_surfaces'):
+        textures = next((g['children'] for g in job['layers'] if g['name'] == group_names['play_textures']), [])
+        surfaces = {row['handle']: row for row in registration['play_surfaces']}
+        checked = Counter()
+        for item in textures:
+            row = surfaces[item['name'].split()[0]]
+            layer = next(l for l in group[group_names['play_textures']] if l.name == item['name'])
+            require(layer.is_visible() and not row['locked'] and row['surface'] == item['play_surface'],
+                    'Unexpected play surface texture: ' + layer.name)
+            with Image.open(item['file']) as texture:
+                check_layer_pixels(layer, texture, item['left'], item['top'])
+            checked[row['surface']] += 1
+        report['play_surface_readback'] = dict(textures=dict(checked), faces=len(surfaces),
+                                              pool_sample=used_roles.get('儿童戏水池水面'))
     if road:=site_details.get('road_context'):
         traces=dxf_ref.data['road_sources'] if dxf_ref is not None else read_road_sources(dx,road['spec'])
         report['road_context']=audit_road_context(road,traces,project,matrix[0][0],job,group_names,group,native_paths,(w,h))
@@ -1451,11 +1520,12 @@ def main():
             by_handle={t['handle']:t for t in plants}
             for t in plants:
                 meta=style['crowns'][t['asset_id']]
-                expected=dict(meta['source_shadow'])
-                expected['distance']*=t['diameter']/max(meta['size_px'])
-                actual=native_shadow(tree_layers[t['handle']])
-                require(all(abs(actual[k]-v)<.03 if isinstance(v,(float,int)) else actual[k]==v for k,v in expected.items()),
-                        'Reopened Photoshop shadow differs from the original '+t['handle'])
+                if 'shadow_mode' not in t:
+                    expected=dict(meta['source_shadow'])
+                    expected['distance']*=t['diameter']/max(meta['size_px'])
+                    actual=native_shadow(tree_layers[t['handle']])
+                    require(all(abs(actual[k]-v)<.03 if isinstance(v,(float,int)) else actual[k]==v for k,v in expected.items()),
+                            'Reopened Photoshop shadow differs from the original '+t['handle'])
                 require(meta['source_sha256']==selected['source_sha256'] and not t.get('defringe') and
                         t.get('opacity',1)==1 and not t.get('tint_strength'),'Altered project-reference crown '+t['handle'])
             branch_layers={l.name:l for l in group.get(job.get('branch_group'),[])}

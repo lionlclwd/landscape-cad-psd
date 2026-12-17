@@ -1,6 +1,8 @@
 """Read the native compositing settings that are absent from RGBA cutouts."""
 from collections import defaultdict
 import hashlib
+import json
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -8,20 +10,52 @@ from PIL import Image
 from psd_tools import PSDImage
 
 
+@lru_cache(maxsize=1)
+def crown_effects():
+    path = Path(__file__).resolve().parents[1] / 'assets/plan-library/crown-effects.json'
+    return json.loads(path.read_text('utf8'))
+
+
+def bind_source_effect(row, case=None):
+    """Join on the exact cutout, including the crop within a multi-tree source layer."""
+    effect = crown_effects().get(row['id'])
+    if effect is None:
+        if case and case in {entry['case'] for entry in crown_effects().values()}:
+            raise ValueError('Missing preset crown record: ' + row['id'])
+        return
+    x, y, right, bottom = effect['bbox_px']
+    size = [right - x, bottom - y]
+    if (case and case != effect['case'] and not case.startswith('reference/') or
+            any(row.get(key) != effect[key] for key in ('source_sha256', 'png_sha256', 'bbox_px')) or
+            row.get('layer_path', [row.get('layer_index')]) != effect['layer_path'] or
+            row.get('layer_id', effect['layer_id']) != effect['layer_id'] or
+            row.get('size_px', size) != size or row.get('source_shadow', effect['shadow']) != effect['shadow'] or
+            row.get('source_layer_opacity', effect['opacity']) != effect['opacity']):
+        raise ValueError('Preset crown source or effect mismatch: ' + row['id'])
+    row.update(layer_id=effect['layer_id'], size_px=size, source_case_id=effect['case'],
+               source_layer_opacity=effect['opacity'], source_shadow=effect['shadow'])
+
+
 def native_shadow(layer):
     effects=[e for e in layer.effects if e.enabled]
     if len(effects)!=1 or type(effects[0]).__name__!='DropShadow':
         raise ValueError('Expected one original drop shadow: '+layer.name)
     effect=effects[0]
+    desc = effect.descriptor
+    curve = [(float(p[b'Hrzn']), float(p[b'Vrtc'])) for p in desc[b'TrnS'][b'Crv ']]
+    if (not layer.has_effects() or desc[b'AntA'] or not desc[b'layerConceals'] or
+            curve != [(0, 0), (255, 255)]):
+        raise ValueError('Unsupported shadow contour or visibility: ' + layer.name)
     return dict(angle=effect.angle,distance=float(effect.distance),opacity=float(effect.opacity),
                 noise=float(effect.noise),color=[round(effect.color[k]) for k in (b'Rd  ',b'Grn ',b'Bl  ')],
                 size=float(effect.size),choke=float(effect.choke),blend=effect.blend_mode.value.decode().strip())
 
 
-def read_source_layers(records, check_pixels=False):
+def read_source_layers(records, check_pixels=False, case=None):
     by_board=defaultdict(list)
     result={}
     for row in records:
+        bind_source_effect(row, case)
         if row.get("source_kind") == "bundled_cutout":
             path = Path(row["file"])
             with path.open("rb") as stream:
@@ -63,6 +97,9 @@ def read_source_layers(records, check_pixels=False):
                     raise ValueError('Review the source group blending for '+row['id'])
             if layer.kind!='pixel' or layer.blend_mode.value!=b'norm' or layer.fill_opacity!=255:
                 raise ValueError('Review source compositing for '+row['id'])
+            if row.get('source_case_id') and (layer.opacity != row['source_layer_opacity'] or
+                    (row['source_shadow'] and not next(iter(layer.effects)).use_global_light)):
+                raise ValueError('Changed original opacity or global light for ' + row['id'])
             if 'layer_id' in row and (layer.layer_id!=row['layer_id'] or not layer.is_visible() or
                                       layer.opacity!=row.get('layer_opacity',layer.opacity)):
                 raise ValueError('Wrong source layer or compositing state for '+row['id'])
