@@ -9,6 +9,7 @@ python scripts/landscape_cli.py replicate-plan --source plan.png --output plan-c
 MCP 和 Python 工具名为 `landscape_replicate_plan`，传 `source`、`output` 两个路径，跨图复刻时另传 `target`。支持 PNG、JPEG、WebP、PSD 或 PSB。输出目录须为新路径。
 
 - `pixel_layers` 按原画布拆出可单独开关的像素层。颜色、局部明暗、纹理、连通关系和形状提供候选类别，冠层按局部峰值尝试分开。`visible_rgba_exact` 表示从保存后的独立层按坐标重组，透明度及可见 RGB 与解码后的输入一致。被遮挡的地面仍需补绘。移树时检查阴影、残片和树下留空。
+- 位图复刻会在彩色活动面附近寻找带细砂颗粒和起伏的紧凑区域，以及有方向性波纹的水面。游戏沙坑（sandpit）和儿童戏水池（wading_pool）各有一层候选，按图例和设施核对。低分辨率、遮挡或纯色铺面可能缺少判断依据。
 - `native_copy` 直接保留 PSD/PSB 源文件的图层、蒙版、文字、混合方式和智能对象，并比对文件 SHA-256。通过 `source_layers.inventory` 和 `source_layers.assets` 找图层与切片。按 `role_basis` 分辨层名、父组名、像素候选和未分类项。`neutral_fill` 与 `dark_detail` 仅描述明暗。隐藏层另看 `source_visible`，剪贴与调整层回到原文件检查。
 - `style_transfer` 在命令后加 `--target 另一张彩平.png`，从两图可见合成取样，按目标画布生成新的像素分层稿。对照 `reference.png`、`before.png`、`preview.png` 和 `appearance.json`。`matched` 记录同类区域 RGB 中位数、亮度分位数、细部纹理和采样范围。`shoreline` 记录有连续白线依据的绿地水岸收边，宽度随画布长边换算。`preserved` 列出保留目标表现的类别。`rendered_rgba_exact` 只验证出图像素与分层回读一致。原作者笔刷、光照方向、构图意图和整体审美仍需目视核对。
 - `preview.png` 对照 `review.png`。`roles.png` 为单通道分类图，0 表示全透明。按 `recognition.json` 的 `regions[].id` 读取各类像素、代表色、范围。左上为原点，右、下边界不包含在内。源文件预览坐标按 `role_map_size` 到 `size_px` 的宽高比分别换算，切片 `pixel_bbox` 和工作稿 `layers[].bbox` 已是原尺寸。缺少合成预览时在 Photoshop 打开副本核对。

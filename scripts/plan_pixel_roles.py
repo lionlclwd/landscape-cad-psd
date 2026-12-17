@@ -20,6 +20,8 @@ ROLES = {
     "accent": ("花色与彩色场地待核", "#DF7393"),
     "linework": ("线稿与深色细节", "#30373F"),
     "unclassified": ("其他待核", "#9C79B2"),
+    "sandpit": ("游戏沙坑候选", "#F6BB4C"),
+    "wading_pool": ("儿童戏水池候选", "#11CFD9"),
 }
 IDS = {name: index for index, name in enumerate(ROLES, start=1)}
 
@@ -53,6 +55,70 @@ def _shape_candidates(classes, mask, *, plants=False):
             rows, cols = slices
             if rows.start and cols.start and rows.stop < mask.shape[0] and cols.stop < mask.shape[1]:
                 classes[slices][region] = IDS["building"]
+
+
+def _play_surfaces(classes, rgb, hue, saturation, value, visible):
+    """Require compact textured regions and adjacent play colors for raster candidates."""
+    bright = (value > 120) & visible
+    warm = ((hue < 35) & (saturation >= 110)) | ((hue > 175) & (saturation >= 58))
+    blue = (hue > 110) & (hue < 166) & (saturation >= 85)
+    colorful_paving = (warm | blue) & bright
+    if np.count_nonzero(colorful_paving) < 24:
+        return
+
+    sand = ((hue >= 16) & (hue < 33) & (saturation >= 36)
+            & (saturation < 110) & (value >= 145))
+    pool = (hue >= 120) & (hue < 161) & (saturation >= 24) & (value >= 75)
+    luminance = np.asarray(rgb.convert("L"), dtype=np.float32)
+    local_mean = ndi.uniform_filter(luminance, 7)
+    local_variance = ndi.uniform_filter(luminance * luminance, 7) - local_mean * local_mean
+    pool &= local_variance > 4 ** 2
+
+    for role, colors, adjacent_paving in (
+        ("sandpit", sand, colorful_paving),
+        ("wading_pool", pool, warm & bright),
+    ):
+        mask = ndi.uniform_filter((colors & visible).astype(np.float32), 3) > .55
+        mask = ndi.binary_opening(mask, iterations=4)
+        for slices, region, count in components(mask, max(180, mask.size // 8000)):
+            short, long = sorted(region.shape)
+            if (short < 14 or long > 3 * short or count > mask.size * .16
+                    or count < region.size * .4):
+                continue
+
+            nearby = tuple(slice(max(0, part.start - short), part.stop + short) for part in slices)
+            adjacent_count = np.count_nonzero(adjacent_paving[nearby] & ~colors[nearby])
+            if adjacent_count < count * .06:
+                continue
+
+            core = ndi.binary_erosion(region, iterations=4)
+            if core.sum() < count * .3:
+                continue
+
+            patch = luminance[slices]
+            horizontal = np.median(np.abs(ndi.sobel(patch, axis=1)[core]))
+            vertical = np.median(np.abs(ndi.sobel(patch, axis=0)[core]))
+            direction_ratio = vertical / max(1, horizontal)
+            if role == "sandpit":
+                relief = ndi.gaussian_filter(patch, 2)
+                fine = (patch - relief)[core].std()
+                broad = relief[core].std()
+                if not (.6 < direction_ratio < 1.6 and 1 < fine < 15 and 1.5 < broad < 16):
+                    continue
+            else:
+                if .77 < direction_ratio < 1.3 or max(horizontal, vertical) < 6:
+                    continue
+                # Keep coherent pool water where JPEG joins nearby blue paving.
+                local_hue = hue[slices].astype(np.float32)
+                local_value = value[slices].astype(np.float32)
+                median_hue = np.median(local_hue[core])
+                median_value = np.median(local_value[core])
+                region &= np.abs(local_hue - median_hue) < 10
+                region &= np.abs(local_value - median_value) < 38
+                region &= ndi.binary_opening(region, iterations=2) | core
+
+            keep = region & visible[slices] & (classes[slices] != IDS["linework"])
+            classes[slices][keep] = IDS[role]
 
 
 def segment(image):
@@ -110,6 +176,7 @@ def segment(image):
     _shape_candidates(result, gray & ~paper & ~background & visible)
     _shape_candidates(result, warm & visible)
     _shape_candidates(result, paper & ~background & ~thin_white & visible)
+    _play_surfaces(result, rgb, hue, saturation, value, visible)
     result[~visible] = 0
     return result
 
