@@ -1073,6 +1073,23 @@ def project_coverage(cfg, geom, out, threshold, trees, lines, cache_dir):
     return coverage, hit
 
 
+def default_site_recipe(cfg):
+    """Select a collection preset for a brief with no existing style selection."""
+    training = cfg.get('training') or {}
+    if any(cfg.get(key) for key in ('style', 'style_recipe', 'style_id')) or any(
+        training.get(key) for key in ('profile', 'asset_case', 'custom_surface_palette', 'custom_shadow')
+    ):
+        return None
+    fields = ('site_type', 'terrain_type', 'project_type', 'terrain', 'site_domain', 'title')
+    text = ' '.join(cfg[key] for key in fields if isinstance(cfg.get(key), str)).lower()
+    presets = Path(__file__).resolve().parents[1] / 'assets' / 'plan-collection' / 'presets'
+    if any(term in text for term in ('小区', '居住区', '住宅区', '住区', 'residential')):
+        return presets / 'residential.json'
+    if any(term in text for term in ('山地', '山坡', '山林地形', 'hillside', 'mountain')):
+        return presets / 'hills.json'
+    return None
+
+
 def main():
     configure_utf8_stdio()
     parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('source_job',type=Path);parser.add_argument('dxf',type=Path);parser.add_argument('brief',type=Path);parser.add_argument('work',type=Path);parser.add_argument('delivery',type=Path)
@@ -1111,6 +1128,8 @@ def main():
     applied_recipe=None
     if args.style and args.style_recipe:
         parser.error('select either --style or --style-recipe')
+    if not args.style and not args.style_recipe:
+        args.style_recipe = default_site_recipe(cfg)
     if args.style or args.style_recipe:
         cfg,applied_recipe=apply_style_recipe(cfg,args.style_recipe or named_recipe(args.brief,args.style))
     elif cfg.get('presentation'):

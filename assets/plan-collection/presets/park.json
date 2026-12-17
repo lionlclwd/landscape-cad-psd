@@ -1,0 +1,17 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "psd-park",
+  "name": "公园绿地彩平图",
+  "base_style": "blue-lake-ripples",
+  "palette": {
+    "site_base": "#9ABB64",
+    "planting": "#466835",
+    "water": "#266A8D",
+    "paving": "#D8D5D0"
+  },
+  "shadow": {
+    "opacity": 0.32,
+    "blur_px": 5
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "psd-competition",
+  "name": "竞赛风彩色总平",
+  "base_style": "warm-canopy-court",
+  "palette": {
+    "site_base": "#BAC078",
+    "planting": "#717844",
+    "water": "#578078",
+    "paving": "#E0D9C7"
+  },
+  "shadow": {
+    "opacity": 0.63,
+    "blur_px": 13
+  }
+}

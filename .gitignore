@@ -7,3 +7,5 @@ __pycache__/
 /.env
 /.env.*
 /adapters/mcp-config.local.json
+/assets/plan-collection/plans/
+/assets/plan-collection/supply/

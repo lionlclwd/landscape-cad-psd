@@ -1,0 +1,7178 @@
+[
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1).jpg",
+    "path": "supply/植物素材/1 (1).jpg",
+    "size": [
+      1507,
+      795
+    ],
+    "sha256": "65244796c6fcc6b25da5e4e2f5cf42884bdef7767dc373fe50754bbd1300750d",
+    "preview": "preview/65244796c6fcc6b25da5e4e2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1).psd",
+    "path": "supply/植物素材/1 (1).psd",
+    "size": [
+      1507,
+      795
+    ],
+    "sha256": "7ed3fcb4cf77eec3506e69b2e957ad57901bc1dd0abd084847ac3f656dee00ac",
+    "preview": "preview/7ed3fcb4cf77eec3506e69b2.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1) · 图层 1",
+    "path": "supply/植物素材/1 (1)/00001.png",
+    "size": [
+      366,
+      336
+    ],
+    "sha256": "a09f73b676f561689d16076c18358305fdd0f4a8f51d5aaf5bffb2d0295a4d95",
+    "preview": "preview/a09f73b676f561689d16076c.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (1).psd",
+    "source_sha256": "7ed3fcb4cf77eec3506e69b2e957ad57901bc1dd0abd084847ac3f656dee00ac",
+    "index": 1,
+    "bbox": [
+      19,
+      22,
+      385,
+      358
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1) · 图层 2",
+    "path": "supply/植物素材/1 (1)/00002.png",
+    "size": [
+      353,
+      365
+    ],
+    "sha256": "1d787febf65626b2caaa2452ce1df898c3a74c19d2eb19c0a9f3decb12c0a340",
+    "preview": "preview/1d787febf65626b2caaa2452.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (1).psd",
+    "source_sha256": "7ed3fcb4cf77eec3506e69b2e957ad57901bc1dd0abd084847ac3f656dee00ac",
+    "index": 2,
+    "bbox": [
+      407,
+      8,
+      760,
+      373
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1) · 图层 3",
+    "path": "supply/植物素材/1 (1)/00003.png",
+    "size": [
+      367,
+      364
+    ],
+    "sha256": "718c94f1df845ed28c5c009a0b44dd32090b0a1db09a0c3f5c2a7e85b7572727",
+    "preview": "preview/718c94f1df845ed28c5c009a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (1).psd",
+    "source_sha256": "7ed3fcb4cf77eec3506e69b2e957ad57901bc1dd0abd084847ac3f656dee00ac",
+    "index": 3,
+    "bbox": [
+      800,
+      9,
+      1167,
+      373
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1) · 图层 8",
+    "path": "supply/植物素材/1 (1)/00004.png",
+    "size": [
+      417,
+      400
+    ],
+    "sha256": "625adc71bc3c1939eb045e84bf2f0efe9b4cc884493195333e6b1060aa1f9e9c",
+    "preview": "preview/625adc71bc3c1939eb045e84.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (1).psd",
+    "source_sha256": "7ed3fcb4cf77eec3506e69b2e957ad57901bc1dd0abd084847ac3f656dee00ac",
+    "index": 4,
+    "bbox": [
+      407,
+      358,
+      824,
+      758
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1) · 图层 9",
+    "path": "supply/植物素材/1 (1)/00005.png",
+    "size": [
+      355,
+      358
+    ],
+    "sha256": "1ecaf0f7a9e79f9ef31eb49d4a9684e6a37ac612d0a1a71005dafa587c0c7125",
+    "preview": "preview/1ecaf0f7a9e79f9ef31eb49d.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (1).psd",
+    "source_sha256": "7ed3fcb4cf77eec3506e69b2e957ad57901bc1dd0abd084847ac3f656dee00ac",
+    "index": 5,
+    "bbox": [
+      1133,
+      8,
+      1488,
+      366
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1) · 图层 5",
+    "path": "supply/植物素材/1 (1)/00006.png",
+    "size": [
+      372,
+      362
+    ],
+    "sha256": "20c90517cb0c1c600faf01fa821ba44344d4cb40f680e59da7ce70c680db9551",
+    "preview": "preview/20c90517cb0c1c600faf01fa.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (1).psd",
+    "source_sha256": "7ed3fcb4cf77eec3506e69b2e957ad57901bc1dd0abd084847ac3f656dee00ac",
+    "index": 6,
+    "bbox": [
+      16,
+      391,
+      388,
+      753
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "热带植物",
+    "layer": "1 (1) · 图层 7",
+    "path": "supply/植物素材/1 (1)/00007.png",
+    "size": [
+      365,
+      379
+    ],
+    "sha256": "0fe4f55672ba769019f89b780a19474b9ef1713470c53fd2076971a1f3d57ae8",
+    "preview": "preview/0fe4f55672ba769019f89b78.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (1).psd",
+    "source_sha256": "7ed3fcb4cf77eec3506e69b2e957ad57901bc1dd0abd084847ac3f656dee00ac",
+    "index": 7,
+    "bbox": [
+      802,
+      391,
+      1167,
+      770
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11).jpg",
+    "path": "supply/植物素材/1 (11).jpg",
+    "size": [
+      6000,
+      4500
+    ],
+    "sha256": "2844acd8e54ec69d7fafddc5624830a47aae917109745bf6822c5fa22f6f557c",
+    "preview": "preview/2844acd8e54ec69d7fafddc5.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11).psd",
+    "path": "supply/植物素材/1 (11).psd",
+    "size": [
+      6000,
+      4500
+    ],
+    "sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "preview": "preview/6e1d09106154ef231aa03300.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · mexican feather grass ",
+    "path": "supply/植物素材/1 (11)/00000.png",
+    "size": [
+      1386,
+      1425
+    ],
+    "sha256": "29f2ed28a8887e4627c9bb408ca128bd12ca13ba9e32d8f1b0d58177473ca012",
+    "preview": "preview/29f2ed28a8887e4627c9bb40.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 0,
+    "bbox": [
+      4391,
+      3027,
+      5777,
+      4452
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · japanese forest grass",
+    "path": "supply/植物素材/1 (11)/00001.png",
+    "size": [
+      1281,
+      1235
+    ],
+    "sha256": "7583811e28cddbe84d79b6207d03d47d2af6ab1a87fe1bfa2e9e53be69981da6",
+    "preview": "preview/7583811e28cddbe84d79b620.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 1,
+    "bbox": [
+      2991,
+      3150,
+      4272,
+      4385
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · muhly grass 2",
+    "path": "supply/植物素材/1 (11)/00002.png",
+    "size": [
+      1401,
+      1408
+    ],
+    "sha256": "85467858acb1574efa122a325827b74b852361722f9848c24ad565a1ff7c5c82",
+    "preview": "preview/85467858acb1574efa122a32.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 2,
+    "bbox": [
+      1545,
+      3044,
+      2946,
+      4452
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · muhly grass ",
+    "path": "supply/植物素材/1 (11)/00003.png",
+    "size": [
+      1390,
+      1306
+    ],
+    "sha256": "8b4da4558360e968f13f4017e5974178ef3d1e4854983e0f62c25e970deb4526",
+    "preview": "preview/8b4da4558360e968f13f4017.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 3,
+    "bbox": [
+      107,
+      3064,
+      1497,
+      4370
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · Deer Grass",
+    "path": "supply/植物素材/1 (11)/00004.png",
+    "size": [
+      1354,
+      1315
+    ],
+    "sha256": "205d65f50f3548694662258d9c6863136ff3b9cc947cde7020f4113f423f8d9a",
+    "preview": "preview/205d65f50f3548694662258d.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 4,
+    "bbox": [
+      4391,
+      1627,
+      5745,
+      2942
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · Chondropetalum tectorum",
+    "path": "supply/植物素材/1 (11)/00005.png",
+    "size": [
+      1439,
+      1413
+    ],
+    "sha256": "8f55f257efac6278802f3002da9f76cb9b9e355117e77c544b48bf696546e7dc",
+    "preview": "preview/8f55f257efac6278802f3002.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 5,
+    "bbox": [
+      2872,
+      1481,
+      4311,
+      2894
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · cassa blue flax lily",
+    "path": "supply/植物素材/1 (11)/00006.png",
+    "size": [
+      1341,
+      1360
+    ],
+    "sha256": "d3aab70e2cb48ca69f8c3e940c8a712661daac84dc0e6923308574c39dd21e7b",
+    "preview": "preview/d3aab70e2cb48ca69f8c3e94.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 6,
+    "bbox": [
+      1474,
+      1602,
+      2815,
+      2962
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · cabernet cordyline",
+    "path": "supply/植物素材/1 (11)/00007.png",
+    "size": [
+      1310,
+      1376
+    ],
+    "sha256": "2f021c618be0ca46af13e25d560d84bd8f90e9d0b23a85727673cfdd8985fc10",
+    "preview": "preview/2f021c618be0ca46af13e25d.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 7,
+    "bbox": [
+      140,
+      1593,
+      1450,
+      2969
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · Blue Oat Grass 2",
+    "path": "supply/植物素材/1 (11)/00008.png",
+    "size": [
+      1399,
+      1334
+    ],
+    "sha256": "4a4cf58759ddfefd032be9568b5f1cad522aecab86d618225072b2653a16c967",
+    "preview": "preview/4a4cf58759ddfefd032be956.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 8,
+    "bbox": [
+      4386,
+      155,
+      5785,
+      1489
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · Blue Oat Grass",
+    "path": "supply/植物素材/1 (11)/00009.png",
+    "size": [
+      1391,
+      1276
+    ],
+    "sha256": "aa7887fc4312796f7fb6bc59b20114c66f95c6a74ff8efe600078599159a2b65",
+    "preview": "preview/aa7887fc4312796f7fb6bc59.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 9,
+    "bbox": [
+      2778,
+      208,
+      4169,
+      1484
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · Blue Festuca Grass",
+    "path": "supply/植物素材/1 (11)/00010.png",
+    "size": [
+      1200,
+      1226
+    ],
+    "sha256": "7848942f9b13ce9e0b8353da73caee8ef2bdcdcb389d78438273fb5818a16725",
+    "preview": "preview/7848942f9b13ce9e0b8353da.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 10,
+    "bbox": [
+      1450,
+      226,
+      2650,
+      1452
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "观赏草",
+    "layer": "1 (11) · Anigozanthos RUBY VELVET_01",
+    "path": "supply/植物素材/1 (11)/00011.png",
+    "size": [
+      1196,
+      1279
+    ],
+    "sha256": "6ae5e91a5c7a95c9a768f2292699fbe951709fad30a63dc9a84f4b8e6abf9309",
+    "preview": "preview/6ae5e91a5c7a95c9a768f229.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (11).psd",
+    "source_sha256": "6e1d09106154ef231aa0330047c666f300e38a68bed718f8a7260b5db5550eac",
+    "index": 11,
+    "bbox": [
+      139,
+      133,
+      1335,
+      1412
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12).jpg",
+    "path": "supply/植物素材/1 (12).jpg",
+    "size": [
+      6000,
+      4500
+    ],
+    "sha256": "77a43421d6997e6926afbcff605b91a5ce779b0a9911866b61f35af767f8ddfd",
+    "preview": "preview/77a43421d6997e6926afbcff.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12).psd",
+    "path": "supply/植物素材/1 (12).psd",
+    "size": [
+      6000,
+      4500
+    ],
+    "sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "preview": "preview/9f7479bc7dc98ef0f2bf27ba.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · Star jasmine 2",
+    "path": "supply/植物素材/1 (12)/00000.png",
+    "size": [
+      1116,
+      1412
+    ],
+    "sha256": "e582e491e76cc9e82104010d9c1c88afc7dbff2b7b780d689b228f6480c6bd2e",
+    "preview": "preview/e582e491e76cc9e82104010d.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 0,
+    "bbox": [
+      4570,
+      2999,
+      5686,
+      4411
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · Star jasmine 1",
+    "path": "supply/植物素材/1 (12)/00001.png",
+    "size": [
+      1463,
+      1277
+    ],
+    "sha256": "ae29e343064b4803b5e236b87121d7ed0cf2c520631e5b138a4505e31528c61d",
+    "preview": "preview/ae29e343064b4803b5e236b8.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 1,
+    "bbox": [
+      2976,
+      3054,
+      4439,
+      4331
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · Bougainvillea 2",
+    "path": "supply/植物素材/1 (12)/00002.png",
+    "size": [
+      1346,
+      1252
+    ],
+    "sha256": "3c4417c42eb2f55e2b3d10a8a9dda571738041b0fae162ff0a8024e76205fbb4",
+    "preview": "preview/3c4417c42eb2f55e2b3d10a8.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 2,
+    "bbox": [
+      1580,
+      3079,
+      2926,
+      4331
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · Bougainvillea 1",
+    "path": "supply/植物素材/1 (12)/00003.png",
+    "size": [
+      1445,
+      1265
+    ],
+    "sha256": "7f9a34b984f78547f57634201750919e82e4e83959067f45c24717db3f52c81e",
+    "preview": "preview/7f9a34b984f78547f5763420.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 3,
+    "bbox": [
+      106,
+      3090,
+      1551,
+      4355
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · fern 1",
+    "path": "supply/植物素材/1 (12)/00004.png",
+    "size": [
+      1259,
+      1313
+    ],
+    "sha256": "842ef659385921c0620d222153f1b8c945eb8324ae77832063bd6bdcdb2df134",
+    "preview": "preview/842ef659385921c0620d2221.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 4,
+    "bbox": [
+      199,
+      282,
+      1458,
+      1595
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · nest fern 1",
+    "path": "supply/植物素材/1 (12)/00005.png",
+    "size": [
+      1327,
+      1281
+    ],
+    "sha256": "5eb9ad9e0590baab2c65880e9533272243a0df7a4fdd2f18816a0c65343186cd",
+    "preview": "preview/5eb9ad9e0590baab2c65880e.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 5,
+    "bbox": [
+      4554,
+      1718,
+      5881,
+      2999
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · ficus lyrata 2",
+    "path": "supply/植物素材/1 (12)/00006.png",
+    "size": [
+      1395,
+      1311
+    ],
+    "sha256": "abf184efafc6c36c3b4cdc6199187f1401cf2842ca87151cca3128be2df9b235",
+    "preview": "preview/abf184efafc6c36c3b4cdc61.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 6,
+    "bbox": [
+      3024,
+      1595,
+      4419,
+      2906
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · ficus lyrata",
+    "path": "supply/植物素材/1 (12)/00007.png",
+    "size": [
+      1278,
+      1393
+    ],
+    "sha256": "299b8fbea1c773abe8d3ac1e2e8350a3b1b0057f617bfcbc70c50ba569051834",
+    "preview": "preview/299b8fbea1c773abe8d3ac1e.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 7,
+    "bbox": [
+      1640,
+      1494,
+      2918,
+      2887
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · hollywood juniper",
+    "path": "supply/植物素材/1 (12)/00008.png",
+    "size": [
+      1271,
+      1390
+    ],
+    "sha256": "240e5b9cef944a37f4f3f2693d6c56dd3bb4938020acfdc354a1b4312e90bd73",
+    "preview": "preview/240e5b9cef944a37f4f3f269.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 8,
+    "bbox": [
+      130,
+      1567,
+      1401,
+      2957
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · Calathea Lutea",
+    "path": "supply/植物素材/1 (12)/00009.png",
+    "size": [
+      1385,
+      1264
+    ],
+    "sha256": "b3a526367dcf641f6fe9dfdb8b06a07d8683ec62f9cfe4aed1e3dab1000147a5",
+    "preview": "preview/b3a526367dcf641f6fe9dfdb.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 9,
+    "bbox": [
+      4554,
+      115,
+      5939,
+      1379
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · natal plum ",
+    "path": "supply/植物素材/1 (12)/00010.png",
+    "size": [
+      1386,
+      1374
+    ],
+    "sha256": "b243723ff64209c114cca6ee5f658aff2522c1de2c90e07a2aa3e5a28970fe90",
+    "preview": "preview/b243723ff64209c114cca6ee.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 10,
+    "bbox": [
+      3088,
+      155,
+      4474,
+      1529
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花灌木与藤本",
+    "layer": "1 (12) · lady palm 1",
+    "path": "supply/植物素材/1 (12)/00011.png",
+    "size": [
+      1266,
+      1283
+    ],
+    "sha256": "948a7d401a6bde9ebdabe5a0c943ef638b48672af1b4517809fec5d0b549158c",
+    "preview": "preview/948a7d401a6bde9ebdabe5a0.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (12).psd",
+    "source_sha256": "9f7479bc7dc98ef0f2bf27baf7aad95610ad7742989b96b4cd4ede5a98807836",
+    "index": 11,
+    "bbox": [
+      1710,
+      155,
+      2976,
+      1438
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16).jpg",
+    "path": "supply/植物素材/1 (16).jpg",
+    "size": [
+      6000,
+      4482
+    ],
+    "sha256": "c0d731c09c4be26066608f638cbc23258d1705a74d615ec67c2a5badd78fb1fe",
+    "preview": "preview/c0d731c09c4be26066608f63.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16).psd",
+    "path": "supply/植物素材/1 (16).psd",
+    "size": [
+      6000,
+      4482
+    ],
+    "sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "preview": "preview/e503a1ce62b02d387bd82bcf.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree12",
+    "path": "supply/植物素材/1 (16)/00000.png",
+    "size": [
+      1346,
+      1452
+    ],
+    "sha256": "d92fd1d43a9622ba75b459be3dfd9667dfa1f38db1a7290d9ed23a3c517200e1",
+    "preview": "preview/d92fd1d43a9622ba75b459be.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 0,
+    "bbox": [
+      4505,
+      2347,
+      5851,
+      3799
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree11",
+    "path": "supply/植物素材/1 (16)/00001.png",
+    "size": [
+      1149,
+      1248
+    ],
+    "sha256": "7d68c7a462c9186f131b1a52eab87d6bf54bb90319fc112be51aa9e2279000d1",
+    "preview": "preview/7d68c7a462c9186f131b1a52.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 1,
+    "bbox": [
+      3210,
+      2914,
+      4359,
+      4162
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree10",
+    "path": "supply/植物素材/1 (16)/00002.png",
+    "size": [
+      1360,
+      1024
+    ],
+    "sha256": "fec683f8b4cef6df183662467cdd7f5a5d17c897b189aa988934a64bd3da487f",
+    "preview": "preview/fec683f8b4cef6df18366246.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 2,
+    "bbox": [
+      1661,
+      3171,
+      3021,
+      4195
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree9",
+    "path": "supply/植物素材/1 (16)/00003.png",
+    "size": [
+      1503,
+      1205
+    ],
+    "sha256": "84dac6f825b1f5c26c744dd987e4e5b4d574ec6933d2b60fc1268384db59291a",
+    "preview": "preview/84dac6f825b1f5c26c744dd9.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 3,
+    "bbox": [
+      138,
+      2914,
+      1641,
+      4119
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree8",
+    "path": "supply/植物素材/1 (16)/00004.png",
+    "size": [
+      1370,
+      1253
+    ],
+    "sha256": "8ec9d27901cbbc27bb0b4d36bf37339a3f3ba0f39ccadec85faec6f64147bbd5",
+    "preview": "preview/8ec9d27901cbbc27bb0b4d36.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 4,
+    "bbox": [
+      4493,
+      1300,
+      5863,
+      2553
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree7",
+    "path": "supply/植物素材/1 (16)/00005.png",
+    "size": [
+      1436,
+      1314
+    ],
+    "sha256": "96138308bbe2f0129bcc234c8f3f23ecf9f0603e69d73022d36d88514b8e4a64",
+    "preview": "preview/96138308bbe2f0129bcc234c.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 5,
+    "bbox": [
+      2981,
+      1509,
+      4417,
+      2823
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree6",
+    "path": "supply/植物素材/1 (16)/00006.png",
+    "size": [
+      1280,
+      1318
+    ],
+    "sha256": "749289d591748ed48f4e6113314db5b183e1ac8f5927f2eaee7c6f3f91e99587",
+    "preview": "preview/749289d591748ed48f4e6113.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 6,
+    "bbox": [
+      1701,
+      1509,
+      2981,
+      2827
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree5",
+    "path": "supply/植物素材/1 (16)/00007.png",
+    "size": [
+      1351,
+      1287
+    ],
+    "sha256": "914486553bf38d7e0473fd351b801cf85a29ec046f7c7a890a40df68f158f5c6",
+    "preview": "preview/914486553bf38d7e0473fd35.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 7,
+    "bbox": [
+      290,
+      1540,
+      1641,
+      2827
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree4",
+    "path": "supply/植物素材/1 (16)/00008.png",
+    "size": [
+      1430,
+      1319
+    ],
+    "sha256": "cc3527c9d0cc1132b096b752fb58ae220030a6639d4a318eb567873824628f0a",
+    "preview": "preview/cc3527c9d0cc1132b096b752.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 8,
+    "bbox": [
+      4340,
+      63,
+      5770,
+      1382
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree3",
+    "path": "supply/植物素材/1 (16)/00009.png",
+    "size": [
+      1462,
+      1315
+    ],
+    "sha256": "982ed00560d86ed07a8d467302a5419c8181730a7e983d971724915865011ee0",
+    "preview": "preview/982ed00560d86ed07a8d4673.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 9,
+    "bbox": [
+      3031,
+      206,
+      4493,
+      1521
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree2",
+    "path": "supply/植物素材/1 (16)/00010.png",
+    "size": [
+      1166,
+      1309
+    ],
+    "sha256": "07110aa666b7b0dd2a5a8f100053e709badfba5258b5d3b2b0dfcf2ccacfc29e",
+    "preview": "preview/07110aa666b7b0dd2a5a8f10.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 10,
+    "bbox": [
+      1758,
+      206,
+      2924,
+      1515
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree1",
+    "path": "supply/植物素材/1 (16)/00011.png",
+    "size": [
+      1639,
+      1275
+    ],
+    "sha256": "2e66bd6ee887043312f97d508fb5a3d5b27be9da598a15765208ae254759094a",
+    "preview": "preview/2e66bd6ee887043312f97d50.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 11,
+    "bbox": [
+      119,
+      240,
+      1758,
+      1515
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree12",
+    "path": "supply/植物素材/1 (16)/00013.png",
+    "size": [
+      220,
+      52
+    ],
+    "sha256": "1ce2f9174c185f53d59efcb864d6a7b7a5719f30493020ae73d4472ed2a4357e",
+    "preview": "preview/1ce2f9174c185f53d59efcb8.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 13,
+    "bbox": [
+      5602,
+      3748,
+      5822,
+      3800
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree11",
+    "path": "supply/植物素材/1 (16)/00014.png",
+    "size": [
+      211,
+      51
+    ],
+    "sha256": "73be5098b256a0f7608a4067ed52aec3e404bc0c719e4a9b7abbd596b07ad647",
+    "preview": "preview/73be5098b256a0f7608a4067.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 14,
+    "bbox": [
+      3311,
+      4172,
+      3522,
+      4223
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree10",
+    "path": "supply/植物素材/1 (16)/00015.png",
+    "size": [
+      220,
+      52
+    ],
+    "sha256": "485b8450fc94b45918e2d1294f462449096d9272b707ee842178db76523a4426",
+    "preview": "preview/485b8450fc94b45918e2d129.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 15,
+    "bbox": [
+      1739,
+      4171,
+      1959,
+      4223
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree9",
+    "path": "supply/植物素材/1 (16)/00016.png",
+    "size": [
+      182,
+      52
+    ],
+    "sha256": "88f489ac3ab157736f799f1107261eec4b82837bb70ddd8ccd5a5a8e532af634",
+    "preview": "preview/88f489ac3ab157736f799f11.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 16,
+    "bbox": [
+      291,
+      4171,
+      473,
+      4223
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree8",
+    "path": "supply/植物素材/1 (16)/00017.png",
+    "size": [
+      182,
+      52
+    ],
+    "sha256": "3062bb51be573781f9f58dd8f9eb245f518115b75cfe3a9cee08fc0fb7d5eda9",
+    "preview": "preview/3062bb51be573781f9f58dd8.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 17,
+    "bbox": [
+      4463,
+      2704,
+      4645,
+      2756
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree7",
+    "path": "supply/植物素材/1 (16)/00018.png",
+    "size": [
+      182,
+      51
+    ],
+    "sha256": "67226af9ec06d22752f393a4791a182c89c813bc5d911db6d1573cdbd1105935",
+    "preview": "preview/67226af9ec06d22752f393a4.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 18,
+    "bbox": [
+      3047,
+      2831,
+      3229,
+      2882
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree6",
+    "path": "supply/植物素材/1 (16)/00019.png",
+    "size": [
+      182,
+      52
+    ],
+    "sha256": "afe4ca7602a52ec0970af01850acb4102ad195366f0689c6995b73bccddaeb96",
+    "preview": "preview/afe4ca7602a52ec0970af018.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 19,
+    "bbox": [
+      1759,
+      2830,
+      1941,
+      2882
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree5",
+    "path": "supply/植物素材/1 (16)/00020.png",
+    "size": [
+      182,
+      51
+    ],
+    "sha256": "983ca828b99189d99205ca48e5869fa4abbeefcff8608821e370e88f4c306d4e",
+    "preview": "preview/983ca828b99189d99205ca48.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 20,
+    "bbox": [
+      359,
+      2705,
+      541,
+      2756
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree4",
+    "path": "supply/植物素材/1 (16)/00021.png",
+    "size": [
+      181,
+      51
+    ],
+    "sha256": "297dd794e9647447a7bda2ea19a6ea40285e6f169afe3b61800851b10a00b82a",
+    "preview": "preview/297dd794e9647447a7bda2ea.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 21,
+    "bbox": [
+      4544,
+      244,
+      4725,
+      295
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree3",
+    "path": "supply/植物素材/1 (16)/00022.png",
+    "size": [
+      182,
+      52
+    ],
+    "sha256": "cba44eb4ed23ed9c6aaf7c48cf78dfee0d4c4a9f4271b2739ed7fb187315dba5",
+    "preview": "preview/cba44eb4ed23ed9c6aaf7c48.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 22,
+    "bbox": [
+      3218,
+      243,
+      3400,
+      295
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree2",
+    "path": "supply/植物素材/1 (16)/00023.png",
+    "size": [
+      181,
+      52
+    ],
+    "sha256": "4329521a2efa8bea41fdd9d60840bb7f7a36043fd9159cdb81b877b7bd5dec74",
+    "preview": "preview/4329521a2efa8bea41fdd9d6.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 23,
+    "bbox": [
+      1639,
+      270,
+      1820,
+      322
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "乔灌木",
+    "layer": "1 (16) · tree1",
+    "path": "supply/植物素材/1 (16)/00024.png",
+    "size": [
+      148,
+      51
+    ],
+    "sha256": "90620d645ceb0200c5f7390b4ed09004d760a598f523259082fb63fadfa2f09c",
+    "preview": "preview/90620d645ceb0200c5f7390b.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (16).psd",
+    "source_sha256": "e503a1ce62b02d387bd82bcfec6b11974c9fb29956b6847d4cfabbfef64b90e2",
+    "index": 24,
+    "bbox": [
+      191,
+      298,
+      339,
+      349
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23).jpg",
+    "path": "supply/植物素材/1 (23).jpg",
+    "size": [
+      6000,
+      4500
+    ],
+    "sha256": "357b770241627cf39e397eb68c96b79f2cb45cd2d0fefe2ef3640b2370f08904",
+    "preview": "preview/357b770241627cf39e397eb6.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23).psd",
+    "path": "supply/植物素材/1 (23).psd",
+    "size": [
+      6000,
+      4500
+    ],
+    "sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "preview": "preview/48c1f04baff0df91481dbc63.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Pinus canariensis ",
+    "path": "supply/植物素材/1 (23)/00000.png",
+    "size": [
+      1204,
+      1202
+    ],
+    "sha256": "52cd541f421fa71c804582b4c9b4992acde7c92bab76fa38003b6a4e3889ec9a",
+    "preview": "preview/52cd541f421fa71c804582b4.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 0,
+    "bbox": [
+      1684,
+      219,
+      2888,
+      1421
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Norfolk island pine ",
+    "path": "supply/植物素材/1 (23)/00001.png",
+    "size": [
+      1312,
+      1264
+    ],
+    "sha256": "9a4ea08dfe55315e90e3d86da71ec8d07760731354086d8ef8d5b77a934b1143",
+    "preview": "preview/9a4ea08dfe55315e90e3d86d.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 1,
+    "bbox": [
+      196,
+      229,
+      1508,
+      1493
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Acrostichum aureum",
+    "path": "supply/植物素材/1 (23)/00002.png",
+    "size": [
+      1205,
+      1252
+    ],
+    "sha256": "e0af80e84c1bcaf4f105449ce917419508e779ad19f50f2de6b16e78c3ed9684",
+    "preview": "preview/e0af80e84c1bcaf4f105449c.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 2,
+    "bbox": [
+      3097,
+      170,
+      4302,
+      1422
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Crepe myrtle",
+    "path": "supply/植物素材/1 (23)/00003.png",
+    "size": [
+      1311,
+      1238
+    ],
+    "sha256": "a32aba12b0d50ced512caa5aa9b4bb4e227780aeea4efae7c25ac24fc71c706f",
+    "preview": "preview/a32aba12b0d50ced512caa5a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 3,
+    "bbox": [
+      4511,
+      215,
+      5822,
+      1453
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Crepe myrtle 2",
+    "path": "supply/植物素材/1 (23)/00004.png",
+    "size": [
+      1287,
+      1343
+    ],
+    "sha256": "d9e32316028f4ebad39f003dfdd190fa0211f7eca53ef11ebf640eb97249cf98",
+    "preview": "preview/d9e32316028f4ebad39f003d.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 4,
+    "bbox": [
+      180,
+      1649,
+      1467,
+      2992
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Desert willow",
+    "path": "supply/植物素材/1 (23)/00005.png",
+    "size": [
+      1223,
+      1393
+    ],
+    "sha256": "a903e157c0beea3585f4c993101b5410593f4dbfc72dba9a98dbb8c41d864d77",
+    "preview": "preview/a903e157c0beea3585f4c993.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 5,
+    "bbox": [
+      1641,
+      1603,
+      2864,
+      2996
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Lavender ",
+    "path": "supply/植物素材/1 (23)/00006.png",
+    "size": [
+      1460,
+      1443
+    ],
+    "sha256": "cff170e3248e02668d60ae05cc9e503e16118b6077dcdc0de7a03d8a444a313e",
+    "preview": "preview/cff170e3248e02668d60ae05.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 6,
+    "bbox": [
+      3008,
+      1549,
+      4468,
+      2992
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Pink star magnolia ",
+    "path": "supply/植物素材/1 (23)/00007.png",
+    "size": [
+      1202,
+      1331
+    ],
+    "sha256": "90fa49395f6bab7fbf548bf451d185514aafe037c8d903692ec8d115ee2ee7a3",
+    "preview": "preview/90fa49395f6bab7fbf548bf4.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 7,
+    "bbox": [
+      4620,
+      1613,
+      5822,
+      2944
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Purple wreath",
+    "path": "supply/植物素材/1 (23)/00008.png",
+    "size": [
+      1420,
+      1176
+    ],
+    "sha256": "745d9297c17cb106ca4aa3bb5698ed0dad7d4a0f92b88fff19b86be11a469375",
+    "preview": "preview/745d9297c17cb106ca4aa3bb.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 8,
+    "bbox": [
+      80,
+      3167,
+      1500,
+      4343
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Star magnolia ",
+    "path": "supply/植物素材/1 (23)/00009.png",
+    "size": [
+      1285,
+      1251
+    ],
+    "sha256": "e2fce87181aca2ba8bfa49cf1c941d341b45a9aae8dfe591482692846be718f7",
+    "preview": "preview/e2fce87181aca2ba8bfa49cf.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 9,
+    "bbox": [
+      1627,
+      3106,
+      2912,
+      4357
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Fern",
+    "path": "supply/植物素材/1 (23)/00010.png",
+    "size": [
+      1449,
+      1388
+    ],
+    "sha256": "8744721aedf3acafaa9483df1ec446d1960c038d48a71ded74f8f618e1f403d0",
+    "preview": "preview/8744721aedf3acafaa9483df.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 10,
+    "bbox": [
+      3053,
+      3073,
+      4502,
+      4461
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "彩叶与针叶",
+    "layer": "1 (23) · Octopus agave",
+    "path": "supply/植物素材/1 (23)/00011.png",
+    "size": [
+      1429,
+      1301
+    ],
+    "sha256": "66d25f0369934430ec79bbce019791938ae7e35a85d89f730948504ae3a0859d",
+    "preview": "preview/66d25f0369934430ec79bbce.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/1 (23).psd",
+    "source_sha256": "48c1f04baff0df91481dbc634cd31c0d3ba81326f6735a5f706569a8eae40dd0",
+    "index": 11,
+    "bbox": [
+      4506,
+      3139,
+      5935,
+      4440
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01.jpg",
+    "path": "supply/植物素材/tree-plan01.jpg",
+    "size": [
+      3000,
+      3000
+    ],
+    "sha256": "2d52f58e352f1650eae4370f49dce1ec66cf2c62c2d1987bde85ce291c46a879",
+    "preview": "preview/2d52f58e352f1650eae4370f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01.psd",
+    "path": "supply/植物素材/tree-plan01.psd",
+    "size": [
+      3000,
+      3000
+    ],
+    "sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "preview": "preview/753fce93a313323830167279.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 276",
+    "path": "supply/植物素材/tree-plan01/00001.png",
+    "size": [
+      201,
+      639
+    ],
+    "sha256": "d8fb89a56b681dfb27f729b04bd502b4ec40ac6b84a9ffd6c583bc90e2184004",
+    "preview": "preview/d8fb89a56b681dfb27f729b0.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 1,
+    "bbox": [
+      291,
+      14,
+      492,
+      653
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "over",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · MAJOR FEATURE TREE2",
+    "path": "supply/植物素材/tree-plan01/00002.png",
+    "size": [
+      1125,
+      1192
+    ],
+    "sha256": "e4e28bfb8a7a34edba237a3c96a8662b404d9b989b65beff8192cd2d9c02efc8",
+    "preview": "preview/e4e28bfb8a7a34edba237a3c.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 2,
+    "bbox": [
+      245,
+      11,
+      1370,
+      1203
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "isolated_composite"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 118",
+    "path": "supply/植物素材/tree-plan01/00003.png",
+    "size": [
+      1321,
+      246
+    ],
+    "sha256": "b27b4ee2faf3c23098809cfb94d6b6094dd87fc339f3cbd3ce3e59953e669bc5",
+    "preview": "preview/b27b4ee2faf3c23098809cfb.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 3,
+    "bbox": [
+      290,
+      640,
+      1611,
+      886
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "isolated_composite"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 119",
+    "path": "supply/植物素材/tree-plan01/00004.png",
+    "size": [
+      267,
+      267
+    ],
+    "sha256": "4e4cc9c4a352d8d1ef067073f6573ae4766fb2e77dcc32876cc2219f18506348",
+    "preview": "preview/4e4cc9c4a352d8d1ef067073.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 4,
+    "bbox": [
+      1112,
+      642,
+      1379,
+      909
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · frangapani tree",
+    "path": "supply/植物素材/tree-plan01/00005.png",
+    "size": [
+      264,
+      773
+    ],
+    "sha256": "caa90c6abb43face23ec0c8f14de7f9211b9fc01dfe6dd902c4cac20803de1d9",
+    "preview": "preview/caa90c6abb43face23ec0c8f.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 5,
+    "bbox": [
+      -10,
+      -2,
+      254,
+      771
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · frangapani flower",
+    "path": "supply/植物素材/tree-plan01/00006.png",
+    "size": [
+      922,
+      2104
+    ],
+    "sha256": "f392671a7a8ce1485aceec2caafae4cedf2b64142aa5273e18f6abf6c6ad75c1",
+    "preview": "preview/f392671a7a8ce1485aceec2c.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 6,
+    "bbox": [
+      32,
+      -1620,
+      954,
+      484
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Pines 2 shadow",
+    "path": "supply/植物素材/tree-plan01/00007.png",
+    "size": [
+      2906,
+      1983
+    ],
+    "sha256": "0b241fee07101d0c79316b049a8d0477cc423aa2b4571f8b4e6f2011706ff8b4",
+    "preview": "preview/0b241fee07101d0c79316b04.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 7,
+    "bbox": [
+      260,
+      204,
+      3166,
+      2187
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "mul ",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Pines 2",
+    "path": "supply/植物素材/tree-plan01/00008.png",
+    "size": [
+      2407,
+      1334
+    ],
+    "sha256": "8e97fca10884a0d3b5eb7a5836c3ffe53c61db2d37f06002b1eba7ffd47cacbc",
+    "preview": "preview/8e97fca10884a0d3b5eb7a58.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 8,
+    "bbox": [
+      33,
+      896,
+      2440,
+      2230
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 111",
+    "path": "supply/植物素材/tree-plan01/00009.png",
+    "size": [
+      800,
+      806
+    ],
+    "sha256": "191e87ac7ac62b9b19d44aef31d9fb23e77f7c7d4a78376ed05c834eb908779d",
+    "preview": "preview/191e87ac7ac62b9b19d44aef.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 9,
+    "bbox": [
+      584,
+      965,
+      1384,
+      1771
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 53",
+    "path": "supply/植物素材/tree-plan01/00010.png",
+    "size": [
+      228,
+      190
+    ],
+    "sha256": "95517bcb028db74047a96537ad8853b73681938ce50c897e203952da3a924b56",
+    "preview": "preview/95517bcb028db74047a96537.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 10,
+    "bbox": [
+      537,
+      482,
+      765,
+      672
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 15 copy 13",
+    "path": "supply/植物素材/tree-plan01/00011.png",
+    "size": [
+      857,
+      446
+    ],
+    "sha256": "f10120a49387160b1981d6b5212c015fade03aa46ec732acd811438352f47536",
+    "preview": "preview/f10120a49387160b1981d6b5.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 11,
+    "bbox": [
+      758,
+      205,
+      1615,
+      651
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Pine shadow",
+    "path": "supply/植物素材/tree-plan01/00012.png",
+    "size": [
+      157,
+      198
+    ],
+    "sha256": "69cf6ab78cd558448a77fc1ad8c1aaa10b4bbd989ca8a7271da02dcec71bc65e",
+    "preview": "preview/69cf6ab78cd558448a77fc1a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 12,
+    "bbox": [
+      100,
+      1692,
+      257,
+      1890
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 128,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Pine",
+    "path": "supply/植物素材/tree-plan01/00013.png",
+    "size": [
+      131,
+      132
+    ],
+    "sha256": "6eb20c89cc63e711754969d13448a6a710dca2d7847e424443cba416274bd733",
+    "preview": "preview/6eb20c89cc63e711754969d1.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 13,
+    "bbox": [
+      59,
+      1644,
+      190,
+      1776
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 16",
+    "path": "supply/植物素材/tree-plan01/00014.png",
+    "size": [
+      2252,
+      1690
+    ],
+    "sha256": "08ac9b7b800da0ba0231f06ab1cf378810e84aefa6c4724d7836998d5157ba50",
+    "preview": "preview/08ac9b7b800da0ba0231f06a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 14,
+    "bbox": [
+      490,
+      1490,
+      2742,
+      3180
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "isolated_composite"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · MAJOR FEATURE TREE",
+    "path": "supply/植物素材/tree-plan01/00015.png",
+    "size": [
+      2045,
+      307
+    ],
+    "sha256": "e5887f7331bb3a0fcf9e313a2301e34baa8bf6951650eba47f5642e750d8c148",
+    "preview": "preview/e5887f7331bb3a0fcf9e313a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 15,
+    "bbox": [
+      772,
+      8,
+      2817,
+      315
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 198",
+    "path": "supply/植物素材/tree-plan01/00016.png",
+    "size": [
+      3027,
+      2037
+    ],
+    "sha256": "fae3de39b92afcef0008b88480232eac5f0ea348c2976df5a8e7c2ca50855376",
+    "preview": "preview/fae3de39b92afcef0008b884.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 16,
+    "bbox": [
+      1282,
+      1065,
+      4309,
+      3102
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 206",
+    "path": "supply/植物素材/tree-plan01/00017.png",
+    "size": [
+      181,
+      316
+    ],
+    "sha256": "c1ec5a98d6da954cac383cdd6121a150f057701b46322c4759f79313149e9d3e",
+    "preview": "preview/c1ec5a98d6da954cac383cdd.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 17,
+    "bbox": [
+      1514,
+      21,
+      1695,
+      337
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 207",
+    "path": "supply/植物素材/tree-plan01/00018.png",
+    "size": [
+      1362,
+      458
+    ],
+    "sha256": "151c6411ac441a39447476096a30b48438e1e260360e94dc26744991c2725b69",
+    "preview": "preview/151c6411ac441a3944747609.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 18,
+    "bbox": [
+      1453,
+      1982,
+      2815,
+      2440
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 208",
+    "path": "supply/植物素材/tree-plan01/00019.png",
+    "size": [
+      1966,
+      316
+    ],
+    "sha256": "111d53e7b130f16492c8f7e74051f8e3c53a65353070b0383a15afd5e2e22675",
+    "preview": "preview/111d53e7b130f16492c8f7e7.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 19,
+    "bbox": [
+      1871,
+      556,
+      3837,
+      872
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 215",
+    "path": "supply/植物素材/tree-plan01/00020.png",
+    "size": [
+      142,
+      153
+    ],
+    "sha256": "0da60a27181eea4b10aeff8b4ce05ca3a7684d0bf7c76c2a32fd4eacc554b27b",
+    "preview": "preview/0da60a27181eea4b10aeff8b.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 20,
+    "bbox": [
+      1223,
+      1868,
+      1365,
+      2021
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 216",
+    "path": "supply/植物素材/tree-plan01/00021.png",
+    "size": [
+      202,
+      190
+    ],
+    "sha256": "1523977bd384663610fa67c10d73378a041528d803a436f995aca7f13e3b564d",
+    "preview": "preview/1523977bd384663610fa67c1.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 21,
+    "bbox": [
+      1003,
+      1882,
+      1205,
+      2072
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 236",
+    "path": "supply/植物素材/tree-plan01/00022.png",
+    "size": [
+      151,
+      176
+    ],
+    "sha256": "698c37b721bbaa2a9716943803468f1c1cb01ab5a66a5042877016241c1fe590",
+    "preview": "preview/698c37b721bbaa2a97169438.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 22,
+    "bbox": [
+      1350,
+      -3,
+      1501,
+      173
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 237",
+    "path": "supply/植物素材/tree-plan01/00023.png",
+    "size": [
+      258,
+      255
+    ],
+    "sha256": "98202c9559365f01cbb73aeb5e561a2d7f0be29cc249240e1531bc5de0dd6b50",
+    "preview": "preview/98202c9559365f01cbb73aeb.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 23,
+    "bbox": [
+      1876,
+      1847,
+      2134,
+      2102
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 238",
+    "path": "supply/植物素材/tree-plan01/00024.png",
+    "size": [
+      157,
+      150
+    ],
+    "sha256": "652eef73c0f0cfe73aaed81a50c06381ad1b71cdd5e9325b650cce25af30308f",
+    "preview": "preview/652eef73c0f0cfe73aaed81a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 24,
+    "bbox": [
+      2386,
+      1290,
+      2543,
+      1440
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 240",
+    "path": "supply/植物素材/tree-plan01/00025.png",
+    "size": [
+      2135,
+      980
+    ],
+    "sha256": "9479b71e7bb9e9bbef57c16caacc4e9830c40bb1aebe800facde277d3a7348cd",
+    "preview": "preview/9479b71e7bb9e9bbef57c16c.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 25,
+    "bbox": [
+      -1360,
+      1231,
+      775,
+      2211
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · 图层 1",
+    "path": "supply/植物素材/tree-plan01/00026.png",
+    "size": [
+      239,
+      221
+    ],
+    "sha256": "dd6675c8cabf58ce3b6a0c1fa978228dd492b3f48ac98806e916c6218aea85f5",
+    "preview": "preview/dd6675c8cabf58ce3b6a0c1f.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 26,
+    "bbox": [
+      586,
+      2070,
+      825,
+      2291
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · PANDANUS",
+    "path": "supply/植物素材/tree-plan01/00027.png",
+    "size": [
+      440,
+      236
+    ],
+    "sha256": "a887e378c4c995379816084606c231fdbb2bb89fc4437f01f18ab4fd3230f511",
+    "preview": "preview/a887e378c4c9953798160846.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 27,
+    "bbox": [
+      16,
+      2185,
+      456,
+      2421
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 268",
+    "path": "supply/植物素材/tree-plan01/00028.png",
+    "size": [
+      293,
+      309
+    ],
+    "sha256": "a2996821804d32b803f9bbd571ae3a977923e8ea2fd0a9c761643a4589725483",
+    "preview": "preview/a2996821804d32b803f9bbd5.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 28,
+    "bbox": [
+      2245,
+      489,
+      2538,
+      798
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Green tree copy 14",
+    "path": "supply/植物素材/tree-plan01/00029.png",
+    "size": [
+      491,
+      231
+    ],
+    "sha256": "4b4a7d6fb74fa646a24fe74229e6ff337a74b5f0bf3938b329b99658ace8ac13",
+    "preview": "preview/4b4a7d6fb74fa646a24fe742.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 29,
+    "bbox": [
+      32,
+      1894,
+      523,
+      2125
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Green tree copy 27",
+    "path": "supply/植物素材/tree-plan01/00030.png",
+    "size": [
+      346,
+      345
+    ],
+    "sha256": "ae7b50a024f18c9b77fb8d3e931be221469f4c4fe322179071df4770d70087e2",
+    "preview": "preview/ae7b50a024f18c9b77fb8d3e.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 30,
+    "bbox": [
+      2369,
+      783,
+      2715,
+      1128
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Jacaranda",
+    "path": "supply/植物素材/tree-plan01/00031.png",
+    "size": [
+      237,
+      251
+    ],
+    "sha256": "547690aea00609c411004ef3ca7070bf2f0f0090174d94c704f21180a0675cb4",
+    "preview": "preview/547690aea00609c411004ef3.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 31,
+    "bbox": [
+      802,
+      2175,
+      1039,
+      2426
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Frangipani copy 5",
+    "path": "supply/植物素材/tree-plan01/00032.png",
+    "size": [
+      145,
+      136
+    ],
+    "sha256": "22e02985110961972658d3416022d78397e99a67fcc38bba745808c47937721b",
+    "preview": "preview/22e02985110961972658d341.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 32,
+    "bbox": [
+      489,
+      2140,
+      634,
+      2276
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 27 copy",
+    "path": "supply/植物素材/tree-plan01/00033.png",
+    "size": [
+      327,
+      306
+    ],
+    "sha256": "e058f84e02339a76b96a81f57f831de74333a111699ead87a6b5607f5bcf2905",
+    "preview": "preview/e058f84e02339a76b96a81f5.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 33,
+    "bbox": [
+      1876,
+      2235,
+      2203,
+      2541
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "over",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 344",
+    "path": "supply/植物素材/tree-plan01/00034.png",
+    "size": [
+      849,
+      1751
+    ],
+    "sha256": "73775b748425789e815f5e8349cb5336a9d44a2aae9053165dc8d350154a12e2",
+    "preview": "preview/73775b748425789e815f5e83.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 34,
+    "bbox": [
+      1090,
+      2175,
+      1939,
+      3926
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 34 copy",
+    "path": "supply/植物素材/tree-plan01/00036.png",
+    "size": [
+      1359,
+      1897
+    ],
+    "sha256": "bbd15a3bcdc1b09a8932504dac0743ce7ce8ee0874abcfdbc786a9e00146098d",
+    "preview": "preview/bbd15a3bcdc1b09a8932504d.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 36,
+    "bbox": [
+      1354,
+      1158,
+      2713,
+      3055
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "lum ",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 199",
+    "path": "supply/植物素材/tree-plan01/00037.png",
+    "size": [
+      739,
+      255
+    ],
+    "sha256": "9e6cbb5169cb129b3ec70e4a6e838edc57236185a34ea8883f4c8acaa2394f97",
+    "preview": "preview/9e6cbb5169cb129b3ec70e4a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 37,
+    "bbox": [
+      1342,
+      881,
+      2081,
+      1136
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 200",
+    "path": "supply/植物素材/tree-plan01/00038.png",
+    "size": [
+      363,
+      370
+    ],
+    "sha256": "f0fd06341e83f69c43b1c813cbeab8b46378d7c125f0b342dc5fa928a5a74225",
+    "preview": "preview/f0fd06341e83f69c43b1c813.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 38,
+    "bbox": [
+      1609,
+      810,
+      1972,
+      1180
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 25 copy",
+    "path": "supply/植物素材/tree-plan01/00039.png",
+    "size": [
+      485,
+      384
+    ],
+    "sha256": "75433d6171cfc316d06ef00ae807bf555245aebb80e61d4f9cb14fac4bc17555",
+    "preview": "preview/75433d6171cfc316d06ef00a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 39,
+    "bbox": [
+      1892,
+      800,
+      2377,
+      1184
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "树冠",
+    "layer": "tree-plan01 · Layer 201",
+    "path": "supply/植物素材/tree-plan01/00040.png",
+    "size": [
+      1325,
+      701
+    ],
+    "sha256": "9bba5cba9a698484de7c2e28492d94e90af9529398914853ba5c8e0434b8a0cc",
+    "preview": "preview/9bba5cba9a698484de7c2e28.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 40,
+    "bbox": [
+      1607,
+      10,
+      2932,
+      711
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "底图",
+    "layer": "tree-plan01 · 背景",
+    "path": "supply/植物素材/tree-plan01/00000.png",
+    "size": [
+      3000,
+      3000
+    ],
+    "sha256": "0248ae922a62fd0a98a32735f23f18e288f027102d6cd8981cd77bb79dba8d7b",
+    "preview": "preview/0248ae922a62fd0a98a32735.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/tree-plan01.psd",
+    "source_sha256": "753fce93a3133238301672794be73f76f4da2e3731560b6fe028890bdbec020a",
+    "index": 0,
+    "bbox": [
+      0,
+      0,
+      3000,
+      3000
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1).jpg",
+    "path": "supply/植物素材/彩平素材 (4)(1).jpg",
+    "size": [
+      2025,
+      1396
+    ],
+    "sha256": "71f4d2cf3f2c1b576476641462b75f06e68cebcc88a728f43f4d0e9209927cc0",
+    "preview": "preview/71f4d2cf3f2c1b5764766414.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1).psd",
+    "path": "supply/植物素材/彩平素材 (4)(1).psd",
+    "size": [
+      2025,
+      1396
+    ],
+    "sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "preview": "preview/0029658866e664998ef32ded.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 3",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00001.png",
+    "size": [
+      610,
+      451
+    ],
+    "sha256": "3a004f2a52c61ae6fd6134720309539ebe3adb4b0b313b5b89fe6d01ea20ab4a",
+    "preview": "preview/3a004f2a52c61ae6fd613472.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 1,
+    "bbox": [
+      -8,
+      19,
+      602,
+      470
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 48",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00002.png",
+    "size": [
+      198,
+      196
+    ],
+    "sha256": "d29db1d164e7075a78d43753f31642e6667a5674798be02f8d0eb4254315d438",
+    "preview": "preview/d29db1d164e7075a78d43753.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 2,
+    "bbox": [
+      254,
+      49,
+      452,
+      245
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 8",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00003.png",
+    "size": [
+      1766,
+      2338
+    ],
+    "sha256": "dc6cc951468863a74d9de86da3d21d2367d037af5af6261a22f04fd6d2bd0d3b",
+    "preview": "preview/dc6cc951468863a74d9de86d.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 3,
+    "bbox": [
+      99,
+      49,
+      1865,
+      2387
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 7",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00004.png",
+    "size": [
+      662,
+      701
+    ],
+    "sha256": "46fe90cbc89d653a2ddb5f838f87d936702f7f9641c9aa37ab04b100ca4fcbc8",
+    "preview": "preview/46fe90cbc89d653a2ddb5f83.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 4,
+    "bbox": [
+      805,
+      83,
+      1467,
+      784
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 49",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00005.png",
+    "size": [
+      191,
+      271
+    ],
+    "sha256": "c249721219571aa6d9fed1ce2978a589960dcd7ef76cc51ff6c427ba6167acb9",
+    "preview": "preview/c249721219571aa6d9fed1ce.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 5,
+    "bbox": [
+      1691,
+      49,
+      1882,
+      320
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 50",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00006.png",
+    "size": [
+      208,
+      141
+    ],
+    "sha256": "879523f5dfa9c69c90c7787beb5296883bd1a20275533d306b1da25dd02b6c3c",
+    "preview": "preview/879523f5dfa9c69c90c7787b.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 6,
+    "bbox": [
+      1317,
+      1175,
+      1525,
+      1316
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 39",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00007.png",
+    "size": [
+      533,
+      890
+    ],
+    "sha256": "d071480f4d147d90228bf8ee1431f234ae33411b65713abbac6bed9dbdb1e6c7",
+    "preview": "preview/d071480f4d147d90228bf8ee.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 7,
+    "bbox": [
+      1476,
+      406,
+      2009,
+      1296
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 42",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00009.png",
+    "size": [
+      558,
+      711
+    ],
+    "sha256": "b1ea183b46eaa6c2667d772654fead168169cf15cb0e51a9c05b7c888fd76cf2",
+    "preview": "preview/b1ea183b46eaa6c2667d7726.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 9,
+    "bbox": [
+      235,
+      292,
+      793,
+      1003
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 1",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00010.png",
+    "size": [
+      1493,
+      845
+    ],
+    "sha256": "a7a7951fec92d59146fe5ca26494ba56d1600294d0a79b417367b0d9bd55049d",
+    "preview": "preview/a7a7951fec92d59146fe5ca2.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 10,
+    "bbox": [
+      -8,
+      7,
+      1485,
+      852
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 46",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00011.png",
+    "size": [
+      361,
+      300
+    ],
+    "sha256": "9d3d5fa14d0ac107d8410ee2fc3a09fc51281a85cb6e093ed335bca101425a2c",
+    "preview": "preview/9d3d5fa14d0ac107d8410ee2.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 11,
+    "bbox": [
+      956,
+      429,
+      1317,
+      729
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 47",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00012.png",
+    "size": [
+      326,
+      228
+    ],
+    "sha256": "8e85c0dd744307f880db62e535f749f594af26af0cccd3ab7c8af632e3b9d31c",
+    "preview": "preview/8e85c0dd744307f880db62e5.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 12,
+    "bbox": [
+      793,
+      556,
+      1119,
+      784
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 2",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00013.png",
+    "size": [
+      1330,
+      863
+    ],
+    "sha256": "2ffaba183cef3e17ac192b636d464695b1438b655ebe2919eee5f532ae7bc645",
+    "preview": "preview/2ffaba183cef3e17ac192b63.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 13,
+    "bbox": [
+      291,
+      499,
+      1621,
+      1362
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 41",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00014.png",
+    "size": [
+      488,
+      500
+    ],
+    "sha256": "f9021e43e4e562467e8cf85c7f0e29a1f47cd0d1560fe94cd1d5fd8d1835561d",
+    "preview": "preview/f9021e43e4e562467e8cf85c.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 14,
+    "bbox": [
+      57,
+      771,
+      545,
+      1271
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 图层 40",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00015.png",
+    "size": [
+      517,
+      503
+    ],
+    "sha256": "77575c21e408b2e640af24c03805e6be7deebe69ef3876ec1d510d2ce7f1b1e8",
+    "preview": "preview/77575c21e408b2e640af24c0.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 15,
+    "bbox": [
+      480,
+      292,
+      997,
+      795
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水彩植物",
+    "layer": "彩平素材 (4)(1) · 树3",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00016.png",
+    "size": [
+      877,
+      508
+    ],
+    "sha256": "b5648cd82af94373acffd075c8aea10e6b60a603bf5fc69d609cda39818f5578",
+    "preview": "preview/b5648cd82af94373acffd075.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 16,
+    "bbox": [
+      518,
+      784,
+      1395,
+      1292
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 201,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "底图",
+    "layer": "彩平素材 (4)(1) · 背景",
+    "path": "supply/植物素材/彩平素材 (4)(1)/00000.png",
+    "size": [
+      2025,
+      1396
+    ],
+    "sha256": "6fe11ae4926b4a8c5dd4eab8ff413503c372b0a5aedd90b001fdb312040e68a8",
+    "preview": "preview/6fe11ae4926b4a8c5dd4eab8.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/彩平素材 (4)(1).psd",
+    "source_sha256": "0029658866e664998ef32ded4f54e0d0fe9421868fcfffa4b3f143f0efeae2eb",
+    "index": 0,
+    "bbox": [
+      0,
+      0,
+      2025,
+      1396
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1.jpg",
+    "path": "supply/植物素材/未标题-1.jpg",
+    "size": [
+      1754,
+      1240
+    ],
+    "sha256": "e742a332d6014aa37ee018fb2b777b6d53a7bd41c909b62264ae7e932734ec5f",
+    "preview": "preview/e742a332d6014aa37ee018fb.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1.psd",
+    "path": "supply/植物素材/未标题-1.psd",
+    "size": [
+      1754,
+      1240
+    ],
+    "sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "preview": "preview/2cc9e5c5c4ac131d179f160f.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · guanmu",
+    "path": "supply/植物素材/未标题-1/00001.png",
+    "size": [
+      1311,
+      992
+    ],
+    "sha256": "8e1bd9694505fd510561e610bc4553d97fb7fc5620b4fe9e911d19ca5e9c96f7",
+    "preview": "preview/8e1bd9694505fd510561e610.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 1,
+    "bbox": [
+      196,
+      113,
+      1507,
+      1105
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 171,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · guanmu2",
+    "path": "supply/植物素材/未标题-1/00002.png",
+    "size": [
+      325,
+      297
+    ],
+    "sha256": "239f69ed860d631a9f51e5ea0311e539037d4d62b0d5ab07f8f2b48679db5498",
+    "preview": "preview/239f69ed860d631a9f51e5ea.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 2,
+    "bbox": [
+      1078,
+      669,
+      1403,
+      966
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 189,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · 图层 3 拷贝 3",
+    "path": "supply/植物素材/未标题-1/00003.png",
+    "size": [
+      217,
+      206
+    ],
+    "sha256": "ee430d39ecf3c22f4e77c4ce3e70f8cb6748ff393cf3a60b2921a7f948f11dbe",
+    "preview": "preview/ee430d39ecf3c22f4e77c4ce.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 3,
+    "bbox": [
+      1189,
+      776,
+      1406,
+      982
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 209,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · 图层 3 拷贝 4",
+    "path": "supply/植物素材/未标题-1/00004.png",
+    "size": [
+      217,
+      206
+    ],
+    "sha256": "ee430d39ecf3c22f4e77c4ce3e70f8cb6748ff393cf3a60b2921a7f948f11dbe",
+    "preview": "preview/ee430d39ecf3c22f4e77c4ce.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 4,
+    "bbox": [
+      385,
+      792,
+      602,
+      998
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 209,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · 图层 3 拷贝 5",
+    "path": "supply/植物素材/未标题-1/00005.png",
+    "size": [
+      217,
+      206
+    ],
+    "sha256": "ee430d39ecf3c22f4e77c4ce3e70f8cb6748ff393cf3a60b2921a7f948f11dbe",
+    "preview": "preview/ee430d39ecf3c22f4e77c4ce.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 5,
+    "bbox": [
+      179,
+      421,
+      396,
+      627
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 209,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · 图层 3 拷贝 6",
+    "path": "supply/植物素材/未标题-1/00006.png",
+    "size": [
+      217,
+      206
+    ],
+    "sha256": "ee430d39ecf3c22f4e77c4ce3e70f8cb6748ff393cf3a60b2921a7f948f11dbe",
+    "preview": "preview/ee430d39ecf3c22f4e77c4ce.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 6,
+    "bbox": [
+      303,
+      895,
+      520,
+      1101
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 209,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · 图层 3 拷贝 7",
+    "path": "supply/植物素材/未标题-1/00007.png",
+    "size": [
+      217,
+      206
+    ],
+    "sha256": "ee430d39ecf3c22f4e77c4ce3e70f8cb6748ff393cf3a60b2921a7f948f11dbe",
+    "preview": "preview/ee430d39ecf3c22f4e77c4ce.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 7,
+    "bbox": [
+      740,
+      934,
+      957,
+      1140
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 199,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · 图层 3",
+    "path": "supply/植物素材/未标题-1/00008.png",
+    "size": [
+      262,
+      274
+    ],
+    "sha256": "9032a39f1ffeccc2917e2a99fba4fe388343383103188569c1162c261ee709a8",
+    "preview": "preview/9032a39f1ffeccc2917e2a99.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 8,
+    "bbox": [
+      1172,
+      296,
+      1434,
+      570
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 217,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · 图层 3 拷贝",
+    "path": "supply/植物素材/未标题-1/00009.png",
+    "size": [
+      213,
+      222
+    ],
+    "sha256": "33d7ab8356deb4eb454a7fee947505f0bc657c3ad8b4c71a590752116119c9b4",
+    "preview": "preview/33d7ab8356deb4eb454a7fee.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 9,
+    "bbox": [
+      978,
+      447,
+      1191,
+      669
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 209,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "植物组团",
+    "layer": "未标题-1 · 图层 3 拷贝 2",
+    "path": "supply/植物素材/未标题-1/00010.png",
+    "size": [
+      199,
+      207
+    ],
+    "sha256": "deac3c52e083e1363f777f6fd74c11a01e44fc01e57abaaed204bf8e57d89568",
+    "preview": "preview/deac3c52e083e1363f777f6f.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 10,
+    "bbox": [
+      1156,
+      928,
+      1355,
+      1135
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 209,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "底图",
+    "layer": "未标题-1 · 背景",
+    "path": "supply/植物素材/未标题-1/00000.png",
+    "size": [
+      1754,
+      1240
+    ],
+    "sha256": "ddab1d019c0f323aa2e6ce28e2cb130a7b0dfd4c133a4ceb59cac4df5e2e0c95",
+    "preview": "preview/ddab1d019c0f323aa2e6ce28.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/未标题-1.psd",
+    "source_sha256": "2cc9e5c5c4ac131d179f160f0520237af2f84a26236a99dadc8b75b247a13d9d",
+    "index": 0,
+    "bbox": [
+      0,
+      0,
+      1754,
+      1240
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3.jpg",
+    "path": "supply/植物素材/水生3.jpg",
+    "size": [
+      3690,
+      3044
+    ],
+    "sha256": "f89b9a169b0bdd0aca5bff70e84de50368042697f3304d57b6c5fe29fbbeccf1",
+    "preview": "preview/f89b9a169b0bdd0aca5bff70.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3.psd",
+    "path": "supply/植物素材/水生3.psd",
+    "size": [
+      3690,
+      3044
+    ],
+    "sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "preview": "preview/d35c4e75f36e47a16e1f030e.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · 图层 14",
+    "path": "supply/植物素材/水生3/00001.png",
+    "size": [
+      1339,
+      610
+    ],
+    "sha256": "56f40020bfa6466b527b6f57b242d07a6cbdfd99322438514aa335150d178578",
+    "preview": "preview/56f40020bfa6466b527b6f57.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 1,
+    "bbox": [
+      1796,
+      2248,
+      3135,
+      2858
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 128,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · 图层 8",
+    "path": "supply/植物素材/水生3/00002.png",
+    "size": [
+      2516,
+      2635
+    ],
+    "sha256": "02f55439408f7fd7318061911b81a23997179efbc78a562e78fefbc68080d033",
+    "preview": "preview/02f55439408f7fd731806191.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 2,
+    "bbox": [
+      640,
+      409,
+      3156,
+      3044
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "mul ",
+    "opacity": 171,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · 地被",
+    "path": "supply/植物素材/水生3/00003.png",
+    "size": [
+      3523,
+      2544
+    ],
+    "sha256": "7c1a00703f8ebe44f330eac6408dce93e97e83e08d3ab89266e37f519452225b",
+    "preview": "preview/7c1a00703f8ebe44f330eac6.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 3,
+    "bbox": [
+      167,
+      450,
+      3690,
+      2994
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 247,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · bj",
+    "path": "supply/植物素材/水生3/00004.png",
+    "size": [
+      2314,
+      2960
+    ],
+    "sha256": "9e2516c70dad5484ff77ef9251e323ce9941f4fdf5126e6c4a65b3588d84c3b6",
+    "preview": "preview/9e2516c70dad5484ff77ef92.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 4,
+    "bbox": [
+      403,
+      76,
+      2717,
+      3036
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 38,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · 水波",
+    "path": "supply/植物素材/水生3/00006.png",
+    "size": [
+      2471,
+      2490
+    ],
+    "sha256": "1b8bf871782cd3a1f79b5cf8e3c91a571873121794387c33d8323b03399db38a",
+    "preview": "preview/1b8bf871782cd3a1f79b5cf8.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 6,
+    "bbox": [
+      844,
+      421,
+      3315,
+      2911
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "lite",
+    "opacity": 128,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · 跌水",
+    "path": "supply/植物素材/水生3/00007.png",
+    "size": [
+      501,
+      512
+    ],
+    "sha256": "b20467650dc58860a500a7c862f21c21624777dd059ccda22b771c67794a380a",
+    "preview": "preview/b20467650dc58860a500a7c8.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 7,
+    "bbox": [
+      1196,
+      1132,
+      1697,
+      1644
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "diss",
+    "opacity": 89,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · 人",
+    "path": "supply/植物素材/水生3/00008.png",
+    "size": [
+      3546,
+      2879
+    ],
+    "sha256": "03f8760b67878457d87d4f5801e6ea3933e4afe44da794835b6561eb8d5c7d00",
+    "preview": "preview/03f8760b67878457d87d4f58.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 8,
+    "bbox": [
+      144,
+      158,
+      3690,
+      3037
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "mul ",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · 图层 25",
+    "path": "supply/植物素材/水生3/00009.png",
+    "size": [
+      932,
+      1019
+    ],
+    "sha256": "cefa12fb840f83dc21d2cab998887d0ee636f795fab599c78e5db24d2b67e92e",
+    "preview": "preview/cefa12fb840f83dc21d2cab9.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 9,
+    "bbox": [
+      1100,
+      656,
+      2032,
+      1675
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "水生地被",
+    "layer": "水生3 · 图层 2",
+    "path": "supply/植物素材/水生3/00000.png",
+    "size": [
+      3690,
+      3044
+    ],
+    "sha256": "426b58cc034a7d9ef8fcf1f85729a6381e99f8f615aa6669944aee4fa97adadb",
+    "preview": "preview/426b58cc034a7d9ef8fcf1f8.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/水生3.psd",
+    "source_sha256": "d35c4e75f36e47a16e1f030e5b0c649b01fa72247e1a011e71c0d28b633e1226",
+    "index": 0,
+    "bbox": [
+      0,
+      0,
+      3690,
+      3044
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "田地色块",
+    "layer": "色块1.jpg",
+    "path": "supply/植物素材/色块1.jpg",
+    "size": [
+      6622,
+      4684
+    ],
+    "sha256": "ba57f25dd8c95ba72c95dbf136b025e97763cd354d393361f30ed7ce2c6dc58c",
+    "preview": "preview/ba57f25dd8c95ba72c95dbf1.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "田地色块",
+    "layer": "色块1.psd",
+    "path": "supply/植物素材/色块1.psd",
+    "size": [
+      6622,
+      4684
+    ],
+    "sha256": "f111f1bcddeed42bb0c51858ca7f8901872b524b12ee7cbd4f4ce756a9b21c8e",
+    "preview": "preview/f111f1bcddeed42bb0c51858.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "田地色块",
+    "layer": "色块1 · 农机",
+    "path": "supply/植物素材/色块1/00001.png",
+    "size": [
+      4293,
+      3163
+    ],
+    "sha256": "31a691153919d403a9175860870c107220ef3892e8e3c90a50e7739b6bce9fef",
+    "preview": "preview/31a691153919d403a9175860.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/色块1.psd",
+    "source_sha256": "f111f1bcddeed42bb0c51858ca7f8901872b524b12ee7cbd4f4ce756a9b21c8e",
+    "index": 1,
+    "bbox": [
+      901,
+      733,
+      5194,
+      3896
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 230,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "田地色块",
+    "layer": "色块1 · 图层 24",
+    "path": "supply/植物素材/色块1/00002.png",
+    "size": [
+      232,
+      172
+    ],
+    "sha256": "a300ef2d76a4b5a3054c2c340ee17a8fda1e0f37861aaa6ed7932d9adc94b075",
+    "preview": "preview/a300ef2d76a4b5a3054c2c34.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/色块1.psd",
+    "source_sha256": "f111f1bcddeed42bb0c51858ca7f8901872b524b12ee7cbd4f4ce756a9b21c8e",
+    "index": 2,
+    "bbox": [
+      4076,
+      3102,
+      4308,
+      3274
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 115,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "田地色块",
+    "layer": "色块1 · 图层 20 拷贝 8",
+    "path": "supply/植物素材/色块1/00003.png",
+    "size": [
+      1209,
+      1385
+    ],
+    "sha256": "47b52efcbc6857e55fc505df3b1fc041b1b2cb2da387bee2cf1cecd66562a935",
+    "preview": "preview/47b52efcbc6857e55fc505df.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/色块1.psd",
+    "source_sha256": "f111f1bcddeed42bb0c51858ca7f8901872b524b12ee7cbd4f4ce756a9b21c8e",
+    "index": 3,
+    "bbox": [
+      4391,
+      1656,
+      5600,
+      3041
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 230,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "田地色块",
+    "layer": "色块1 · 图层 32",
+    "path": "supply/植物素材/色块1/00004.png",
+    "size": [
+      1460,
+      913
+    ],
+    "sha256": "bed54f1ebf5dc9487fbc662a38e45d477bfa3acbc91787d0d04bde6275f6c5e1",
+    "preview": "preview/bed54f1ebf5dc9487fbc662a.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/色块1.psd",
+    "source_sha256": "f111f1bcddeed42bb0c51858ca7f8901872b524b12ee7cbd4f4ce756a9b21c8e",
+    "index": 4,
+    "bbox": [
+      3729,
+      3377,
+      5189,
+      4290
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "田地色块",
+    "layer": "色块1 · 图层 2",
+    "path": "supply/植物素材/色块1/00000.png",
+    "size": [
+      6622,
+      4684
+    ],
+    "sha256": "34303278d84c95e3d469cdebf54235fa2019138038387a40f9702139223a178a",
+    "preview": "preview/34303278d84c95e3d469cdeb.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/色块1.psd",
+    "source_sha256": "f111f1bcddeed42bb0c51858ca7f8901872b524b12ee7cbd4f4ce756a9b21c8e",
+    "index": 0,
+    "bbox": [
+      0,
+      0,
+      6622,
+      4684
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "田地色块",
+    "layer": "色块2.jpg",
+    "path": "supply/植物素材/色块2.jpg",
+    "size": [
+      1438,
+      2029
+    ],
+    "sha256": "ff755ab2acb4dc527a2bae2ed6be6eae9a458ec97f9c4aac59df5a5938de1dff",
+    "preview": "preview/ff755ab2acb4dc527a2bae2e.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2.psd",
+    "path": "supply/植物素材/花色块2.psd",
+    "size": [
+      1438,
+      2029
+    ],
+    "sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "preview": "preview/c85c480449aca8c5212e794b.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 田地",
+    "path": "supply/植物素材/花色块2/00001.png",
+    "size": [
+      613,
+      677
+    ],
+    "sha256": "98942e5756f1dcf32e4c026b62818f52af9bfba19d87e1f2a646ad7609e664b3",
+    "preview": "preview/98942e5756f1dcf32e4c026b.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 1,
+    "bbox": [
+      609,
+      1336,
+      1222,
+      2013
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 花镜",
+    "path": "supply/植物素材/花色块2/00004.png",
+    "size": [
+      1294,
+      1405
+    ],
+    "sha256": "e8d8500d34cc37d6e095cd42fb056cb71130b891622479165657cc229da70951",
+    "preview": "preview/e8d8500d34cc37d6e095cd42.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 4,
+    "bbox": [
+      68,
+      9,
+      1362,
+      1414
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 24 副本 3",
+    "path": "supply/植物素材/花色块2/00006.png",
+    "size": [
+      1227,
+      1087
+    ],
+    "sha256": "5a52a68f353b5141f9d08acc94913260a87ba221e2295418bb79002f58a910f1",
+    "preview": "preview/5a52a68f353b5141f9d08acc.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 6,
+    "bbox": [
+      119,
+      138,
+      1346,
+      1225
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 128,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 23 副本 3",
+    "path": "supply/植物素材/花色块2/00007.png",
+    "size": [
+      1250,
+      1057
+    ],
+    "sha256": "31e355af03d2b70f2631702139b3a9b4cb9bf01a68f93eab7cd5ee89abb561a2",
+    "preview": "preview/31e355af03d2b70f26317021.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 7,
+    "bbox": [
+      109,
+      177,
+      1359,
+      1234
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 128,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 25",
+    "path": "supply/植物素材/花色块2/00008.png",
+    "size": [
+      1056,
+      1290
+    ],
+    "sha256": "a46b7afab80a1308c096d99b548d3ae447915a60ddacc96488cabe2ae61de0bf",
+    "preview": "preview/a46b7afab80a1308c096d99b.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 8,
+    "bbox": [
+      64,
+      37,
+      1120,
+      1327
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 102,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 26",
+    "path": "supply/植物素材/花色块2/00009.png",
+    "size": [
+      1048,
+      1273
+    ],
+    "sha256": "0a622b1fc4a982060df96fd52e61f439e9b8c4a018167e2207658c7bf8f331fd",
+    "preview": "preview/0a622b1fc4a982060df96fd5.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 9,
+    "bbox": [
+      79,
+      95,
+      1127,
+      1368
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 102,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 27",
+    "path": "supply/植物素材/花色块2/00010.png",
+    "size": [
+      1062,
+      1197
+    ],
+    "sha256": "e5a2bd1e793e1575b6bdee93bc592e6ffbed56fe834c23a24ae0c4a9a28363d3",
+    "preview": "preview/e5a2bd1e793e1575b6bdee93.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 10,
+    "bbox": [
+      64,
+      184,
+      1126,
+      1381
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 102,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 28",
+    "path": "supply/植物素材/花色块2/00011.png",
+    "size": [
+      947,
+      1131
+    ],
+    "sha256": "5f157199519e54aa45b65d555009d166cf772ae448ab21caa0744b1bc3d9ba3a",
+    "preview": "preview/5f157199519e54aa45b65d55.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 11,
+    "bbox": [
+      144,
+      65,
+      1091,
+      1196
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 153,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 29",
+    "path": "supply/植物素材/花色块2/00012.png",
+    "size": [
+      910,
+      1103
+    ],
+    "sha256": "4b3269926821618dfbdb8068be4b8c9b0d0093c57417fe8aa144b1a6214a351a",
+    "preview": "preview/4b3269926821618dfbdb8068.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 12,
+    "bbox": [
+      188,
+      93,
+      1098,
+      1196
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 153,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 形状 17 副本",
+    "path": "supply/植物素材/花色块2/00013.png",
+    "size": [
+      1084,
+      1349
+    ],
+    "sha256": "f69e14bcbd35fa06b73703def2e1e021b753b7cce16b0a41fddd1ff62671b2af",
+    "preview": "preview/f69e14bcbd35fa06b73703de.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 13,
+    "bbox": [
+      73,
+      35,
+      1157,
+      1384
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "scrn",
+    "opacity": 255,
+    "render": "isolated_composite"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 1",
+    "path": "supply/植物素材/花色块2/00000.png",
+    "size": [
+      1438,
+      2029
+    ],
+    "sha256": "b9211083f913add8e4ab7fbf88c60f9336b9c4180954144039e27a495c1223f8",
+    "preview": "preview/b9211083f913add8e4ab7fbf.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 0,
+    "bbox": [
+      0,
+      0,
+      1438,
+      2029
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "植物素材",
+    "category": "花田色块",
+    "layer": "花色块2 · 图层 2",
+    "path": "supply/植物素材/花色块2/00002.png",
+    "size": [
+      1383,
+      1027
+    ],
+    "sha256": "ae651ee6fe0342146c29b754f90444d4d0859ce15e73773f2babd2185b8d9711",
+    "preview": "preview/ae651ee6fe0342146c29b754.webp",
+    "kind": "图层",
+    "original": "supply/植物素材/花色块2.psd",
+    "source_sha256": "c85c480449aca8c5212e794b3ac3b84a4923d16582cfdb21dce09055ced91b50",
+    "index": 2,
+    "bbox": [
+      55,
+      1002,
+      1438,
+      2029
+    ],
+    "visible": true,
+    "clip": true,
+    "mode": "lum ",
+    "opacity": 59,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海.jpg",
+    "path": "supply/竞赛花境色块贴图/1.森林花海.jpg",
+    "size": [
+      3611,
+      3453
+    ],
+    "sha256": "64bcdf34e479e80e722020df482c6e8a72b13d01bc779ce21621bdbe565512ff",
+    "preview": "preview/64bcdf34e479e80e722020df.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海.psd",
+    "path": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "size": [
+      3611,
+      3453
+    ],
+    "sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "preview": "preview/9984adbc32316c80aa0ffcb5.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 94",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00002.png",
+    "size": [
+      3611,
+      3453
+    ],
+    "sha256": "48ba5ddf2817258102ae41b4e2cc2473ec576ddc49e879a7a4b10b43dae8a69c",
+    "preview": "preview/48ba5ddf2817258102ae41b4.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 2,
+    "bbox": [
+      0,
+      0,
+      3611,
+      3453
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 128,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 90",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00003.png",
+    "size": [
+      3611,
+      3453
+    ],
+    "sha256": "2522cfa9b55b381ba1d67a8a23d8bbde8687c07a2829930174824bb098c69508",
+    "preview": "preview/2522cfa9b55b381ba1d67a8a.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 3,
+    "bbox": [
+      0,
+      0,
+      3611,
+      3453
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 115,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 19",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00006.png",
+    "size": [
+      1961,
+      1229
+    ],
+    "sha256": "f66cf77bc89e09afb78f5a0366a062fc6ed894cd337a119dba17ff7e2b629655",
+    "preview": "preview/f66cf77bc89e09afb78f5a03.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 6,
+    "bbox": [
+      0,
+      2224,
+      1961,
+      3453
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 82,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 20",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00007.png",
+    "size": [
+      3611,
+      3453
+    ],
+    "sha256": "488e49afc2866cf91263e800d5f6d16bccb06b327195ac720b47ef9fe3a0eefa",
+    "preview": "preview/488e49afc2866cf91263e800.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 7,
+    "bbox": [
+      0,
+      0,
+      3611,
+      3453
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 212,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 22",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00008.png",
+    "size": [
+      3524,
+      2020
+    ],
+    "sha256": "dc8473bf865731e8f061251ea21927a48f49ae86d117c25b64d2a2cb2c777593",
+    "preview": "preview/dc8473bf865731e8f061251e.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 8,
+    "bbox": [
+      0,
+      1208,
+      3524,
+      3228
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 89,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 89",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00009.png",
+    "size": [
+      3534,
+      2250
+    ],
+    "sha256": "c1b65f7bc68d286ea616c1c69a97b190fa22f3034a0670cfe95d0ca83cf076e7",
+    "preview": "preview/c1b65f7bc68d286ea616c1c6.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 9,
+    "bbox": [
+      0,
+      978,
+      3534,
+      3228
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 181,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 101",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00010.png",
+    "size": [
+      369,
+      570
+    ],
+    "sha256": "2d6c045013b619990caf54eb84962fcac5536081db114fadea518b05f5067395",
+    "preview": "preview/2d6c045013b619990caf54eb.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 10,
+    "bbox": [
+      0,
+      2307,
+      369,
+      2877
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 100",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00011.png",
+    "size": [
+      87,
+      84
+    ],
+    "sha256": "057b5fa5b678ced1554fcfbe3e169352cb0860e916bf202d94389875da798143",
+    "preview": "preview/057b5fa5b678ced1554fcfbe.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 11,
+    "bbox": [
+      2374,
+      2693,
+      2461,
+      2777
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 191,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 79",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00012.png",
+    "size": [
+      3533,
+      3207
+    ],
+    "sha256": "6e1e53d0cd3ee7e0e8932be8c81ec513c6ab49d77f1badf8e5bb8cfd0bf22652",
+    "preview": "preview/6e1e53d0cd3ee7e0e8932be8.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 12,
+    "bbox": [
+      0,
+      0,
+      3533,
+      3207
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 222,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 102",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00013.png",
+    "size": [
+      1831,
+      1323
+    ],
+    "sha256": "e5a1c470508de552f5165bee64b019931a5bffb7f8331433a88f3822988f9d80",
+    "preview": "preview/e5a1c470508de552f5165bee.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 13,
+    "bbox": [
+      1555,
+      1738,
+      3386,
+      3061
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 74",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00014.png",
+    "size": [
+      3031,
+      1507
+    ],
+    "sha256": "c39970814f5c58d90e690c3a9d379df2f0ce2664b4bea6036249702e5af378da",
+    "preview": "preview/c39970814f5c58d90e690c3a.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 14,
+    "bbox": [
+      44,
+      85,
+      3075,
+      1592
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 135,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 82",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00015.png",
+    "size": [
+      214,
+      262
+    ],
+    "sha256": "eb1c38e5308c28debcecfe7fa576e30a1de411bc5dc565ba85625cb727fbc64c",
+    "preview": "preview/eb1c38e5308c28debcecfe7f.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 15,
+    "bbox": [
+      2272,
+      2636,
+      2486,
+      2898
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 60",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00016.png",
+    "size": [
+      1908,
+      1900
+    ],
+    "sha256": "29eeeddb433ebedf6ef46cdb5165b63705fbbf5a8df9769835aba997ceb9e1be",
+    "preview": "preview/29eeeddb433ebedf6ef46cdb.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 16,
+    "bbox": [
+      1539,
+      1188,
+      3447,
+      3088
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "1.森林花海 · 图层 3",
+    "path": "supply/竞赛花境色块贴图/1.森林花海/00000.png",
+    "size": [
+      3611,
+      3453
+    ],
+    "sha256": "d46dc3abbaddfb8fd9a7e04ba2bc97545d9fbde31c3f4f5d42b9d0d4671c5bd1",
+    "preview": "preview/d46dc3abbaddfb8fd9a7e04b.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/1.森林花海.psd",
+    "source_sha256": "9984adbc32316c80aa0ffcb55a0eeec984404d4f4bc3c85937e646b3462c628a",
+    "index": 0,
+    "bbox": [
+      0,
+      0,
+      3611,
+      3453
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "补提原层或独立合成"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海.jpg",
+    "path": "supply/竞赛花境色块贴图/2.森林花海.jpg",
+    "size": [
+      2351,
+      2497
+    ],
+    "sha256": "7fd8b260e567a4747d932287fcbfc200ebba6d3c83b409717a4ed8567477df56",
+    "preview": "preview/7fd8b260e567a4747d932287.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海.psd",
+    "path": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "size": [
+      2351,
+      2497
+    ],
+    "sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "preview": "preview/0f88f0a93b328928c761d7b5.webp",
+    "kind": "psd"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海 · WH",
+    "path": "supply/竞赛花境色块贴图/2.森林花海/00000.png",
+    "size": [
+      2351,
+      2497
+    ],
+    "sha256": "fd97bd70f2bd76a6ac0c21809ecea7539999e34f8fbe6fadc9504af057654ceb",
+    "preview": "preview/fd97bd70f2bd76a6ac0c2180.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "source_sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "index": 0,
+    "bbox": [
+      0,
+      0,
+      2351,
+      2497
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海 · LH 副本",
+    "path": "supply/竞赛花境色块贴图/2.森林花海/00001.png",
+    "size": [
+      2351,
+      2497
+    ],
+    "sha256": "47f75b6bf239b1255453a63c26f38a60606803d84c61efe9650b524b9d1892b4",
+    "preview": "preview/47f75b6bf239b1255453a63c.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "source_sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "index": 1,
+    "bbox": [
+      0,
+      0,
+      2351,
+      2497
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海 · 花卉c97952+af0000",
+    "path": "supply/竞赛花境色块贴图/2.森林花海/00002.png",
+    "size": [
+      1931,
+      2473
+    ],
+    "sha256": "839e4e61a9cc1a3cb158a516955b9e9653b5d4b3efe491a54814fb7c177d9e3c",
+    "preview": "preview/839e4e61a9cc1a3cb158a516.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "source_sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "index": 2,
+    "bbox": [
+      420,
+      24,
+      2351,
+      2497
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 179,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海 · 花卉3",
+    "path": "supply/竞赛花境色块贴图/2.森林花海/00003.png",
+    "size": [
+      1856,
+      2173
+    ],
+    "sha256": "fb897039faf7a9a84598977171bdc9390e521a4595b0b3b1457bff7f8052abdf",
+    "preview": "preview/fb897039faf7a9a845989771.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "source_sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "index": 3,
+    "bbox": [
+      91,
+      277,
+      1947,
+      2450
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 179,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海 · 花卉2",
+    "path": "supply/竞赛花境色块贴图/2.森林花海/00004.png",
+    "size": [
+      1900,
+      2157
+    ],
+    "sha256": "cf8976490291a8ce74fcabdbd2ae7d453bcabc7c14e9de3123bff27e63248ef2",
+    "preview": "preview/cf8976490291a8ce74fcabdb.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "source_sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "index": 4,
+    "bbox": [
+      50,
+      280,
+      1950,
+      2437
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 179,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海 · ST",
+    "path": "supply/竞赛花境色块贴图/2.森林花海/00005.png",
+    "size": [
+      47,
+      45
+    ],
+    "sha256": "23b1260e1b250cd615e9db586828fafb584627f55358d1738f0b5c77aac5ea21",
+    "preview": "preview/23b1260e1b250cd615e9db58.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "source_sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "index": 5,
+    "bbox": [
+      1021,
+      655,
+      1068,
+      700
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海 · PZ1",
+    "path": "supply/竞赛花境色块贴图/2.森林花海/00006.png",
+    "size": [
+      1079,
+      2094
+    ],
+    "sha256": "060e5c8006562e91e6bbbbf5b919b0e906d03bf8f8ae05689336388d08bd0c7f",
+    "preview": "preview/060e5c8006562e91e6bbbbf5.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "source_sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "index": 6,
+    "bbox": [
+      608,
+      54,
+      1687,
+      2148
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "森林花海",
+    "layer": "2.森林花海 · PZ2",
+    "path": "supply/竞赛花境色块贴图/2.森林花海/00007.png",
+    "size": [
+      1062,
+      2431
+    ],
+    "sha256": "3c9506a12a325a24835fe411802af02651cdb5b5b8d46a1cb236b1d5dc669214",
+    "preview": "preview/3c9506a12a325a24835fe411.webp",
+    "kind": "图层",
+    "original": "supply/竞赛花境色块贴图/2.森林花海.psd",
+    "source_sha256": "0f88f0a93b328928c761d7b5abe6b3a18c30c5ed66bc2cbf3b027aa5bca3d73d",
+    "index": 7,
+    "bbox": [
+      629,
+      47,
+      1691,
+      2478
+    ],
+    "visible": true,
+    "clip": false,
+    "mode": "norm",
+    "opacity": 255,
+    "render": "stored_pixels"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 1.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 1.jpg",
+    "size": [
+      419,
+      600
+    ],
+    "sha256": "4053278da49a35bba19c560d001d12fa80fcaf28eeef9e82ac77d211a558b576",
+    "preview": "preview/4053278da49a35bba19c560d.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 10.png",
+    "path": "supply/竞赛花境色块贴图/orb 10.png",
+    "size": [
+      523,
+      745
+    ],
+    "sha256": "0ee901806624d1fa10a047f878116ee4c3c64b8316521d179bcc412586257a6a",
+    "preview": "preview/0ee901806624d1fa10a047f8.webp",
+    "kind": "png"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 11.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 11.jpg",
+    "size": [
+      750,
+      1334
+    ],
+    "sha256": "7556d4bfccdcba06ddf6b0612ca7ce5395b84046cd55e5e1a97f6022bf228e4f",
+    "preview": "preview/7556d4bfccdcba06ddf6b061.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 12.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 12.jpg",
+    "size": [
+      540,
+      960
+    ],
+    "sha256": "cba93865969e1ee9f9923ab8306824447dacdd1beb714e48b7a29d0a2db0dfd8",
+    "preview": "preview/cba93865969e1ee9f9923ab8.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 13.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 13.jpg",
+    "size": [
+      576,
+      963
+    ],
+    "sha256": "004a520c3e18af1b42af1252501b21041cb8ecbabbd83727f4dca2c32b727ea2",
+    "preview": "preview/004a520c3e18af1b42af1252.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 14.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 14.jpg",
+    "size": [
+      665,
+      1199
+    ],
+    "sha256": "9fcff755e97439a2bd219b04f358b72a275a282668744a7df0f328492487a65c",
+    "preview": "preview/9fcff755e97439a2bd219b04.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 15.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 15.jpg",
+    "size": [
+      675,
+      1200
+    ],
+    "sha256": "d2933b3aadc80b36c7f63cc58cb537ede46a7445cd20a3c48c58fadb92a43b9c",
+    "preview": "preview/d2933b3aadc80b36c7f63cc5.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 16.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 16.jpg",
+    "size": [
+      406,
+      768
+    ],
+    "sha256": "08b9ef32beb607ce1d4ac0f864431d4cb789bb2a16bfa0c571771ac4b571dc54",
+    "preview": "preview/08b9ef32beb607ce1d4ac0f8.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 17.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 17.jpg",
+    "size": [
+      466,
+      880
+    ],
+    "sha256": "3b8655849923f43f8b1b6149959b21df2a019cc5183806db22499799039f8671",
+    "preview": "preview/3b8655849923f43f8b1b6149.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 18.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 18.jpg",
+    "size": [
+      1234,
+      1653
+    ],
+    "sha256": "c9106efc5923255543a5f61ee86eaa0477424eab1a71e2097757c768beee7364",
+    "preview": "preview/c9106efc5923255543a5f61e.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 19.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 19.jpg",
+    "size": [
+      750,
+      737
+    ],
+    "sha256": "374277194b2941836a95f4e43b27f608839b6c62568609643871240dc1825f93",
+    "preview": "preview/374277194b2941836a95f4e4.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 2.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 2.jpg",
+    "size": [
+      1373,
+      2048
+    ],
+    "sha256": "d7519edffa32e351820e86ac7f82c74e4df2c7ddba8918d6417608426c82160b",
+    "preview": "preview/d7519edffa32e351820e86ac.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 20.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 20.jpg",
+    "size": [
+      1181,
+      1748
+    ],
+    "sha256": "e2cfc31c6c09b6f35773013d1f9dae5d4bb856de2763144650fbe398e5378873",
+    "preview": "preview/e2cfc31c6c09b6f35773013d.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 21.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 21.jpg",
+    "size": [
+      675,
+      1097
+    ],
+    "sha256": "35dc222857caad71023291b8f25b63e4663feb7a47115d56bcbfdbccd8be761c",
+    "preview": "preview/35dc222857caad71023291b8.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 22.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 22.jpg",
+    "size": [
+      736,
+      1309
+    ],
+    "sha256": "10a97846d270f36dbd4d22b222acaa3ac5b1432f3dc349286e65e6f71ac6a37e",
+    "preview": "preview/10a97846d270f36dbd4d22b2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 23.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 23.jpg",
+    "size": [
+      675,
+      1062
+    ],
+    "sha256": "cb26dcfdb4147884f33501869e352e2f670450cc175bbdf804c8de2ad24926cc",
+    "preview": "preview/cb26dcfdb4147884f3350186.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 24.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 24.jpg",
+    "size": [
+      1236,
+      1656
+    ],
+    "sha256": "8fa70d394b3833ac277e182f3c365d94561ef40ada742bef992d600694a063b3",
+    "preview": "preview/8fa70d394b3833ac277e182f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 25.jpeg",
+    "path": "supply/竞赛花境色块贴图/orb 25.jpeg",
+    "size": [
+      600,
+      600
+    ],
+    "sha256": "e7be86674008332af1f474fb7fccc4a940ff19d399bb4dd9bd4d0f917a9a2852",
+    "preview": "preview/e7be86674008332af1f474fb.webp",
+    "kind": "jpeg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 26.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 26.jpg",
+    "size": [
+      846,
+      900
+    ],
+    "sha256": "2eecff7c58f6aa2dd49039755a4713e3f56905658fac82a74d0b9421a1602657",
+    "preview": "preview/2eecff7c58f6aa2dd4903975.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 27.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 27.jpg",
+    "size": [
+      580,
+      850
+    ],
+    "sha256": "4646eb7345ee0af7fcc8b358f1c2b3eb3a32cfdf49046b089cf8d7cb51923a75",
+    "preview": "preview/4646eb7345ee0af7fcc8b358.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 28.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 28.jpg",
+    "size": [
+      680,
+      1103
+    ],
+    "sha256": "c0a6167bf6f4fcb16875ea372328012d9c9a0dbc8358e3bd73ba16ab11eac59e",
+    "preview": "preview/c0a6167bf6f4fcb16875ea37.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 29.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 29.jpg",
+    "size": [
+      688,
+      1024
+    ],
+    "sha256": "6b3b564f531021d3b65f77c721a86a2c741c376e6dcec503a7eda0215fcdc3b8",
+    "preview": "preview/6b3b564f531021d3b65f77c7.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 3.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 3.jpg",
+    "size": [
+      638,
+      1136
+    ],
+    "sha256": "253c5cb67ba24372def6cb2df7e1917256bb447680932a252786306949c78da5",
+    "preview": "preview/253c5cb67ba24372def6cb2d.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 30.png",
+    "path": "supply/竞赛花境色块贴图/orb 30.png",
+    "size": [
+      531,
+      805
+    ],
+    "sha256": "a00d5638503f39759f01f195841eac94802fe01b11e31da85bc117bf38864f77",
+    "preview": "preview/a00d5638503f39759f01f195.webp",
+    "kind": "png"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 31.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 31.jpg",
+    "size": [
+      349,
+      504
+    ],
+    "sha256": "4c9d5e4ed89d53e05f5183219cec59d09b0270036a92a6267014c7de3f870570",
+    "preview": "preview/4c9d5e4ed89d53e05f518321.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 4.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 4.jpg",
+    "size": [
+      419,
+      600
+    ],
+    "sha256": "4053278da49a35bba19c560d001d12fa80fcaf28eeef9e82ac77d211a558b576",
+    "preview": "preview/4053278da49a35bba19c560d.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 5.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 5.jpg",
+    "size": [
+      570,
+      881
+    ],
+    "sha256": "a646108a9ec36d7345ff9a63558f60106e09fa37dd52d3dcd8cf367183a000fa",
+    "preview": "preview/a646108a9ec36d7345ff9a63.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 6.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 6.jpg",
+    "size": [
+      540,
+      777
+    ],
+    "sha256": "a1ad68cab1a519df52dd428667e72f6cd5128f6f917751ec593dfb35710a7e64",
+    "preview": "preview/a1ad68cab1a519df52dd4286.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 7.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 7.jpg",
+    "size": [
+      720,
+      1280
+    ],
+    "sha256": "7ca266e9d3e19d53778a7d08e10473fc1d3cc0bea0b2458afc0de67dc6492156",
+    "preview": "preview/7ca266e9d3e19d53778a7d08.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 8.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 8.jpg",
+    "size": [
+      750,
+      1334
+    ],
+    "sha256": "97678607b108ada6babc891286f10f8e2f354a3295c649804677d7eee322fd85",
+    "preview": "preview/97678607b108ada6babc8912.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "orb 9.jpg",
+    "path": "supply/竞赛花境色块贴图/orb 9.jpg",
+    "size": [
+      864,
+      1296
+    ],
+    "sha256": "c4053c16f224639d8491fcbecd454da36b68be3984a345bb9296937f71ba412d",
+    "preview": "preview/c4053c16f224639d8491fcbe.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "纹理 (13).jpg",
+    "path": "supply/竞赛花境色块贴图/纹理 (13).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "97ca5059b1d2c7c254c65a9fa0e1182e0dbcd231e4bd02d96d20a022b317ddd7",
+    "preview": "preview/97ca5059b1d2c7c254c65a9f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "纹理 (23).jpg",
+    "path": "supply/竞赛花境色块贴图/纹理 (23).jpg",
+    "size": [
+      2367,
+      3180
+    ],
+    "sha256": "1b631b53274ba0f83e0116969061ccc4f7d2cd69bdf8c59f92a71052896d4f56",
+    "preview": "preview/1b631b53274ba0f83e011696.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "纹理 (24).jpg",
+    "path": "supply/竞赛花境色块贴图/纹理 (24).jpg",
+    "size": [
+      648,
+      1024
+    ],
+    "sha256": "9c92017bddfc414aa04dbcd365dd0b9a2c73abee30a5df12b13719ece6daf8bf",
+    "preview": "preview/9c92017bddfc414aa04dbcd3.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "纹理 (25).jpg",
+    "path": "supply/竞赛花境色块贴图/纹理 (25).jpg",
+    "size": [
+      2048,
+      1536
+    ],
+    "sha256": "57e6f0494c6ff84fe79a96420d768dfa18b8f6b4fa63f40c9093170ea9a978ae",
+    "preview": "preview/57e6f0494c6ff84fe79a9642.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "纹理 (26).jpg",
+    "path": "supply/竞赛花境色块贴图/纹理 (26).jpg",
+    "size": [
+      1481,
+      2115
+    ],
+    "sha256": "8350abcd7175eace68684b65110d8352132c16e1c400f633f0c9260726c0c983",
+    "preview": "preview/8350abcd7175eace68684b65.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "纹理 (27).jpg",
+    "path": "supply/竞赛花境色块贴图/纹理 (27).jpg",
+    "size": [
+      1481,
+      2115
+    ],
+    "sha256": "18be06f66df5099ff02e35f21cdc59d7011b4dfedf7df4f882d638e663297cb4",
+    "preview": "preview/18be06f66df5099ff02e35f2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "纹理 (3).jpg",
+    "path": "supply/竞赛花境色块贴图/纹理 (3).jpg",
+    "size": [
+      800,
+      800
+    ],
+    "sha256": "9272d325bdf31916d3e8ff0be895b76ba86db34ab5bae5e69f983ad649fe3553",
+    "preview": "preview/9272d325bdf31916d3e8ff0b.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛花境色块贴图",
+    "category": "花境色块",
+    "layer": "花海鸟瞰1.jpg",
+    "path": "supply/竞赛花境色块贴图/花海鸟瞰1.jpg",
+    "size": [
+      3087,
+      1716
+    ],
+    "sha256": "20b9ae58a86cad21c889902f1742c065a2740770f410572b02c9ecd69ee7153d",
+    "preview": "preview/20b9ae58a86cad21c889902f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "19_hedge in bloom texture-seamless.jpg",
+    "path": "supply/花卉无缝贴图/19_hedge in bloom texture-seamless.jpg",
+    "size": [
+      1300,
+      1083
+    ],
+    "sha256": "c5bf1bf64f710783013893c34b678b0ae7ad403b6fd7eadcd51b8e74726a640c",
+    "preview": "preview/c5bf1bf64f710783013893c3.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (10).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (10).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "1e838496e4520d0f7edce55b9e743b2bae47eaafe6ad8e8ffbc8a8ab68061514",
+    "preview": "preview/1e838496e4520d0f7edce55b.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (11).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (11).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "bc47293d50f7ee0259af0d2ef1f7af43480b554b9dc811d9b4cc396ac86051a3",
+    "preview": "preview/bc47293d50f7ee0259af0d2e.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (12).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (12).jpg",
+    "size": [
+      1250,
+      1250
+    ],
+    "sha256": "b3a9c03eb210daf76bd6c9c22792733a9866b5ed069edc63d171c7820ae0edc4",
+    "preview": "preview/b3a9c03eb210daf76bd6c9c2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (2).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (2).jpg",
+    "size": [
+      1250,
+      1000
+    ],
+    "sha256": "8a88a8d1f57c146dfe0d5202b324fb1bfd61efec56b6c5e01d4246eae9d91b27",
+    "preview": "preview/8a88a8d1f57c146dfe0d5202.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (3).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (3).jpg",
+    "size": [
+      1250,
+      750
+    ],
+    "sha256": "2f38c8d809d3e991b712df6ebc72925a771058bb121d356072feba62ee7f7aae",
+    "preview": "preview/2f38c8d809d3e991b712df6e.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (4).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (4).jpg",
+    "size": [
+      1250,
+      708
+    ],
+    "sha256": "7a5944cdd3dc3e281ff52e94bf385e58e8070dfe1798bc378d709cfd741f4633",
+    "preview": "preview/7a5944cdd3dc3e281ff52e94.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (5).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (5).jpg",
+    "size": [
+      1250,
+      708
+    ],
+    "sha256": "282af535cee5ce97fee02ef329d0658aaeb1f84090d85fa6a6c7b6b460e35ccd",
+    "preview": "preview/282af535cee5ce97fee02ef3.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (6).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (6).jpg",
+    "size": [
+      1250,
+      704
+    ],
+    "sha256": "1d73e5f1b0a87f6f0b25dd294110e9f9f0c4fca7729a31b802830dcd6753d6f9",
+    "preview": "preview/1d73e5f1b0a87f6f0b25dd29.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (7).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (7).jpg",
+    "size": [
+      1250,
+      704
+    ],
+    "sha256": "15fcd1a1d20398f55233b2a92781a93522ee37f72993211c18fa33b75af77d77",
+    "preview": "preview/15fcd1a1d20398f55233b2a9.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (8).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (8).jpg",
+    "size": [
+      1250,
+      708
+    ],
+    "sha256": "86c8dabc4d6c730c9e6723951e09cf8610f9e9d9ec12e9c79cf3e8bedaf889ac",
+    "preview": "preview/86c8dabc4d6c730c9e672395.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "绿篱花卉 (9).jpg",
+    "path": "supply/花卉无缝贴图/绿篱花卉 (9).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "e66c8cba9680eebdd0b8cde2bd454678813c1b9cb2ed5a4c68004c929ed1c143",
+    "preview": "preview/e66c8cba9680eebdd0b8cde2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (1).jpg",
+    "path": "supply/花卉无缝贴图/花花 (1).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "aef0d4d9e26cac61ca84c5b25946a5ce0e2439df890358402838ea834954b58c",
+    "preview": "preview/aef0d4d9e26cac61ca84c5b2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (10).jpg",
+    "path": "supply/花卉无缝贴图/花花 (10).jpg",
+    "size": [
+      1250,
+      1000
+    ],
+    "sha256": "5d03be2e4cd31b8bf23d7311f821b639e90d1e6497e1b99a6651ffe1c95b5288",
+    "preview": "preview/5d03be2e4cd31b8bf23d7311.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (11).jpg",
+    "path": "supply/花卉无缝贴图/花花 (11).jpg",
+    "size": [
+      1250,
+      1000
+    ],
+    "sha256": "e15555d0e20695f10088ce98416a139220dc0b2af645900cc57b28c43099fc52",
+    "preview": "preview/e15555d0e20695f10088ce98.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (12).jpg",
+    "path": "supply/花卉无缝贴图/花花 (12).jpg",
+    "size": [
+      1250,
+      1000
+    ],
+    "sha256": "63086d948137da72f839f9183e47bd1cd5e434ea0fcb94e0cedad1c0d91bf4c3",
+    "preview": "preview/63086d948137da72f839f918.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (13).jpg",
+    "path": "supply/花卉无缝贴图/花花 (13).jpg",
+    "size": [
+      1000,
+      1000
+    ],
+    "sha256": "adc5c6e04fa516033c8d4d859c7a3ad6296e7379f15acec92d5fea18c730b2a5",
+    "preview": "preview/adc5c6e04fa516033c8d4d85.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (14).jpg",
+    "path": "supply/花卉无缝贴图/花花 (14).jpg",
+    "size": [
+      1350,
+      900
+    ],
+    "sha256": "7edd53be1622d0351e6f307f82856de872cca92f80bcf7fa5379fc8aa04b86e5",
+    "preview": "preview/7edd53be1622d0351e6f307f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (15).jpg",
+    "path": "supply/花卉无缝贴图/花花 (15).jpg",
+    "size": [
+      1350,
+      900
+    ],
+    "sha256": "d6ac09246f7d7bebbf700359bba452a73397ccce7e8c07784dc48edccf12f94d",
+    "preview": "preview/d6ac09246f7d7bebbf700359.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (16).jpg",
+    "path": "supply/花卉无缝贴图/花花 (16).jpg",
+    "size": [
+      1000,
+      1000
+    ],
+    "sha256": "5885f25dba91d68128fb3ef66571153b29d1df54a00b6d3bfe37b7dddc9be03c",
+    "preview": "preview/5885f25dba91d68128fb3ef6.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (17).jpg",
+    "path": "supply/花卉无缝贴图/花花 (17).jpg",
+    "size": [
+      1250,
+      1000
+    ],
+    "sha256": "eeae5f4c3cab4aded87ce3025fff44c0611f944295043fc088f902a54367723b",
+    "preview": "preview/eeae5f4c3cab4aded87ce302.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (18).jpg",
+    "path": "supply/花卉无缝贴图/花花 (18).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "60221914a64437a51c375fd4d0c8744dde620fc458118531d08090c1f07873c9",
+    "preview": "preview/60221914a64437a51c375fd4.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (19).jpg",
+    "path": "supply/花卉无缝贴图/花花 (19).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "ec33cfdee5c0c04bf210fc32c08da5579949df2bdea4f239672c830af2b18850",
+    "preview": "preview/ec33cfdee5c0c04bf210fc32.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (2).jpg",
+    "path": "supply/花卉无缝贴图/花花 (2).jpg",
+    "size": [
+      1250,
+      1000
+    ],
+    "sha256": "8d5db4fcc77289103e60cb214374848d9d68711bd583bd262764dcfabff5fd89",
+    "preview": "preview/8d5db4fcc77289103e60cb21.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (20).jpg",
+    "path": "supply/花卉无缝贴图/花花 (20).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "c04760324e0268c6ea473e4f2c3652e88524d8cd469cd204d304569bf8aa67ef",
+    "preview": "preview/c04760324e0268c6ea473e4f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (21).jpg",
+    "path": "supply/花卉无缝贴图/花花 (21).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "1e46e5535318339e273882c0e21e0ffa0119ca3eed4d45b0fa8f22d34158838b",
+    "preview": "preview/1e46e5535318339e273882c0.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (22).jpg",
+    "path": "supply/花卉无缝贴图/花花 (22).jpg",
+    "size": [
+      1024,
+      682
+    ],
+    "sha256": "b57546c934de5ddb8769bd5aa2dabd0bde6e1cac66efe7742051d34af93fc432",
+    "preview": "preview/b57546c934de5ddb8769bd5a.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (23).jpg",
+    "path": "supply/花卉无缝贴图/花花 (23).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "8cb36546ff6e07dc33fa0445d2bf8c54302788e252db13ca385f70c2e8295773",
+    "preview": "preview/8cb36546ff6e07dc33fa0445.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (24).jpg",
+    "path": "supply/花卉无缝贴图/花花 (24).jpg",
+    "size": [
+      1024,
+      1024
+    ],
+    "sha256": "2215cb8e92739e336d002fe47c09ad412186a22d4a171be31762ba13b92f4bfb",
+    "preview": "preview/2215cb8e92739e336d002fe4.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (3).jpg",
+    "path": "supply/花卉无缝贴图/花花 (3).jpg",
+    "size": [
+      1250,
+      1000
+    ],
+    "sha256": "f38b002944316adf68778b2e0a1a27d1ce4f9f9489d9123b66476eea8b914a9a",
+    "preview": "preview/f38b002944316adf68778b2e.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (4).jpg",
+    "path": "supply/花卉无缝贴图/花花 (4).jpg",
+    "size": [
+      1000,
+      1000
+    ],
+    "sha256": "038b8589ffd281b34f29eb433455e4c0f3c89a57074b845abde89928ee087d9a",
+    "preview": "preview/038b8589ffd281b34f29eb43.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (5).jpg",
+    "path": "supply/花卉无缝贴图/花花 (5).jpg",
+    "size": [
+      1000,
+      1000
+    ],
+    "sha256": "ca9715493844be7eb01be077896abb8a3f4adfd9221618b3e2e219451227506f",
+    "preview": "preview/ca9715493844be7eb01be077.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (6).jpg",
+    "path": "supply/花卉无缝贴图/花花 (6).jpg",
+    "size": [
+      1000,
+      1000
+    ],
+    "sha256": "12d0be87b23aa517240e0ec1821cd7514eb5df7da9d2cd1eec3a76416cedc2c9",
+    "preview": "preview/12d0be87b23aa517240e0ec1.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (7).jpg",
+    "path": "supply/花卉无缝贴图/花花 (7).jpg",
+    "size": [
+      1350,
+      964
+    ],
+    "sha256": "f9bf208c5efadeb6fd4243f14525af8f0c02a3fbd3c948c940f0b1358f22817f",
+    "preview": "preview/f9bf208c5efadeb6fd4243f1.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (8).jpg",
+    "path": "supply/花卉无缝贴图/花花 (8).jpg",
+    "size": [
+      1350,
+      1125
+    ],
+    "sha256": "6ebb06671bf0d9a06ee4a444d7d1275b310f5d0b380308577f9869291bcc17fd",
+    "preview": "preview/6ebb06671bf0d9a06ee4a444.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "花卉无缝贴图",
+    "category": "绿篱花卉",
+    "layer": "花花 (9).jpg",
+    "path": "supply/花卉无缝贴图/花花 (9).jpg",
+    "size": [
+      1250,
+      1000
+    ],
+    "sha256": "5a1c2600e1161a3d2303b5b5314e3b158acce256bd53af38318a0d3d75250dea",
+    "preview": "preview/5a1c2600e1161a3d2303b5b5.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (1).jpeg",
+    "path": "supply/竞赛草地/竞赛 (1).jpeg",
+    "size": [
+      600,
+      600
+    ],
+    "sha256": "984171071c36b628d65f00985bb794a5c7efabfa8856dfed19b0f5b87c9913ff",
+    "preview": "preview/984171071c36b628d65f0098.webp",
+    "kind": "jpeg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (1).jpg",
+    "path": "supply/竞赛草地/竞赛 (1).jpg",
+    "size": [
+      710,
+      444
+    ],
+    "sha256": "cbdfd6bc850a25dd58cc634b95bccc9d641429964a3a7e1d2369fad231af6eea",
+    "preview": "preview/cbdfd6bc850a25dd58cc634b.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (1).png",
+    "path": "supply/竞赛草地/竞赛 (1).png",
+    "size": [
+      981,
+      934
+    ],
+    "sha256": "82f82c79543d0be511d5294f8e1bc748833970033eea7e7bedeac6b760cfada2",
+    "preview": "preview/82f82c79543d0be511d5294f.webp",
+    "kind": "png"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (10).jpg",
+    "path": "supply/竞赛草地/竞赛 (10).jpg",
+    "size": [
+      1200,
+      1200
+    ],
+    "sha256": "d03fb5449481f5d9801791af2e081639d7e34ad07a960f43aa6f3e9be5cfd517",
+    "preview": "preview/d03fb5449481f5d9801791af.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (11).jpg",
+    "path": "supply/竞赛草地/竞赛 (11).jpg",
+    "size": [
+      1200,
+      1200
+    ],
+    "sha256": "22ad2f19881108a7525cd848d59a5976d6ac0a03fc8ced1f888c1147cb102749",
+    "preview": "preview/22ad2f19881108a7525cd848.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (12).jpg",
+    "path": "supply/竞赛草地/竞赛 (12).jpg",
+    "size": [
+      996,
+      968
+    ],
+    "sha256": "56667c894fd770aaf23511ec353458a22105262067b3f9ae6f22c8869fc49957",
+    "preview": "preview/56667c894fd770aaf23511ec.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (13).jpg",
+    "path": "supply/竞赛草地/竞赛 (13).jpg",
+    "size": [
+      1200,
+      1200
+    ],
+    "sha256": "d43ace75b2b7cab029b1441ff4855302882054b06d353b8e938395bb8b20e14c",
+    "preview": "preview/d43ace75b2b7cab029b1441f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (14).jpg",
+    "path": "supply/竞赛草地/竞赛 (14).jpg",
+    "size": [
+      1228,
+      1219
+    ],
+    "sha256": "19dc1765b0e203b7574afda9985156ca4d0d7d80e94c797216b985770609ae0c",
+    "preview": "preview/19dc1765b0e203b7574afda9.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (15).jpg",
+    "path": "supply/竞赛草地/竞赛 (15).jpg",
+    "size": [
+      494,
+      471
+    ],
+    "sha256": "613572c18f3ac91deef01d09e3acda58dc08e17588ce0f70a4bd909565a26f6a",
+    "preview": "preview/613572c18f3ac91deef01d09.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (16).jpg",
+    "path": "supply/竞赛草地/竞赛 (16).jpg",
+    "size": [
+      728,
+      728
+    ],
+    "sha256": "2edfb61a6a0ca50918b19fa5c890a36134d6815be0854b04b12f145eb3350698",
+    "preview": "preview/2edfb61a6a0ca50918b19fa5.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (17).jpg",
+    "path": "supply/竞赛草地/竞赛 (17).jpg",
+    "size": [
+      2000,
+      2000
+    ],
+    "sha256": "709031554ae8ee07b28e43a253495be457688e040c72155d34f2d16760819693",
+    "preview": "preview/709031554ae8ee07b28e43a2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (18).jpg",
+    "path": "supply/竞赛草地/竞赛 (18).jpg",
+    "size": [
+      986,
+      986
+    ],
+    "sha256": "dee8f55e5f9942408bb86df5896e651d1cf4339975c65767ecf67475bab6044a",
+    "preview": "preview/dee8f55e5f9942408bb86df5.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (19).jpg",
+    "path": "supply/竞赛草地/竞赛 (19).jpg",
+    "size": [
+      800,
+      1200
+    ],
+    "sha256": "0d109603f0a83a35e0083a23a658fc5096cc58a045dac66bdaf07bd4269dd977",
+    "preview": "preview/0d109603f0a83a35e0083a23.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (2).jpeg",
+    "path": "supply/竞赛草地/竞赛 (2).jpeg",
+    "size": [
+      600,
+      600
+    ],
+    "sha256": "498b5df609118532a0109d270a743421dfe44a0ce98764e9f78cfc85d3884632",
+    "preview": "preview/498b5df609118532a0109d27.webp",
+    "kind": "jpeg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (2).jpg",
+    "path": "supply/竞赛草地/竞赛 (2).jpg",
+    "size": [
+      445,
+      445
+    ],
+    "sha256": "691a7735c99a6fa66833bb2c7949c9e7da93c5c551d3d282c5c00477f2bc977f",
+    "preview": "preview/691a7735c99a6fa66833bb2c.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (20).jpg",
+    "path": "supply/竞赛草地/竞赛 (20).jpg",
+    "size": [
+      957,
+      1417
+    ],
+    "sha256": "8bf7ae50299ffd0c8dcf562315be36d925f2c4df0d176d7882e2f6234309ac9e",
+    "preview": "preview/8bf7ae50299ffd0c8dcf5623.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (21).jpg",
+    "path": "supply/竞赛草地/竞赛 (21).jpg",
+    "size": [
+      1100,
+      1740
+    ],
+    "sha256": "36e57678042f1059971f5d05f0bfd8d830fb39f435eb25cdadcff4d7d8c4929b",
+    "preview": "preview/36e57678042f1059971f5d05.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (22).jpg",
+    "path": "supply/竞赛草地/竞赛 (22).jpg",
+    "size": [
+      463,
+      741
+    ],
+    "sha256": "a1e451c1bff64706a854f4f20a897eb1d778451626e20c36bea4d818e103ffd1",
+    "preview": "preview/a1e451c1bff64706a854f4f2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (23).jpg",
+    "path": "supply/竞赛草地/竞赛 (23).jpg",
+    "size": [
+      555,
+      780
+    ],
+    "sha256": "a70f4f47a513d98d96f01d0cade393bbf82bec966a6520f5767a629f97b1aa7b",
+    "preview": "preview/a70f4f47a513d98d96f01d0c.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (24).jpg",
+    "path": "supply/竞赛草地/竞赛 (24).jpg",
+    "size": [
+      924,
+      1400
+    ],
+    "sha256": "6a45921977882572482313be1ce64fe019818950c1d9a026289d89029cc89af4",
+    "preview": "preview/6a45921977882572482313be.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (25).jpg",
+    "path": "supply/竞赛草地/竞赛 (25).jpg",
+    "size": [
+      1600,
+      2400
+    ],
+    "sha256": "fe89d962d4ef8e23b358418925658067ed4364692055cb85cd4bde8171801227",
+    "preview": "preview/fe89d962d4ef8e23b3584189.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (26).jpg",
+    "path": "supply/竞赛草地/竞赛 (26).jpg",
+    "size": [
+      1100,
+      1740
+    ],
+    "sha256": "36e57678042f1059971f5d05f0bfd8d830fb39f435eb25cdadcff4d7d8c4929b",
+    "preview": "preview/36e57678042f1059971f5d05.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (27).jpg",
+    "path": "supply/竞赛草地/竞赛 (27).jpg",
+    "size": [
+      567,
+      850
+    ],
+    "sha256": "80672005125678809e412f1fa56a7fb55ccea9a5999d504aee60e300f8d0733e",
+    "preview": "preview/80672005125678809e412f1f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (28).jpg",
+    "path": "supply/竞赛草地/竞赛 (28).jpg",
+    "size": [
+      800,
+      1200
+    ],
+    "sha256": "0d109603f0a83a35e0083a23a658fc5096cc58a045dac66bdaf07bd4269dd977",
+    "preview": "preview/0d109603f0a83a35e0083a23.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (29).jpg",
+    "path": "supply/竞赛草地/竞赛 (29).jpg",
+    "size": [
+      564,
+      1002
+    ],
+    "sha256": "df0a7163f28e2dbfbc2a25b07797f761cd6543f6929d40ad89ef91013342f45d",
+    "preview": "preview/df0a7163f28e2dbfbc2a25b0.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (3).jpeg",
+    "path": "supply/竞赛草地/竞赛 (3).jpeg",
+    "size": [
+      600,
+      600
+    ],
+    "sha256": "8dd69a005fa89dae472bc8dcaed3e8c17110029bda1c75d8b5b9f9370c9a9be4",
+    "preview": "preview/8dd69a005fa89dae472bc8dc.webp",
+    "kind": "jpeg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (3).jpg",
+    "path": "supply/竞赛草地/竞赛 (3).jpg",
+    "size": [
+      722,
+      712
+    ],
+    "sha256": "d0817550e5edc1596d0c4f92bde15a9166c9ea4708454e2d3d623b6456fa6ab9",
+    "preview": "preview/d0817550e5edc1596d0c4f92.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (30).jpg",
+    "path": "supply/竞赛草地/竞赛 (30).jpg",
+    "size": [
+      800,
+      1066
+    ],
+    "sha256": "9b6fb42f4d99091cd50f51b024eb1a431780a6eeeb8be4e4fc337c26593b4045",
+    "preview": "preview/9b6fb42f4d99091cd50f51b0.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (31).jpg",
+    "path": "supply/竞赛草地/竞赛 (31).jpg",
+    "size": [
+      960,
+      960
+    ],
+    "sha256": "c3c3bc77b127376e6bf82f06425b1dcab6458be19d1ad50eda9c56c36219fa5b",
+    "preview": "preview/c3c3bc77b127376e6bf82f06.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (32).jpg",
+    "path": "supply/竞赛草地/竞赛 (32).jpg",
+    "size": [
+      960,
+      960
+    ],
+    "sha256": "741dda3c4d9b6b8c4182cc47f66489cb8beed893183a36acf144765627e409c5",
+    "preview": "preview/741dda3c4d9b6b8c4182cc47.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (33).jpg",
+    "path": "supply/竞赛草地/竞赛 (33).jpg",
+    "size": [
+      700,
+      700
+    ],
+    "sha256": "652d53e988fbd0fa93089931aa949905a034b7753facccbdb5d3b35c18e073d9",
+    "preview": "preview/652d53e988fbd0fa93089931.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (34).jpg",
+    "path": "supply/竞赛草地/竞赛 (34).jpg",
+    "size": [
+      1140,
+      1140
+    ],
+    "sha256": "ee532a335462ddb822fcb95bffac0e79d9647b28d0beef9a99dfc94f152fe2b8",
+    "preview": "preview/ee532a335462ddb822fcb95b.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (35).jpg",
+    "path": "supply/竞赛草地/竞赛 (35).jpg",
+    "size": [
+      520,
+      780
+    ],
+    "sha256": "b9441679663e6d347d9c204887ca86fdefcf5cb3ec3fe9faea3b91e2c2d3052d",
+    "preview": "preview/b9441679663e6d347d9c2048.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (36).jpg",
+    "path": "supply/竞赛草地/竞赛 (36).jpg",
+    "size": [
+      800,
+      800
+    ],
+    "sha256": "ab99e020c2580234b978a45b44ce0f9666bf8ff16af34f9c114f042f70f8ec1f",
+    "preview": "preview/ab99e020c2580234b978a45b.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (37).jpg",
+    "path": "supply/竞赛草地/竞赛 (37).jpg",
+    "size": [
+      3600,
+      3600
+    ],
+    "sha256": "7e3685abf614fb492af6bcfc781fb80275edb094f2731b52002a16920186f448",
+    "preview": "preview/7e3685abf614fb492af6bcfc.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (38).jpg",
+    "path": "supply/竞赛草地/竞赛 (38).jpg",
+    "size": [
+      1140,
+      1140
+    ],
+    "sha256": "873c3830724e4713458f861edb22a5f6e52dc2c395f6f102039ca9ef48bbc836",
+    "preview": "preview/873c3830724e4713458f861e.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (4).jpg",
+    "path": "supply/竞赛草地/竞赛 (4).jpg",
+    "size": [
+      1280,
+      1280
+    ],
+    "sha256": "394b1b8de52115aea7fde93fd79ef15b5262fd9948588fc643660a8c1a964a37",
+    "preview": "preview/394b1b8de52115aea7fde93f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (40).jpg",
+    "path": "supply/竞赛草地/竞赛 (40).jpg",
+    "size": [
+      700,
+      700
+    ],
+    "sha256": "d82d8caddad2e6cf7b8adb6cea39ec85644bdc0688192eb99a5e860049be4c4d",
+    "preview": "preview/d82d8caddad2e6cf7b8adb6c.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (41).jpg",
+    "path": "supply/竞赛草地/竞赛 (41).jpg",
+    "size": [
+      850,
+      850
+    ],
+    "sha256": "d59990675491ed12ebb44ec5b348a6444f6973bbe90892984c54ce7364c69188",
+    "preview": "preview/d59990675491ed12ebb44ec5.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (42).jpg",
+    "path": "supply/竞赛草地/竞赛 (42).jpg",
+    "size": [
+      736,
+      736
+    ],
+    "sha256": "0db9e02ff71886575b26356d0631a5881e93dc9cc24ab1b6e157129c9bd35122",
+    "preview": "preview/0db9e02ff71886575b26356d.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (43).jpg",
+    "path": "supply/竞赛草地/竞赛 (43).jpg",
+    "size": [
+      794,
+      794
+    ],
+    "sha256": "104a4cf9fcd3a19cf04828d77cbedf9786f190386a11628ea48e48fb50c2e2ed",
+    "preview": "preview/104a4cf9fcd3a19cf04828d7.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (44).jpg",
+    "path": "supply/竞赛草地/竞赛 (44).jpg",
+    "size": [
+      794,
+      794
+    ],
+    "sha256": "62c76c23b4b9572096c6a31d9080f5ef2787ce4dbc5f97d57d892d0265b97d4b",
+    "preview": "preview/62c76c23b4b9572096c6a31d.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (45).jpg",
+    "path": "supply/竞赛草地/竞赛 (45).jpg",
+    "size": [
+      450,
+      600
+    ],
+    "sha256": "6253c00971dedd5ef2f137c515d4f8109dad1a51fd57362389d431b5b4348f13",
+    "preview": "preview/6253c00971dedd5ef2f137c5.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (46).jpg",
+    "path": "supply/竞赛草地/竞赛 (46).jpg",
+    "size": [
+      822,
+      1200
+    ],
+    "sha256": "e40808a1540346c009fa19e207caec5da695344a80652f4217825e2892829458",
+    "preview": "preview/e40808a1540346c009fa19e2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (47).jpg",
+    "path": "supply/竞赛草地/竞赛 (47).jpg",
+    "size": [
+      1200,
+      1200
+    ],
+    "sha256": "0013e8751976859072be2951f7d01891099fb5247541bce06e3ca5f92dd4f123",
+    "preview": "preview/0013e8751976859072be2951.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (48).jpg",
+    "path": "supply/竞赛草地/竞赛 (48).jpg",
+    "size": [
+      509,
+      763
+    ],
+    "sha256": "f171179b1f52021e1d8fb8acc09ce9279c71f7d44481ca435488647c56942e83",
+    "preview": "preview/f171179b1f52021e1d8fb8ac.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (49).jpg",
+    "path": "supply/竞赛草地/竞赛 (49).jpg",
+    "size": [
+      564,
+      564
+    ],
+    "sha256": "9fcda0a7b7bac61ff2f06131d7fd3bb64d879f2ec039efd06250fcef522ba08f",
+    "preview": "preview/9fcda0a7b7bac61ff2f06131.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (5).jpg",
+    "path": "supply/竞赛草地/竞赛 (5).jpg",
+    "size": [
+      564,
+      564
+    ],
+    "sha256": "02ba290d5ca0d0605211e0e580acc18a7a60904fa0772782309bc22b5e9c2318",
+    "preview": "preview/02ba290d5ca0d0605211e0e5.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (50).jpg",
+    "path": "supply/竞赛草地/竞赛 (50).jpg",
+    "size": [
+      736,
+      765
+    ],
+    "sha256": "da369322a0a6fd13d39a7ba7775d139357c8eeb1af6cec74487ad3fc32bdbf44",
+    "preview": "preview/da369322a0a6fd13d39a7ba7.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (51).jpg",
+    "path": "supply/竞赛草地/竞赛 (51).jpg",
+    "size": [
+      550,
+      546
+    ],
+    "sha256": "4b4c3bbd2aebc028d6c4adc1ec7f2778193312cbc9c32bd4abab8f3e9eb10d61",
+    "preview": "preview/4b4c3bbd2aebc028d6c4adc1.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (53).jpg",
+    "path": "supply/竞赛草地/竞赛 (53).jpg",
+    "size": [
+      3600,
+      3600
+    ],
+    "sha256": "89d13a401a62c755e9f9106da4ca1bb059cafa72eb8a41f2be3e6446668a8c43",
+    "preview": "preview/89d13a401a62c755e9f9106d.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (54).jpg",
+    "path": "supply/竞赛草地/竞赛 (54).jpg",
+    "size": [
+      564,
+      790
+    ],
+    "sha256": "176dcef113eb436c5253ba487eea0183f86bff5b52e03fe28c5f453b73bc1c73",
+    "preview": "preview/176dcef113eb436c5253ba48.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (55).jpg",
+    "path": "supply/竞赛草地/竞赛 (55).jpg",
+    "size": [
+      1010,
+      1010
+    ],
+    "sha256": "4f3c4149e772d1c17962d61bbf4cc97bdc2398826b72eef3e2afb0e84a47a4b0",
+    "preview": "preview/4f3c4149e772d1c17962d61b.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (56).jpg",
+    "path": "supply/竞赛草地/竞赛 (56).jpg",
+    "size": [
+      1046,
+      1382
+    ],
+    "sha256": "cd98545460347e8610f037ba8ab8ff9bc5553c2a7c672284b2b02f29f010b14b",
+    "preview": "preview/cd98545460347e8610f037ba.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (57).jpg",
+    "path": "supply/竞赛草地/竞赛 (57).jpg",
+    "size": [
+      1000,
+      1000
+    ],
+    "sha256": "175aec1ac3d41c1f95c54929d3430e6aa5f14876692bcd9582f3f9afd07cfa2e",
+    "preview": "preview/175aec1ac3d41c1f95c54929.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (58).jpg",
+    "path": "supply/竞赛草地/竞赛 (58).jpg",
+    "size": [
+      1219,
+      1228
+    ],
+    "sha256": "55c0a0441b4182f70e53329d55704b3d16f4b8be1d6059ba5997bc820d239681",
+    "preview": "preview/55c0a0441b4182f70e53329d.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (59).jpg",
+    "path": "supply/竞赛草地/竞赛 (59).jpg",
+    "size": [
+      1509,
+      1575
+    ],
+    "sha256": "fb2f533c1b2688b05815db2c5a79280517d70f3c1ada33ea12605d75903a7264",
+    "preview": "preview/fb2f533c1b2688b05815db2c.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (6).jpg",
+    "path": "supply/竞赛草地/竞赛 (6).jpg",
+    "size": [
+      468,
+      525
+    ],
+    "sha256": "5956317a079e43e8ca8c965145db18fb1d75b2ce1694d1d1d90f3e651140842c",
+    "preview": "preview/5956317a079e43e8ca8c9651.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (60).jpg",
+    "path": "supply/竞赛草地/竞赛 (60).jpg",
+    "size": [
+      564,
+      564
+    ],
+    "sha256": "6c4dfc36483ad77dd948978f07e5fa0c4dec68dd4e8f53341b7248549b5abaa4",
+    "preview": "preview/6c4dfc36483ad77dd948978f.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (61).jpg",
+    "path": "supply/竞赛草地/竞赛 (61).jpg",
+    "size": [
+      2000,
+      1330
+    ],
+    "sha256": "7e832a72307fe9e31caacab7fdc75fdc9c5c75033e31a7e43f971a143b0dd5ed",
+    "preview": "preview/7e832a72307fe9e31caacab7.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (62).jpg",
+    "path": "supply/竞赛草地/竞赛 (62).jpg",
+    "size": [
+      564,
+      805
+    ],
+    "sha256": "d7000bde167ea455aada66eccf4f2778b7c5790bcbe66eef8c985163d3277c17",
+    "preview": "preview/d7000bde167ea455aada66ec.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (64).jpg",
+    "path": "supply/竞赛草地/竞赛 (64).jpg",
+    "size": [
+      1000,
+      1000
+    ],
+    "sha256": "6d3e807d36922712989701db41d1b27151564ee5c891064b6fca9ef625eb1503",
+    "preview": "preview/6d3e807d36922712989701db.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (65).jpg",
+    "path": "supply/竞赛草地/竞赛 (65).jpg",
+    "size": [
+      1200,
+      1600
+    ],
+    "sha256": "f32ecf8e7631c470a5b5670a4f3b95a4728766e4c18baab52f53d9062518a08d",
+    "preview": "preview/f32ecf8e7631c470a5b5670a.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (66).jpg",
+    "path": "supply/竞赛草地/竞赛 (66).jpg",
+    "size": [
+      474,
+      659
+    ],
+    "sha256": "42d556b186abcd24d51131c79aca183f0b894594833858b03e7ef26542f18721",
+    "preview": "preview/42d556b186abcd24d51131c7.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (67).jpg",
+    "path": "supply/竞赛草地/竞赛 (67).jpg",
+    "size": [
+      794,
+      794
+    ],
+    "sha256": "b663a0e3c68092309c00e01b731e2385a29acc194566dc5fae262d9df4f1474e",
+    "preview": "preview/b663a0e3c68092309c00e01b.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (68).jpg",
+    "path": "supply/竞赛草地/竞赛 (68).jpg",
+    "size": [
+      1228,
+      1219
+    ],
+    "sha256": "c67d28d09f2f6d6d35c38ed2582642b0219d40f789e67b54d5eb6efb8288dbbe",
+    "preview": "preview/c67d28d09f2f6d6d35c38ed2.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (69).jpg",
+    "path": "supply/竞赛草地/竞赛 (69).jpg",
+    "size": [
+      600,
+      609
+    ],
+    "sha256": "714e4ed990c696adc51a922695232148ace754e35d981fa0ad18a5f2cba672ee",
+    "preview": "preview/714e4ed990c696adc51a9226.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (7).jpg",
+    "path": "supply/竞赛草地/竞赛 (7).jpg",
+    "size": [
+      1200,
+      1200
+    ],
+    "sha256": "bf14aa35bc4200aeb39341185424864df334b10b80f7f40d7cda0ee8d08015a9",
+    "preview": "preview/bf14aa35bc4200aeb3934118.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (70).jpg",
+    "path": "supply/竞赛草地/竞赛 (70).jpg",
+    "size": [
+      2448,
+      3264
+    ],
+    "sha256": "febdcc2d50a8f2ee7f25451e1574477d794732fbf78505f3da884f15bd63631f",
+    "preview": "preview/febdcc2d50a8f2ee7f25451e.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (71).jpg",
+    "path": "supply/竞赛草地/竞赛 (71).jpg",
+    "size": [
+      1080,
+      810
+    ],
+    "sha256": "34e9b804886a179ba5739051b5747470a9dc656be6821be11266c77ec91ba9c7",
+    "preview": "preview/34e9b804886a179ba5739051.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (8).jpg",
+    "path": "supply/竞赛草地/竞赛 (8).jpg",
+    "size": [
+      1259,
+      1262
+    ],
+    "sha256": "809c0915680361107328f14729e494a1b8622613fbe8633d28b2696bb2ce9a98",
+    "preview": "preview/809c0915680361107328f147.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "竞赛 (9).jpg",
+    "path": "supply/竞赛草地/竞赛 (9).jpg",
+    "size": [
+      1140,
+      1140
+    ],
+    "sha256": "a6cd600106ccfb1596acf840c3ecb1b82cea80f761fbf878c33317589fe8bba9",
+    "preview": "preview/a6cd600106ccfb1596acf840.webp",
+    "kind": "jpg"
+  },
+  {
+    "source": "竞赛草地",
+    "category": "草坪",
+    "layer": "草地贴图.jpg",
+    "path": "supply/竞赛草地/草地贴图.jpg",
+    "size": [
+      2447,
+      2480
+    ],
+    "sha256": "af62bb15979401068b1926cadb54524ef1848f4fbe0c62d3949ad732bcde1b25",
+    "preview": "preview/af62bb15979401068b1926ca.webp",
+    "kind": "jpg"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "psd-meadow",
+  "name": "平面",
+  "base_style": "watercolor-depth",
+  "palette": {
+    "site_base": "#D1DE96",
+    "planting": "#76833D",
+    "water": "#8EAEA1",
+    "paving": "#E7E4DB"
+  },
+  "shadow": {
+    "opacity": 0.22,
+    "blur_px": 8
+  }
+}

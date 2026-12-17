@@ -1,0 +1,17 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "psd-street",
+  "name": "街头绿地",
+  "base_style": "soft-canopy",
+  "palette": {
+    "site_base": "#91AD70",
+    "planting": "#49662E",
+    "water": "#667F93",
+    "paving": "#BFBBB8"
+  },
+  "shadow": {
+    "opacity": 0.59,
+    "blur_px": 0
+  }
+}

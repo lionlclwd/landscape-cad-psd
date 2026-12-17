@@ -6,6 +6,8 @@ An open Agent Skill for landscape CAD and Photoshop workflows. Use the same repo
 
 ## 选择彩平风格 / Choose a preset
 
+新增 [九套彩平、光影笔记与分类图册](assets/plan-collection/README.md)。在项目根目录运行 `python scripts/install_plan_collection.py`，下载并校验 [完整素材库](https://github.com/lionlclwd/landscape-cad-psd/releases/tag/plan-collection-v1)（约 3.42 GB）。解压后的项目可直接打开 `assets/plan-collection/index.html` 查看缩略图及预设。
+
 查看 13 套内置预设的彩平小样和 ID，选好后可用名称或 ID 调用。[选样图册](references/style-gallery.md)
 
 仓库自带预设树冠、地表、水面与铺装素材，可按 ID 浏览或下载。[素材清单](assets/plan-library/preset-assets.json)

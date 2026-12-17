@@ -1,0 +1,17 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "psd-residential",
+  "name": "居住区彩平图",
+  "base_style": "olive-courtyard",
+  "palette": {
+    "site_base": "#B3BB70",
+    "planting": "#636F3F",
+    "water": "#728A94",
+    "paving": "#DED5CC"
+  },
+  "shadow": {
+    "opacity": 0.59,
+    "blur_px": 4
+  }
+}

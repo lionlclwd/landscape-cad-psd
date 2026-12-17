@@ -1,0 +1,17 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "psd-country",
+  "name": "郊野公园景观规划彩平图",
+  "base_style": "fine-leaf-lawn",
+  "palette": {
+    "site_base": "#C3D69E",
+    "planting": "#5D734F",
+    "water": "#405C67",
+    "paving": "#DCDDD5"
+  },
+  "shadow": {
+    "opacity": 0.16,
+    "blur_px": 2
+  }
+}

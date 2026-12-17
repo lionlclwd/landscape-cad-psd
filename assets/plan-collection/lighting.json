@@ -1,0 +1,1319 @@
+[
+  {
+    "name": "公园绿地彩平图",
+    "source": "公园绿地彩平图.psd",
+    "sha256": "14ce90ed9a07c5e4337a02cc9d6a41f3c6056fbf87cfffbea747352eac170951",
+    "layers": 60,
+    "assets": 49,
+    "supplement": 4,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-park",
+      "name": "公园绿地彩平图",
+      "base_style": "blue-lake-ripples",
+      "palette": {
+        "site_base": "#9ABB64",
+        "planting": "#466835",
+        "water": "#266A8D",
+        "paving": "#D8D5D0"
+      },
+      "shadow": {
+        "opacity": 0.32,
+        "blur_px": 5
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        352,
+        1084
+      ],
+      "planting": [
+        498,
+        81
+      ],
+      "water": [
+        494,
+        285
+      ],
+      "paving": [
+        334,
+        625
+      ]
+    },
+    "gray_p10_p50_p90": [
+      88,
+      188,
+      211
+    ],
+    "shadow_basis": "按合成图估配",
+    "drop_shadow": [],
+    "notes": "现状组 #1 以 60% 退后。#17 线性光提亮，#44 变暗、#46 正片叠底均为 80%。沿水岸压暗树丛，保留浅色步道。"
+  },
+  {
+    "name": "居住区彩平图",
+    "source": "居住区彩平图.psd",
+    "sha256": "f2ffd9e0ac62911b1b974dab0c5f914c94fc102221dcec33ed28dd417027c048",
+    "layers": 103,
+    "assets": 84,
+    "supplement": 11,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-residential",
+      "name": "居住区彩平图",
+      "base_style": "olive-courtyard",
+      "palette": {
+        "site_base": "#B3BB70",
+        "planting": "#636F3F",
+        "water": "#728A94",
+        "paving": "#DED5CC"
+      },
+      "shadow": {
+        "opacity": 0.59,
+        "blur_px": 4
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        812,
+        555
+      ],
+      "planting": [
+        1268,
+        608
+      ],
+      "water": [
+        940,
+        358
+      ],
+      "paving": [
+        828,
+        332
+      ]
+    },
+    "gray_p10_p50_p90": [
+      144,
+      191,
+      223
+    ],
+    "shadow_basis": "原层效果取样",
+    "drop_shadow": [
+      {
+        "index": 49,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 52.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 30.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      },
+      {
+        "index": 50,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 56.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 39.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      },
+      {
+        "index": 51,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 73.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 34.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      },
+      {
+        "index": 52,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 71.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 31.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      },
+      {
+        "index": 55,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 59.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 38.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      },
+      {
+        "index": 56,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 47.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 14.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      },
+      {
+        "index": 57,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 75.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 20.0,
+          "size": 8.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 73,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 71.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 31.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      },
+      {
+        "index": 74,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 66.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 31.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      },
+      {
+        "index": 88,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 75.0,
+          "blend_mode": "mul ",
+          "angle": 144,
+          "distance": 4.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 4.541943781077862e-06, b'Grn ': 4.541943781077862e-06, b'Bl  ': 4.541943781077862e-06}"
+        }
+      }
+    ],
+    "notes": "场外卫星层 #1 降至 45%。中庭 #55 与行道树 #56 同为 144°，距离分别为 38 和 14 px，投影 59% 和 47%。树池 #26、景墙 #29、廊架 #37 的独立影层约为 50%、54%、40%。中庭留亮，入口贴墙处加强接触影。"
+  },
+  {
+    "name": "平面",
+    "source": "平面.psd",
+    "sha256": "0eaada0796715a690c09bcc0712165a41533df4f8c71898a537431fce76ab5ed",
+    "layers": 330,
+    "assets": 293,
+    "supplement": 43,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-meadow",
+      "name": "平面",
+      "base_style": "watercolor-depth",
+      "palette": {
+        "site_base": "#D1DE96",
+        "planting": "#76833D",
+        "water": "#8EAEA1",
+        "paving": "#E7E4DB"
+      },
+      "shadow": {
+        "opacity": 0.22,
+        "blur_px": 8
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        1204,
+        224
+      ],
+      "planting": [
+        1416,
+        96
+      ],
+      "water": [
+        1056,
+        559
+      ],
+      "paving": [
+        1488,
+        383
+      ]
+    },
+    "gray_p10_p50_p90": [
+      145,
+      227,
+      245
+    ],
+    "shadow_basis": "按合成图估配",
+    "drop_shadow": [],
+    "notes": "草坪 #24 保留 60%，#22 和 #25 分别用 15% 和 22% 叠加。#323、#327 用曲线收尾。保持纸白，压暗外围林带，在浅草与水边保留透光。"
+  },
+  {
+    "name": "滨水景观彩平图",
+    "source": "滨水景观彩平图.psd",
+    "sha256": "d556c16c83830b58dcc2ea5d4eee932cd3d35a686ed5beb391d6ab91e7208176",
+    "layers": 269,
+    "assets": 261,
+    "supplement": 1,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-hills",
+      "name": "滨水景观彩平图",
+      "base_style": "woodland-pond",
+      "palette": {
+        "site_base": "#9FBC82",
+        "planting": "#384E37",
+        "water": "#345962",
+        "paving": "#C7C6B2"
+      },
+      "shadow": {
+        "opacity": 0.36,
+        "blur_px": 7
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        816,
+        259
+      ],
+      "planting": [
+        1056,
+        232
+      ],
+      "water": [
+        0,
+        320
+      ],
+      "paving": [
+        1272,
+        918
+      ]
+    },
+    "gray_p10_p50_p90": [
+      69,
+      110,
+      185
+    ],
+    "shadow_basis": "按合成图估配",
+    "drop_shadow": [],
+    "notes": "山地默认。#7、#12 正片叠底约 36%、38%，#10 柔光，#5 强光约 95%。#267、#268 调亮度对比和自然饱和度。依地形分出坡脊、坡脚和沟谷，暗部集中在背坡林下，步道和岸线留亮。"
+  },
+  {
+    "name": "生态公园",
+    "source": "生态公园.psd",
+    "sha256": "dc869f3f66ce378d37787e5f02e1a1581a14afafd562f9b53e61b56429f60832",
+    "layers": 103,
+    "assets": 93,
+    "supplement": 9,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-eco",
+      "name": "生态公园",
+      "base_style": "muted-green-ivory",
+      "palette": {
+        "site_base": "#BFCA92",
+        "planting": "#586144",
+        "water": "#A5BFCE",
+        "paving": "#E8E1D9"
+      },
+      "shadow": {
+        "opacity": 0.28,
+        "blur_px": 6
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        948,
+        665
+      ],
+      "planting": [
+        580,
+        311
+      ],
+      "water": [
+        676,
+        427
+      ],
+      "paving": [
+        1296,
+        451
+      ]
+    },
+    "gray_p10_p50_p90": [
+      106,
+      178,
+      236
+    ],
+    "shadow_basis": "按合成图估配",
+    "drop_shadow": [],
+    "notes": "#99 至 #102 依次调亮度对比、自然饱和度、色阶和曲线。外围深绿围合，中央草地和广场留亮，浅蓝水面与林地用亮岸分开。"
+  },
+  {
+    "name": "示范区",
+    "source": "示范区.psd",
+    "sha256": "4ec73aca239dc9fefc89699194aa4b109be2a75909c7f00f70c7d00625ca4efb",
+    "layers": 81,
+    "assets": 74,
+    "supplement": 1,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-showcase",
+      "name": "示范区",
+      "base_style": "round-canopy-garden",
+      "palette": {
+        "site_base": "#B6CA99",
+        "planting": "#788969",
+        "water": "#465663",
+        "paving": "#DEDAD7"
+      },
+      "shadow": {
+        "opacity": 0.45,
+        "blur_px": 0
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        1404,
+        333
+      ],
+      "planting": [
+        616,
+        771
+      ],
+      "water": [
+        1196,
+        579
+      ],
+      "paving": [
+        368,
+        16
+      ]
+    },
+    "gray_p10_p50_p90": [
+      103,
+      211,
+      226
+    ],
+    "shadow_basis": "原层效果取样",
+    "drop_shadow": [
+      {
+        "index": 31,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 80.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 10.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 46,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 51.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 5.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 47,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 39.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 16.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 51,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 84.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 6.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 53,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 38.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 24.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 60,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 26.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 16.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 65,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 100.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 45.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 67,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 77.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 8.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 165.00000536441803, b'Grn ': 165.00000536441803, b'Bl  ': 165.00000536441803}"
+        }
+      },
+      {
+        "index": 68,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 45.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 55.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 119.00000050663948, b'Grn ': 119.00000050663948, b'Bl  ': 119.00000050663948}"
+        }
+      },
+      {
+        "index": 69,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 75.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 25.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 134.00000721216202, b'Grn ': 126.64202123880386, b'Bl  ': 126.64202123880386}"
+        }
+      },
+      {
+        "index": 70,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 75.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 27.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 145.00000655651093, b'Grn ': 145.00000655651093, b'Bl  ': 145.00000655651093}"
+        }
+      },
+      {
+        "index": 71,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 75.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 39.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 133.00000727176666, b'Grn ': 131.95330023765564, b'Bl  ': 131.95330023765564}"
+        }
+      },
+      {
+        "index": 72,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 51.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 25.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 138.00000697374344, b'Grn ': 138.00000697374344, b'Bl  ': 138.00000697374344}"
+        }
+      },
+      {
+        "index": 74,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 75.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 23.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 121.00000038743019, b'Grn ': 121.00000038743019, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 75,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 48.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 27.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 76,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 55.0,
+          "blend_mode": "mul ",
+          "angle": 0,
+          "distance": 21.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      }
+    ],
+    "notes": "#14、#15 水彩叠加各 58%。#68 行道树投影 0°、55 px、45%，#65 入口大树正片叠底约 58%。入口加强，场外降饱和，建筑屋面保留白色。"
+  },
+  {
+    "name": "竞赛风彩色总平",
+    "source": "竞赛风彩色总平.psd",
+    "sha256": "f3bd197e5faf558bace30358a85c00f12d40e6ae2c2c0f33bf2c7eabb79cf276",
+    "layers": 82,
+    "assets": 80,
+    "supplement": 22,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-competition",
+      "name": "竞赛风彩色总平",
+      "base_style": "warm-canopy-court",
+      "palette": {
+        "site_base": "#BAC078",
+        "planting": "#717844",
+        "water": "#578078",
+        "paving": "#E0D9C7"
+      },
+      "shadow": {
+        "opacity": 0.63,
+        "blur_px": 13
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        1260,
+        168
+      ],
+      "planting": [
+        1700,
+        299
+      ],
+      "water": [
+        1232,
+        400
+      ],
+      "paving": [
+        1320,
+        68
+      ]
+    },
+    "gray_p10_p50_p90": [
+      114,
+      178,
+      237
+    ],
+    "shadow_basis": "原层效果取样",
+    "drop_shadow": [
+      {
+        "index": 31,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 81.0,
+          "blend_mode": "mul ",
+          "angle": 120.0,
+          "distance": 6.0,
+          "size": 4.0,
+          "use_global_light": false,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 34,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 75.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 1.0,
+          "size": 4.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 35,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 56.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 16.0,
+          "size": 7.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 36,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 19.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 5.0,
+          "size": 5.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 49,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 49.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 13.0,
+          "size": 6.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 50,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 49.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 19.0,
+          "size": 7.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 51,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 49.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 19.0,
+          "size": 1.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 55,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 45.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 9.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 59,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 63.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 25.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 60,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 63.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 48.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 61,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 71.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 29.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 62,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 63.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 25.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 63,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 63.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 25.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 64,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 63.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 25.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 65,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 63.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 25.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 66,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 69.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 9.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 67,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 42.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 23.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 69,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 71.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 27.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 70,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 71.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 27.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 71,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 71.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 31.0,
+          "size": 13.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 30.369649976491928, b'Grn ': 53.83268415927887, b'Bl  ': 121.00000038743019}"
+        }
+      },
+      {
+        "index": 73,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 56.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 7.0,
+          "size": 7.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      },
+      {
+        "index": 74,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 70.0,
+          "blend_mode": "mul ",
+          "angle": -177,
+          "distance": 16.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 0.0, b'Grn ': 0.0, b'Bl  ': 0.0}"
+        }
+      }
+    ],
+    "notes": "#59 投影 −177°、25 px、63%，大小 13 px，层本身约 55%。#70 滤色 38%，#76 叠加约 88%。用柔影托住树圈，外缘逐渐淡入纸白。"
+  },
+  {
+    "name": "街头绿地",
+    "source": "街头绿地.psd",
+    "sha256": "fce9bb87988131617f13c3db85959b420dfd7819b0e945b22b5c99304fd4aeaa",
+    "layers": 44,
+    "assets": 38,
+    "supplement": 3,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-street",
+      "name": "街头绿地",
+      "base_style": "soft-canopy",
+      "palette": {
+        "site_base": "#91AD70",
+        "planting": "#49662E",
+        "water": "#667F93",
+        "paving": "#BFBBB8"
+      },
+      "shadow": {
+        "opacity": 0.59,
+        "blur_px": 0
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        1076,
+        581
+      ],
+      "planting": [
+        1260,
+        127
+      ],
+      "water": [
+        1056,
+        400
+      ],
+      "paving": [
+        1052,
+        147
+      ]
+    },
+    "gray_p10_p50_p90": [
+      108,
+      154,
+      210
+    ],
+    "shadow_basis": "原层效果取样",
+    "drop_shadow": [
+      {
+        "index": 8,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 68.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 27.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 15,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 68.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 12.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 21,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 30.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 10.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 23,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 51.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 151.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 24,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 51.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 151.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 25,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 51.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 30.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 28,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 49.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 25.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 32,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 59.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 46.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 33,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 83.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 124.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 34,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 100.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 137.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 35,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 100.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 137.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 38,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 59.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 46.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      },
+      {
+        "index": 42,
+        "effect": {
+          "type": "DropShadow",
+          "enabled": true,
+          "opacity": 67.0,
+          "blend_mode": "mul ",
+          "angle": 37,
+          "distance": 93.0,
+          "size": 0.0,
+          "use_global_light": true,
+          "color": "{b'Rd  ': 86.00000247359276, b'Grn ': 86.00000247359276, b'Bl  ': 86.00000247359276}"
+        }
+      }
+    ],
+    "notes": "#32 针叶树 37°、46 px、59%，大小 0 px。#33 至 #35 树层不透明度约 63%–70%。保留锐利投影边缘，#6 红线外绿化降至 29%，让水面和流线清晰。"
+  },
+  {
+    "name": "郊野公园景观规划彩平图",
+    "source": "郊野公园景观规划彩平图.psd",
+    "sha256": "70590bfe9799f2a70bcc33ec88e18894ef0a9c5550e82a4a8781a1ac7bb17a03",
+    "layers": 1081,
+    "assets": 1054,
+    "supplement": 1,
+    "preset": {
+      "kind": "landscape-style-preset",
+      "version": 1,
+      "id": "psd-country",
+      "name": "郊野公园景观规划彩平图",
+      "base_style": "fine-leaf-lawn",
+      "palette": {
+        "site_base": "#C3D69E",
+        "planting": "#5D734F",
+        "water": "#405C67",
+        "paving": "#DCDDD5"
+      },
+      "shadow": {
+        "opacity": 0.16,
+        "blur_px": 2
+      }
+    },
+    "samples_overview_xy": {
+      "site_base": [
+        220,
+        364
+      ],
+      "planting": [
+        329,
+        287
+      ],
+      "water": [
+        932,
+        12
+      ],
+      "paving": [
+        1141,
+        339
+      ]
+    },
+    "gray_p10_p50_p90": [
+      93,
+      111,
+      219
+    ],
+    "shadow_basis": "按合成图估配",
+    "drop_shadow": [],
+    "notes": "#11 至 #14 路径层保留 80%，#6 保留约 90%。深色水面衬浅绿地块，线网控制层次。区域尺度弱化树影，保留路径间的留白。"
+  }
+]

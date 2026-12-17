@@ -1,0 +1,17 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "psd-eco",
+  "name": "生态公园",
+  "base_style": "muted-green-ivory",
+  "palette": {
+    "site_base": "#BFCA92",
+    "planting": "#586144",
+    "water": "#A5BFCE",
+    "paving": "#E8E1D9"
+  },
+  "shadow": {
+    "opacity": 0.28,
+    "blur_px": 6
+  }
+}

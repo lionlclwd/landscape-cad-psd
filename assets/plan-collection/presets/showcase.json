@@ -1,0 +1,17 @@
+{
+  "kind": "landscape-style-preset",
+  "version": 1,
+  "id": "psd-showcase",
+  "name": "示范区",
+  "base_style": "round-canopy-garden",
+  "palette": {
+    "site_base": "#B6CA99",
+    "planting": "#788969",
+    "water": "#465663",
+    "paving": "#DEDAD7"
+  },
+  "shadow": {
+    "opacity": 0.45,
+    "blur_px": 0
+  }
+}

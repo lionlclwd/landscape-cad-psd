@@ -49,6 +49,10 @@ description: 识别并复刻景观彩平意向图、PNG/JPG、PSD/PSB 源文件�
 
 ## 风格预设与素材来源
 
+- 查找车辆、人物、比例尺、指北针、木平台、木栈道、木铺装、健身器材、色叶树种时，先查图册快捷分类及图层索引的 `tags` 和 `detail`。同层可有多个标签。按目标图纸核定北向和比例，结合详图核对木材，按苗表确认树种。`review` 为真时先核对原层。
+
+- [九套项目预设与素材图册](assets/plan-collection/README.md) 使用 `--style-recipe` 或 MCP `style_recipe`。用户选定风格优先。山地默认选 hills.json，小区选 residential.json。山地小区以居住区为主，结合实测坡向参照山地光影。查看同目录 lighting.json 的原图层证据。按 supply.json 的用途、来源及缩略图选配植物和草地，按 layers.json 核对原板可见性、剪贴关系和投影。原尺寸文件按图册说明安装。
+
 - 让用户挑选风格时展示 [13 套选样图册](references/style-gallery.md)。CLI `styles` 和 MCP `landscape_list_styles` 返回正式 ID 及配图的仓库相对路径。用选中的 ID 调用 `select-style` 或出图的 `--style`。
 - 公开版按 [预设素材清单](assets/plan-library/preset-assets.json) 加载相应树冠、地表和水面切片。项目简报可设置 `training.asset_source: bundled`。使用已登记的项目源素材时按 [素材说明](assets/README.md) 配置路径。
 - 用户要求创建或复用自己的预设时，在项目目录保存一份 [预设模板](templates/custom-style-preset.json) 的 JSON 副本，按 [自定义预设](references/custom-style-presets.md) 登记基础预设、色板、树冠投影和线宽。用 `validate-preset` 或 `landscape_validate_preset` 核验文件，出图时将同一文件交给 `--style-recipe` 或 MCP `style_recipe`。用户仅要求保存预设时交付文件与校验结果。正式出图回读应用的自定义 ID 和源预设。

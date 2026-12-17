@@ -1,0 +1,82 @@
+[
+  {
+    "name": "collection-01.zip",
+    "sha256": "d5665371a9b69e9af72fd3c3c6b63f4d7e4089101239fa43f7d9d01663f94a5e",
+    "bytes": 224453100
+  },
+  {
+    "name": "collection-02.zip",
+    "sha256": "e1dc4d8b8de9879f32560fceb28964df17acb56a82d2547082951f5ccbcfe939",
+    "bytes": 209643356
+  },
+  {
+    "name": "collection-03.zip",
+    "sha256": "d49f0a810d5d3be82242b75027aa4ba89fd3502a747a7622f8e273a17d8b082e",
+    "bytes": 229228672
+  },
+  {
+    "name": "collection-04.zip",
+    "sha256": "4591e60a5c769ff525067b94e8572041f6a7ec6a6f321164c4a01961ec90d7ff",
+    "bytes": 198456859
+  },
+  {
+    "name": "collection-05.zip",
+    "sha256": "846f4b5292ac1aca4d1ff69cb4cfa3c601c1698bffa18623cffd17c8893cb7c7",
+    "bytes": 229929874
+  },
+  {
+    "name": "collection-06.zip",
+    "sha256": "3228cc2b2cf3b17fc99465c94026a65649c15e3f3d09bee8d2fa140b1f8d9de4",
+    "bytes": 227894877
+  },
+  {
+    "name": "collection-07.zip",
+    "sha256": "8f2137667c73a9c89df30bad5e0839419ac6e090409eded656cc6473b669e19a",
+    "bytes": 229860286
+  },
+  {
+    "name": "collection-08.zip",
+    "sha256": "3d2d2099095c5179cf3af7d61d29f17d578e08eed9e24069e8edf62aac5e78e3",
+    "bytes": 226765514
+  },
+  {
+    "name": "collection-09.zip",
+    "sha256": "f8e127ea86c8deb605b624c5864a37dbafb5ea975ebe3c07edafb3936c508417",
+    "bytes": 153126118
+  },
+  {
+    "name": "collection-10.zip",
+    "sha256": "c84ace57478d0ea6b4d74fee7f97fedbf07e561ac0541e6b0e45159210c570f8",
+    "bytes": 201502765
+  },
+  {
+    "name": "collection-11.zip",
+    "sha256": "1f66531e14b0ed717addb827c563a709cbafaa4abcf507eabe7fabb056853a5c",
+    "bytes": 193291891
+  },
+  {
+    "name": "collection-12.zip",
+    "sha256": "1fefe9b5df348a6b2278e8b9b009eb3277464e5a408891e1680bb368ba6556e6",
+    "bytes": 194525863
+  },
+  {
+    "name": "collection-13.zip",
+    "sha256": "8e6fe2f8ad68e79c9a6d883702158867b8591f8af446b649088e5baa8a36da4d",
+    "bytes": 231896409
+  },
+  {
+    "name": "collection-14.zip",
+    "sha256": "f7725e092f8dea314936f3407a1b40386770a7601446151a63f4b36faffce3f5",
+    "bytes": 226170821
+  },
+  {
+    "name": "collection-15.zip",
+    "sha256": "01f3d87bea03e0e51e755d1d352881eb358066c1446c6126c1abe7dee4f990e1",
+    "bytes": 226602216
+  },
+  {
+    "name": "collection-16.zip",
+    "sha256": "a085627152a34313e41563c59711abfbd7b9d2ce5dcfe53ea022e15d81a4c30c",
+    "bytes": 220577821
+  }
+]
